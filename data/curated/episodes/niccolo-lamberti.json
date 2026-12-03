@@ -1,0 +1,61 @@
+{
+  "artist_id": "niccolo-lamberti",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1391,
+      "end_year": 1415,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Florence Cathedral works (Porta della Mandorla by 1391; St Mark, 1408); Baptistery doors competition (1401); married in Florence (1392).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Niccolò_di_Piero_Lamberti",
+          "excerpt": "By 1391 he was working on the Porta della Mandorla of the Florence Cathedral."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Niccolò_di_Piero_Lamberti",
+          "excerpt": "Little is known about his life other than that he was married in Florence in 1392."
+        }
+      ],
+      "notes": "",
+      "episode_id": "niccolo-lamberti-001",
+      "artist_id": "niccolo-lamberti"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1415,
+      "end_year": 1425,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Venice, joined by his son Piero; exported Tuscan sculpture to Venice (San Marco).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Niccolò_di_Piero_Lamberti",
+          "excerpt": "Nel 1415 Niccolò si trasferì a vivere e lavorare a Venezia, dove lo raggiunse presto il figlio."
+        }
+      ],
+      "notes": "Death c. 1425 (Italian Wikipedia) vs 1451 (English Wikipedia, Wikidata).",
+      "episode_id": "niccolo-lamberti-002",
+      "artist_id": "niccolo-lamberti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

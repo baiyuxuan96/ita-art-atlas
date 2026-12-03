@@ -1,0 +1,61 @@
+{
+  "artist_id": "domenico-di-bartolo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1420,
+      "end_year": 1445,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Recorded at Siena Cathedral (1420), master in the guild (1428), Cathedral sacristy frescoes (1435-1440).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_di_Bartolo",
+          "excerpt": "Domenico is first recorded in 1420 when he and several other Sienese artists, is documented as part of a project to paint in Siena Cathedral."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_di_Bartolo",
+          "excerpt": "He is first recorded as a master in 1428, in a list of the painters' guild"
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenico-di-bartolo-001",
+      "artist_id": "domenico-di-bartolo"
+    },
+    {
+      "place_id": "perugia",
+      "place_name_in_source": null,
+      "start_year": 1438,
+      "end_year": 1438,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Went to Perugia to paint the Santa Giuliana altarpiece.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_di_Bartolo",
+          "excerpt": "gave Domenico time to go to Perugia to paint an altarpiece for the monastery church of Santa Giuliana"
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenico-di-bartolo-002",
+      "artist_id": "domenico-di-bartolo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

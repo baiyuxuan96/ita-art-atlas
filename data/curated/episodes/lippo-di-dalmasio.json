@@ -1,0 +1,88 @@
+{
+  "artist_id": "lippo-di-dalmasio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pistoia",
+      "place_name_in_source": null,
+      "start_year": 1377,
+      "end_year": 1389,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Bolognese citizen resident in Pistoia (1377, 1384-1389; Servite altarpiece 1383).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lippo_di_Dalmasio",
+          "excerpt": "Recorded as a Bolognese citizen resident in Pistoia in 1377 (and present in both Bologna and Pistoia in 1385) he eventually returned to Bologna in 1389."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Lippo_di_Dalmasio",
+          "excerpt": "Tra il 1384 e il 1389 i documenti lo registrano abitante ancora a Pistoia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "lippo-di-dalmasio-001",
+      "artist_id": "lippo-di-dalmasio"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1385,
+      "end_year": 1385,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Present in Bologna (tax declaration).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Lippo_di_Dalmasio",
+          "excerpt": "Nel 1385 presentò la denuncia d'estimo a Bologna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lippo-di-dalmasio-002",
+      "artist_id": "lippo-di-dalmasio"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1389,
+      "end_year": 1410,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned to Bologna and settled in the parish of San Domenico; many Madonnas (1391-1410); died there 1410.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Lippo_di_Dalmasio",
+          "excerpt": "Dal 1390 in poi i documenti lo ricordano sempre a Bologna, dove stabilì la sua residenza nella cappella di San Domenico"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lippo_di_Dalmasio",
+          "excerpt": "he eventually returned to Bologna in 1389"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lippo-di-dalmasio-003",
+      "artist_id": "lippo-di-dalmasio"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

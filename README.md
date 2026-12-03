@@ -2,7 +2,7 @@
 
 An interactive historical atlas of where Italian artists, and foreign-born artists active in Italy, were physically present between about 1000 and 1799. Each location is backed by a source and a confidence level.
 
-This repository holds the **Phase 1–3 pilot** (44 artists) plus **Phase 4 batches 1000–1400** (21 artists), **1400–1490** (25), **1490–1530** (25), **1530–1600** (27), **1600–1700** (26) and **1700–1799** (27), completing Phase 4 (see `data/reports/phase4-summary.md`). It contains a reproducible data pipeline and two research tiers: **195 reviewed artists** (1,216 hand-curated or quoted episodes) and **3,182 automatic artists** built from Wikidata statements and marked unreviewed (8,204 episodes; see `data/reports/automatic-tier.md`), and a working map with a time dimension, artist profiles, trajectories, city density, artistic-centre analysis, mobility indicators and a simultaneous-presence view.
+This repository holds the **Phase 1–3 pilot** (44 artists) plus **Phase 4 batches 1000–1400** (21 artists), **1400–1490** (25), **1490–1530** (25), **1530–1600** (27), **1600–1700** (26) and **1700–1799** (27), completing Phase 4 (see `data/reports/phase4-summary.md`). It contains a reproducible data pipeline and two research tiers: **220 reviewed artists** (1,331 hand-curated or quoted episodes, including promotion batch 1 for c. 1375–1425) and **3,159 automatic artists** built from Wikidata statements and marked unreviewed (8,141 episodes; see `data/reports/automatic-tier.md`), and a working map with a time dimension, artist profiles, trajectories, city density, artistic-centre analysis, mobility indicators and a simultaneous-presence view.
 
 ## Run it
 

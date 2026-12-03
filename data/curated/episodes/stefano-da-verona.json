@@ -1,0 +1,57 @@
+{
+  "artist_id": "stefano-da-verona",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Lived in Padua before settling in Verona.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Stefano_da_Verona",
+          "excerpt": "Prima di stabilirsi a Verona visse anche a Padova."
+        }
+      ],
+      "notes": "",
+      "episode_id": "stefano-da-verona-001",
+      "artist_id": "stefano-da-verona"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1434,
+      "end_year": 1434,
+      "start_qualifier": "by",
+      "end_qualifier": "at_least",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Active in Verona: Adoration of the Magi signed and dated 1434.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stefano_da_Verona",
+          "excerpt": "In Verona he executed his major works, such as the Adoration of the Magi (now in the Pinacoteca di Brera), signed and dated 1434."
+        }
+      ],
+      "notes": "Only the 1434 work is dated in the cited text.",
+      "episode_id": "stefano-da-verona-002",
+      "artist_id": "stefano-da-verona"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

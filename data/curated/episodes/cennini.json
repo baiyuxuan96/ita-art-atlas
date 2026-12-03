@@ -1,0 +1,57 @@
+{
+  "artist_id": "cennini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Author of the Libro dell'arte. Died before 1427 if a Colle di Val d'Elsa document of that year refers to his son.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Pupil of Agnolo Gaddi for about twelve years (by his own account).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Cennino_Cennini",
+          "excerpt": "fu allievo, per una dozzina d'anni, di Agnolo Gaddi, come egli stesso ebbe a scrivere nel suo Libro dell'Arte"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cennini-001",
+      "artist_id": "cennini"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1398,
+      "end_year": 1398,
+      "start_qualifier": "by",
+      "end_qualifier": "at_least",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Certainly in Padua for some years by 1398.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Cennino_Cennini",
+          "excerpt": "Nel 1398, Cennino è sicuramente a Padova da alcuni anni."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cennini-002",
+      "artist_id": "cennini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

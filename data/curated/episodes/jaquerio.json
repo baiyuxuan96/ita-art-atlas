@@ -1,0 +1,84 @@
+{
+  "artist_id": "jaquerio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Leading Gothic painter of Piedmont; active in Turin, Geneva and the Savoyard domains.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "geneva",
+      "place_name_in_source": null,
+      "start_year": 1410,
+      "end_year": 1415,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoes of musician angels in the Maccabees Chapel of Geneva Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giacomo_Jaquerio",
+          "excerpt": "fragments of frescoes with Musician Angels (c. 1410 - 1415) in the Maccabi Chapel of the Cathedral of Geneva"
+        }
+      ],
+      "notes": "",
+      "episode_id": "jaquerio-001",
+      "artist_id": "jaquerio"
+    },
+    {
+      "place_id": "sant-antonio-di-ranverso",
+      "place_name_in_source": null,
+      "start_year": 1410,
+      "end_year": 1410,
+      "start_qualifier": "circa",
+      "end_qualifier": "at_least",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Frescoes of the presbytery and sacristy of the abbey church of Sant'Antonio di Ranverso.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giacomo_Jaquerio",
+          "excerpt": "La decorazione pittorica della chiesa abbaziale, realizzata da Jacquerio a partire dal 1410 circa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "jaquerio-002",
+      "artist_id": "jaquerio"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1429,
+      "end_year": 1453,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Lived permanently in Turin.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giacomo_Jaquerio",
+          "excerpt": "Dal 1429 in poi abitò stabilmente a Torino."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giacomo_Jaquerio",
+          "excerpt": "Starting from 1429, he lived in Turin."
+        }
+      ],
+      "notes": "",
+      "episode_id": "jaquerio-003",
+      "artist_id": "jaquerio"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,66 @@
+{
+  "artist_id": "jacobello-del-fiore",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1394,
+      "end_year": 1439,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Trained in his father's Venetian workshop; married 1394; Venetian career to his death.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Jacobello_del_Fiore",
+          "excerpt": "Jacobello fu allievo con il fratello Nicolò (morto ante 1404) del padre Francesco del Fiore (morto nel 1414), anch'egli pittore attivo a Venezia"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacobello_del_Fiore",
+          "excerpt": "by the time of his marriage in 1394, he was still under the tutelage of his father"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacobello-del-fiore-001",
+      "artist_id": "jacobello-del-fiore"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "pesaro",
+      "year": 1401,
+      "kind": "work sent",
+      "description": "Polyptych sent to San Cassiano, Pesaro (lost).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacobello_del_Fiore",
+          "excerpt": "In 1401, Jacobello sent a polyptych, which has since been lost, to the church of San Cassiano in Pesaro"
+        }
+      ]
+    },
+    {
+      "place_id": "teramo",
+      "year": 1439,
+      "kind": "commission",
+      "description": "Polyptych for Teramo Cathedral, his last work.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Jacobello_del_Fiore",
+          "excerpt": "Nel polittico del Duomo, sua ultima opera (1439), appare la prima raffigurazione della città di Teramo."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

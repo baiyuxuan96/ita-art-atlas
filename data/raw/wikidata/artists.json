@@ -16707,6 +16707,1329 @@
       "itwiki": "Gavin Hamilton",
       "source_url": "https://www.wikidata.org/wiki/Q1496436",
       "retrieved": "2026-12-03"
+    },
+    "masolino": {
+      "qid": "Q318117",
+      "label": "Masolino da Panicale",
+      "description": "Italian painter between Late Gothic and Renaissance (1383-1447)",
+      "aliases": [
+        "Masolino",
+        "Masolino Da Panicale",
+        "Masolino Di Cristoforo da Panicale",
+        "Masolino di Cristoforo da Panicale",
+        "Tommaso Di Cristoforo Fini Masolino",
+        "Tommaso Fini",
+        "Tommaso Fini Masolino Di Cristoforo Da Panicale",
+        "Tommaso Fini Masolino da Panicale",
+        "Tommaso Fini Masolino di Cristoforo da Panicale",
+        "Tommaso Fini, known as Masolino da Panicale",
+        "Tommaso di Cristofano Fini",
+        "Tommaso di Cristoforo Fini",
+        "Tommaso di Cristoforo Fini Masolino"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1383-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1447-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q20501"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "038 le vite, masolino da panicale.jpg",
+      "ulan": "500004819",
+      "dbi": "masolino-da-panicale",
+      "treccani": "masolino-da-panicale",
+      "rkd": "53098",
+      "enwiki": "Masolino da Panicale",
+      "itwiki": "Masolino da Panicale",
+      "source_url": "https://www.wikidata.org/wiki/Q318117",
+      "retrieved": "2026-12-03"
+    },
+    "lorenzo-monaco": {
+      "qid": "Q155376",
+      "label": "Lorenzo Monaco",
+      "description": "Italian painter (c. 1370 – c. 1425)",
+      "aliases": [
+        "Don Lorenzo Monaco",
+        "Il Monaco",
+        "Lorenzo degli Angeli",
+        "Lorenzo, Don Monaco",
+        "Monaco Lorenzo",
+        "Piero Di Giovanni Lorenzo",
+        "Piero di Giovanni",
+        "Pietro Di Giovanni",
+        "Pietro Di Giovanni Delle Tovaglie",
+        "Pietro di Giovanni",
+        "Pietro di Giovanni dalle Tovaglie",
+        "Pietro di Giovanni delle Tovaglie",
+        "di Giovanni Piero",
+        "di Giovanni Pietro",
+        "don Lorenzo",
+        "don lorenzo monaco",
+        "lorenzo di monaco"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1370-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1425-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2751"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Vite de più eccellenti pittori scultori ed architetti (1767) (14597647649).jpg",
+      "ulan": "500026261",
+      "dbi": "lorenzo-monaco",
+      "treccani": null,
+      "rkd": "50927",
+      "enwiki": "Lorenzo Monaco",
+      "itwiki": "Lorenzo Monaco",
+      "source_url": "https://www.wikidata.org/wiki/Q155376",
+      "retrieved": "2026-12-03"
+    },
+    "agnolo-gaddi": {
+      "qid": "Q363296",
+      "label": "Agnolo Gaddi",
+      "description": "Italian early Renaissance painter (c.1350–1396)",
+      "aliases": [
+        "Agnolo Di Taddeo Gaddi",
+        "Agnolo de Taddeo Gaddi",
+        "Agnolo di Taddeo Gaddi",
+        "Angelo Gaddi",
+        "Angelo di Taddeo Gaddi",
+        "Gaddi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1350-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1396-10-15T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Santa croce, int., cappella maggiore, agnolo gaddi e bottega, affreschi 04 autoritratto di agnolo gaddi.jpg",
+      "ulan": "500021601",
+      "dbi": "agnolo-gaddi",
+      "treccani": "agnolo-gaddi",
+      "rkd": "29894",
+      "enwiki": "Agnolo Gaddi",
+      "itwiki": "Agnolo Gaddi",
+      "source_url": "https://www.wikidata.org/wiki/Q363296",
+      "retrieved": "2026-12-03"
+    },
+    "nanni-di-banco": {
+      "qid": "Q465917",
+      "label": "Nanni di Banco",
+      "description": "Italian artist (1380-1421)",
+      "aliases": [
+        "Banco, Giovanni d'Antonio di,",
+        "Nanni D'Antonio Banco",
+        "Nanni D'Antonio Di Banco",
+        "Nanni d'Antonio di Banco"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1380-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1421-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "034 le vite, nanni di banco.jpg",
+      "ulan": "500021430",
+      "dbi": "giovanni-di-antonio-di-banco-detto-nanni-di-banco",
+      "treccani": null,
+      "rkd": "129121",
+      "enwiki": "Nanni di Banco",
+      "itwiki": "Nanni di Banco",
+      "source_url": "https://www.wikidata.org/wiki/Q465917",
+      "retrieved": "2026-12-03"
+    },
+    "niccolo-lamberti": {
+      "qid": "Q2332787",
+      "label": "Niccolò di Piero Lamberti",
+      "description": "Italian sculptor (1370–1451)",
+      "aliases": [
+        "Niccolo Di Pietro Lamberti",
+        "Niccolo di Piero Lamberti",
+        "Niccolo di Piero Lamperti",
+        "Niccolò di Piero Lamperti",
+        "Niccolò di Pietro Lamberti",
+        "Nicolò Lamberti"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1370-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1451-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500031774",
+      "dbi": "niccolo-di-pietro-lamberti",
+      "treccani": null,
+      "rkd": "129995",
+      "enwiki": "Niccolò di Piero Lamberti",
+      "itwiki": "Niccolò di Piero Lamberti",
+      "source_url": "https://www.wikidata.org/wiki/Q2332787",
+      "retrieved": "2026-12-03"
+    },
+    "spinello-aretino": {
+      "qid": "Q287934",
+      "label": "Spinello Aretino",
+      "description": "Italian painter (c.1350–c.1410)",
+      "aliases": [
+        "Aretino Spinello",
+        "Caretino Spinello",
+        "Lorenzo di Nicolo Spinello",
+        "Luca Spinelli",
+        "Luca Spinello Aretino",
+        "Niccolo d'Arezzo",
+        "Niccolò Aretino",
+        "Niccolò Selli",
+        "Niccolò di Piero Spinello",
+        "Spinelli di Luca Spinelli",
+        "Spinello",
+        "Spinello Aretino e Lorenzo di Nicolo",
+        "Spinello Di Luca Spinelli",
+        "Spinello Nicolo de Piero",
+        "Spinello di Luca",
+        "Spinello di Luca Spinelli",
+        "di Luca Spinelli Spinello"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1350-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1410-03-14T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q13378"
+      ],
+      "death_places": [
+        "Q13378"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "025 le vite, spinello aretino.jpg",
+      "ulan": "500030643",
+      "dbi": "spinello-di-luca-detto-spinello-aretino",
+      "treccani": null,
+      "rkd": "74356",
+      "enwiki": "Spinello Aretino",
+      "itwiki": "Spinello Aretino",
+      "source_url": "https://www.wikidata.org/wiki/Q287934",
+      "retrieved": "2026-12-03"
+    },
+    "cennini": {
+      "qid": "Q220813",
+      "label": "Cennino Cennini",
+      "description": "Italian painter (c. 1360 – before 1427)",
+      "aliases": [
+        "Cennino Di Drea Cennini",
+        "Cennino d'Andrea Cennini",
+        "Cennino di Andrea Cennini",
+        "Cennino di Drea Cennini"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1360-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1440-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q91192"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500115267",
+      "dbi": "cennino-cennini",
+      "treccani": "cennino-cennini",
+      "rkd": "16136",
+      "enwiki": "Cennino Cennini",
+      "itwiki": "Cennino Cennini",
+      "source_url": "https://www.wikidata.org/wiki/Q220813",
+      "retrieved": "2026-12-03"
+    },
+    "starnina": {
+      "qid": "Q2254774",
+      "label": "Gherardo Starnina",
+      "description": "Italian painter (1354-1413)",
+      "aliases": [
+        "Compagno Di Agnolo Gaddi Starnina",
+        "Compagno di Agnolo Gaddi",
+        "Gherado di Jacopo di Neri Starnina",
+        "Gherardo Di Jacopo",
+        "Gherardo Di Jacopo Starnina",
+        "Gherardo di Iacopo Starna",
+        "Gherardo di Jacopo",
+        "Gherardo di Jacopo Starnina",
+        "Gherardo di Jacopo di Neri Starnina",
+        "Gherardo di Jacopo lo Starnina",
+        "Lo Starnina",
+        "Lo Starnina Starnina",
+        "Master of Bambino Vispo",
+        "Master of the Bambino Vespo",
+        "Master of the Bambino Vispo",
+        "Starnina",
+        "lo Starnina",
+        "maestro del bambino vispo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1354-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1413-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q148540"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Vite de più eccellenti pittori scultori ed architetti (1767) (14784305715).jpg",
+      "ulan": "500004586",
+      "dbi": "gherardo-di-jacopo-detto-lo-starnina",
+      "treccani": "gherardo-starnina",
+      "rkd": "74734",
+      "enwiki": "Gherardo Starnina",
+      "itwiki": "Gherardo Starnina",
+      "source_url": "https://www.wikidata.org/wiki/Q2254774",
+      "retrieved": "2026-12-03"
+    },
+    "taddeo-di-bartolo": {
+      "qid": "Q740231",
+      "label": "Taddeo di Bartolo",
+      "description": "Italian painter (1362-1422)",
+      "aliases": [
+        "Bartolo",
+        "Di Bartolo",
+        "Taddeo Bartoli",
+        "Taddeo Di Bartolo",
+        "Taddeo de Bartolo",
+        "Tadeo di Bartolo",
+        "taddeo di bartolo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1362-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1362-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1422-08-26T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2751"
+      ],
+      "death_places": [
+        "Q2751"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Taddeo di Bartolo self-portrait.jpg",
+      "ulan": "500029513",
+      "dbi": null,
+      "treccani": "taddeo-di-bartolo",
+      "rkd": "76375",
+      "enwiki": "Taddeo di Bartolo",
+      "itwiki": "Taddeo di Bartolo",
+      "source_url": "https://www.wikidata.org/wiki/Q740231",
+      "retrieved": "2026-12-03"
+    },
+    "jacopo-della-quercia": {
+      "qid": "Q314797",
+      "label": "Jacopo della Quercia",
+      "description": "Italian artist (1374-1438)",
+      "aliases": [
+        "Giacomo di Piero della Fonte",
+        "Iacopo della Quercia",
+        "Jacomo della Fonte",
+        "Jacopo Della Quercia",
+        "Jacopo Di Pietro D'Angelo Quercia",
+        "Jacopo Pieri Angeli",
+        "Jacopo della Fonte",
+        "Jacopo di Piero",
+        "Jacopo di Pietro d'Angelo",
+        "della Fonte",
+        "della Guercia",
+        "di Pietro d'Angelo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1374-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1438-10-20T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q952072"
+      ],
+      "death_places": [
+        "Q2751"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Serie degli uomini i più illustri nella pittura, scultura, e architettura - con i loro elogi, e ritratti incisi in rame cominciando dalla sua prima restaurazione fino ai tempi presenti (1769) (14594840628).jpg",
+      "ulan": "500026501",
+      "dbi": "jacopo-di-piero",
+      "treccani": null,
+      "rkd": "65232",
+      "enwiki": "Jacopo della Quercia",
+      "itwiki": "Jacopo della Quercia",
+      "source_url": "https://www.wikidata.org/wiki/Q314797",
+      "retrieved": "2026-12-03"
+    },
+    "sassetta": {
+      "qid": "Q362016",
+      "label": "Sassetta",
+      "description": "Italian painter (c. 1392 – 1450)",
+      "aliases": [
+        "Il Sassetta",
+        "Sassetta",
+        "Stefano Di Giovanni",
+        "Stefano Di Giovanni Di Consolo",
+        "Stefano Di Giovanni Sassetta",
+        "Stefano di Giovanni",
+        "Stefano di Giovanni Sassetta",
+        "Stefano di Giovanni di Consolo",
+        "Stefano di Giovanni di Consolo da Cortona",
+        "Stefano di, Giovanni Sassetta"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1392-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1450-04-01T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2751",
+        "Q52080"
+      ],
+      "death_places": [
+        "Q2751"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Sassetta - St Thomas Inspired by the Dove of the Holy Ghost (detail) - WGA20849.jpg",
+      "ulan": "500021319",
+      "dbi": "stefano-di-giovanni",
+      "treccani": "stefano-di-giovanni-detto-il-sassetta",
+      "rkd": "69820",
+      "enwiki": "Sassetta",
+      "itwiki": "Sassetta",
+      "source_url": "https://www.wikidata.org/wiki/Q362016",
+      "retrieved": "2026-12-03"
+    },
+    "domenico-di-bartolo": {
+      "qid": "Q737160",
+      "label": "Domenico di Bartolo",
+      "description": "Italian painter (c.1400-c.1445)",
+      "aliases": [
+        "Domenico Di Bartolo",
+        "Domenico di Bartolo Ghezzi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1400-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1445-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q91108"
+      ],
+      "death_places": [
+        "Q2751"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500002266",
+      "dbi": "domenico-ghezzi",
+      "treccani": "domenico-di-bartolo",
+      "rkd": "23609",
+      "enwiki": "Domenico di Bartolo",
+      "itwiki": "Domenico di Bartolo",
+      "source_url": "https://www.wikidata.org/wiki/Q737160",
+      "retrieved": "2026-12-03"
+    },
+    "jacobello-del-fiore": {
+      "qid": "Q2634352",
+      "label": "Jacobello del Fiore",
+      "description": "Italian painter (1370-1439)",
+      "aliases": [
+        "Giacomello del Fiore",
+        "Iacobello del Fiore",
+        "Jacobello Del Fiore",
+        "Jacobello del Fiora"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1370-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1439-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q641"
+      ],
+      "death_places": [
+        "Q641"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500032918",
+      "dbi": "iacobello-del-fiore",
+      "treccani": "iacobello-del-fiore",
+      "rkd": "41320",
+      "enwiki": "Jacobello del Fiore",
+      "itwiki": "Jacobello del Fiore",
+      "source_url": "https://www.wikidata.org/wiki/Q2634352",
+      "retrieved": "2026-12-03"
+    },
+    "giambono": {
+      "qid": "Q1361095",
+      "label": "Michele Giambono",
+      "description": "Italian painter (c.1400-1462)",
+      "aliases": [
+        "Giambono",
+        "Giambono Bono",
+        "Michael Giovanni Bono",
+        "Michele Bono",
+        "Michele Di Taddeo Bono",
+        "Michele Zambone",
+        "Michele Zambono",
+        "Michele di Giambono",
+        "Michele di Giovanni Bono",
+        "Michele di Taddeo Bono",
+        "Michele di Taddeo di Giovanni Bono",
+        "Michele di Taddeo di Giovanni Bono Bono",
+        "Michele di Taddeo di Giovanni Bono Giambono",
+        "Michele di Taddeo di Giovanni Bono Zambono",
+        "Zambone Bono",
+        "giambono michele",
+        "m. giambono"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1400-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1390-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1462-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q641"
+      ],
+      "death_places": [
+        "Q641"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "San Trovaso (Venice) - San Crisógono a caballo - Michele Giambono.jpg",
+      "ulan": "500019282",
+      "dbi": "bono-michele-detto-giambono",
+      "treccani": "michele-giambono",
+      "rkd": "10430",
+      "enwiki": "Michele Giambono",
+      "itwiki": "Michele Giambono",
+      "source_url": "https://www.wikidata.org/wiki/Q1361095",
+      "retrieved": "2026-12-03"
+    },
+    "stefano-da-verona": {
+      "qid": "Q724508",
+      "label": "Stefano da Verona",
+      "description": "Italian painter (1374-1451)",
+      "aliases": [
+        "Di Giovanni Da Verona",
+        "Stefano Da Verona",
+        "Stefano Da Zevio",
+        "Stefano Giovanni da Verona",
+        "Stefano da Francia",
+        "Stefano da Zevio",
+        "Stefano di Giovanni",
+        "Stefano di Giovanni da Verona",
+        "Stefano di Giovanni da Verona da Zevio",
+        "Stephanus de Gebeto",
+        "da Verona Stefano"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1374-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1451-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2028"
+      ],
+      "death_places": [
+        "Q2028"
+      ],
+      "citizenship": [
+        "Q142"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "(Venice) Angeli Musicanti Stefano da Zevio - Museo Correr.jpg",
+      "ulan": "500001660",
+      "dbi": null,
+      "treccani": "stefano-da-verona",
+      "rkd": "74882",
+      "enwiki": "Stefano da Verona",
+      "itwiki": "Stefano da Verona",
+      "source_url": "https://www.wikidata.org/wiki/Q724508",
+      "retrieved": "2026-12-03"
+    },
+    "squarcione": {
+      "qid": "Q380537",
+      "label": "Francesco Squarcione",
+      "description": "Italian painter of the Renaissance from Padua (1397-1468)",
+      "aliases": [
+        "Fr. Squarcione",
+        "Francesco Squarcioni",
+        "Francesco Squarcon",
+        "Francesco Squarzanus",
+        "Francesco Squarzon",
+        "Squarcione",
+        "Squarcioni",
+        "Squargeoni",
+        "Squorconé"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1397-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1468-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q617"
+      ],
+      "death_places": [
+        "Q617"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500002901",
+      "dbi": "francesco-squarcione",
+      "treccani": "francesco-squarcione",
+      "rkd": "74497",
+      "enwiki": "Francesco Squarcione",
+      "itwiki": "Francesco Squarcione",
+      "source_url": "https://www.wikidata.org/wiki/Q380537",
+      "retrieved": "2026-12-03"
+    },
+    "pierpaolo-dalle-masegne": {
+      "qid": "Q3903416",
+      "label": "Pierpaolo dalle Masegne",
+      "description": "Italian sculptor and architect",
+      "aliases": [
+        "Pier Paolo dalle Masegne",
+        "Pietro Paolo Dalle Masegne"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1360-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1500-00-00T00:00:00Z",
+          "precision": 7,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q641"
+      ],
+      "death_places": [],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500010649",
+      "dbi": "dalle-masegne",
+      "treccani": null,
+      "rkd": "129854",
+      "enwiki": "Pierpaolo dalle Masegne",
+      "itwiki": "Pierpaolo dalle Masegne",
+      "source_url": "https://www.wikidata.org/wiki/Q3903416",
+      "retrieved": "2026-12-03"
+    },
+    "michelino-da-besozzo": {
+      "qid": "Q2517498",
+      "label": "Michelino Molinari da Besozzo",
+      "description": "Italian painter (1370-1455)",
+      "aliases": [
+        "Michele da Besozzo",
+        "Michele de' Molinari",
+        "Michelino De' Molinari Da Besozzo",
+        "Michelino Molinari",
+        "Michelino Molinari Da Besozzo",
+        "Michelino Molinari Da Bissucio",
+        "Michelino Molinari Da Bisuccio",
+        "Michelino Molinari da Bissucio",
+        "Michelino Molinari da Bisuccio",
+        "Michelino da Besozzo",
+        "Michelino da Besuzzo",
+        "Michelino de' Molinari",
+        "Michelino de' Molinari da Besozzo",
+        "Michelino de' Mulinari"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1370-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1455-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q39922"
+      ],
+      "death_places": [
+        "Q39922"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Mystic m.jpg",
+      "ulan": "500030388",
+      "dbi": null,
+      "treccani": null,
+      "rkd": "7737",
+      "enwiki": "Michelino da Besozzo",
+      "itwiki": "Michelino da Besozzo",
+      "source_url": "https://www.wikidata.org/wiki/Q2517498",
+      "retrieved": "2026-12-03"
+    },
+    "giovannino-de-grassi": {
+      "qid": "Q371697",
+      "label": "Giovannino de’ Grassi",
+      "description": "Italian painter, sculptor, architect and illuminator (1350-1398)",
+      "aliases": [
+        "Giovanni Grassi",
+        "Giovannino De Grassi",
+        "Giovannino De' Grassi",
+        "Giovannino de Grassi",
+        "Giovannino de' Grassi",
+        "Giovannino dei Grassi",
+        "Johannino de Grassi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1357-00-00T00:00:00Z",
+          "precision": 8,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1398-07-06T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1398-07-05T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q490"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500001194",
+      "dbi": "giovannino-de-grassi",
+      "treccani": "giovannino-de-grassi",
+      "rkd": "33383",
+      "enwiki": "Giovannino de' Grassi",
+      "itwiki": "Giovannino de' Grassi",
+      "source_url": "https://www.wikidata.org/wiki/Q371697",
+      "retrieved": "2026-12-03"
+    },
+    "jaquerio": {
+      "qid": "Q655859",
+      "label": "Giacomo Jaquerio",
+      "description": "Italian painter (1375-1453)",
+      "aliases": [
+        "Giacomo I Jaquerio",
+        "Giacomo Jaquerio I",
+        "Giacomo, I Jaquerio"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1375-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1453-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q495"
+      ],
+      "death_places": [
+        "Q495"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500006905",
+      "dbi": "giacomo-jaquerio",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Giacomo Jaquerio",
+      "itwiki": "Giacomo Jaquerio",
+      "source_url": "https://www.wikidata.org/wiki/Q655859",
+      "retrieved": "2026-12-03"
+    },
+    "lippo-di-dalmasio": {
+      "qid": "Q2009694",
+      "label": "Lippo di Dalmasio",
+      "description": "Italian painter (1352-1410)",
+      "aliases": [
+        "Dalmasio Scannabecchi",
+        "Filippo Scannabecchi",
+        "Filippo de' Scannabecchi",
+        "Lipo del Maso",
+        "Lippo Di Dalmasio Scannabecchi",
+        "Lippo Scannabecchi",
+        "Lippo delle Madonne",
+        "Lippo di Dalmasio Scannabecchi",
+        "Maso da Bologna"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1352-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1353-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1410-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1891"
+      ],
+      "death_places": [
+        "Q1891"
+      ],
+      "citizenship": [
+        "Q64576860"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Lippo Dalmasio - felsinapittricev01malv 0050.jpg",
+      "ulan": "500003024",
+      "dbi": null,
+      "treccani": null,
+      "rkd": "50336",
+      "enwiki": "Lippo di Dalmasio",
+      "itwiki": "Lippo di Dalmasio",
+      "source_url": "https://www.wikidata.org/wiki/Q2009694",
+      "retrieved": "2026-12-03"
+    },
+    "antonio-di-vincenzo": {
+      "qid": "Q3620394",
+      "label": "Antonio di Vincenzo",
+      "description": "Italian architect",
+      "aliases": [
+        "Antonio Di Vincenzo",
+        "Antonio di Vicenzo",
+        "Antonio di Vincenza"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1350-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1401-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1891"
+      ],
+      "death_places": [],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500024164",
+      "dbi": "antonio-di-vincenzo",
+      "treccani": "antonio-di-vincenzo",
+      "rkd": null,
+      "enwiki": "Antonio di Vincenzo",
+      "itwiki": "Antonio di Vincenzo",
+      "source_url": "https://www.wikidata.org/wiki/Q3620394",
+      "retrieved": "2026-12-03"
+    },
+    "ottaviano-nelli": {
+      "qid": "Q3357727",
+      "label": "Ottaviano Nelli",
+      "description": "Italian painter (1375-1444)",
+      "aliases": [
+        "Ottaviano Di Martino Di Nello",
+        "Ottaviano Di Martino Nelli",
+        "Ottaviano Nelli di Nello",
+        "Ottaviano di Martino",
+        "Ottaviano di Martino Nelli",
+        "Ottaviano di Martino Nelli di Nello",
+        "Ottaviano di Martino de Nelli",
+        "Ottaviano di Martino di Nello",
+        "Ottaviano di Martis",
+        "di Martino Nelli Ottaviano"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1375-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1446-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1448-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q20458"
+      ],
+      "death_places": [
+        "Q20458"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500032583",
+      "dbi": "ottaviano-nelli",
+      "treccani": null,
+      "rkd": "59110",
+      "enwiki": "Ottaviano Nelli",
+      "itwiki": "Ottaviano Nelli",
+      "source_url": "https://www.wikidata.org/wiki/Q3357727",
+      "retrieved": "2026-12-03"
+    },
+    "nicola-da-guardiagrele": {
+      "qid": "Q1131168",
+      "label": "Nicola da Guardiagrele",
+      "description": "Italian artist (1385-1462)",
+      "aliases": [
+        "Nicola Gallucci",
+        "Nicola da Guardiagrele Gallucci",
+        "Nicola di Andrea di Pasquale"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1385-03-01T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1462-03-04T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q51240"
+      ],
+      "death_places": [
+        "Q51240"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Nicola da guardiagrele, frammenti della croce d'argento della collegiata di guardiagrele, 1431, 02 compianto 3 firma.jpg",
+      "ulan": "500020029",
+      "dbi": "nicola-da-guardiagrele",
+      "treccani": "nicola-da-guardiagrele",
+      "rkd": null,
+      "enwiki": "Nicola da Guardiagrele",
+      "itwiki": "Nicola da Guardiagrele",
+      "source_url": "https://www.wikidata.org/wiki/Q1131168",
+      "retrieved": "2026-12-03"
+    },
+    "baboccio": {
+      "qid": "Q2857183",
+      "label": "Antonio Baboccio da Piperno",
+      "description": "Italian painter and sculptor",
+      "aliases": [
+        "Antonio Baboccio",
+        "Antonio Baboto",
+        "Antonio Bambocci",
+        "Antonio Bamboccio",
+        "Baboccio da Piperno",
+        "Babosius"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1351-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1435-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1421-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q128139"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Antonio Baboccio da Piperno.jpg",
+      "ulan": "500186553",
+      "dbi": "antonio-baboccio",
+      "treccani": "antonio-baboccio",
+      "rkd": "419233",
+      "enwiki": "Antonio Bamboccio",
+      "itwiki": "Antonio Baboccio da Piperno",
+      "source_url": "https://www.wikidata.org/wiki/Q2857183",
+      "retrieved": "2026-12-03"
     }
   }
 }

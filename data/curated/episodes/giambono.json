@@ -1,0 +1,65 @@
+{
+  "artist_id": "giambono",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Birth c. 1400 (Wikidata also gives 1390); the Zanino di Pietro identification would push it earlier.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1420,
+      "end_year": 1462,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Active in Venice 1420-1462 (married 1420; Mascoli Chapel mosaics, San Marco, 1431-1433 and c. 1451); died there.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michele_Giambono",
+          "excerpt": "Giambono was active as an artist between 1420 and 1462"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Michele_Giambono",
+          "excerpt": "He was married in 1420."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Michele_Giambono",
+          "excerpt": "Death Giambono died in Venice in 1462."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giambono-001",
+      "artist_id": "giambono"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1389,
+      "end_year": 1404,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "In Bologna, if he is the same person as Zanino di Pietro.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michele_Giambono",
+          "excerpt": "If the identification with Zanino di Pietro is accepted, then he was in Bologna in 1389-1404"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giambono-002",
+      "artist_id": "giambono"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

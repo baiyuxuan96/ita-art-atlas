@@ -1,0 +1,93 @@
+{
+  "artist_id": "nicola-da-guardiagrele",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "guardiagrele",
+      "place_name_in_source": null,
+      "start_year": 1413,
+      "end_year": 1462,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Goldsmith's workshop in his native Guardiagrele, supplying Abruzzese churches (Francavilla, Atessa, Lanciano, Teramo, L'Aquila); died there.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Nicola_da_Guardiagrele",
+          "excerpt": "Nicola da Guardiagrele, noto anche come Nicola Gallucci, o Nicola di Andrea di Pasquale, in documenti notarili (Guardiagrele, 1º marzo 1385 - Guardiagrele, 4 marzo 1462 circa)"
+        }
+      ],
+      "notes": "Residence inferred from birth and death in Guardiagrele and a career of commissions for nearby churches.",
+      "episode_id": "nicola-da-guardiagrele-001",
+      "artist_id": "nicola-da-guardiagrele"
+    },
+    {
+      "place_id": "lanciano",
+      "place_name_in_source": null,
+      "start_year": 1421,
+      "end_year": 1422,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Called to Lanciano: processional crosses for Sant'Agostino and Santa Maria Maggiore.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Nicola_da_Guardiagrele",
+          "excerpt": "Chiamato a Lanciano, realizza delle Croci astili"
+        }
+      ],
+      "notes": "",
+      "episode_id": "nicola-da-guardiagrele-002",
+      "artist_id": "nicola-da-guardiagrele"
+    },
+    {
+      "place_id": "teramo",
+      "place_name_in_source": null,
+      "start_year": 1431,
+      "end_year": 1431,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Called to Teramo for the silver antependium of the Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Nicola_da_Guardiagrele",
+          "excerpt": "a Teramo è chiamato per realizzare (1431) il monumentale pal"
+        }
+      ],
+      "notes": "",
+      "episode_id": "nicola-da-guardiagrele-003",
+      "artist_id": "nicola-da-guardiagrele"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "rome",
+      "year": null,
+      "kind": "work in place",
+      "description": "Twelve silver apostles for the papal chapel (with Paolo Romano and Pietro Paolo da Todi).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicola_da_Guardiagrele",
+          "excerpt": "Together with Paolo Romano and Pietro Paolo da Todi he had executed the twelve silver apostles which were in the Papal chapel"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

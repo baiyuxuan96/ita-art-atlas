@@ -50,8 +50,10 @@ def main() -> int:
     from fetch_sources import cache_path as _cp
     for a in read_json(CURATED / "artists.json")["artists"]:
         c = read_json(_cp("en", a["enwiki"]))
-        if c and len(c["text"]) < 1000:
-            errors.append(f"artist {a['artist_id']}: article '{a['enwiki']}' is only {len(c['text'])} chars - disambiguation page?")
+        if c and len(c["text"]) < 3000 and "may refer to:" in c["text"][:600]:
+            errors.append(f"artist {a['artist_id']}: article '{a['enwiki']}' looks like a disambiguation page")
+        elif c and len(c["text"]) < 1000:
+            warnings.append(f"artist {a['artist_id']}: English article is a stub ({len(c['text'])} chars); use other sources")
 
     for g in gaz_rows:
         q = g.get("qid") or wdp["enwiki_to_qid"].get(g["enwiki"])

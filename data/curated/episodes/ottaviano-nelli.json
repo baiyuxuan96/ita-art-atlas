@@ -1,0 +1,149 @@
+{
+  "artist_id": "ottaviano-nelli",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "perugia",
+      "place_name_in_source": null,
+      "start_year": 1400,
+      "end_year": 1400,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Documented in Perugia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Ottaviano_Nelli",
+          "excerpt": "è documentato a Perugia nel 1400"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ottaviano-nelli-001",
+      "artist_id": "ottaviano-nelli"
+    },
+    {
+      "place_id": "gubbio",
+      "place_name_in_source": null,
+      "start_year": 1403,
+      "end_year": 1417,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Consul of Gubbio (1403); Madonna del Belvedere.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Ottaviano_Nelli",
+          "excerpt": "Nel 1403 fu anche console di Gubbio."
+        }
+      ],
+      "notes": "",
+      "episode_id": "ottaviano-nelli-002",
+      "artist_id": "ottaviano-nelli"
+    },
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": 1417,
+      "end_year": 1420,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First stay in Urbino.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Ottaviano_Nelli",
+          "excerpt": "Tra il 1417 e il 1420 si colloca il primo soggiorno ad Urbino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ottaviano-nelli-003",
+      "artist_id": "ottaviano-nelli"
+    },
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": 1427,
+      "end_year": 1427,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Again present in Urbino.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Ottaviano_Nelli",
+          "excerpt": "nella città marchigiana Ottaviano Nelli sarà presente ancora nel 1427 e nel 1435"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ottaviano-nelli-004",
+      "artist_id": "ottaviano-nelli"
+    },
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": 1435,
+      "end_year": 1435,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Again present in Urbino.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Ottaviano_Nelli",
+          "excerpt": "nella città marchigiana Ottaviano Nelli sarà presente ancora nel 1427 e nel 1435"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ottaviano-nelli-005",
+      "artist_id": "ottaviano-nelli"
+    },
+    {
+      "place_id": "gubbio",
+      "place_name_in_source": null,
+      "start_year": 1440,
+      "end_year": 1440,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "unknown",
+      "confidence": "confirmed",
+      "description": "Consul for the Sant'Andrea district of Gubbio.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ottaviano_Nelli",
+          "excerpt": "Nelli was \"consul\" (a local government representative) for the Sant'Andrea district of Gubbio in 1440"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ottaviano-nelli-006",
+      "artist_id": "ottaviano-nelli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

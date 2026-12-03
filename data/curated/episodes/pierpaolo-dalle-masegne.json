@@ -1,0 +1,126 @@
+{
+  "artist_id": "pierpaolo-dalle-masegne",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "udine",
+      "place_name_in_source": null,
+      "start_year": 1368,
+      "end_year": 1368,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "disputed",
+      "description": "Documented in Udine for the cathedral works.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pierpaolo_dalle_Masegne",
+          "excerpt": "Nel 1368 è documentata la presenza di Pierpaolo ad Udine per la costruzione della locale cattedrale."
+        }
+      ],
+      "notes": "Conflicts with a Wikidata birth year of c. 1360 and a floruit 1383-1403 (English Wikipedia).",
+      "episode_id": "pierpaolo-dalle-masegne-001",
+      "artist_id": "pierpaolo-dalle-masegne"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1388,
+      "end_year": 1392,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "High altar of San Francesco, Bologna, with his brother Jacobello.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pierpaolo_dalle_Masegne",
+          "excerpt": "I due fratelli realizzano insieme fra il 1388 e il 1392 l'altare della Chiesa di San Francesco a Bologna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pierpaolo-dalle-masegne-002",
+      "artist_id": "pierpaolo-dalle-masegne"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1388,
+      "end_year": 1394,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Iconostasis of St Mark's Basilica, with his brother.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pierpaolo_dalle_Masegne",
+          "excerpt": "e l'iconostasi nella Basilica di San Marco a Venezia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pierpaolo-dalle-masegne-003",
+      "artist_id": "pierpaolo-dalle-masegne"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1400,
+      "end_year": 1400,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Helped Jacobello on the (destroyed) façade of Mantua Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pierpaolo_dalle_Masegne",
+          "excerpt": "Nel 1400 Pierpaolo aiutò Iacobello nella realizzazione delle facciate della Cattedrale di San Pietro a Mantova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pierpaolo-dalle-masegne-004",
+      "artist_id": "pierpaolo-dalle-masegne"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1400,
+      "end_year": 1403,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Window of the Great Council hall, Doge's Palace.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pierpaolo_dalle_Masegne",
+          "excerpt": "Sempre nel 1400 gli fu affidata la decorazione di una finestra della Sala del Maggior Consiglio nel Palazzo Ducale a Venezia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pierpaolo-dalle-masegne-005",
+      "artist_id": "pierpaolo-dalle-masegne"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

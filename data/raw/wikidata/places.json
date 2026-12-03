@@ -2241,6 +2241,146 @@
         "Italy"
       ],
       "retrieved": "2026-12-03"
+    },
+    "Q128139": {
+      "qid": "Q128139",
+      "label": "Priverno",
+      "lat": 41.46667,
+      "lon": 13.18333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q20458": {
+      "qid": "Q20458",
+      "label": "Gubbio",
+      "lat": 43.35301,
+      "lon": 12.57929,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q20501": {
+      "qid": "Q20501",
+      "label": "Panicale",
+      "lat": 43.02941,
+      "lon": 12.10004,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q39922": {
+      "qid": "Q39922",
+      "label": "Besozzo",
+      "lat": 45.85,
+      "lon": 8.66667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q51240": {
+      "qid": "Q51240",
+      "label": "Guardiagrele",
+      "lat": 42.18922,
+      "lon": 14.22159,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q91108": {
+      "qid": "Q91108",
+      "label": "Asciano",
+      "lat": 43.23417,
+      "lon": 11.56083,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q952072": {
+      "qid": "Q952072",
+      "label": "Quercegrossa",
+      "lat": 43.39404,
+      "lon": 11.30785,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1083": {
+      "qid": "Q1083",
+      "label": "Salerno",
+      "lat": 40.68056,
+      "lon": 14.75944,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13137": {
+      "qid": "Q13137",
+      "label": "Teramo",
+      "lat": 42.65885,
+      "lon": 13.70391,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1457504": {
+      "qid": "Q1457504",
+      "label": "Sant'Antonio di Ranverso Abbey",
+      "lat": 45.08111,
+      "lon": 7.44944,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q71": {
+      "qid": "Q71",
+      "label": "Geneva",
+      "lat": 46.2,
+      "lon": 6.15,
+      "country": [
+        "Switzerland"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q8645": {
+      "qid": "Q8645",
+      "label": "Lanciano",
+      "lat": 42.23121,
+      "lon": 14.39047,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q8818": {
+      "qid": "Q8818",
+      "label": "Valencia",
+      "lat": 39.47,
+      "lon": -0.37639,
+      "country": [
+        "Spain"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q91217": {
+      "qid": "Q91217",
+      "label": "Montepulciano",
+      "lat": 43.1,
+      "lon": 11.78333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
     }
   },
   "enwiki_to_qid": {
@@ -2449,6 +2589,13 @@
     "Porto": "Q36433",
     "Lodi, Lombardy": "Q6244",
     "Ústí nad Labem": "Q156974",
-    "Amersfoort": "Q992"
+    "Amersfoort": "Q992",
+    "Valencia": "Q8818",
+    "Geneva": "Q71",
+    "Sant'Antonio di Ranverso": "Q1457504",
+    "Lanciano": "Q8645",
+    "Teramo": "Q13137",
+    "Salerno": "Q1083",
+    "Montepulciano": "Q91217"
   }
 }

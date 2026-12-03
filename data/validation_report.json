@@ -1,10 +1,15 @@
 {
-  "episodes": 832,
-  "sources_checked": 1153,
+  "episodes": 898,
+  "sources_checked": 1258,
   "errors": [],
   "warnings": [
+    "artist starnina: English article is a stub (795 chars); use other sources",
+    "artist pierpaolo-dalle-masegne: English article is a stub (302 chars); use other sources",
+    "artist giovannino-de-grassi: English article is a stub (489 chars); use other sources",
+    "artist antonio-di-vincenzo: English article is a stub (694 chars); use other sources",
     "gazetteer macau: modern_country China not in Wikidata [\"People's Republic of China\"]",
     "gazetteer beijing: modern_country China not in Wikidata [\"People's Republic of China\"]",
+    "giambono-002: starts 1389 before Wikidata birth 1400",
     "giovanni-di-balduccio-001: ends 1365 after Wikidata death 1349",
     "giovanni-pisano-007: ends 1317 after Wikidata death 1315",
     "sofonisba-anguissola-010: ends 1629 after Wikidata death 1625"

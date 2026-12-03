@@ -60,7 +60,7 @@ def write_json(path: Path, obj, compact: bool = False) -> None:
         text = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
     else:
         text = json.dumps(obj, ensure_ascii=False, indent=2)
-    path.write_text(text + "\n", encoding="utf-8")
+    path.write_text(text + "\n", encoding="utf-8", newline="\n")  # LF on every OS, matching .gitattributes
 
 
 def slug(text: str) -> str:

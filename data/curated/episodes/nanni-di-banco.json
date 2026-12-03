@@ -1,0 +1,38 @@
+{
+  "artist_id": "nanni-di-banco",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Birth c. 1374 (English Wikipedia) or 1380/1390 (Italian Wikipedia).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1405,
+      "end_year": 1421,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Guild member (1405); Porta della Mandorla, Orsanmichele niches (Quattro Santi Coronati), cupola model with Brunelleschi and Donatello (1419); died 1421.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nanni_di_Banco",
+          "excerpt": "He joined the stonemasons' and woodworkers' guild (arte dei maestri di pietra e legname) in 1405"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Nanni_di_Banco",
+          "excerpt": "Nel 1419 insieme a Brunelleschi e Donatello realizzò un modello perduto della cupola di Santa Maria del Fiore."
+        }
+      ],
+      "notes": "",
+      "episode_id": "nanni-di-banco-001",
+      "artist_id": "nanni-di-banco"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

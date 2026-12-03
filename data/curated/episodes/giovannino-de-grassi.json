@@ -1,0 +1,50 @@
+{
+  "artist_id": "giovannino-de-grassi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1391,
+      "end_year": 1398,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Working for the Fabbrica of Milan Cathedral from 1391 until his death (1398).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovannino_de'_Grassi",
+          "excerpt": "dal 1391 lavorò come"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovannino-de-grassi-001",
+      "artist_id": "giovannino-de-grassi"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "milan",
+      "year": 1370,
+      "kind": "commission",
+      "description": "Illuminations for Gian Galeazzo Visconti's Offiziolo (from 1370).",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovannino_de'_Grassi",
+          "excerpt": "Dal 1370 illustrò circa 50 fogli dell'Offiziolo di Gian Galeazzo Visconti"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

@@ -1,0 +1,38 @@
+{
+  "artist_id": "lorenzo-monaco",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born in Siena or Florence (c. 1370).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1390,
+      "end_year": 1425,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Novice (1390) then monk at the Camaldolese monastery of Santa Maria degli Angeli, Florence, where he painted and illuminated.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Lorenzo_Monaco",
+          "excerpt": "Nel 1390 entrò come novizio nel monastero fiorentino camaldolese di Santa Maria degli Angeli, dove prese i voti nel 1391."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Monaco",
+          "excerpt": "a Sienese painter and miniaturist of the late Gothic to early Renaissance age, active principally in Florence"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lorenzo-monaco-001",
+      "artist_id": "lorenzo-monaco"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

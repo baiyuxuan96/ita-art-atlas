@@ -1,0 +1,155 @@
+{
+  "artist_id": "taddeo-di-bartolo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1389,
+      "end_year": 1389,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Enrolled in the Sienese painters' guild.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Taddeo_di_Bartolo",
+          "excerpt": "Nel 1389 risulta già iscritto nella Matricola dei pittori senesi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "taddeo-di-bartolo-001",
+      "artist_id": "taddeo-di-bartolo"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1389,
+      "end_year": 1390,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Travelled to Collegarli, San Miniato and Pisa; Virgin and Child (1390) for San Paolo, Pisa.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taddeo_di_Bartolo",
+          "excerpt": "In 1389, he traveled to Collegarli, to the San Miniato al Tedesco hills, and to Pisa."
+        }
+      ],
+      "notes": "",
+      "episode_id": "taddeo-di-bartolo-002",
+      "artist_id": "taddeo-di-bartolo"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1393,
+      "end_year": 1393,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Documented in Genoa (commissions from Cattaneo Spinola).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Taddeo_di_Bartolo",
+          "excerpt": "Nel 1393 è documentato a Genova"
+        }
+      ],
+      "notes": "English Wikipedia instead says he travelled to San Gimignano in 1393.",
+      "episode_id": "taddeo-di-bartolo-003",
+      "artist_id": "taddeo-di-bartolo"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1395,
+      "end_year": 1397,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "Possibly in Pisa (polyptych for San Francesco, 1395).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Taddeo_di_Bartolo",
+          "excerpt": "Tra il 1395 e il 1397 fu forse a Pisa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "taddeo-di-bartolo-004",
+      "artist_id": "taddeo-di-bartolo"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1400,
+      "end_year": 1422,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Siena: Palazzo Pubblico chapel (1406-1408), votive frescoes over city gates (1416-1418); died 1422.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Taddeo_di_Bartolo",
+          "excerpt": "Nel 1400 era nuovamente a Siena"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Taddeo_di_Bartolo",
+          "excerpt": "Storie della vita della Vergine nella cappella del Palazzo Pubblico (1406-1408)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "taddeo-di-bartolo-005",
+      "artist_id": "taddeo-di-bartolo"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "montepulciano",
+      "year": 1401,
+      "kind": "commission",
+      "description": "Triptych for Montepulciano Cathedral (his masterpiece).",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Taddeo_di_Bartolo",
+          "excerpt": "Nel 1401 Taddeo realizzò quello è considerato il suo capolavoro, il trittico per il Duomo di Montepulciano."
+        }
+      ]
+    },
+    {
+      "place_id": "san-gimignano",
+      "year": 1395,
+      "kind": "commission",
+      "description": "Altarpiece for San Francesco, San Gimignano.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taddeo_di_Bartolo",
+          "excerpt": "where he executed the altarpiece of the Virgin and Child and Saints (1395)"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

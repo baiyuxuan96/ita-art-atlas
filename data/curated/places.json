@@ -5389,6 +5389,441 @@
           "name": "Batavian Republic"
         }
       ]
+    },
+    {
+      "place_id": "panicale",
+      "name": "Panicale",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ],
+      "qid": "Q20501"
+    },
+    {
+      "place_id": "valencia",
+      "name": "Valencia",
+      "enwiki": "Valencia",
+      "aliases": [],
+      "modern_country": "Spain",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1237,
+          "name": "Taifa / Almohad Valencia"
+        },
+        {
+          "start": 1238,
+          "end": 1715,
+          "name": "Kingdom of Valencia (Crown of Aragon)"
+        },
+        {
+          "start": 1716,
+          "end": 1799,
+          "name": "Spanish Monarchy"
+        }
+      ]
+    },
+    {
+      "place_id": "quercegrossa",
+      "name": "Quercegrossa",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1124,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1125,
+          "end": 1554,
+          "name": "Republic of Siena"
+        },
+        {
+          "start": 1555,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ],
+      "qid": "Q952072"
+    },
+    {
+      "place_id": "asciano",
+      "name": "Asciano",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1124,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1125,
+          "end": 1554,
+          "name": "Republic of Siena"
+        },
+        {
+          "start": 1555,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ],
+      "qid": "Q91108"
+    },
+    {
+      "place_id": "besozzo",
+      "name": "Besozzo",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ],
+      "qid": "Q39922"
+    },
+    {
+      "place_id": "geneva",
+      "name": "Geneva",
+      "enwiki": "Geneva",
+      "aliases": [
+        "Genève"
+      ],
+      "modern_country": "Switzerland",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1534,
+          "name": "Prince-Bishopric of Geneva"
+        },
+        {
+          "start": 1535,
+          "end": 1797,
+          "name": "Republic of Geneva"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "sant-antonio-di-ranverso",
+      "name": "Sant'Antonio di Ranverso",
+      "enwiki": "Sant'Antonio di Ranverso",
+      "aliases": [
+        "Ranverso",
+        "Buttigliera Alta"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1415,
+          "name": "County of Savoy"
+        },
+        {
+          "start": 1416,
+          "end": 1712,
+          "name": "Duchy of Savoy"
+        },
+        {
+          "start": 1713,
+          "end": 1797,
+          "name": "Kingdom of Sardinia (Savoyard)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Piedmont"
+        }
+      ]
+    },
+    {
+      "place_id": "gubbio",
+      "name": "Gubbio",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1383,
+          "name": "Commune of Gubbio"
+        },
+        {
+          "start": 1384,
+          "end": 1630,
+          "name": "County / Duchy of Urbino"
+        },
+        {
+          "start": 1631,
+          "end": 1799,
+          "name": "Papal States"
+        }
+      ],
+      "qid": "Q20458"
+    },
+    {
+      "place_id": "guardiagrele",
+      "name": "Guardiagrele",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ],
+      "qid": "Q51240"
+    },
+    {
+      "place_id": "lanciano",
+      "name": "Lanciano",
+      "enwiki": "Lanciano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "teramo",
+      "name": "Teramo",
+      "enwiki": "Teramo",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "salerno",
+      "name": "Salerno",
+      "enwiki": "Salerno",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "priverno",
+      "name": "Priverno",
+      "enwiki": null,
+      "aliases": [
+        "Piperno"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ],
+      "qid": "Q128139"
+    },
+    {
+      "place_id": "montepulciano",
+      "name": "Montepulciano",
+      "enwiki": "Montepulciano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1389,
+          "name": "Commune of Montepulciano"
+        },
+        {
+          "start": 1390,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
     }
   ]
 }

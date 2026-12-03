@@ -1,0 +1,170 @@
+{
+  "artist_id": "jacopo-della-quercia",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Vasari's Quercegrossa birthplace is rejected by Italian Wikipedia in favour of Siena.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "lucca",
+      "place_name_in_source": null,
+      "start_year": 1386,
+      "end_year": 1394,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Lucca with his father; possibly trained with Antonio Pardini; fled after a brawl (1394).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_della_Quercia",
+          "excerpt": "In 1386 he and his father moved to Lucca, owing to party strife and disturbances."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Jacopo_della_Quercia",
+          "excerpt": "Nel 1394 fuggì dalla città per aver picchiato a sangue un cittadino lucchese."
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-della-quercia-001",
+      "artist_id": "jacopo-della-quercia"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1403,
+      "end_year": 1403,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Ferrara for the Madonna of the Pomegranate in the Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Jacopo_della_Quercia",
+          "excerpt": "Nel settembre 1403 fu a Ferrara per eseguire nel Duomo la marmorea Madonna della Melagrana"
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-della-quercia-002",
+      "artist_id": "jacopo-della-quercia"
+    },
+    {
+      "place_id": "lucca",
+      "place_name_in_source": null,
+      "start_year": 1406,
+      "end_year": 1407,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Tomb of Ilaria del Carretto, Lucca Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_della_Quercia",
+          "excerpt": "Back again in Lucca in 1406, he received the commission from the city's ruler, Paolo Guinigi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-della-quercia-003",
+      "artist_id": "jacopo-della-quercia"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1414,
+      "end_year": 1419,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Fonte Gaia in the Piazza del Campo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Jacopo_della_Quercia",
+          "excerpt": "La Fonte Gaia Nel 1409 ricevette la commissione della Fonte Gaia in piazza del Campo a Siena, a cui lavorò dal 1414 fino al 1419."
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-della-quercia-004",
+      "artist_id": "jacopo-della-quercia"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1425,
+      "end_year": 1434,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Porta Magna of San Petronio, Bologna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Jacopo_della_Quercia",
+          "excerpt": "Dal 1425 al 1434 lavorò alla decorazione della Porta Magna della basilica di San Petronio a Bologna."
+        }
+      ],
+      "notes": "Overlaps Sienese commissions (Siena baptismal font, 1425-1427).",
+      "episode_id": "jacopo-della-quercia-005",
+      "artist_id": "jacopo-della-quercia"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1435,
+      "end_year": 1438,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Last works divided between Bologna and Siena; died in Siena 1438.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Jacopo_della_Quercia",
+          "excerpt": "Morì a Siena nel 1438."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Jacopo_della_Quercia",
+          "excerpt": "e a Siena terminò la lunetta per il cardinale di San Marcello, Antonio Casini."
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-della-quercia-006",
+      "artist_id": "jacopo-della-quercia"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "san-gimignano",
+      "year": 1421,
+      "kind": "commission",
+      "description": "Wooden Annunciation for the Collegiata.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Jacopo_della_Quercia",
+          "excerpt": "Del 1421 è il gruppo ligneo con l'Annunciazione, realizzato per la Collegiata di San Gimignano."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

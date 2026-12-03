@@ -1,0 +1,107 @@
+{
+  "artist_id": "masolino",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Birthplace Panicale (Umbria) is a later tradition: the Panicale archive was lost and its birth register starts only in 1576. Death c. 1440/1447.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1403,
+      "end_year": 1407,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "inferred",
+      "description": "May have assisted Ghiberti in Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Masolino_da_Panicale",
+          "excerpt": "He may have been an assistant to Ghiberti in Florence between 1403 and 1407."
+        }
+      ],
+      "notes": "",
+      "episode_id": "masolino-001",
+      "artist_id": "masolino"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1423,
+      "end_year": 1425,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Joined the Florentine Arte dei Medici e Speziali; Brancacci Chapel with Masaccio from 1424.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Masolino_da_Panicale",
+          "excerpt": "In 1423, he joined the Florentine guild Arte dei Medici e Speziali"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Masolino_da_Panicale",
+          "excerpt": "nel gennaio del 1423, si immatricola nell'Arte dei Medici e Speziali"
+        }
+      ],
+      "notes": "",
+      "episode_id": "masolino-002",
+      "artist_id": "masolino"
+    },
+    {
+      "place_id": "buda",
+      "place_name_in_source": "Hungary",
+      "start_year": 1425,
+      "end_year": 1427,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "In Hungary under the patronage of the condottiere Pipo of Ozora.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Masolino_da_Panicale",
+          "excerpt": "including a trip to Hungary from September 1425 to July 1427 under the patronage of Pipo of Ozora"
+        }
+      ],
+      "notes": "The source says 'Hungary'; mapped to Buda. Pipo of Ozora's seat was at Ozora.",
+      "episode_id": "masolino-003",
+      "artist_id": "masolino"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1428,
+      "end_year": 1431,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Santa Maria Maggiore altarpiece for Martin V's family chapel (and Roman frescoes).",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Masolino_da_Panicale",
+          "excerpt": "He was selected by Pope Martin V (Oddone Colonna) on the return of the papacy to Rome in 1420 to paint the altarpiece for his family chapel in the Basilica of Santa Maria Maggiore"
+        }
+      ],
+      "notes": "The cited sentence does not date his work in Rome; placed after the Hungarian stay as an approximation.",
+      "episode_id": "masolino-004",
+      "artist_id": "masolino"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

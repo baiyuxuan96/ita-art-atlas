@@ -1,0 +1,100 @@
+{
+  "artist_id": "agnolo-gaddi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1369,
+      "end_year": 1369,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "First document: working in Rome with his brother Giovanni and Giovanni da Milano.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Agnolo_Gaddi",
+          "excerpt": "il primo documento che lo ricorda, datato 2 ottobre 1369, lo vede lavorare a Roma col fratello maggiore Giovanni"
+        }
+      ],
+      "notes": "",
+      "episode_id": "agnolo-gaddi-001",
+      "artist_id": "agnolo-gaddi"
+    },
+    {
+      "place_id": "prato",
+      "place_name_in_source": null,
+      "start_year": 1391,
+      "end_year": 1395,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Palazzo Datini decoration and the Sacro Cingolo chapel frescoes (1392-1395) in Prato.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Agnolo_Gaddi",
+          "excerpt": "Nel 1391 Agnolo Gaddi ottenne (insieme a Niccolò di Pietro Gerini) un'importante commessa di lavoro a Prato"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Agnolo_Gaddi",
+          "excerpt": "Nel ciclo di affreschi con le Storie della Vergine e del Sacro Cingolo (1392-1395)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "agnolo-gaddi-002",
+      "artist_id": "agnolo-gaddi"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1394,
+      "end_year": 1396,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Florence (San Miniato al Monte, the Cathedral); died there 1396.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Agnolo_Gaddi",
+          "excerpt": "Nel 1394 infatti era di nuovo presente a Firenze"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "agnolo-gaddi-003",
+      "artist_id": "agnolo-gaddi"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "florence",
+      "year": 1375,
+      "kind": "commission",
+      "description": "Polyptych for Santa Maria Novella (now Parma).",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Agnolo_Gaddi",
+          "excerpt": "il polittico datato 1375 con la Madonna in trono col Bambino e santi, destinato alla chiesa domenicana di Santa Maria Novella"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

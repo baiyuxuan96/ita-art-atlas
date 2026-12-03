@@ -1,0 +1,53 @@
+{
+  "artist_id": "squarcione",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1426,
+      "end_year": 1468,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Tailor turned painter (from 1426); school-workshop in Padua from 1431 (pupils including Mantegna); Paduan guild (1441); received by Frederick III (1452).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Squarcione",
+          "excerpt": "After returning to Padua, Squarcione opened his school for painters and took on his first pupil, Michele di Bartolommeo, in 1431."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Squarcione",
+          "excerpt": "Dal 1426 nei documenti viene citato come «pictor»."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Squarcione",
+          "excerpt": "In 1441 Squarcione's name first appears in connection with the Paduan painters' guild."
+        }
+      ],
+      "notes": "",
+      "episode_id": "squarcione-001",
+      "artist_id": "squarcione"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": [
+    {
+      "place_id": null,
+      "reason": "A journey to Greece around 1420 is only 'perhaps' and names no place.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Squarcione",
+          "excerpt": "forse intorno al 1420 si recò in Grecia"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "artist_id": "spinello-aretino",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born at Capolona near Arezzo (Italian Wikipedia) c. 1350; died in Arezzo in 1410.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "arezzo",
+      "place_name_in_source": null,
+      "start_year": 1360,
+      "end_year": 1384,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painting many frescoes in and near Arezzo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spinello_Aretino",
+          "excerpt": "Between 1360 and 1384 he was occupied in painting many frescoes in and near Arezzo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "spinello-aretino-001",
+      "artist_id": "spinello-aretino"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1384,
+      "end_year": 1391,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Florence after the sack of Arezzo; San Miniato sacristy (1387-1388).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spinello_Aretino",
+          "excerpt": "After the sack of Arezzo in 1384 Spinello returned to Florence"
+        }
+      ],
+      "notes": "",
+      "episode_id": "spinello-aretino-002",
+      "artist_id": "spinello-aretino"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1391,
+      "end_year": 1392,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Six frescoes in the Camposanto (paid 270 gold coins).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spinello_Aretino",
+          "excerpt": "In 1391/92 Spinello was painting six frescoes, which still remain on the south wall of the Pisan Campo Santo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "spinello-aretino-003",
+      "artist_id": "spinello-aretino"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1407,
+      "end_year": 1408,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes in a chapel of the Palazzo Pubblico.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spinello_Aretino",
+          "excerpt": "frescoes painted in 1407-1408 on the walls and vault of a chapel in the municipal buildings of Siena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "spinello-aretino-004",
+      "artist_id": "spinello-aretino"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

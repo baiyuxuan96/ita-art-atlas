@@ -1,0 +1,74 @@
+{
+  "artist_id": "baboccio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Birth 1351 or c. 1368; death 1421, c. 1423 or c. 1435 (sources differ).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1407,
+      "end_year": 1407,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Working on the Milan Cathedral site when called to Naples.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Baboccio_da_Piperno",
+          "excerpt": "Nel 1407 si trovava a lavorare al cantiere del Duomo di Milano quando il cardinale Enrico Minutolo lo chiama a lavorare a Napoli"
+        }
+      ],
+      "notes": "",
+      "episode_id": "baboccio-001",
+      "artist_id": "baboccio"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1407,
+      "end_year": 1421,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Naples: cathedral portal (1407), Penna tomb in Santa Chiara (1414), Pappacoda chapel portal (1415), Aldomorisco tomb (1421).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Bamboccio",
+          "excerpt": "In 1407 he made, by order of cardinal Errico, archbishop of Naples, the architrave and other ornaments of the large door of the cathedral."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Baboccio_da_Piperno",
+          "excerpt": "La sua ultima opera, datata 1421, è il Sepolcro di Ludovico Aldomorisco nella Chiesa di San Lorenzo Maggiore a Napoli"
+        }
+      ],
+      "notes": "",
+      "episode_id": "baboccio-002",
+      "artist_id": "baboccio"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "salerno",
+      "year": 1412,
+      "kind": "work in place",
+      "description": "Tomb of Queen Margaret of Durazzo, Salerno Cathedral.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Baboccio_da_Piperno",
+          "excerpt": "Anche il sepolcro della stessa regina è opera del Baboccio, che lo realizzò nel 1412, capolavoro che si trova ora nella Cattedrale di Salerno."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

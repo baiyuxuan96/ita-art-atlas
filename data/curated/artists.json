@@ -2029,6 +2029,266 @@
       ],
       "period": "eighteenth_century",
       "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "masolino",
+      "enwiki": "Masolino da Panicale",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "lorenzo-monaco",
+      "enwiki": "Lorenzo Monaco",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "illuminator"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "agnolo-gaddi",
+      "enwiki": "Agnolo Gaddi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "nanni-di-banco",
+      "enwiki": "Nanni di Banco",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "niccolo-lamberti",
+      "enwiki": "Niccolò di Piero Lamberti",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "architect"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "spinello-aretino",
+      "enwiki": "Spinello Aretino",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "cennini",
+      "enwiki": "Cennino Cennini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "starnina",
+      "enwiki": "Gherardo Starnina",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "taddeo-di-bartolo",
+      "enwiki": "Taddeo di Bartolo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "jacopo-della-quercia",
+      "enwiki": "Jacopo della Quercia",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "sassetta",
+      "enwiki": "Sassetta",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "domenico-di-bartolo",
+      "enwiki": "Domenico di Bartolo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "jacobello-del-fiore",
+      "enwiki": "Jacobello del Fiore",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "giambono",
+      "enwiki": "Michele Giambono",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "mosaicist"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "stefano-da-verona",
+      "enwiki": "Stefano da Verona",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "squarcione",
+      "enwiki": "Francesco Squarcione",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "pierpaolo-dalle-masegne",
+      "enwiki": "Pierpaolo dalle Masegne",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "architect"
+      ],
+      "period": "medieval",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "michelino-da-besozzo",
+      "enwiki": "Michelino da Besozzo",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "illuminator"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "giovannino-de-grassi",
+      "enwiki": "Giovannino de' Grassi",
+      "category": "A",
+      "disciplines": [
+        "illuminator",
+        "architect",
+        "sculptor"
+      ],
+      "period": "medieval",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "jaquerio",
+      "enwiki": "Giacomo Jaquerio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "lippo-di-dalmasio",
+      "enwiki": "Lippo di Dalmasio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "antonio-di-vincenzo",
+      "enwiki": "Antonio di Vincenzo",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "medieval",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "ottaviano-nelli",
+      "enwiki": "Ottaviano Nelli",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "nicola-da-guardiagrele",
+      "enwiki": "Nicola da Guardiagrele",
+      "category": "A",
+      "disciplines": [
+        "goldsmith",
+        "sculptor",
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "baboccio",
+      "enwiki": "Antonio Bamboccio",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "goldsmith"
+      ],
+      "period": "medieval",
+      "batch": "promotion-1-1375-1425"
     }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "artist_id": "sassetta",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born c. 1392 (or c. 1400), perhaps in Cortona.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1423,
+      "end_year": 1450,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First recorded in Siena in 1423 (Arte della Lana altarpiece); Madonna della Neve for the Cathedral (1430-1432); died in Siena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Sassetta",
+          "excerpt": "Di lui si hanno comunque le prime notizie a Siena, nel 1423."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sassetta-001",
+      "artist_id": "sassetta"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "sansepolcro",
+      "year": 1444,
+      "kind": "work sent",
+      "description": "Borgo San Sepolcro polyptych: painted in Siena and shipped to Sansepolcro (1444).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sassetta",
+          "excerpt": "The fact that it was produced by a Sienese artist in Siena, and shipped to the Tiber Valley town in late spring 1444"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}
