@@ -1,0 +1,68 @@
+{
+  "artist_id": "bonito",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Pupil of Solimena in Naples (undated). Born at Castellammare di Stabia (Wikidata, Italian Wikipedia); birth date 1 November (Italian) or 11 January (English) 1707.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "portici",
+      "place_name_in_source": null,
+      "start_year": 1736,
+      "end_year": 1742,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Frescoes for the Bourbons in the Royal Palace of Portici.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giuseppe_Bonito",
+          "excerpt": "Tra il 1736 e il 1742 Bonito lavorò per i Borboni per la decorazione a fresco della Reggia di Portici."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Bonito",
+          "excerpt": "Between the 1736 and 1742 Bonito worked for the House of Borbon in the royal Palace of Portici."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bonito-001",
+      "artist_id": "bonito"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1751,
+      "end_year": 1789,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Pittore di camera (1751) and director of the Naples Accademia di Belle Arti from 1755; died in Naples.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Bonito",
+          "excerpt": "He was appointed pittore di camera in 1751"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Bonito",
+          "excerpt": "from 1755 onwards was director of the Accademia di Belle Arti di Napoli"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bonito-002",
+      "artist_id": "bonito"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,153 @@
+{
+  "artist_id": "romanino",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Death: c. 1566 (Italian Wikipedia) or 'between 1559 and 1561' (English Wikipedia). Ghedi frescoes (1509) and the Val Camonica/Lake Iseo cycles (1530s) are not mapped because the sources give no separate dated stay.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1513,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Took up residence in Venice in his twenties, at the latest by 1513.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Girolamo_Romanino",
+          "excerpt": "He took up residence in Venice in his twenties, at the latest by 1513."
+        }
+      ],
+      "notes": "",
+      "episode_id": "romanino-001",
+      "artist_id": "romanino"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1514,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Padua, where in April 1513 the Benedictines of Santa Giustina commissioned the high-altar painting.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Romanino",
+          "excerpt": "Padova Successivamente si trasferì a Padova, dove nell'aprile del 1513"
+        }
+      ],
+      "notes": "",
+      "episode_id": "romanino-002",
+      "artist_id": "romanino"
+    },
+    {
+      "place_id": "cremona",
+      "place_name_in_source": null,
+      "start_year": 1519,
+      "end_year": 1520,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes of the Passion in the nave of Cremona Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Girolamo_Romanino",
+          "excerpt": "Romanino completed four frescoes in the nave of the cathedral of Cremona in 1519-1520"
+        }
+      ],
+      "notes": "",
+      "episode_id": "romanino-003",
+      "artist_id": "romanino"
+    },
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": 1521,
+      "end_year": 1524,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Brescia to work with Moretto on the Cappella del Sacramento in San Giovanni Evangelista.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Girolamo_Romanino",
+          "excerpt": "He then returned to Brescia to work (1521-1524) with Alessandro Bonvicino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "romanino-004",
+      "artist_id": "romanino"
+    },
+    {
+      "place_id": "trento",
+      "place_name_in_source": null,
+      "start_year": 1531,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes with Dosso Dossi in the Castello del Buonconsiglio for Cardinal Bernardo Cles.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Girolamo_Romanino",
+          "excerpt": "In 1531 to 1532, he worked with Dosso Dossi in fresco decoration of Castello del Buoncosiglio in Trento."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Romanino",
+          "excerpt": "Tra il 1531-32 lavorò a Trento insieme a Dosso Dossi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "romanino-005",
+      "artist_id": "romanino"
+    },
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": 1545,
+      "end_year": 1545,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Feast in the House of Simon (c. 1545), still in Brescia.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Girolamo_Romanino",
+          "excerpt": "Around 1545, he produced The Feast in the House of Simon the Pharisee, still in Brescia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "romanino-006",
+      "artist_id": "romanino"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

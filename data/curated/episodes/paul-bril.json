@@ -1,0 +1,64 @@
+{
+  "artist_id": "paul-bril",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Birthplace: Antwerp or Breda (both in Wikidata).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "lyon",
+      "place_name_in_source": null,
+      "start_year": 1574,
+      "end_year": 1575,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Left Antwerp in 1574 and took up residence in Lyon on his way through France.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paul_Bril",
+          "excerpt": "Paul left Antwerp in 1574 and first travelled through France where he took op residence in Lyon."
+        }
+      ],
+      "notes": "",
+      "episode_id": "paul-bril-001",
+      "artist_id": "paul-bril"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1580,
+      "end_year": 1626,
+      "start_qualifier": "before",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Rome before 1580, joining his brother Matthijs; lived on Via Babuino, then Via della Croce (1582); married there 1592; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paul_Bril",
+          "excerpt": "He travelled before 1580 to Rome where he joined his brother Matthijs"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paul_Bril",
+          "excerpt": "He lived on the Via Babuino before moving to Via della Croce in 1582."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "Italian Wikipedia says he moved to Rome in 1574.",
+      "episode_id": "paul-bril-002",
+      "artist_id": "paul-bril"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

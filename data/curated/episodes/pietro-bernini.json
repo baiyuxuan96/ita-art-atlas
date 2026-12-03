@@ -1,0 +1,111 @@
+{
+  "artist_id": "pietro-bernini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Italian Wikipedia also mentions training with the Cavalier d'Arpino in Rome, undated; not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1584,
+      "end_year": 1594,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Went to Naples (statues for San Giovanni a Carbonara) and married Angelica Galante there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Bernini",
+          "excerpt": "Nel 1584 Bernini si recò a Napoli"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-bernini-001",
+      "artist_id": "pietro-bernini"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1594,
+      "end_year": 1596,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Florence with his wife (façade of Santa Trinita); a short stay.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Bernini",
+          "excerpt": "Fu proprio con la Galante che nel 1594 Bernini fece ritorno a Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-bernini-002",
+      "artist_id": "pietro-bernini"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1596,
+      "end_year": 1605,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Naples (Certosa di San Martino; Neptune fountain 1600-01); his son Gian Lorenzo born there in 1598.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Bernini",
+          "excerpt": "nel 1596 Bernini si recò nuovamente a Napoli"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Bernini",
+          "excerpt": "He moved to Naples to work on the Certosa di San Martino there, and Gian Lorenzo was born in Naples in 1598."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-bernini-003",
+      "artist_id": "pietro-bernini"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1605,
+      "end_year": 1629,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "The family moved to Rome under Cardinal Scipione Borghese's protection (Pauline Chapel, Barcaccia); died in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Bernini",
+          "excerpt": "In 1605 the family moved to Rome under the protection of Cardinal Scipione Borghese."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Bernini",
+          "excerpt": "He died in Rome, aged 67."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-bernini-004",
+      "artist_id": "pietro-bernini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

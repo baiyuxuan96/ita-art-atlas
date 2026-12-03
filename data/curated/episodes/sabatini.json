@@ -1,0 +1,101 @@
+{
+  "artist_id": "sabatini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Death date: 19 February (English Wikipedia) or 19 December (Italian Wikipedia) 1797.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Studied architecture in Rome and married Luigi Vanvitelli's daughter there (undated).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Sabatini",
+          "excerpt": "Born in Palermo, he studied architecture in Rome."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Sabatini_(architetto)",
+          "excerpt": "Studiò architettura a Roma, dove sposò Maria Cecilia Vanvitelli"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sabatini-001",
+      "artist_id": "sabatini"
+    },
+    {
+      "place_id": "caserta",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Took part in building the Palace of Caserta for Charles of Bourbon (undated).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Sabatini",
+          "excerpt": "His first contact with the Spanish monarchy occurred when he participated in the construction of the Palace of Caserta"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sabatini-002",
+      "artist_id": "sabatini"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1760,
+      "end_year": 1797,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Called to Madrid by Charles III in 1760; royal architect (Royal Palace staircase, Puerta de Alcalá, sewers, customs house); died in Madrid.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Sabatini",
+          "excerpt": "he called Sabatini to Madrid in 1760"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Sabatini",
+          "excerpt": "He died in Madrid on February 19, 1797."
+        }
+      ],
+      "notes": "",
+      "episode_id": "sabatini-003",
+      "artist_id": "sabatini"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "aranjuez",
+      "year": 1765,
+      "kind": "design",
+      "description": "Convent of San Pascual, Aranjuez (1765-1770).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Sabatini",
+          "excerpt": "Convent of San Pascual, in Aranjuez (1765-1770)."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

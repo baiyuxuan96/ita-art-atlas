@@ -1,0 +1,130 @@
+{
+  "artist_id": "ceruti",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born and died in Milan (Wikidata, Italian Wikipedia).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": 1711,
+      "end_year": 1735,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved with his family to Brescia (parish of Sant'Agata) in 1711; married there in 1717; documented there c. 1721-1733 (the 'Pitocchetto' paintings).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giacomo_Ceruti",
+          "excerpt": "In 1711, he moved with his family, comprising his parents, a brother and four little sisters, to the town of Brescia"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giacomo_Ceruti",
+          "excerpt": "From around 1721 to 1733, the artist is documented in Brescia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceruti-001",
+      "artist_id": "ceruti"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1736,
+      "end_year": 1736,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Moved first to Venice (frescoes in Palazzo Grassi 1736).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giacomo_Ceruti",
+          "excerpt": "Nel 1736 l'artista lombardo si trasferì prima a Venezia e poi a Padova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceruti-002",
+      "artist_id": "ceruti"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1737,
+      "end_year": 1739,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Activity for the Santo and other Paduan churches documented over the following three years.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giacomo_Ceruti",
+          "excerpt": "dove la sua attività per la basilica del Santo e per altre chiese è documentata nel triennio successivo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceruti-003",
+      "artist_id": "ceruti"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1742,
+      "end_year": 1745,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Milan, documented 1742-1745.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giacomo_Ceruti",
+          "excerpt": "tornò a Milano, dove è documentata la sua presenza nel triennio dal 1742 al 1745"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceruti-004",
+      "artist_id": "ceruti"
+    },
+    {
+      "place_id": "piacenza",
+      "place_name_in_source": null,
+      "start_year": 1745,
+      "end_year": null,
+      "start_qualifier": "after",
+      "end_qualifier": null,
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Then moved to Piacenza (undated).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giacomo_Ceruti",
+          "excerpt": "trasferendosi in seguito a Piacenza"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceruti-005",
+      "artist_id": "ceruti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

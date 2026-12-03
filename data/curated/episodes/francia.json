@@ -1,0 +1,89 @@
+{
+  "artist_id": "francia",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Birth year c. 1447 (Wikidata); Italian Wikipedia estimates 1447-1449 from a chronicler's age at death.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "zola-predosa",
+      "place_name_in_source": null,
+      "start_year": 1447,
+      "end_year": 1447,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "birth",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "Born at Zola Predosa (then Ceula) in the Bolognese countryside, according to recent studies cited by Italian Wikipedia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Francia",
+          "excerpt": "il Francia risulta nato non a Bologna ma nel contado, a Zola Predosa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francia-001",
+      "artist_id": "francia"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1447,
+      "end_year": 1447,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "birth",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "Born in Bologna (Wikidata).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "wikidata_property": "P19"
+        },
+        {
+          "wikidata_property": "P569"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francia-002",
+      "artist_id": "francia"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1483,
+      "end_year": 1517,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Goldsmith, painter and medallist in Bologna: head of the goldsmiths' guild from 1483 (again 1489, 1506-08, 1512); head of the Società delle quattro arti 1514; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Francia",
+          "excerpt": "Nel 1483 divenne capo della Corporazione degli orafi bolognesi"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Francia",
+          "excerpt": "Nel 1514 era capo della Società delle quattro arti di Bologna."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francia-003",
+      "artist_id": "francia"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,38 @@
+{
+  "artist_id": "daniele-da-volterra",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Early training with Sodoma and Peruzzi ('Sienese artists') is undated and the place is not stated, so Siena is not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1535,
+      "end_year": 1566,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Went to Rome (probably with Peruzzi) in 1535; worked with Perino del Vaga (1538-41) and in Michelangelo's circle; superintendent of the Vatican works until 1549; died in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daniele_da_Volterra",
+          "excerpt": "He appears to have accompanied the latter to Rome in 1535"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Daniele_da_Volterra",
+          "excerpt": "He died in Rome in 1566."
+        }
+      ],
+      "notes": "",
+      "episode_id": "daniele-da-volterra-001",
+      "artist_id": "daniele-da-volterra"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

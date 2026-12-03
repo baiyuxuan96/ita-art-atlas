@@ -1,0 +1,180 @@
+{
+  "artist_id": "ammannati",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Italian Wikipedia also says he returned to Rome 'several times between 1560 and 1572' without dates; not mapped. Born at Settignano (Wikidata).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1530,
+      "end_year": 1530,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Went to Venice around 1530, drawn by Jacopo Sansovino's fame.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bartolomeo_Ammannati",
+          "excerpt": "Intorno al 1530 si recò a Venezia attratto dalla fama di Jacopo Sansovino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ammannati-001",
+      "artist_id": "ammannati"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1537,
+      "end_year": 1543,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Venice and worked with Sansovino on the Libreria di San Marco.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bartolomeo_Ammannati",
+          "excerpt": "Nel 1537 tornò a Venezia, dove collaborò con Jacopo Sansovino alla decorazione della Libreria di San Marco"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ammannati-002",
+      "artist_id": "ammannati"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1544,
+      "end_year": 1546,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Padua under the protection of Marco Mantova Benavides (palace statues; tomb design 1546).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bartolomeo_Ammannati",
+          "excerpt": "Nel 1544 si trasferì poi a Padova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ammannati-003",
+      "artist_id": "ammannati"
+    },
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": 1550,
+      "end_year": 1550,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "point",
+      "confidence": "well_documented",
+      "description": "Married the poet Laura Battiferri at Urbino.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bartolomeo_Ammannati",
+          "excerpt": "Nel 1550 sposò ad Urbino la poetessa Laura Battiferri"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ammannati-004",
+      "artist_id": "ammannati"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1550,
+      "end_year": 1555,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "At the court of Julius III in Rome (Villa Giulia from 1552) until the pope's death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bartolomeo_Ammannati",
+          "excerpt": "e si trasferì a Roma alla corte di Giulio III, presentato da Vasari"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Bartolomeo_Ammannati",
+          "excerpt": "Rientro a Firenze Nel 1555, alla morte di Giulio III, se ne tornò a Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ammannati-005",
+      "artist_id": "ammannati"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1555,
+      "end_year": 1592,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned to Florence at Vasari's call; Neptune fountain, Pitti courtyard (1558-1570), Ponte Santa Trinita (1569); died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bartolomeo_Ammannati",
+          "excerpt": "Rientro a Firenze Nel 1555, alla morte di Giulio III, se ne tornò a Firenze"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bartolomeo_Ammannati",
+          "excerpt": "He died in Florence in 1592."
+        }
+      ],
+      "notes": "",
+      "episode_id": "ammannati-006",
+      "artist_id": "ammannati"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1575,
+      "end_year": 1576,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Rome in 1575 and 1576 (contacts with the Jesuits).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bartolomeo_Ammannati",
+          "excerpt": "Nel 1575 e nel 1576 l'Ammannati fu a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ammannati-007",
+      "artist_id": "ammannati"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

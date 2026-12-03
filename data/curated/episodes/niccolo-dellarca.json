@@ -1,0 +1,41 @@
+{
+  "artist_id": "niccolo-dellarca",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Wikidata's birthplace, Bari, rests on his early name 'de Apulia'; Italian Wikipedia notes that 'Apulia' then meant the whole south of Italy. The Bari birth episode is therefore kept as Wikidata gives it but should be read as a regional origin.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1462,
+      "end_year": 1494,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First mentioned in Bologna in September 1462 renting a workshop near San Petronio as a master of terracotta figures; Arca di San Domenico from 1469; died in Bologna in 1494.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Niccolò_dell'Arca",
+          "excerpt": "He was mentioned for the first time in September 1462 in Bologna as Maestro Nicolò da Puglia"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Niccolò_dell'Arca",
+          "excerpt": "Un documento lo ricorda nel 1462, come affittuario di una bottega nei pressi di San Petronio"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "niccolo-dellarca-001",
+      "artist_id": "niccolo-dellarca"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,133 @@
+{
+  "artist_id": "caracciolo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1606,
+      "end_year": 1635,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Leading Neapolitan follower of Caravaggio after the latter's arrival in 1606; worked in Naples (Pio Monte della Misericordia 1615, Certosa di San Martino) until his death there.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Battistello_Caracciolo",
+          "excerpt": "importante seguace di Caravaggio a Napoli"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Battistello_Caracciolo",
+          "excerpt": "He died in Naples, in the few days between creating his last will"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "caracciolo-001",
+      "artist_id": "caracciolo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1612,
+      "end_year": 1612,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "Trip to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battistello_Caracciolo",
+          "excerpt": "In 1612, he made a trip to Rome."
+        }
+      ],
+      "notes": "Italian Wikipedia dates a further Roman stay to 1614.",
+      "episode_id": "caracciolo-002",
+      "artist_id": "caracciolo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1614,
+      "end_year": 1614,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "A Roman stay, after which he became the master of the Neapolitan school.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Battistello_Caracciolo",
+          "excerpt": "subito dopo un suo ulteriore soggiorno romano, avvenuto nel 1614"
+        }
+      ],
+      "notes": "English Wikipedia dates the trip to 1612.",
+      "episode_id": "caracciolo-003",
+      "artist_id": "caracciolo"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1618,
+      "end_year": null,
+      "start_qualifier": "after",
+      "end_qualifier": null,
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Visited Genoa after 1618 (undated).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battistello_Caracciolo",
+          "excerpt": "After 1618 he visited Genoa, Rome and Florence."
+        }
+      ],
+      "notes": "",
+      "episode_id": "caracciolo-004",
+      "artist_id": "caracciolo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1618,
+      "end_year": null,
+      "start_qualifier": "after",
+      "end_qualifier": null,
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Visited Florence after 1618 (undated).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battistello_Caracciolo",
+          "excerpt": "After 1618 he visited Genoa, Rome and Florence."
+        }
+      ],
+      "notes": "",
+      "episode_id": "caracciolo-005",
+      "artist_id": "caracciolo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

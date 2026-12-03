@@ -1,0 +1,64 @@
+{
+  "artist_id": "baschenis",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Apprenticeship 1639-1642 with Gian Giacomo Barbelli of Crema: the place is not stated, so it is not mapped. Undated trips to Venice, Mantua and Milan are also not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bergamo",
+      "place_name_in_source": null,
+      "start_year": 1643,
+      "end_year": 1677,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Bergamo after his apprenticeship with Barbelli (1639-42); ordained priest in 1643; active mainly in his native city until his death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Evaristo_Baschenis",
+          "excerpt": "Nel 1643, rientrato dall'apprendistato col pittore Barbelli"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Evaristo_Baschenis",
+          "excerpt": "active mainly around his native city of Bergamo"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "baschenis-001",
+      "artist_id": "baschenis"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1650,
+      "end_year": 1650,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Three months in Rome in the Jubilee year.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Evaristo_Baschenis",
+          "excerpt": "a Roma (nel 1650, anno giubilare, vi soggiornò tre mesi)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "baschenis-002",
+      "artist_id": "baschenis"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

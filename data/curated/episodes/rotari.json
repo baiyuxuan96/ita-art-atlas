@@ -1,0 +1,187 @@
+{
+  "artist_id": "rotari",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1725,
+      "end_year": 1727,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "Lived in Venice (1725-1727, English Wikipedia; 1723-1725, Italian Wikipedia), studying Veronese and meeting Piazzetta.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Rotari",
+          "excerpt": "moved and lived in Venice from 1725 to 1727"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Rotari",
+          "excerpt": "Tra il 1723 e il 1725 si trasferì a Venezia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "rotari-001",
+      "artist_id": "rotari"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1728,
+      "end_year": 1732,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Francesco Trevisani's studio in Rome (1728-1732; from 1725 according to Italian Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Rotari",
+          "excerpt": "He then joined the studio of Francesco Trevisani in Rome (1728-1732)."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Rotari",
+          "excerpt": "Dal 1725 al 1729 fu a Roma, alla scuola di Francesco Trevisani, dove rimase sino al 1732"
+        }
+      ],
+      "notes": "",
+      "episode_id": "rotari-002",
+      "artist_id": "rotari"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1732,
+      "end_year": 1734,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked with Francesco Solimena in Naples (from 1731 according to English Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Rotari",
+          "excerpt": "anno in cui si trasferì a Napoli"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Rotari",
+          "excerpt": "Between 1731 and 1734, he worked with Francesco Solimena in Naples."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rotari-003",
+      "artist_id": "rotari"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1734,
+      "end_year": 1750,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to Verona and opened a studio (Four Martyrs altarpiece, 1745).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Rotari",
+          "excerpt": "He then returned then to Verona, where he started a studio."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rotari-004",
+      "artist_id": "rotari"
+    },
+    {
+      "place_id": "vienna",
+      "place_name_in_source": null,
+      "start_year": 1750,
+      "end_year": 1750,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Vienna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Rotari",
+          "excerpt": "In 1750, he had moved to Vienna."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rotari-005",
+      "artist_id": "rotari"
+    },
+    {
+      "place_id": "dresden",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Worked for the Saxon court of Augustus III in Dresden (undated).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Rotari",
+          "excerpt": "From there he moved to Dresden and to work with the court of Augustus III of Poland."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rotari-006",
+      "artist_id": "rotari"
+    },
+    {
+      "place_id": "saint-petersburg",
+      "place_name_in_source": null,
+      "start_year": 1756,
+      "end_year": 1762,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Invited to Russia by Empress Elizabeth; court portraitist in St Petersburg; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Rotari",
+          "excerpt": "In 1756, he was invited to Russia by the court of the Tsarina Elizabetta Petrovna."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "rotari-007",
+      "artist_id": "rotari"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

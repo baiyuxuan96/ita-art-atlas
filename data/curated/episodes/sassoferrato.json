@@ -1,0 +1,64 @@
+{
+  "artist_id": "sassoferrato",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "perugia",
+      "place_name_in_source": null,
+      "start_year": 1630,
+      "end_year": 1630,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Painted in the Benedictine monastery of San Pietro, Perugia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Sassoferrato_(pittore)",
+          "excerpt": "1630 - Dipinge nel monastero benedettino di San Pietro, a Perugia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "sassoferrato-001",
+      "artist_id": "sassoferrato"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1641,
+      "end_year": 1685,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Rome in 1641; portraits and altarpieces for the Pamphili-Aldobrandini circle in the 1640s-50s; 'from 1650 until his death, little is known'; died in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Sassoferrato_(pittore)",
+          "excerpt": "1641 - Si trasferisce a Roma"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Salvi_da_Sassoferrato",
+          "excerpt": "In the 1640s and 1650s, portrait painting formed a large part of his work in Rome."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sassoferrato-002",
+      "artist_id": "sassoferrato"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

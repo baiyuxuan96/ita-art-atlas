@@ -1,0 +1,68 @@
+{
+  "artist_id": "queirolo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born in Genoa in 1704 and trained there under Bernardo Schiaffino (undated).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1734,
+      "end_year": 1752,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Trained in Giuseppe Rusconi's studio in Rome; from the mid-1730s decorative sculpture for Roman projects (San Giovanni dei Fiorentini 1734-35, Santa Maria Maggiore 1742-43).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Queirolo",
+          "excerpt": "From the mid-1730s Queirolo produced decorative sculptures for important architectural projects in Rome."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Queirolo",
+          "excerpt": "completed his training in Giuseppe Rusconi's studio in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "queirolo-001",
+      "artist_id": "queirolo"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1752,
+      "end_year": 1762,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Summoned to Naples by Raimondo di Sangro to direct the Cappella Sansevero sculpture (Disinganno 1752-59); died in Naples.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Queirolo",
+          "excerpt": "He was summoned to Naples in 1752 by Raimondo di Sangro, Prince of Sansevero"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Queirolo",
+          "excerpt": "Dal 1752 a Napoli lavorò soprattutto alla decorazione"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "queirolo-002",
+      "artist_id": "queirolo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

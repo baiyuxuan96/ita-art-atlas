@@ -1,0 +1,113 @@
+{
+  "artist_id": "savoldo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1506,
+      "end_year": 1506,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Documented in Parma.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Girolamo_Savoldo",
+          "excerpt": "By 1506 he was in Parma, and by 1508 he had joined the Florentine painters' guild."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Gerolamo_Savoldo",
+          "excerpt": "è documentato a Parma nel 1506, e a Firenze nel 1508"
+        }
+      ],
+      "notes": "",
+      "episode_id": "savoldo-001",
+      "artist_id": "savoldo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1508,
+      "end_year": 1508,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Joined the Florentine painters' guild.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Girolamo_Savoldo",
+          "excerpt": "By 1506 he was in Parma, and by 1508 he had joined the Florentine painters' guild."
+        }
+      ],
+      "notes": "",
+      "episode_id": "savoldo-002",
+      "artist_id": "savoldo"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1520,
+      "end_year": 1548,
+      "start_qualifier": "by",
+      "end_qualifier": "after",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Venice by 1520 and was active there for two decades; last recorded after 1548.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Gerolamo_Savoldo",
+          "excerpt": "A Venezia si stabilì entro il 1520"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Girolamo_Savoldo",
+          "excerpt": "These works were appreciated by the commissioners from Venice, where Savoldo relocated before 1521."
+        }
+      ],
+      "notes": "English Wikipedia: 'before 1521'.",
+      "episode_id": "savoldo-003",
+      "artist_id": "savoldo"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "pesaro",
+      "year": 1524,
+      "kind": "commission",
+      "description": "Contract for the San Domenico altarpiece, Pesaro.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Girolamo_Savoldo",
+          "excerpt": "On June 15, 1524, Savoldo signed a contract for an altarpiece for the church of San Domenico in Pesaro"
+        }
+      ]
+    },
+    {
+      "place_id": "verona",
+      "year": 1533,
+      "kind": "commission",
+      "description": "Madonna with Four Saints, Santa Maria in Organo, Verona.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Girolamo_Savoldo",
+          "excerpt": "In 1533 Savoldo painted a Madonna with Four Saints in the church of Santa Maria in Organo (in Verona)"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

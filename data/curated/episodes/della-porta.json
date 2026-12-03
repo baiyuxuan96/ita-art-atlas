@@ -1,0 +1,68 @@
+{
+  "artist_id": "della-porta",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Birthplace: Porlezza (Wikidata, Italian Wikipedia) or 'Genoa or Porlezza' (English Wikipedia); birth year 1532 or 1533. Villa Aldobrandini at Frascati (from 1600) is a design and not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1559,
+      "end_year": 1559,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Began in his uncle Bartolomeo's sculpture workshop in 1559; Italian Wikipedia places that workshop in Genoa (Cybo chapel statues in the cathedral).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giacomo_Della_Porta",
+          "excerpt": "inizia la sua attività a Genova nella bottega dello zio Bartolomeo"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giacomo_della_Porta",
+          "excerpt": "In 1559, he began working in his uncle Bartolomeo's workshop as a sculptor."
+        }
+      ],
+      "notes": "",
+      "episode_id": "della-porta-001",
+      "artist_id": "della-porta"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1560,
+      "end_year": 1602,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "First architectural work in Rome 1560-61 (portal of the Vigna Grimani); Architetto del Popolo Romano from 1564; completed St Peter's dome; died in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giacomo_della_Porta",
+          "excerpt": "Between 1560 and 1561, he completed his first architectural work, the portal of the Vigna Grimani on the Quirinale."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giacomo_della_Porta",
+          "excerpt": "In 1564, he was elected as Architetto del Popolo Romano"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "della-porta-002",
+      "artist_id": "della-porta"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

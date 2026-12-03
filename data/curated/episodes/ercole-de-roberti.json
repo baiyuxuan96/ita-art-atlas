@@ -1,0 +1,81 @@
+{
+  "artist_id": "ercole-de-roberti",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1473,
+      "end_year": 1478,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Left Ferrara to work in Bologna with Francesco del Cossa (Griffoni polyptych 1472-73; Garganelli chapel completed after Cossa's death in 1478).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ercole_de'_Roberti",
+          "excerpt": "By 1473, Ercole had left Ferrara and was working in Bologna in the studio of Francesco del Cossa."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Ercole_de'_Roberti",
+          "excerpt": "A Bologna Nel 1470-1472 accompagnò o comunque raggiunse Francesco del Cossa a Bologna"
+        }
+      ],
+      "notes": "Italian Wikipedia places his arrival in 1470-1472.",
+      "episode_id": "ercole-de-roberti-001",
+      "artist_id": "ercole-de-roberti"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1479,
+      "end_year": 1496,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Ferrara and opened a workshop (1479); succeeded Cosmè Tura as Este court painter around 1486; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Ercole_de'_Roberti",
+          "excerpt": "Nel 1479 tornò a Ferrara aprì una bottega con il fratello Polidoro"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ercole_de'_Roberti",
+          "excerpt": "Ercole succeeded Cosmè Tura as court painter to the Este family in Ferrara around 1486."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ercole-de-roberti-002",
+      "artist_id": "ercole-de-roberti"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "ravenna",
+      "year": 1480,
+      "kind": "commission",
+      "description": "Altarpiece for Santa Maria in Porto, Ravenna (now Brera).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ercole_de'_Roberti",
+          "excerpt": "In 1480, Ercole created a large altarpiece with a Madonna and Child Enthroned with Saints for Santa Maria in Porto in Ravenna"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

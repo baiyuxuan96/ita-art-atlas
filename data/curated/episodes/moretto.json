@@ -1,0 +1,114 @@
+{
+  "artist_id": "moretto",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Wikidata gives two death places (Rovato and Brescia); both are kept.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": 1492,
+      "end_year": 1495,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "birth",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "Born in Brescia between 1492 and 1495 (Italian Wikipedia; c. 1498 in Wikidata).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Il_Moretto",
+          "excerpt": "Alessandro Bonvicino, detto il Moretto, o Moretto da Brescia (Brescia, 1492 - 1495 circa"
+        },
+        {
+          "wikidata_property": "P19"
+        }
+      ],
+      "notes": "",
+      "episode_id": "moretto-001",
+      "artist_id": "moretto"
+    },
+    {
+      "place_id": "rovato",
+      "place_name_in_source": null,
+      "start_year": 1498,
+      "end_year": 1498,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "birth",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "Born at Rovato in Brescian territory (English Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moretto_da_Brescia",
+          "excerpt": "He was born at Rovato, in Brescian territory"
+        }
+      ],
+      "notes": "",
+      "episode_id": "moretto-002",
+      "artist_id": "moretto"
+    },
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": 1514,
+      "end_year": 1554,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First documented as a witness in Brescia in 1514, a master by 1516, present at confraternity meetings in 1517; worked mostly in Brescia until his death.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Il_Moretto",
+          "excerpt": "Proprio nel testamento di Matteo Cortesi, redatto il 24 novembre 1514, compare la prima menzione documentaria di Alessandro"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Il_Moretto",
+          "excerpt": "datati 15 marzo e 19 aprile 1517, attestano la sua presenza"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Moretto_da_Brescia",
+          "excerpt": "was an Italian Renaissance painter from Brescia, where he also mostly worked."
+        }
+      ],
+      "notes": "",
+      "episode_id": "moretto-003",
+      "artist_id": "moretto"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1522,
+      "end_year": 1524,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "disputed",
+      "description": "English Wikipedia states he was active in Padua in 1522-1524, the same years it places him in Brescia with Romanino.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moretto_da_Brescia",
+          "excerpt": "He was active during 1522-1524 in Padua."
+        }
+      ],
+      "notes": "Not corroborated by the Italian article; overlaps the Brescia Cappella del Sacramento work of 1521-1524.",
+      "episode_id": "moretto-004",
+      "artist_id": "moretto"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

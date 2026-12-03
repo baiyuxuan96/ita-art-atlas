@@ -1,0 +1,157 @@
+{
+  "artist_id": "cignani",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1628,
+      "end_year": 1662,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Born and trained in Bologna (Cairo, Albani); Sala Farnese frescoes in Palazzo d'Accursio 1658-60.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Cignani",
+          "excerpt": "Carlo Cignani was born in Bologna on 15 May 1628"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Cignani",
+          "excerpt": "In 1658-60 he painted two frescoes"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cignani-001",
+      "artist_id": "cignani"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1662,
+      "end_year": 1665,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Three-year stay in Rome in the entourage of Cardinal Girolamo Farnese (Sant'Andrea della Valle).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Cignani",
+          "excerpt": "There followed a three-year sojourn in Rome (1662-5), in the entourage of Cardinal Girolamo Farnese."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cignani-002",
+      "artist_id": "cignani"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1665,
+      "end_year": 1686,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Flourishing workshop in Bologna in the 1660s and 1670s (San Michele in Bosco 1665).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Cignani",
+          "excerpt": "Cignani maintained a flourishing workshop in Bologna in the 1660s and 1670s."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cignani-003",
+      "artist_id": "cignani"
+    },
+    {
+      "place_id": "forli",
+      "place_name_in_source": null,
+      "start_year": 1672,
+      "end_year": 1673,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoes in San Filippo Neri, Forlì.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Cignani",
+          "excerpt": "frescoes in the church of San Filippo Neri at Forlì (1672-3)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cignani-004",
+      "artist_id": "cignani"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1678,
+      "end_year": 1680,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Mythological cycle for Ranuccio II Farnese in the Palazzo del Giardino, Parma.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Cignani",
+          "excerpt": "In 1678-80 Cignani, commissioned by Duke Ranuccio II Farnese, painted a cycle of mythologies in the family's Palazzo del Giardino at Parma."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cignani-005",
+      "artist_id": "cignani"
+    },
+    {
+      "place_id": "forli",
+      "place_name_in_source": null,
+      "start_year": 1686,
+      "end_year": 1719,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Moved his studio to Forlì for the Madonna del Fuoco cupola; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Cignani",
+          "excerpt": "Cignani moved his studio from Bologna to Forlì in 1686"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Cignani",
+          "excerpt": "Cignani died in Forlì on 6 September 1719"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cignani-006",
+      "artist_id": "cignani"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

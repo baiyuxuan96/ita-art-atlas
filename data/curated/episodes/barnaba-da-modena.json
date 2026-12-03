@@ -1,0 +1,103 @@
+{
+  "artist_id": "barnaba-da-modena",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Wikidata gives Modena as both birth and death place; the articles say only that he died c. 1386. Alba (painting of 1377 recorded by Tiraboschi) is a work, not a documented stay, and is not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1361,
+      "end_year": 1364,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First records: already a Genoese citizen hiring Tuscan assistants (1361-1362); paintings for the Palazzo Ducale in 1364.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barnaba_da_Modena",
+          "excerpt": "The first records regarding Barnaba date to 1361 and 1362 when he had already become a Genoese citizen"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Barnaba_da_Modena",
+          "excerpt": "He produced paintings for the Palazzo Ducale in Genoa in 1364."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Barnaba_da_Modena",
+          "excerpt": "Barnaba è citato la prima volta nel 1361 a Genova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "barnaba-da-modena-001",
+      "artist_id": "barnaba-da-modena"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1370,
+      "end_year": 1370,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Active in Turin.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barnaba_da_Modena",
+          "excerpt": "He was active in 1370 in Turin."
+        }
+      ],
+      "notes": "",
+      "episode_id": "barnaba-da-modena-002",
+      "artist_id": "barnaba-da-modena"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1379,
+      "end_year": 1380,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Called by the Pisa Cathedral works to fresco Stories of St Rainerius in the Camposanto (1379, 1380 in the Pisan calendar).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Barnaba_da_Modena",
+          "excerpt": "Infatti nel 1379 (1380 more pisano) Barnaba venne chiamato dagli operai della Fabbrica del Duomo di Pisa"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Barnaba_da_Modena",
+          "excerpt": "Barnaba likely spent time in Pisa around 1380."
+        }
+      ],
+      "notes": "",
+      "episode_id": "barnaba-da-modena-003",
+      "artist_id": "barnaba-da-modena"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": [
+    {
+      "place_id": null,
+      "reason": "Italian Wikipedia lists Murcia (Spain) among places of activity, but the article gives no date or evidence of a journey; works for Spanish patrons could have been sent from Genoa.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Barnaba_da_Modena",
+          "excerpt": "ma anche in Piemonte, a Pisa e a Murcia (Spagna) tra il 1360 e il 1386"
+        }
+      ]
+    }
+  ]
+}

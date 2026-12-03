@@ -2491,6 +2491,154 @@
         "Italy"
       ],
       "retrieved": "2026-12-03"
+    },
+    "Q111639": {
+      "qid": "Q111639",
+      "label": "Rovato",
+      "lat": 45.56704,
+      "lon": 9.9986,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q116440": {
+      "qid": "Q116440",
+      "label": "Arpino",
+      "lat": 41.64705,
+      "lon": 13.61155,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q124886": {
+      "qid": "Q124886",
+      "label": "Sassoferrato",
+      "lat": 43.42747,
+      "lon": 12.85652,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13360": {
+      "qid": "Q13360",
+      "label": "Reggio Emilia",
+      "lat": 44.7,
+      "lon": 10.63333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q141713253": {
+      "qid": "Q141713253",
+      "label": "birthplace of Moretto da Brescia",
+      "lat": 45.56841,
+      "lon": 9.99749,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q3519": {
+      "qid": "Q3519",
+      "label": "Bari",
+      "lat": 41.12528,
+      "lon": 16.86667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q39": {
+      "qid": "Q39",
+      "label": "Switzerland",
+      "lat": 46.79856,
+      "lon": 8.23197,
+      "country": [],
+      "retrieved": "2026-12-03"
+    },
+    "Q47510": {
+      "qid": "Q47510",
+      "label": "Porlezza",
+      "lat": 46.03333,
+      "lon": 9.13333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q6737": {
+      "qid": "Q6737",
+      "label": "Castellammare di Stabia",
+      "lat": 40.69472,
+      "lon": 14.48028,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q67743": {
+      "qid": "Q67743",
+      "label": "Novazzano",
+      "lat": 45.85,
+      "lon": 8.98333,
+      "country": [
+        "Switzerland"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q82865": {
+      "qid": "Q82865",
+      "label": "Sesto Fiorentino",
+      "lat": 43.83333,
+      "lon": 11.2,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q486792": {
+      "qid": "Q486792",
+      "label": "Aranjuez",
+      "lat": 40.03333,
+      "lon": -3.60278,
+      "country": [
+        "Spain"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q661294": {
+      "qid": "Q661294",
+      "label": "Rancate",
+      "lat": 45.86667,
+      "lon": 8.96666,
+      "country": [
+        "Switzerland"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q72414": {
+      "qid": "Q72414",
+      "label": "Portici",
+      "lat": 40.81972,
+      "lon": 14.34111,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q95000": {
+      "qid": "Q95000",
+      "label": "Zola Predosa",
+      "lat": 44.48833,
+      "lon": 11.21806,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
     }
   },
   "enwiki_to_qid": {
@@ -2710,6 +2858,19 @@
     "Innsbruck": "Q1735",
     "Chioggia": "Q55416",
     "Caglio": "Q244188",
-    "Lomonosov, Russia": "Q157688"
+    "Lomonosov, Russia": "Q157688",
+    "Arpino": "Q116440",
+    "Sassoferrato": "Q124886",
+    "Sesto Fiorentino": "Q82865",
+    "Novazzano": "Q67743",
+    "Rancate": "Q661294",
+    "Castellammare di Stabia": "Q6737",
+    "Portici": "Q72414",
+    "Bari": "Q3519",
+    "Porlezza": "Q47510",
+    "Rovato": "Q111639",
+    "Reggio Emilia": "Q13360",
+    "Zola Predosa": "Q95000",
+    "Aranjuez": "Q486792"
   }
 }

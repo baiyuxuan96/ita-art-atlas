@@ -1,0 +1,86 @@
+{
+  "artist_id": "carlo-fontana",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Wikidata also lists 'Switzerland' as a birthplace; a country cannot be mapped as a point, so the curated birth episodes replace the automatic ones. Models sent to Fulda and Vienna are works, not journeys.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "novazzano",
+      "place_name_in_source": null,
+      "start_year": 1638,
+      "end_year": 1638,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "birth",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "Born at Brusato near Como, now part of Novazzano (Ticino) (English Wikipedia; Wikidata gives Novazzano).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Fontana",
+          "excerpt": "Born in Brusato, near Como (now part of the town of Novazzano in Canton Ticino, Switzerland)"
+        },
+        {
+          "wikidata_property": "P569"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlo-fontana-001",
+      "artist_id": "carlo-fontana"
+    },
+    {
+      "place_id": "rancate",
+      "place_name_in_source": null,
+      "start_year": 1638,
+      "end_year": 1638,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "birth",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "Born at Rancate (Italian Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Carlo_Fontana",
+          "excerpt": "Carlo Fontana (Rancate, 22 aprile 1638"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlo-fontana-002",
+      "artist_id": "carlo-fontana"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1655,
+      "end_year": 1714,
+      "start_qualifier": "before",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Went to Rome before 1655 (Cortona, Rainaldi, then Bernini's circle); the leading architect of late Baroque Rome; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Fontana",
+          "excerpt": "Fontana went to Rome before 1655."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlo-fontana-003",
+      "artist_id": "carlo-fontana"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

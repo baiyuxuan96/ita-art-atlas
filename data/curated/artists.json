@@ -2568,6 +2568,282 @@
       ],
       "period": "eighteenth_century",
       "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "cesari",
+      "enwiki": "Giuseppe Cesari",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "sassoferrato",
+      "enwiki": "Giovanni Battista Salvi da Sassoferrato",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "cignani",
+      "enwiki": "Carlo Cignani",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "pietro-bernini",
+      "enwiki": "Pietro Bernini",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "carlo-fontana",
+      "enwiki": "Carlo Fontana",
+      "category": "B",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "baroque",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "caracciolo",
+      "enwiki": "Battistello Caracciolo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "minniti",
+      "enwiki": "Mario Minniti",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "assereto",
+      "enwiki": "Gioacchino Assereto",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "baschenis",
+      "enwiki": "Evaristo Baschenis",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "sabatini",
+      "enwiki": "Francesco Sabatini",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "ceruti",
+      "enwiki": "Giacomo Ceruti",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "marco-ricci",
+      "enwiki": "Marco Ricci",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "eighteenth_century",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "bonito",
+      "enwiki": "Giuseppe Bonito",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "rotari",
+      "enwiki": "Pietro Rotari",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "queirolo",
+      "enwiki": "Francesco Queirolo",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "eighteenth_century",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "ammannati",
+      "enwiki": "Bartolomeo Ammannati",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "daniele-da-volterra",
+      "enwiki": "Daniele da Volterra",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "della-porta",
+      "enwiki": "Giacomo della Porta",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "bernardino-campi",
+      "enwiki": "Bernardino Campi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "paul-bril",
+      "enwiki": "Paul Bril",
+      "category": "B",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "late_renaissance",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "moretto",
+      "enwiki": "Moretto da Brescia",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "romanino",
+      "enwiki": "Girolamo Romanino",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "savoldo",
+      "enwiki": "Giovanni Girolamo Savoldo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "francia",
+      "enwiki": "Francesco Francia",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "goldsmith"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "ercole-de-roberti",
+      "enwiki": "Ercole de' Roberti",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "niccolo-dellarca",
+      "enwiki": "Niccolò dell'Arca",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "barnaba-da-modena",
+      "enwiki": "Barnaba da Modena",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "promotion-3-regions"
     }
   ]
 }

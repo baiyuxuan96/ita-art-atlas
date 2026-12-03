@@ -1,0 +1,64 @@
+{
+  "artist_id": "assereto",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1612,
+      "end_year": 1649,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Apprenticed at twelve with Luciano Borzone, then with Ansaldo from c. 1614; one of the leading history painters in Genoa (Annunziata del Vastato vaults c. 1630; Palazzo Negrone 1644); died there.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gioacchino_Assereto",
+          "excerpt": "He initially apprenticed at age 12 with Luciano Borzone"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gioacchino_Assereto",
+          "excerpt": "He was active in Genoa."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "assereto-001",
+      "artist_id": "assereto"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1639,
+      "end_year": 1639,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Travelled to Rome, visiting painters' studios.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gioacchino_Assereto",
+          "excerpt": "In 1639, Assereto he travelled to Rome where he visited the studios of various painters."
+        }
+      ],
+      "notes": "",
+      "episode_id": "assereto-002",
+      "artist_id": "assereto"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,187 @@
+{
+  "artist_id": "marco-ricci",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "An undated stay in Rome ('He visited Rome') and a stop in the Netherlands in 1708 are not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1694,
+      "end_year": 1696,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "First instruction from his uncle Sebastiano Ricci, likely in Milan.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marco_Ricci",
+          "excerpt": "received his first instruction in art from his uncle, Sebastiano Ricci, likely in Milan in 1694-6."
+        }
+      ],
+      "notes": "",
+      "episode_id": "marco-ricci-001",
+      "artist_id": "marco-ricci"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1696,
+      "end_year": 1696,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Went to Venice with his uncle, but had to flee the city after a brawl.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marco_Ricci",
+          "excerpt": "He left for Venice with his uncle in 1696, but had to flee the city."
+        }
+      ],
+      "notes": "",
+      "episode_id": "marco-ricci-002",
+      "artist_id": "marco-ricci"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1706,
+      "end_year": 1707,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Worked with his uncle on the Sala d'Ercole, Palazzo Fenzi (Marucelli), Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marco_Ricci",
+          "excerpt": "In 1706-7, he worked with his uncle on the decoration of the Sala d'Ercole in the Palazzo Fenzi, located in Florence."
+        }
+      ],
+      "notes": "",
+      "episode_id": "marco-ricci-003",
+      "artist_id": "marco-ricci"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1708,
+      "end_year": 1710,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Went to London with the Earl of Manchester and Pellegrini to paint opera scenery (Queen's Theatre, Haymarket).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Marco_Ricci",
+          "excerpt": "Nel 1708 seguì Charles Montagu, Conte di Manchester, a Londra"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marco_Ricci",
+          "excerpt": "in late 1708 Ricci traveled to England"
+        }
+      ],
+      "notes": "",
+      "episode_id": "marco-ricci-004",
+      "artist_id": "marco-ricci"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1711,
+      "end_year": 1711,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "Returned to Venice (1711, English Wikipedia; end of 1710, Italian Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marco_Ricci",
+          "excerpt": "Ricci returned to Venice in 1711"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Marco_Ricci",
+          "excerpt": "Rientrato a Venezia alla fine del 1710"
+        }
+      ],
+      "notes": "",
+      "episode_id": "marco-ricci-005",
+      "artist_id": "marco-ricci"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1712,
+      "end_year": 1716,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "Back in England with his uncle Sebastiano (1712-1716, English Wikipedia; 1711-1714, Italian Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marco_Ricci",
+          "excerpt": "but came back to England with his uncle Sebastiano the following year"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Marco_Ricci",
+          "excerpt": "dal 1711 al 1714 fu di nuovo a Londra, stavolta in compagnia dello zio Sebastiano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "marco-ricci-006",
+      "artist_id": "marco-ricci"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1716,
+      "end_year": 1730,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Settled in Venice, living with his uncle until his death (Fraglia dei pittori 1726-27).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marco_Ricci",
+          "excerpt": "Marco Ricci returned to Venice in 1716, living with his uncle there until his death."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "marco-ricci-007",
+      "artist_id": "marco-ricci"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

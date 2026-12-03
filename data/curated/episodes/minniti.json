@@ -1,0 +1,68 @@
+{
+  "artist_id": "minniti",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Many works are in Messina and Palermo, but the articles document commissions there, not residence.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1593,
+      "end_year": 1606,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Arrived in Rome in 1593 (workshop of Lorenzo Siciliano); friend, model and collaborator of Caravaggio; left after the 1606 brawl.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Minniti",
+          "excerpt": "he arrived in Rome in 1593"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Mario_Minniti",
+          "excerpt": "nel 1593 si trasferisce a Roma dove frequenta la bottega di Lorenzo Siciliano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "minniti-001",
+      "artist_id": "minniti"
+    },
+    {
+      "place_id": "syracuse",
+      "place_name_in_source": null,
+      "start_year": 1606,
+      "end_year": 1640,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to Sicily around 1606 and ran a successful workshop; died in Syracuse. The articles do not name his Sicilian base before his death.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Mario_Minniti",
+          "excerpt": "Attorno al 1606, Minniti si trasferisce di nuovo in Sicilia"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Minniti",
+          "excerpt": "In Sicily he established a successful workshop producing religious commissions"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "minniti-002",
+      "artist_id": "minniti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

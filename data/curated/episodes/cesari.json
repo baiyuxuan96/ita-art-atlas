@@ -1,0 +1,163 @@
+{
+  "artist_id": "cesari",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "arpino",
+      "place_name_in_source": null,
+      "start_year": 1568,
+      "end_year": 1568,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "birth",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "Born at Arpino, then in the Kingdom of Naples (Italian Wikipedia, Wikidata).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Cavalier_d'Arpino",
+          "excerpt": "Giuseppe Cesari nacque nel febbraio 1568 ad Arpino"
+        },
+        {
+          "wikidata_property": "P19"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesari-001",
+      "artist_id": "cesari"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1568,
+      "end_year": 1568,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "birth",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "Born in Rome; only his father was from Arpino (English Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Cesari",
+          "excerpt": "Cesari's father, Muzio Cesari, had been a native of Arpino, but Giuseppe himself was born in Rome."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesari-002",
+      "artist_id": "cesari"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1581,
+      "end_year": 1589,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Taken to Rome by his mother in 1581-2; colour mixer under Pomarancio; Vatican work 1583; Accademia di San Luca and Virtuosi al Pantheon (1586).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Cesari",
+          "excerpt": "His precocious talent for drawing led his mother to take him to Rome in 1581-2"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Cesari",
+          "excerpt": "During 1583 Giuseppe worked at the Vatican"
+        }
+      ],
+      "notes": "Italian Wikipedia: moved to Rome in 1582.",
+      "episode_id": "cesari-003",
+      "artist_id": "cesari"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1589,
+      "end_year": 1591,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Decorated the choir vault of the Certosa di San Martino, Naples; returned to Rome in 1591 leaving it unfinished.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Cavalier_d'Arpino",
+          "excerpt": "Nel 1589 Cesari si trasferì momentaneamente a Napoli"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Cesari",
+          "excerpt": "were unfinished when he returned to Rome in 1591"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesari-004",
+      "artist_id": "cesari"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1591,
+      "end_year": 1640,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Back in Rome: Contarelli Chapel vault, St Peter's dome mosaics (1603); arrested by Cardinal Borghese in 1607; bought a palace on the Corso; died in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Cesari",
+          "excerpt": "were unfinished when he returned to Rome in 1591"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesari-005",
+      "artist_id": "cesari"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1596,
+      "end_year": 1597,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoed the sacristy of the Certosa di San Martino.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Cavalier_d'Arpino",
+          "excerpt": "Successivamente, affrescò la sacrestia della certosa di San Martino, a Napoli (1596-1597)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesari-006",
+      "artist_id": "cesari"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}
