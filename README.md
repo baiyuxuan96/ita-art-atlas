@@ -12,7 +12,7 @@ The app is static HTML. It loads React, Leaflet and htm from public CDNs, so it 
 python -m http.server 8791 --directory web
 ```
 
-Then open http://localhost:8791. The URL hash keeps the current state, so views can be shared, for example `#view=map&year=1505&artist=leonardo` or `#view=map&year=1600&place=rome`.
+Then open http://localhost:8791. The URL hash keeps the current state, so views can be shared, for example `#view=map&year=1505&artist=leonardo` or `#view=map&year=1600&place=rome`, or `#view=flows&from=1400&to=1490` for the Flows tab.
 
 To rebuild the data, use Python 3.10+ (standard library only):
 
@@ -72,6 +72,8 @@ The data is **event-based**. Each geographical episode is stored once, with a pl
 3. Every curated excerpt is checked verbatim against the cached revision. The build fails if any excerpt is missing.
 4. Places come from a curated gazetteer with Wikidata coordinates and period-by-period political affiliation, so modern borders are never imposed. Places outside the gazetteer are geocoded automatically and flagged for review.
 5. **Documented positions:** an artist appears in a place in year Y when a dated episode covers Y. **Presumed positions** (on by default, toggle "Presume last known location"): between birth and death, years with no documented episode keep the artist at the most recent earlier location (after a temporary visit or journey, the last residence), until the next documented episode. Presumed dots are drawn faded and explained in popups and profiles; mobility indicators and the documented simultaneous-presence view ignore them. Undated or open-ended episodes are listed on profiles but not mapped.
+
+6. **Flows** (tab "Flows"): every change of place in the year-by-year positions between two chosen years, under the current filters, drawn as vectors from origin to destination. A move counts only when it certainly happened inside the range (last year at the old place and first year at the new one both inside it). Places are coloured by arrivals minus departures, scaled to the largest surplus in the range, and each vector shades from its origin's colour to its destination's, so routes into "pressure points" turn red. Moves dated only to a span (e.g. automatic-tier birth-to-death) and presumed returns from visits can be switched off.
 
 The **Data & method** tab in the app explains what the dataset cannot establish. Absence from the map is not evidence of absence. Being in the same city at the same time is not evidence of contact. City counts reflect research coverage, not historical importance.
 

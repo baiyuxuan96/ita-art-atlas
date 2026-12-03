@@ -23,13 +23,15 @@
   /* ---------------- URL hash state ---------------- */
   function readHash() {
     const p = new URLSearchParams(location.hash.slice(1));
-    return { year: p.get("year") ? clamp(+p.get("year"), Y0, Y1) : 1500, artist: p.get("artist") || null, place: p.get("place") || null, view: p.get("view") || "map" };
+    return { year: p.get("year") ? clamp(+p.get("year"), Y0, Y1) : 1500, artist: p.get("artist") || null, place: p.get("place") || null, view: p.get("view") || "map",
+      flow: [p.get("from") ? clamp(+p.get("from"), Y0, Y1) : 1450, p.get("to") ? clamp(+p.get("to"), Y0, Y1) : 1550] };
   }
   function writeHash(s) {
     const p = new URLSearchParams();
     p.set("view", s.view); p.set("year", s.year);
     if (s.artist) p.set("artist", s.artist);
     if (s.place) p.set("place", s.place);
+    if (s.view === "flows") { p.set("from", s.flow[0]); p.set("to", s.flow[1]); }
     history.replaceState(null, "", "#" + p.toString());
   }
 
@@ -46,11 +48,12 @@
     const [opts, setOpts] = useState({ layer: "artists", colorBy: "category", normalise: false, trajectory: true, others: true, window: 25 });
     const [playing, setPlaying] = useState(false);
     const [speed, setSpeed] = useState(5);
+    const [flowRange, setFlowRange] = useState(init.flow);
 
     useEffect(() => {
       fetch("data/atlas.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => setIx(M.index(d))).catch((e) => setErr(String(e)));
     }, []);
-    useEffect(() => writeHash({ view, year, artist: artistId, place: placeId }), [view, year, artistId, placeId]);
+    useEffect(() => writeHash({ view, year, artist: artistId, place: placeId, flow: flowRange }), [view, year, artistId, placeId, flowRange]);
     useEffect(() => {
       if (!playing) return;
       const t = setInterval(() => setYear((y) => { if (y >= Y1) { setPlaying(false); return Y1; } return Math.min(Y1, y + speed); }), 280);
@@ -64,12 +67,12 @@
     if (!ix) return html`<div className="loading">Loading the atlas…</div>`;
 
     const panel = view === "map" && (artistId || placeId);
-    const ctx = { ix, year, setYear, filters, setFilters, opts, setOpts, artistId, setArtistId, placeId, setPlaceId, openArtist, openPlace, playing, setPlaying, speed, setSpeed, setView };
+    const ctx = { ix, year, setYear, filters, setFilters, opts, setOpts, artistId, setArtistId, placeId, setPlaceId, openArtist, openPlace, playing, setPlaying, speed, setSpeed, setView, flowRange, setFlowRange };
     return html`<div className="app">
       <header className="top">
         <h1>Atlante dei Percorsi Artistici<span>Italian artists on the move, 1000–1799</span></h1>
         <nav className="tabs">
-          ${[["map", "Map"], ["centres", "Artistic centres"], ["mobility", "Mobility"], ["data", "Data & method"]].map(([k, l]) =>
+          ${[["map", "Map"], ["flows", "Flows"], ["centres", "Artistic centres"], ["mobility", "Mobility"], ["data", "Data & method"]].map(([k, l]) =>
             html`<button key=${k} className=${view === k ? "on" : ""} onClick=${() => setView(k)}>${l}</button>`)}
         </nav>
         <div className="spacer"></div>
@@ -81,6 +84,7 @@
         ${artistId && html`<${ArtistPanel} ...${ctx} />`}
         ${!artistId && placeId && html`<${PlacePanel} ...${ctx} />`}
       </div>`}
+      ${view === "flows" && html`<div className="body"><${Filters} ...${ctx} compact=${true} /><${FlowsPage} ...${ctx} /></div>`}
       ${view === "centres" && html`<div className="body"><${Filters} ...${ctx} compact=${true} /><${CentresPage} ...${ctx} /></div>`}
       ${view === "mobility" && html`<div className="body"><${Filters} ...${ctx} compact=${true} /><${MobilityPage} ...${ctx} /></div>`}
       ${view === "data" && html`<${DataPage} ...${ctx} />`}
@@ -215,6 +219,28 @@
   }
 
   /* ---------------- Map ---------------- */
+  function useScheme() {
+    const [scheme, setScheme] = useState(matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    useEffect(() => {
+      const mq = matchMedia("(prefers-color-scheme: dark)"), h = (e) => setScheme(e.matches ? "dark" : "light");
+      mq.addEventListener("change", h); return () => mq.removeEventListener("change", h);
+    }, []);
+    return scheme;
+  }
+  function useBasemap(mapRef, scheme) {
+    const tiles = useRef(null);
+    useEffect(() => {
+      const map = mapRef.current;
+      if (tiles.current) map.removeLayer(tiles.current);
+      // Esri canvas basemaps: muted, label-light, no API key required (attribution below).
+      const svc = scheme === "dark" ? "Dark_Gray_Base" : "Light_Gray_Base";
+      tiles.current = L.tileLayer(`https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_${svc}/MapServer/tile/{z}/{y}/{x}`, {
+        maxZoom: 16,
+        attribution: 'Basemap &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors · modern coordinates, no historical borders',
+      }).addTo(map);
+      tiles.current.bringToBack();
+    }, [scheme]);
+  }
   function arc(map, a, b, bend) {
     const p1 = map.project(a, 6), p2 = map.project(b, 6);
     const mx = (p1.x + p2.x) / 2, my = (p1.y + p2.y) / 2, dx = p2.x - p1.x, dy = p2.y - p1.y;
@@ -237,11 +263,7 @@
     const totalArtists = active.length;
     const presumedCount = useMemo(() => active.filter((p) => p.presumed).length, [active]);
     const traj = useMemo(() => (artistId ? M.trajectory(ix, artistId, { includeUncertain: filters.includeUncertain }) : null), [ix, artistId, filters.includeUncertain]);
-    const [scheme, setScheme] = useState(matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-    useEffect(() => {
-      const mq = matchMedia("(prefers-color-scheme: dark)"), h = (e) => setScheme(e.matches ? "dark" : "light");
-      mq.addEventListener("change", h); return () => mq.removeEventListener("change", h);
-    }, []);
+    const scheme = useScheme();
 
     useEffect(() => {
       const map = L.map(el.current, { zoomControl: false, worldCopyJump: true, minZoom: 2, maxZoom: 11 }).setView([45.2, 11.5], 5);
@@ -253,17 +275,7 @@
       return () => map.remove();
     }, []);
     useEffect(() => { const m = mapRef.current; if (m) setTimeout(() => m.invalidateSize(), 60); }, [artistId, placeId]);
-    useEffect(() => {
-      const map = mapRef.current;
-      if (layers.current.tiles) map.removeLayer(layers.current.tiles);
-      // Esri canvas basemaps: muted, label-light, no API key required (attribution below).
-      const svc = scheme === "dark" ? "Dark_Gray_Base" : "Light_Gray_Base";
-      layers.current.tiles = L.tileLayer(`https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_${svc}/MapServer/tile/{z}/{y}/{x}`, {
-        maxZoom: 16,
-        attribution: 'Basemap &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors · modern coordinates, no historical borders',
-      }).addTo(map);
-      layers.current.tiles.bringToBack();
-    }, [scheme]);
+    useBasemap(mapRef, scheme);
 
     // fit to artist trajectory when an artist is opened
     useEffect(() => {
@@ -374,6 +386,175 @@
         <div className="small muted" style=${{ marginTop: 6 }}>Counts of artists in this dataset, not historical populations.</div>
       </div>`}
       <${Legend} opts=${opts} hasTraj=${!!a} />
+    </div>`;
+  }
+
+  /* ---------------- Flows page: all moves between two years ---------------- */
+  const DAMP = 3; // balance damping: places with few moves are pulled towards neutral
+  function hexRgb(h) { h = h.replace("#", ""); if (h.length === 3) h = h.split("").map((c) => c + c).join(""); return [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16)); }
+  function mixHex(a, b, t) { const p = hexRgb(a), q = hexRgb(b); return "rgb(" + p.map((v, i) => Math.round(v + (q[i] - v) * t)).join(",") + ")"; }
+  function balanceColor(b) {
+    const mid = css("--flow-mid");
+    return b >= 0 ? mixHex(mid, css("--flow-in"), Math.min(1, b)) : mixHex(mid, css("--flow-out"), Math.min(1, -b));
+  }
+
+  function FlowsPage(props) {
+    const { ix, filters, flowRange, setFlowRange, openArtist } = props;
+    const [from, to] = flowRange;
+    const [draft, setDraft] = useState([from, to]);
+    useEffect(() => setDraft([from, to]), [from, to]);
+    const [minN, setMinN] = useState("auto");
+    const [spanned, setSpanned] = useState(true);
+    const [returns, setReturns] = useState(true);
+    const [focus, setFocus] = useState(null);
+    const el = useRef(null), mapRef = useRef(null), lg = useRef(null), [zoom, setZoom] = useState(5);
+    const scheme = useScheme();
+
+    const allMoves = useMemo(() => M.movements(ix, filters, from, to), [ix, filters, from, to]);
+    const moves = useMemo(() => allMoves.filter((m) => (spanned || !m.spanned) && (returns || !m.presumed)), [allMoves, spanned, returns]);
+    const sum = useMemo(() => M.flowSummary(moves, DAMP), [moves]);
+    const threshold = useMemo(() => {
+      if (minN !== "auto") return +minN;
+      for (const t of [1, 2, 3, 4, 5, 8, 10, 15, 20]) if (sum.edges.filter((e) => e.moves.length >= t).length <= 250) return t;
+      return 25;
+    }, [sum, minN]);
+    const shown = useMemo(() => sum.edges.filter((e) => e.moves.length >= threshold && (!focus || e.from === focus || e.to === focus)), [sum, threshold, focus]);
+    const nArtists = useMemo(() => new Set(moves.map((m) => m.artist_id)).size, [moves]);
+    // colour = net surplus (arrivals - departures), scaled to the largest surplus in this range;
+    // the square root keeps mid-sized surpluses visible next to the dominant centre
+    const maxNet = useMemo(() => Math.max(1, ...[...sum.nodes.values()].map((n) => Math.abs(n.in - n.out))), [sum]);
+    const colorOf = (n) => { const d = n.in - n.out; return balanceColor(Math.sign(d) * Math.sqrt(Math.abs(d) / maxNet)); };
+
+    useEffect(() => {
+      const map = L.map(el.current, { zoomControl: false, worldCopyJump: true, minZoom: 2, maxZoom: 10, renderer: L.canvas({ padding: 0.3 }) }).setView([45.5, 11.5], 5);
+      L.control.zoom({ position: "bottomright" }).addTo(map);
+      mapRef.current = map; lg.current = L.layerGroup().addTo(map);
+      map.on("zoomend", () => setZoom(map.getZoom()));
+      setTimeout(() => map.invalidateSize(), 50);
+      return () => map.remove();
+    }, []);
+    useBasemap(mapRef, scheme);
+
+    useEffect(() => {
+      const map = mapRef.current, g = lg.current;
+      g.clearLayers();
+      const maxN = Math.max(1, ...shown.map((e) => e.moves.length));
+      const z = map.getZoom();
+      // thinnest first so the busiest vectors sit on top
+      [...shown].reverse().forEach((e) => {
+        const a = ix.places[e.from], b = ix.places[e.to], n = e.moves.length;
+        const c0 = colorOf(sum.nodes.get(e.from)), c1 = colorOf(sum.nodes.get(e.to));
+        const w = 1.2 + 6 * Math.sqrt(n / maxN);
+        const pts = arc(map, [a.lat, a.lon], [b.lat, b.lon], 0.16);
+        const tip = flowTip(ix, e, from, to);
+        // the colour runs from the origin's balance to the destination's, segment by segment
+        for (let i = 0; i < pts.length - 1; i++) {
+          L.polyline([pts[i], pts[i + 1]], { color: mixRgb(c0, c1, i / (pts.length - 2)), weight: w, opacity: 0.8, lineCap: "butt" })
+            .bindTooltip(tip, { sticky: true }).on("click", () => setFocus(e.to)).addTo(g);
+        }
+        // arrowhead just before the destination
+        const P = (ll) => map.project(ll, z), k = pts.length - 1;
+        const tipP = P(pts[k - 1]), back = P(pts[k - 3]);
+        const dx = tipP.x - back.x, dy = tipP.y - back.y, len = Math.hypot(dx, dy) || 1, ux = dx / len, uy = dy / len;
+        const s = 4 + w * 1.1;
+        const tri = [tipP, L.point(tipP.x - ux * s * 1.6 - uy * s, tipP.y - uy * s * 1.6 + ux * s), L.point(tipP.x - ux * s * 1.6 + uy * s, tipP.y - uy * s * 1.6 - ux * s)];
+        L.polygon(tri.map((p) => map.unproject(p, z)), { color: c1, fillColor: c1, fillOpacity: 0.95, weight: 0, interactive: false }).addTo(g);
+      });
+      const nodes = [...sum.nodes.values()].filter((n) => !focus || n.place_id === focus || shown.some((e) => e.from === n.place_id || e.to === n.place_id));
+      const maxV = Math.max(1, ...nodes.map((n) => n.in + n.out));
+      const byVol = [...nodes].sort((p, q) => q.in + q.out - (p.in + p.out));
+      const labelled = new Set(byVol.slice(0, zoom >= 7 ? 40 : zoom >= 6 ? 22 : 12).map((n) => n.place_id));
+      byVol.reverse().forEach((n) => {
+        const p = ix.places[n.place_id], r = 3 + 13 * Math.sqrt((n.in + n.out) / maxV);
+        L.circleMarker([p.lat, p.lon], { radius: r, color: css("--panel"), weight: n.place_id === focus ? 3 : 1.5, fillColor: colorOf(n), fillOpacity: 0.95 })
+          .bindTooltip(`<b>${p.name}</b><br>${n.in} arrival${n.in === 1 ? "" : "s"} · ${n.out} departure${n.out === 1 ? "" : "s"}<br>Net ${n.in - n.out > 0 ? "+" : ""}${n.in - n.out}`)
+          .on("click", () => setFocus(focus === n.place_id ? null : n.place_id)).addTo(g);
+        if (labelled.has(n.place_id) || n.place_id === focus)
+          L.marker([p.lat, p.lon], { icon: L.divIcon({ className: "clabel", html: p.name, iconSize: null, iconAnchor: [-r - 3, 7] }), interactive: false }).addTo(g);
+      });
+    }, [shown, sum, zoom, scheme, focus, maxNet]);
+
+    const nodeList = [...sum.nodes.values()].filter((n) => n.in + n.out >= 3);
+    const sinks = [...nodeList].sort((p, q) => q.in - q.out - (p.in - p.out)).filter((n) => n.in > n.out).slice(0, 10);
+    const sources = [...nodeList].sort((p, q) => p.in - p.out - (q.in - q.out)).filter((n) => n.out > n.in).slice(0, 10);
+    const fn = focus && sum.nodes.get(focus);
+    const apply = () => { let [a, b] = draft.map((v) => clamp(Math.round(+v || Y0), Y0, Y1)); if (a > b) [a, b] = [b, a]; setFlowRange([a, b]); };
+    const nSpanned = allMoves.filter((m) => m.spanned).length, nReturns = allMoves.filter((m) => m.presumed).length;
+
+    return html`<main className="stage flows">
+      <div className="flowbar">
+        <label>From <input type="number" min=${Y0} max=${Y1} value=${draft[0]} onChange=${(e) => setDraft([e.target.value, draft[1]])} onKeyDown=${(e) => e.key === "Enter" && apply()} onBlur=${apply} /></label>
+        <label>to <input type="number" min=${Y0} max=${Y1} value=${draft[1]} onChange=${(e) => setDraft([draft[0], e.target.value])} onKeyDown=${(e) => e.key === "Enter" && apply()} onBlur=${apply} /></label>
+        <span className="presets">${ix.meta.periods.map((p) => html`<button key=${p.id} className=${from === p.start && to === p.end ? "on" : ""} onClick=${() => setFlowRange([p.start, p.end])} title=${p.label}>${p.label.replace(/ &.*| \(.*/, "")}</button>`)}</span>
+        <label>Min. moves per vector <select value=${minN} onChange=${(e) => setMinN(e.target.value)}>
+          <option value="auto">auto (${threshold})</option>${[1, 2, 3, 5, 10, 20].map((v) => html`<option key=${v} value=${v}>${v}</option>`)}</select></label>
+        <label title="Moves that can only be dated to the gap between two documented years, e.g. automatic-tier artists known only by birth and death places. Kept only when the whole gap lies inside the range."><input type="checkbox" checked=${spanned} onChange=${(e) => setSpanned(e.target.checked)} /> Moves dated only to a span (${nSpanned})</label>
+        <label title="Returns to the last place of residence after a temporary visit or journey, as presumed by the map."><input type="checkbox" checked=${returns} onChange=${(e) => setReturns(e.target.checked)} /> Presumed returns from visits (${nReturns})</label>
+      </div>
+      <div className="flowmain">
+        <div className="mapwrap"><div id="flowmap" ref=${el}></div>
+          <div className="overlay-card yearcard">
+            <div className="yr" style=${{ fontSize: 30 }}>${from}–${to}</div>
+            <div className="cnt">${moves.length} move${moves.length === 1 ? "" : "s"} by ${nArtists} artist${nArtists === 1 ? "" : "s"} · ${sum.edges.length} routes<br />showing ${shown.length} route${shown.length === 1 ? "" : "s"} with ≥ ${threshold} move${threshold === 1 ? "" : "s"}${focus ? html`<br /><b>${ix.places[focus].name}</b> only · <a href="#" onClick=${(e) => { e.preventDefault(); setFocus(null); }}>show all</a>` : ""}</div>
+          </div>
+          <div className="overlay-card legend flowlegend">
+            <div className="t">Net arrivals at each place</div>
+            <div className="ramp"></div>
+            <div className="ramp-l"><span>net departures</span><span>even</span><span>net arrivals</span></div>
+            <div className="small muted">Arrivals minus departures, scaled to the largest surplus in this range (${maxNet}). Lines shade from origin to destination; width ∝ moves.</div>
+          </div>
+        </div>
+        <aside className="flowside">
+          ${fn ? html`<${FlowPlace} ix=${ix} n=${fn} moves=${moves} openArtist=${openArtist} setFocus=${setFocus} color=${colorOf(fn)} />` : html`
+            <h3>Pressure points</h3>
+            <p className="small muted">Places with the largest surplus of arrivals over departures, ${from}–${to} (at least 3 moves).</p>
+            ${flowRows(ix, sinks, setFocus, colorOf)}
+            <h3>Net origins</h3>
+            <p className="small muted">Places that artists left more often than they arrived at.</p>
+            ${flowRows(ix, sources, setFocus, colorOf)}
+            <p className="small muted" style=${{ marginTop: 14 }}>A move is a change of place in the year-by-year positions shown on the Map tab, so the filters on the left apply, including "Presume last known location". It is counted only when it certainly happened within the range. Birthplaces count as origins. Moves record where artists are documented, not their routes, and counts reflect research coverage, not historical populations.</p>`}
+        </aside>
+      </div>
+    </main>`;
+  }
+
+  function mixRgb(a, b, t) {
+    const p = a.match(/\d+/g).map(Number), q = b.match(/\d+/g).map(Number);
+    return "rgb(" + p.map((v, i) => Math.round(v + (q[i] - v) * t)).join(",") + ")";
+  }
+  function flowTip(ix, e, from, to) {
+    const names = [...e.artists].map((id) => ix.artistMap.get(id).name);
+    const yrs = e.moves.map((m) => m.arrived);
+    return `<b>${ix.places[e.from].name} → ${ix.places[e.to].name}</b><br>${e.moves.length} move${e.moves.length === 1 ? "" : "s"} by ${names.length} artist${names.length === 1 ? "" : "s"}, arrivals ${Math.min(...yrs)}–${Math.max(...yrs)}<br><span class="muted">${names.slice(0, 8).join(", ")}${names.length > 8 ? ` and ${names.length - 8} more` : ""}</span>`;
+  }
+  function flowRows(ix, list, setFocus, colorOf) {
+    if (!list.length) return html`<p className="small muted">None in this range.</p>`;
+    return html`<table className="flowtable"><thead><tr><th></th><th>Place</th><th>In</th><th>Out</th><th>Net</th></tr></thead><tbody>
+      ${list.map((n) => html`<tr key=${n.place_id} onClick=${() => setFocus(n.place_id)}>
+        <td><span className="dot" style=${{ background: colorOf(n) }}></span></td><td>${ix.places[n.place_id].name}</td><td>${n.in}</td><td>${n.out}</td><td><b>${n.in - n.out > 0 ? "+" : ""}${n.in - n.out}</b></td></tr>`)}
+    </tbody></table>`;
+  }
+  function FlowPlace({ ix, n, moves, openArtist, setFocus, color }) {
+    const p = ix.places[n.place_id];
+    const group = (dir) => {
+      const m = new Map();
+      for (const mv of moves) {
+        if ((dir === "in" ? mv.to : mv.from) !== n.place_id) continue;
+        const other = dir === "in" ? mv.from : mv.to;
+        if (!m.has(other)) m.set(other, []);
+        m.get(other).push(mv);
+      }
+      return [...m].sort((a, b) => b[1].length - a[1].length);
+    };
+    const list = (dir) => group(dir).map(([pid, mvs]) => html`<div key=${pid} className="flowgrp">
+      <div><b>${dir === "in" ? "from" : "to"} ${ix.places[pid].name}</b> · ${mvs.length}</div>
+      <div className="small">${mvs.map((mv, i) => html`<span key=${i}>${i ? ", " : ""}<a href="#" onClick=${(e) => { e.preventDefault(); openArtist(mv.artist_id); }}>${ix.artistMap.get(mv.artist_id).name}</a> <span className="muted">${mv.spanned ? `${mv.left}–${mv.arrived}` : mv.arrived}${mv.presumed ? " (return)" : ""}</span></span>`)}</div></div>`);
+    return html`<div>
+      <a href="#" className="small" onClick=${(e) => { e.preventDefault(); setFocus(null); }}>← all places</a>
+      <h3 style=${{ marginTop: 6 }}>${p.name}</h3>
+      <p className="small"><span className="dot" style=${{ background: color }}></span> ${n.in} arrivals · ${n.out} departures · net ${n.in - n.out > 0 ? "+" : ""}${n.in - n.out}</p>
+      <h4>Arrivals</h4>${list("in")}
+      <h4>Departures</h4>${list("out")}
     </div>`;
   }
 

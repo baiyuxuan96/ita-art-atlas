@@ -275,6 +275,48 @@
     return { nb, cells, totals };
   }
 
+  /** Every change of place in the artists' year-by-year positions (same rules as the map, so the
+   *  filters, "most specific" and "presume last known location" all apply). A move is kept only when
+   *  it certainly happened inside [from, to]: the last year at the old place and the first year at the
+   *  new one must both fall in the range. With presumed positions on, most moves are dated to a single
+   *  year; without them (or for automatic-tier artists known only by birth and death) a move can only
+   *  be dated to the gap between two documented years, and is flagged as `spanned`. */
+  function movements(ix, f, from, to) {
+    const moves = [];
+    for (const [aid, ys] of yearlyPositions(ix, f, 1000, 1799)) {
+      let prevSet = null, prevPlace = null, prevYear = null;
+      for (const [y, p] of ys) { // insertion order = ascending years
+        const places = p.items.map((it) => it.place_id);
+        if (prevSet && !places.some((pl) => prevSet.has(pl))) {
+          if (prevYear >= from && y <= to) {
+            moves.push({ artist_id: aid, from: prevPlace, to: places[0], left: prevYear, arrived: y,
+              spanned: y - prevYear > 1, presumed: p.presumed, journey: !p.presumed && p.items[0].episodes.some((e) => e.event_type === "journey" || e.event_type === "temporary_visit") });
+          }
+        }
+        if (!prevSet || !places.some((pl) => prevSet.has(pl))) prevPlace = places[0];
+        prevSet = new Set(places); prevYear = y;
+      }
+    }
+    return moves;
+  }
+
+  /** Aggregate moves into place-to-place vectors and a per-place balance of arrivals and departures.
+   *  balance = (in - out) / (in + out + damp): +1 pure destination ("pressure point"), -1 pure origin;
+   *  `damp` pulls places with only a handful of moves towards neutral. */
+  function flowSummary(moves, damp) {
+    const edges = new Map(), nodes = new Map();
+    const node = (pid) => { if (!nodes.has(pid)) nodes.set(pid, { place_id: pid, in: 0, out: 0, inArtists: new Set(), outArtists: new Set() }); return nodes.get(pid); };
+    for (const m of moves) {
+      const k = m.from + ">" + m.to;
+      if (!edges.has(k)) edges.set(k, { from: m.from, to: m.to, moves: [], artists: new Set() });
+      const e = edges.get(k); e.moves.push(m); e.artists.add(m.artist_id);
+      const a = node(m.from), b = node(m.to);
+      a.out++; a.outArtists.add(m.artist_id); b.in++; b.inArtists.add(m.artist_id);
+    }
+    for (const n of nodes.values()) n.balance = (n.in - n.out) / (n.in + n.out + damp);
+    return { edges: [...edges.values()].sort((p, q) => q.moves.length - p.moves.length), nodes };
+  }
+
   /** Artists with an episode in `placeId` overlapping [y0, y1]. */
   function presentInPlace(ix, placeId, y0, y1, f) {
     const rows = [];
@@ -310,6 +352,6 @@
   global.AtlasModel = {
     EVENT_LABELS, EVENT_CLASS, CLASS_INFO, CONF_LABELS, CONF_RANK, DISCIPLINES, DEFAULT_FILTERS, CATEGORY_LABELS, CATEGORY_SHORT,
     fmtRange, isApprox, isUncertain, isTemporary, periodOf, index, artistPasses, episodePasses, covers,
-    documentedAt, positionAt, activePositions, groupByPlace, yearlyPositions, lifeBounds, documentedArtistsPerYear, centresMatrix, presentInPlace, trajectory,
+    documentedAt, positionAt, activePositions, groupByPlace, yearlyPositions, lifeBounds, documentedArtistsPerYear, centresMatrix, presentInPlace, trajectory, movements, flowSummary,
   };
 })(typeof window !== "undefined" ? window : globalThis);

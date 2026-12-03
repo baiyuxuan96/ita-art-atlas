@@ -19,6 +19,7 @@
   --ev-uncertain: #8a7fb0;
   --heat-0: #f4efe6;
   --heat-1: #8c2f1b;
+  --flow-out: #2f5fa8; --flow-mid: #a49d93; --flow-in: #c0392b;
   --shadow: 0 1px 2px rgba(40, 30, 20, .08), 0 4px 16px rgba(40, 30, 20, .06);
   --radius: 10px;
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -30,14 +31,14 @@
     --bg: #171513; --panel: #201d1a; --panel-2: #2a2622; --ink: #f0ebe3; --ink-2: #c2b9ad; --ink-3: #8f877c;
     --line: #3a342e; --accent: #e08a6c; --accent-soft: #3a2620; --cat-a: #7aa5e8; --cat-b: #f0a05c;
     --ev-residence: #4cbab2; --ev-training: #9acb5c; --ev-work: #7aa5e8; --ev-travel: #f0b35c; --ev-exile: #ee6f66;
-    --ev-life: #a8a29a; --ev-uncertain: #b6aae0; --heat-0: #2a2622; --heat-1: #e08a6c; color-scheme: dark;
+    --ev-life: #a8a29a; --ev-uncertain: #b6aae0; --heat-0: #2a2622; --heat-1: #e08a6c; --flow-out: #6f9fe6; --flow-mid: #6d675f; --flow-in: #f0645a; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #171513; --panel: #201d1a; --panel-2: #2a2622; --ink: #f0ebe3; --ink-2: #c2b9ad; --ink-3: #8f877c;
   --line: #3a342e; --accent: #e08a6c; --accent-soft: #3a2620; --cat-a: #7aa5e8; --cat-b: #f0a05c;
   --ev-residence: #4cbab2; --ev-training: #9acb5c; --ev-work: #7aa5e8; --ev-travel: #f0b35c; --ev-exile: #ee6f66;
-  --ev-life: #a8a29a; --ev-uncertain: #b6aae0; --heat-0: #2a2622; --heat-1: #e08a6c; color-scheme: dark;
+  --ev-life: #a8a29a; --ev-uncertain: #b6aae0; --heat-0: #2a2622; --heat-1: #e08a6c; --flow-out: #6f9fe6; --flow-mid: #6d675f; --flow-in: #f0645a; color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
@@ -203,4 +204,35 @@ table.data tr.click:hover td { background: var(--panel-2); }
   .topcentres { display: none; }
   .legend { max-width: 200px; }
   .page { padding: 14px 16px 40px; }
+}
+
+/* Flows page */
+main.stage.flows { display: flex; flex-direction: column; }
+.flowbar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; padding: 8px 12px; border-bottom: 1px solid var(--line); background: var(--panel); font-size: 13px; }
+.flowbar input[type=number] { width: 70px; }
+.flowbar .presets { display: flex; flex-wrap: wrap; gap: 4px; }
+.flowbar .presets button { font-size: 12px; padding: 3px 8px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel-2); color: var(--ink-2); cursor: pointer; }
+.flowbar .presets button.on { background: var(--accent); border-color: var(--accent); color: var(--panel); }
+.flowmain { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 300px; }
+.flowmain .mapwrap { height: 100%; }
+#flowmap { position: absolute; inset: 0; background: var(--panel-2); }
+.flowside { overflow: auto; padding: 12px 14px; border-left: 1px solid var(--line); background: var(--panel); font-size: 13px; }
+.flowside h3 { font: 600 19px/1.2 var(--serif); margin: 8px 0 2px; }
+.flowside h4 { margin: 14px 0 4px; font-size: 13px; }
+.flowtable { width: 100%; border-collapse: collapse; }
+.flowtable td, .flowtable th { padding: 3px 4px; text-align: right; font-variant-numeric: tabular-nums; }
+.flowtable td:nth-child(2), .flowtable th:nth-child(2) { text-align: left; }
+.flowtable th { font-weight: 500; color: var(--ink-3); font-size: 12px; }
+.flowtable tbody tr { cursor: pointer; border-top: 1px solid var(--line); }
+.flowtable tbody tr:hover { background: var(--panel-2); }
+.flowside .dot, .flowtable .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; vertical-align: -1px; }
+.flowgrp { padding: 5px 0; border-top: 1px solid var(--line); }
+.flowlegend { max-width: 250px; }
+.flowlegend .ramp { height: 10px; border-radius: 5px; margin: 6px 0 3px; background: linear-gradient(90deg, var(--flow-out), var(--flow-mid), var(--flow-in)); }
+.flowlegend .ramp-l { display: flex; justify-content: space-between; font-size: 11px; color: var(--ink-2); margin-bottom: 6px; }
+@media (max-width: 900px) {
+  .flowmain { display: flex; flex-direction: column; }
+  .flowmain .mapwrap { height: 70vh; flex: none; }
+  .flowside { border-left: 0; border-top: 1px solid var(--line); }
+  main.stage.flows { height: auto; }
 }
