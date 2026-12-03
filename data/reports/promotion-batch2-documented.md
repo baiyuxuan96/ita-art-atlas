@@ -51,7 +51,7 @@ The reviewed tier by period now has: Early Renaissance 51 · Baroque 45 · eight
   - Domenico Fontana's move to Naples after his dismissal (placed c. 1592).
   - Ligorio's Ferrara post.
   - Maderno's arrival in Rome ("from the years of Gregory XIII", placed c. 1576).
-  - Gaulli-style "by" dates for Valentin de Boulogne, who was in Rome before the end of 1613.
+  - Valentin de Boulogne's arrival in Rome, recorded only as "before the end of 1613" (marked "by 1613").
 
   These are marked as dates *inferred*.
 - **"May have" stays unmapped.** Pittoni's possible 1720 journey to France is described only as "may have", so it is not mapped. The article stresses that he "was unwilling to leave Venice and travelled little".
