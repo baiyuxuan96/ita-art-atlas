@@ -1,0 +1,41 @@
+{
+  "artist_id": "valentin",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born at Coulommiers (France): foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1613,
+      "end_year": 1632,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Rome before the end of 1613 (Sandrart); in the parish of Santa Maria del Popolo in 1620; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Valentin_de_Boulogne",
+          "excerpt": "Valentin de Boulogne viene menzionato a Roma da Joachim von Sandrart prima della fine del 1613"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Valentin_de_Boulogne",
+          "excerpt": "Valentin is recorded in Italy in the stati d'anime for 1620, when he was living in the parish of Santa Maria del Popolo."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "valentin-001",
+      "artist_id": "valentin"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

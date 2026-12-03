@@ -18030,6 +18030,2063 @@
       "itwiki": "Antonio Baboccio da Piperno",
       "source_url": "https://www.wikidata.org/wiki/Q2857183",
       "retrieved": "2026-12-03"
+    },
+    "bernardo-daddi": {
+      "qid": "Q366562",
+      "label": "Bernardo Daddi",
+      "description": "Italian painter (1290–1348)",
+      "aliases": [
+        "Bernardo Da Firenze Daddi",
+        "Bernardo da Firenze",
+        "Bernardo di Daddo",
+        "Daddi",
+        "b. daddi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1290-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1348-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500004953",
+      "dbi": "bernardo-daddi",
+      "treccani": "bernardo-daddi",
+      "rkd": "19602",
+      "enwiki": "Bernardo Daddi",
+      "itwiki": "Bernardo Daddi",
+      "source_url": "https://www.wikidata.org/wiki/Q366562",
+      "retrieved": "2026-12-03"
+    },
+    "antonio-del-pollaiuolo": {
+      "qid": "Q318640",
+      "label": "Antonio del Pollaiuolo",
+      "description": "Italian painter, sculptor and engraver (1429-1498)",
+      "aliases": [
+        "A. Pollajuolo",
+        "Ant. Pollaiolo",
+        "Ant. Pollajuolo",
+        "Antonio Del Pollaiolo",
+        "Antonio Di Jacopo D'Antonio Benci Del Pollagiolo",
+        "Antonio Di Jacopo D'Antonio Benci Del Pollaiuolo",
+        "Antonio Pallajuolo",
+        "Antonio Pollagiolo",
+        "Antonio Pollaiuolo",
+        "Antonio Pollajuolo",
+        "Antonio del Polaiolo",
+        "Antonio di Jacopo d'Antonio Benci del Pollagiolo",
+        "Antonio di Jacopo d'Antonio Benci del Pollaiuolo",
+        "Antonio di Jacopo d'Antonio Benci del Pollajuolo",
+        "Polaiolo",
+        "Pollaiolo",
+        "Pollaiuolo",
+        "a. pollaiuolo",
+        "pollajuolo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1431-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1498-02-04T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [
+        "Q148540"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "072 le vite, antonio pollaiuolo.jpg",
+      "ulan": "500013242",
+      "dbi": "benci-antonio-detto-il-pollaiolo",
+      "treccani": null,
+      "rkd": "64111",
+      "enwiki": "Antonio del Pollaiuolo",
+      "itwiki": "Antonio del Pollaiolo",
+      "source_url": "https://www.wikidata.org/wiki/Q318640",
+      "retrieved": "2026-12-03"
+    },
+    "carlo-crivelli": {
+      "qid": "Q348024",
+      "label": "Carlo Crivelli",
+      "description": "Italian Renaissance painter (c. 1430–c. 1495)",
+      "aliases": [
+        "Carlo Giovanni Crivelli",
+        "Crivelli",
+        "Karlo Krivelli"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1430-00-00T00:00:00Z",
+          "precision": 8,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1490-00-00T00:00:00Z",
+          "precision": 8,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q641"
+      ],
+      "death_places": [
+        "Q6624"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500005092",
+      "dbi": "carlo-crivelli",
+      "treccani": "carlo-crivelli",
+      "rkd": "19157",
+      "enwiki": "Carlo Crivelli",
+      "itwiki": "Carlo Crivelli",
+      "source_url": "https://www.wikidata.org/wiki/Q348024",
+      "retrieved": "2026-12-03"
+    },
+    "giuliano-da-sangallo": {
+      "qid": "Q312365",
+      "label": "Giuliano da Sangallo",
+      "description": "Italian artist (1445-1516)",
+      "aliases": [
+        "Giuliano Da Sangallo",
+        "Giuliano Giamberti",
+        "Giuliano da San Gallo",
+        "Giuliano di Francesco da Sangallo",
+        "Giuliano di Sangallo",
+        "Guiliano di Francesco da Sangallo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1445-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1516-10-20T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Piero di Cosimo 047.jpg",
+      "ulan": "500023184",
+      "dbi": "giamberti-giuliano-detto-giuliano-da-sangallo",
+      "treccani": "giuliano-da-sangallo",
+      "rkd": "69634",
+      "enwiki": "Giuliano da Sangallo",
+      "itwiki": "Giuliano da Sangallo",
+      "source_url": "https://www.wikidata.org/wiki/Q312365",
+      "retrieved": "2026-12-03"
+    },
+    "beccafumi": {
+      "qid": "Q455712",
+      "label": "Domenico Beccafumi",
+      "description": "Italian painter (1486–1551)",
+      "aliases": [
+        "B. Beccafume",
+        "Baccafume",
+        "Becafuma",
+        "Becafumi",
+        "Becca Fumi",
+        "Beccafiume",
+        "Beccafumi",
+        "Beccafumi senese",
+        "Domenico Mecarino",
+        "Domenico Mecharino",
+        "Domenico Mecherino",
+        "Domenico Mecuccio",
+        "Domenico Micarino",
+        "Domenico di Giacomo di Pace",
+        "Domenico di Giacomo di Pace Beccafumi",
+        "Domenico di Giuliano da Parma",
+        "Domenico di Jacopo di Pace",
+        "Domenico di Pace",
+        "Domenico di Pace Beccafumi",
+        "Domenico, detto Micarino Beccafumi",
+        "Dominico Becafami",
+        "Dominique Beccafumi ^Idit^R Micarin de Sienne",
+        "Macarino Da Siena",
+        "Macarino da Siena",
+        "Maccarino",
+        "Maccarino da Siena",
+        "Maccharin da Siena",
+        "Maccharino da Siena",
+        "Maccherino da Siena",
+        "Macharin da Siena",
+        "Macharino",
+        "Macharino da Siena",
+        "Macherino",
+        "Macherino da Siena",
+        "Mecarine de Siena",
+        "Mecarini",
+        "Mecarino",
+        "Mecarino Beccafumi",
+        "Mecarino da Siena",
+        "Meccarini",
+        "Meccarino",
+        "Meccarino da Siena",
+        "Meccharin da Siena",
+        "Meccharino",
+        "Meccharino da Siena",
+        "Meccharino di Siena",
+        "Meccherino",
+        "Mecharin da Sciena",
+        "Mecharin da Siena",
+        "Mecharino",
+        "Mecharino da Siena",
+        "Mecherin da Siena",
+        "Mecherino",
+        "Mecherino Mecarino",
+        "Mecuccio",
+        "Mecuccio Beccafumi",
+        "Menarino",
+        "Mencharino",
+        "Micaran da Siena",
+        "Micarini",
+        "Micarino",
+        "Miccherino",
+        "Michele da Sciena",
+        "Michelin da Siena",
+        "Michelino da Siena",
+        "Micherino",
+        "Micherino da Siena",
+        "Micherino di Siena",
+        "Minerino da Siena",
+        "d. beccafumi",
+        "dit le Micarino Dominique Beccafumi",
+        "dom. beccafumi",
+        "domenico, gen. mecherino beccafumi",
+        "gen. meccherino domenico beccafumi",
+        "il Beccafumi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1484-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1486-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1551-05-18T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q91142"
+      ],
+      "death_places": [
+        "Q2751"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Domenico Beccafumi 064.jpg",
+      "ulan": "500012009",
+      "dbi": "domenico-beccafumi",
+      "treccani": "beccafumi-domenico-detto-il-mecherino",
+      "rkd": "5395",
+      "enwiki": "Domenico Beccafumi",
+      "itwiki": "Domenico Beccafumi",
+      "source_url": "https://www.wikidata.org/wiki/Q455712",
+      "retrieved": "2026-12-03"
+    },
+    "sanmicheli": {
+      "qid": "Q459937",
+      "label": "Michele Sanmicheli",
+      "description": "Italian architect (1484–1559)",
+      "aliases": [
+        "Michel Sammicheli",
+        "Michele Sammichele",
+        "Michele Sammicheli",
+        "Michele San Michele",
+        "Michele Sanmichele",
+        "Michele Sanmicheli da Verona",
+        "Michele da San Michiel",
+        "Sanmicheli"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1484-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1559-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2028"
+      ],
+      "death_places": [
+        "Q2028"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Vite de' più eccellenti pittori, scultori e architetti (1791) (14578570168).jpg",
+      "ulan": "500004397",
+      "dbi": "michele-sanmicheli",
+      "treccani": "michele-sanmicheli",
+      "rkd": "69643",
+      "enwiki": "Michele Sanmicheli",
+      "itwiki": "Michele Sanmicheli",
+      "source_url": "https://www.wikidata.org/wiki/Q459937",
+      "retrieved": "2026-12-03"
+    },
+    "antonio-da-sangallo-younger": {
+      "qid": "Q357276",
+      "label": "Antonio da Sangallo the Younger",
+      "description": "Italian architect (1484–1546)",
+      "aliases": [
+        "Antonio Cordiani",
+        "Antonio Cordini",
+        "Antonio Da Sangallo",
+        "Antonio Da Sangallo The Younger",
+        "Antonio Da, The Younger Sangallo",
+        "Antonio Giamberti",
+        "Antonio da Sangalio the Younger",
+        "Antonio da Sangallo",
+        "Antonio da Sangallo il Giovane",
+        "Antonio da Sangallo il giovane",
+        "Antonio da, the Younger Sangallo",
+        "Antonio da, the younger Sangallo",
+        "Antonio il Giovane Sangallo",
+        "Antonio, il giovane Da Sangallo",
+        "Sangallo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1484-04-12T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1546-08-03T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q8621"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "126 le vite, antonio da sangallo.jpg",
+      "ulan": "500017734",
+      "dbi": "cordini-antonio-detto-antonio-da-sangallo-il-giovane",
+      "treccani": "sangallo-antonio-da-il-giovane",
+      "rkd": "69628",
+      "enwiki": "Antonio da Sangallo the Younger",
+      "itwiki": "Antonio da Sangallo il Giovane",
+      "source_url": "https://www.wikidata.org/wiki/Q357276",
+      "retrieved": "2026-12-03"
+    },
+    "alessandro-allori": {
+      "qid": "Q333369",
+      "label": "Alessandro Allori",
+      "description": "Italian painter (1535–1607)",
+      "aliases": [
+        "A. Allori",
+        "Aless. Allori",
+        "Alessandro Allon",
+        "Alessandro Allori Del Bronzino",
+        "Alessandro Allori del Bronzino",
+        "Alessandro Allori gen. Bronzino",
+        "Alessandro Bronzino",
+        "Alessandro di Cristofano di Lorenzo del Bronzino Allori",
+        "Alexandre Allori",
+        "Allessandro Allori",
+        "Allessandro, detto Bronzino Allori",
+        "Allessandro, detto Bronzino, Florent. Allori",
+        "Allori",
+        "Allori Alessandro",
+        "Bronzini fiorent.no",
+        "Sandrino Tofano",
+        "a. allori",
+        "alessandro allori-bronzino",
+        "detto il Bronzino Alessandro Allori",
+        "dit Bronzino Alexandre Allori",
+        "dit le Bronzin Alexandre Allori",
+        "dit le Brouzino Allori",
+        "gen. Bronzino Allessandro Allori",
+        "gen. bronzino alessandro allori",
+        "il Bronzino",
+        "peintre de l'école Florentine A. Allori"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1535-05-31T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1607-09-22T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q2252973",
+        "Q154849"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Self-portrait by Alessandro Allori.jpg",
+      "ulan": "500027631",
+      "dbi": "alessandro-allori",
+      "treccani": "alessandro-allori",
+      "rkd": "1257",
+      "enwiki": "Alessandro Allori",
+      "itwiki": "Alessandro Allori",
+      "source_url": "https://www.wikidata.org/wiki/Q333369",
+      "retrieved": "2026-12-03"
+    },
+    "domenico-fontana": {
+      "qid": "Q336806",
+      "label": "Domenico Fontana",
+      "description": "Italian architect (1543-1607)",
+      "aliases": [
+        "Dom. Fontana"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1543-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1607-06-28T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q69981"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Federico Zuccari, Ritratto di Domenico Fontana.jpg",
+      "ulan": "500022415",
+      "dbi": "domenico-fontana",
+      "treccani": "domenico-fontana",
+      "rkd": "129375",
+      "enwiki": "Domenico Fontana",
+      "itwiki": "Domenico Fontana",
+      "source_url": "https://www.wikidata.org/wiki/Q336806",
+      "retrieved": "2026-12-03"
+    },
+    "maderno": {
+      "qid": "Q122328",
+      "label": "Carlo Maderno",
+      "description": "Italian architect (1556–1629)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1556-05-14T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1629-01-30T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q58940",
+        "Q490"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [
+        "Q39"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Maderno Carlo Ritratto.jpg",
+      "ulan": "500007668",
+      "dbi": "carlo-maderno",
+      "treccani": "carlo-maderno",
+      "rkd": "118294",
+      "enwiki": "Carlo Maderno",
+      "itwiki": "Carlo Maderno",
+      "source_url": "https://www.wikidata.org/wiki/Q122328",
+      "retrieved": "2026-12-03"
+    },
+    "palma-giovane": {
+      "qid": "Q651795",
+      "label": "Palma il Giovane",
+      "description": "Venetian painter (1548/50-1628)",
+      "aliases": [
+        "Der Jüngere Jacobo Palma",
+        "G. Palma",
+        "Giacomo Negreti",
+        "Giacomo Negretti",
+        "Giacomo Palma",
+        "Giacomo Palma Giovine",
+        "Giacomo, il giovane Palma",
+        "Giovane Palma",
+        "Giovanni, Jacomo Palma",
+        "II Jacopo Palma",
+        "Iacopo Nigreti",
+        "Iacopo Nigretti",
+        "Iacopo Palma",
+        "Il Giovanne Jakopo Palma",
+        "J. Palma",
+        "J. d. J. Palma",
+        "Jac. Palma Jun.",
+        "Jacobo Palma d. J.",
+        "Jacomo Palma Giovanni",
+        "Jacomo, Venet. Palma Giovanni",
+        "Jacopo (il Giovane) Palma",
+        "Jacopo Negreti",
+        "Jacopo Negreti Palma Il Giovane",
+        "Jacopo Negretti",
+        "Jacopo Nigreti",
+        "Jacopo Nigreti the Younger",
+        "Jacopo Nigretti",
+        "Jacopo Palma",
+        "Jacopo Palma (il Giovane)",
+        "Jacopo Palma Giovane",
+        "Jacopo Palma Gioven",
+        "Jacopo Palma Giovene",
+        "Jacopo Palma Il Giovane",
+        "Jacopo Palma d. J.",
+        "Jacopo Palma d. Jüngere",
+        "Jacopo Palma de Jonge",
+        "Jacopo Palma de Jongh",
+        "Jacopo Palma il Giovane",
+        "Jacopo Palma il Giovine",
+        "Jacopo Palma il Givane",
+        "Jacopo Palma il giovane",
+        "Jacopo Palma the Younger",
+        "Jacopo gen. Palma il Giovane Palma",
+        "Jacopo gennant Palma Giovine Palma Giovine",
+        "Jacopo, II Palma",
+        "Jacopo, d. J. Palma",
+        "Jacopo, il giovane Palma",
+        "Jacopo, the younger Nigreti",
+        "Jacques Palma dit le jeune",
+        "Jacques Palme le Jeune",
+        "Jeune Palme",
+        "Junior Palma",
+        "Le jeune Palme",
+        "Nigreti Palma Il Giovane",
+        "Nigretti Palma Il Giovane",
+        "P. Giovani",
+        "Palma",
+        "Palma Gio:",
+        "Palma Gio:ne",
+        "Palma Giovane",
+        "Palma Gioven",
+        "Palma Giovene",
+        "Palma Giovine",
+        "Palma Iacopo Juniore",
+        "Palma Il Giovane",
+        "Palma Il Giovanni",
+        "Palma Jac. Jun.",
+        "Palma Junior",
+        "Palma de Jonge",
+        "Palma der junge",
+        "Palma giovani",
+        "Palma il Giovane",
+        "Palma il Gioven",
+        "Palma il giovine",
+        "Palma nuovo",
+        "Palma the younger",
+        "Palme le jeune",
+        "Palme-Le-Jeune",
+        "The younger Palma",
+        "Young Palma",
+        "Younger Palma",
+        "de jonge Palma",
+        "de jongh Palma",
+        "den Jonge Palma",
+        "gen. Giovine Jacopo Palma",
+        "gen. Palma Giovane Jacopo Palma d.J.",
+        "gen. Palma Giovine Jacopo Palma d. J.",
+        "genannt Palma il Giovane Jacopo Palma",
+        "giacomo palma giovane",
+        "giacomo palma il giovine",
+        "giacomo palma il giovino",
+        "giovane palma",
+        "giovanni battista palma",
+        "giovanni palma",
+        "giovine palma",
+        "il Giovane Palma Jacopo",
+        "jacopo palma",
+        "jacopo palma d. j.",
+        "jacopo palma der jungere",
+        "jacopo palma gen. palma giovine",
+        "jacopo palma giovine",
+        "jacopo, il giovine palma",
+        "jun. Jacob Palma",
+        "jun. Palma",
+        "le jeune Jacques Palma",
+        "le jeune Jacques Palme",
+        "palma giavone",
+        "palma giovan",
+        "palmo nuovo",
+        "the younger Palma",
+        "the younger jacopo palma",
+        "vermuthlich vom jüngeren Palma"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1550-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1628-10-17T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q641"
+      ],
+      "death_places": [
+        "Q641"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Palma il Giovane Selbstporträt.jpg",
+      "ulan": "500027810",
+      "dbi": "negretti-jacopo-detto-palma-il-giovane",
+      "treccani": "iacopo-palma_res-9f25f889-477e-11dd-a3be-0016357f4ed7",
+      "rkd": "61599",
+      "enwiki": "Palma il Giovane",
+      "itwiki": "Palma il Giovane",
+      "source_url": "https://www.wikidata.org/wiki/Q651795",
+      "retrieved": "2026-12-03"
+    },
+    "ligorio": {
+      "qid": "Q736090",
+      "label": "Pirro Ligorio",
+      "description": "Italian architect, painter, antiquarian and garden designer",
+      "aliases": [
+        "P. Ligorio",
+        "Perino Ligorio",
+        "Pirrho Ligorio",
+        "Pyrrhus Ligorius",
+        "Pyrro Ligorio",
+        "Pyrrus Ligorius"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1513-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1583-10-30T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1583-02-26T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2634"
+      ],
+      "death_places": [
+        "Q13362"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Pirro Ligorio.jpg",
+      "ulan": "500018431",
+      "dbi": "pirro-ligorio",
+      "treccani": "pirro-ligorio",
+      "rkd": "50032",
+      "enwiki": "Pirro Ligorio",
+      "itwiki": "Pirro Ligorio",
+      "source_url": "https://www.wikidata.org/wiki/Q736090",
+      "retrieved": "2026-12-03"
+    },
+    "albani": {
+      "qid": "Q358147",
+      "label": "Francesco Albani",
+      "description": "Baroque painter (1578–1660)",
+      "aliases": [
+        "Albani",
+        "Anacreon of Painters"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1578-03-17T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1660-10-04T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1891"
+      ],
+      "death_places": [
+        "Q1891"
+      ],
+      "citizenship": [
+        "Q170174"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Francesco Albani, Autoritratto (1635 circa) 01.jpg",
+      "ulan": "500005860",
+      "dbi": "francesco-albani",
+      "treccani": "francesco-albani",
+      "rkd": "865",
+      "enwiki": "Francesco Albani",
+      "itwiki": "Francesco Albani",
+      "source_url": "https://www.wikidata.org/wiki/Q358147",
+      "retrieved": "2026-12-03"
+    },
+    "longhena": {
+      "qid": "Q316297",
+      "label": "Baldassarre Longhena",
+      "description": "Italian architect, sculptor",
+      "aliases": [
+        "Baldassare Longhena",
+        "Baldassarre Longhena",
+        "Baldisera Longhena"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1596-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1598-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1682-02-18T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q641"
+      ],
+      "death_places": [
+        "Q641"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500018993",
+      "dbi": "baldassare-longhena",
+      "treccani": "baldassare-longhena",
+      "rkd": "306478",
+      "enwiki": "Baldassare Longhena",
+      "itwiki": "Baldassare Longhena",
+      "source_url": "https://www.wikidata.org/wiki/Q316297",
+      "retrieved": "2026-12-03"
+    },
+    "carlo-dolci": {
+      "qid": "Q503322",
+      "label": "Carlo Dolci",
+      "description": "Italian painter (1616-1686)",
+      "aliases": [
+        "C Dolce",
+        "C Dolci",
+        "C. Dolca",
+        "C. Dolce",
+        "C. Dolci",
+        "C. Dolei",
+        "C. Dolie",
+        "C. Dolsce",
+        "C. Dolu",
+        "C[arlo] D[olci]",
+        "Car. Dolci",
+        "Car. Dolcé",
+        "Carl Dolci",
+        "Carl Dolzi",
+        "Carl Lodolci",
+        "Carl Lodolcy",
+        "Carl. Dolce",
+        "Carl. Dolci",
+        "Carle Dolci",
+        "Carle Dolcé",
+        "Carlin Dolce",
+        "Carlin Dolche",
+        "Carlin Dolci",
+        "Carlin Dolci fiorentino",
+        "Carlin Dolze",
+        "Carlin Doulcy",
+        "Carlin dolze",
+        "Carlino",
+        "Carlino Dolce",
+        "Carlino Dolche",
+        "Carlino Dolci",
+        "Carlino d'Olce",
+        "Carlino-Dolci",
+        "Carlo Dolcci",
+        "Carlo Dolce",
+        "Carlo Dolce da Fiorenza",
+        "Carlo Dolchi",
+        "Carlo Dolchy",
+        "Carlo Dolcino",
+        "Carlo Dolcy",
+        "Carlo Dolei",
+        "Carlo Dolsje",
+        "Carlo Dolu",
+        "Carlo Dolze da Fiorenza",
+        "Carlo Doulcy",
+        "Carlo Ducci",
+        "Carlo Dulci",
+        "Carlo Dulge",
+        "Carlodolchi",
+        "Carlodolci",
+        "Carnillio Dolce",
+        "Caro Dolce",
+        "Carolo Dolce",
+        "Carolo Dolci",
+        "Carolo Dulci",
+        "Cartin Dolchy",
+        "Dolce",
+        "Dolce Carlo",
+        "Dolche",
+        "Dolci",
+        "Dolci Carlo",
+        "Dolcino",
+        "Dolze",
+        "Dolzi da Fiorenza",
+        "dit Carlin Dolché Carlo Dolci",
+        "or Carlo Dolci Carlino"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1616-05-25T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1686-01-17T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q154849"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Self-portrait by Carlo Dolci, Uffizi.jpg",
+      "ulan": "500011491",
+      "dbi": "carlo-dolci",
+      "treccani": "carlo-dolci",
+      "rkd": "23540",
+      "enwiki": "Carlo Dolci",
+      "itwiki": "Carlo Dolci",
+      "source_url": "https://www.wikidata.org/wiki/Q503322",
+      "retrieved": "2026-12-03"
+    },
+    "manfredi": {
+      "qid": "Q721166",
+      "label": "Bartolomeo Manfredi",
+      "description": "Italian painter (1582-1622)",
+      "aliases": [
+        "B. Manfrede",
+        "B. Manfredo",
+        "Bart. Manfredi",
+        "Barth. Manfredi",
+        "Bartholomeo Manfredi",
+        "Bartolomeo Manfreddi",
+        "Bartolomeo Manfredi milanese",
+        "Bartolomeo Manfredo",
+        "Bartolommeo Manfredi",
+        "Mamfredi",
+        "Manfreddi",
+        "Manfrede",
+        "Manfredi",
+        "Manfredi Barth.",
+        "Manfredi scolaro del Caravaggio",
+        "Manfredi scuolaro di Caravaggio",
+        "Manfredo",
+        "Manfredy",
+        "Manfride",
+        "Manphredo",
+        "Menfredi",
+        "Monfredo",
+        "bartolommeo manfredi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1582-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1622-12-12T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q43003"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Bartolomeo Manfredi - Tavern Scene with a Lute Player - WGA13929.jpg",
+      "ulan": "500019094",
+      "dbi": "bartolomeo-manfredi",
+      "treccani": "bartolomeo-manfredi",
+      "rkd": "52309",
+      "enwiki": "Bartolomeo Manfredi",
+      "itwiki": "Bartolomeo Manfredi",
+      "source_url": "https://www.wikidata.org/wiki/Q721166",
+      "retrieved": "2026-12-03"
+    },
+    "fetti": {
+      "qid": "Q551695",
+      "label": "Domenico Fetti",
+      "description": "Italian painter (c.1589–1623)",
+      "aliases": [
+        "D Feti",
+        "D Fetti",
+        "D. Feti",
+        "D. Fette",
+        "D. Fetti",
+        "D. Fettie",
+        "D. Fety",
+        "D. Fitti",
+        "De Fete",
+        "De Feti",
+        "De Fetti",
+        "De fete",
+        "Do. Fetti",
+        "Dom : Feti",
+        "Dom Feti",
+        "Dom Fetti",
+        "Dom. Feti",
+        "Dom. Fetti",
+        "Dom: Fetti",
+        "Domenico De Fetti",
+        "Domenico De fete",
+        "Domenico Fete",
+        "Domenico Feti",
+        "Domenico Fette",
+        "Domenico Fetti Genovese",
+        "Domenico Fitti",
+        "Domenico gen. Mantuano Feti",
+        "Domenique Feti",
+        "Domin. Feti",
+        "Domin. Fetti",
+        "Domini Fetti",
+        "Dominici Fetti",
+        "Dominico Feti",
+        "Dominico Fetti",
+        "Dominico Fetto",
+        "Dominico Fety",
+        "Dominicus Feti",
+        "Dominifitti",
+        "Dominique Fet",
+        "Dominique Feti",
+        "Dominique Fety",
+        "Dominique Féti",
+        "Dé Feté",
+        "Feti",
+        "Fetie",
+        "Fetis",
+        "Fette",
+        "Fetti",
+        "Fetti Genovese",
+        "Fetti Romano",
+        "Fetti van Mantua",
+        "Fetty",
+        "Fety",
+        "Féti",
+        "Féty. D.",
+        "La Féti",
+        "Le Feti",
+        "Lefeti",
+        "Louis-Dominique Feti"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1589-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1623-04-16T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1624-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q220"
+      ],
+      "death_places": [
+        "Q641"
+      ],
+      "citizenship": [
+        "Q170174"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Portret Domenico Feti, RP-P-2004-73-12 (cropped).jpg",
+      "ulan": "500115450",
+      "dbi": "domenico-fetti",
+      "treccani": "domenico-fetti",
+      "rkd": "27843",
+      "enwiki": "Domenico Fetti",
+      "itwiki": "Domenico Fetti",
+      "source_url": "https://www.wikidata.org/wiki/Q551695",
+      "retrieved": "2026-12-03"
+    },
+    "grechetto": {
+      "qid": "Q40823",
+      "label": "Giovanni Benedetto Castiglione",
+      "description": "Italian Baroque artist, painter, printmaker and draftsman (1609–1664)",
+      "aliases": [
+        "B. Castigilione",
+        "B. Castigleone",
+        "B. Castiglione",
+        "B. Castiglioni",
+        "B. Castilione",
+        "B. Castilliogne",
+        "B. Castillione",
+        "B. Catiglione",
+        "Baldassarre Castiglioni",
+        "Bar Castiglione",
+        "Bar Castiligione",
+        "Ben. Castiglione",
+        "Bendeitto Castiglione",
+        "Bendes Castiglione",
+        "Bendetto Castiglione",
+        "Bened. Castiglione",
+        "Benedet",
+        "Benedet Castiglione",
+        "Benedet Castillone",
+        "Benedete",
+        "Benedete Castiglione",
+        "Benedete Castilonne",
+        "Benedete de Cagstillione",
+        "Benedete de Castiglione",
+        "Benedette",
+        "Benedette Castiglione",
+        "Benedette Castiglionne",
+        "Benedette Costiglione",
+        "Benedette de Castiglione",
+        "Benedette de Castiglionne",
+        "Benedette-Castiglione",
+        "Benedetti Castiglionne",
+        "Benedetto",
+        "Benedetto Castiglione",
+        "Benedetto Castiglione den Ouden",
+        "Benedetto Castiglioni",
+        "Benedetto Castiliogne",
+        "Benedetto Castilione",
+        "Benedetto Castillione",
+        "Benedetto Catiglione",
+        "Benedetto GB Castiglione Genovese",
+        "Benedetto da Castiglione",
+        "Benedetto de Castiglione",
+        "Benedetto de Castillone",
+        "Benedetto di Castiglione",
+        "Benedicte de Castillon",
+        "Benedito Castilione",
+        "Beneditti Castiglione",
+        "Beneditto Castiglione",
+        "Benitto Casteleon",
+        "Benoist Castiglione",
+        "Benoist Castiglioni",
+        "Benoit Castiglione",
+        "C. B. Castiglione",
+        "C. Benedette",
+        "Cartiglione",
+        "Castaglion",
+        "Casteglione",
+        "Castellione di Benedetto",
+        "Castighlioni",
+        "Castigione",
+        "Castigleone",
+        "Castiglion",
+        "Castigliona",
+        "Castiglione",
+        "Castiglione Benedette",
+        "Castiglione dit le Benedette",
+        "Castiglione genovese",
+        "Castiglione mantovano",
+        "Castiglioni",
+        "Castiglionne Benedette",
+        "Castigliore",
+        "Castiglone",
+        "Castiligione",
+        "Castiliogne",
+        "Castiliogne Benedeto",
+        "Castilion",
+        "Castiliona",
+        "Castilione",
+        "Castilione Benedetti",
+        "Castilionge",
+        "Castillione",
+        "Castleone",
+        "Cav:re Gio: Cast.ione",
+        "Cavaglier Castiglione",
+        "Cavaglier Giovanni Benedetto Castiglione",
+        "Cavalier Castiglione",
+        "Cavalier Castiglioni",
+        "Cavalier Giovanni Benedetto Castiglione",
+        "El Grechetto",
+        "G. B. Castiglione",
+        "G. Benedetto Castiglione",
+        "G. Benedetto Castiglioni",
+        "G.B. Castiglione",
+        "Gian Benedetto Castiglione",
+        "Gio Batta detto Castiglione",
+        "Gio Bened.o Castiglione",
+        "Gio Benedetto Castiglione",
+        "Gio Benedetto Castiglioni",
+        "Gio Benetto Castiglion",
+        "Gio de Benedetti Castiliano",
+        "Gio. Bened. Castiglione Genovese",
+        "Gio. Bened.o Castigl.",
+        "Gio. Bened.o Castiglioni",
+        "Gio. Bened.o di Castiglione",
+        "Gio. Benedetto Castiglione",
+        "Gio. Benedetto Castiglione Genovese",
+        "Gio. Benedetto Castiglione sopranominato il Greghetto",
+        "Gio. Benedetto Castiglioni",
+        "Gio. Benedetto di Castiglione",
+        "Gio. bened.o Castig.e",
+        "Gio: Bened.o Castig.ni",
+        "Gio: Bened.o Castiglione",
+        "Gio: Bened.o Castiglioni",
+        "Gio: Bened.to Castiglioni",
+        "Gio: Benedetto Castiglione",
+        "Gio: Benedetto Castiglioni Genovese",
+        "Gio: benedetto castiglioni",
+        "Giov. Ben. Castiglione",
+        "Giov. Benedetto Castiglione",
+        "Giov. Benedetto Castiglione detto il Grechetto",
+        "Giov. Benedetto, Gen. Castiglione",
+        "Giovan Benedetto Castiglione",
+        "Giovan Benedetto Castiglione detto il Grechetto",
+        "Giovanni Battista Castiglione",
+        "Giovanni Battista Castiglione Genovese",
+        "Giovanni Ben. Castiglione",
+        "Giovanni Benedetto Cartiglione",
+        "Giovanni Benedetto Castighlioni",
+        "Giovanni Benedetto Castiglion",
+        "Giovanni Benedetto Castiglione Benedetto",
+        "Giovanni Benedetto Castiglione Grechetto",
+        "Giovanni Benedetto Castiglioni",
+        "Giovanni Benedetto Castiglone",
+        "Giovanni Benedetto Castilionge",
+        "Giovanni Benedetto Castleone",
+        "Grechetto",
+        "Grechetto ossia Castiglione Genovese",
+        "Greghetto",
+        "Il Grechetto",
+        "Il Grechetto Castiglione",
+        "Jean Benedette Castiglione",
+        "Johann Benedictus Castiglione",
+        "Le Benedette",
+        "Monsu Castiglione",
+        "R. Castiglione",
+        "appelé Le Benedette Benedetto Castiglione Genovese",
+        "benedetto castiglione",
+        "cav. Castiglioni",
+        "dit Castilione Benedotte",
+        "dit Le Benedette J.B. Castiglione",
+        "dit Le Benedette Jean-Benoît Castiglione",
+        "dit le Bernedette Jean Benoist Castiglione",
+        "g. b. castiglione",
+        "g. b. castiglioni",
+        "giov. bened. castiglione",
+        "giovanni b. castiglioni",
+        "ou le Benedette Bendetto Castiglione"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1609-03-00T00:00:00Z",
+          "precision": 10,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1664-05-05T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1449"
+      ],
+      "death_places": [
+        "Q6247"
+      ],
+      "citizenship": [
+        "Q174306"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Portret Giovanni Benedetto Castiglione, RP-P-2004-72-91.jpg",
+      "ulan": "500115299",
+      "dbi": "castiglione-giovanni-benedetto-detto-il-grechetto",
+      "treccani": "castiglione-giovanni-benedetto-detto-il-grechetto",
+      "rkd": "15874",
+      "enwiki": "Giovanni Benedetto Castiglione",
+      "itwiki": "Giovanni Benedetto Castiglione",
+      "source_url": "https://www.wikidata.org/wiki/Q40823",
+      "retrieved": "2026-12-03"
+    },
+    "magnasco": {
+      "qid": "Q516941",
+      "label": "Alessandro Magnasco",
+      "description": "Italian painter (1667-1749)",
+      "aliases": [
+        "Alessandro (Lissandrino) Magnasco",
+        "Alessandro Bagnaschi",
+        "Alex. Magnasco gen. Lisandrino",
+        "Alexander Magnasco",
+        "Alexandre Magnasco",
+        "Bagnaschi",
+        "Bagnasco",
+        "Il Lissandrino",
+        "Il Lissandrino Magnasco",
+        "Il Lissandro",
+        "Lissandrino",
+        "Lissendrin",
+        "Magnasco",
+        "Magnasco detto Lissandrino",
+        "Magnasco detto il Lissandrino",
+        "a. magnasco",
+        "alescandro magnasco",
+        "aless. magnasco",
+        "alexandro magnasco",
+        "alexandro magnasco genannt lisandrino",
+        "allessandro magnasco",
+        "gen. Lissandrino Alessandro Magnasco",
+        "lisandrino",
+        "magnasco alessandro"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1667-02-04T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1749-03-12T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1449"
+      ],
+      "death_places": [
+        "Q1449"
+      ],
+      "citizenship": [
+        "Q174306"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Self-Portrait, by Alessandro Magnasco, called il Lissandrino (Genoa 1667-1749).jpg",
+      "ulan": "500015104",
+      "dbi": "alessandro-magnasco",
+      "treccani": "magnasco-alessandro-detto-il-lissandrino",
+      "rkd": "51970",
+      "enwiki": "Alessandro Magnasco",
+      "itwiki": "Alessandro Magnasco",
+      "source_url": "https://www.wikidata.org/wiki/Q516941",
+      "retrieved": "2026-12-03"
+    },
+    "valentin": {
+      "qid": "Q1337275",
+      "label": "Valentin de Boulogne",
+      "description": "French painter (1591-1632)",
+      "aliases": [
+        "Boullogne",
+        "Colombien",
+        "De Colombien",
+        "Inamorato",
+        "Jean",
+        "Jean Valentin",
+        "Jean de Boulogne",
+        "Le Valantin",
+        "Le Valentin",
+        "Le Valentin Boulogne",
+        "Le Valintin",
+        "M. Valentin",
+        "M. Valentino",
+        "Moise Boullongne",
+        "Moise Boulogne",
+        "Moise Valentin",
+        "Moise Valentin De Boullogne",
+        "Moise Valentin de Boullogne",
+        "Monsieur Valentin",
+        "Monsieur Valentini",
+        "Monsieur Valentino",
+        "Monsiu Valentin",
+        "Monsu Valentin",
+        "Monsu Valentini",
+        "Monsu Valentino",
+        "Monsu` Valentin",
+        "Monsu` Valentini",
+        "Monsu` Valentino",
+        "Monsù Valentin",
+        "Monsù Valentini",
+        "Monsù Valentino",
+        "Monsù Valentino francese",
+        "Monsù Valentino pittor francese",
+        "Moyse Valentin",
+        "Moïse Valentin",
+        "Mr. Valentino",
+        "Msù Valentino",
+        "Peter Valentine",
+        "Peter Valentino",
+        "Valantin",
+        "Valantino",
+        "Valentijn",
+        "Valentijn de Boulogne",
+        "Valentin",
+        "Valentin Colombien",
+        "Valentin De Boulogne",
+        "Valentin de Boullogne",
+        "Valentine",
+        "Valentine de Boulogne",
+        "Valentini",
+        "Valentini de Boulogne",
+        "Valentinio",
+        "Valentino",
+        "Valentino de Boulogne",
+        "Valentyn",
+        "Valestin",
+        "Valestin de Boulogne",
+        "Vallentin",
+        "Vallentine",
+        "Vallentino",
+        "Velantin",
+        "le valentin de boulogne",
+        "valentin le valentin",
+        "vallentin de boulogne"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1591-01-03T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1632-08-19T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q251731"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [
+        "Q70972"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Valentin de boulogne, John and Jesus.jpg",
+      "ulan": "500021073",
+      "dbi": null,
+      "treccani": null,
+      "rkd": "79017",
+      "enwiki": "Valentin de Boulogne",
+      "itwiki": "Valentin de Boulogne",
+      "source_url": "https://www.wikidata.org/wiki/Q1337275",
+      "retrieved": "2026-12-03"
+    },
+    "sustermans": {
+      "qid": "Q974195",
+      "label": "Justus Sustermans",
+      "description": "Flemish painter (1597-1681)",
+      "aliases": [
+        "G. Sutterman",
+        "Giust'",
+        "Giust' Suttermans",
+        "Giusti",
+        "Giusti Suttermans",
+        "Giusto",
+        "Giusto Fiamengo",
+        "Giusto Fiammengo",
+        "Giusto Sotterman",
+        "Giusto Soutermans",
+        "Giusto Souttermans",
+        "Giusto Subtermans",
+        "Giusto Subtermans Fiammingo",
+        "Giusto Susterman",
+        "Giusto Sustermans",
+        "Giusto Sutterman",
+        "Giusto Suttermans",
+        "Giusto fiammengo",
+        "Iustus Suttermans o Sustermans",
+        "Joost Suttermanns",
+        "Josse Susterman",
+        "Josse Sustermans",
+        "Josse Sutterman",
+        "Josse Suttermans",
+        "Juste Susterman",
+        "Juste Sustermans",
+        "Juste Sutterman",
+        "Juste Suttermans",
+        "Justerman",
+        "Justi di Fiorenza",
+        "Justus Susterman",
+        "Justus Sustermann",
+        "Justus Sutterman",
+        "Justus Suttermans",
+        "Monsieur Giust'",
+        "Monsieur Giusti",
+        "Monsieur Giusto",
+        "Monsieur Giusto Substermans",
+        "Monsieur Giusto Suterman",
+        "Monsigr Giusto",
+        "Monsu Giusto",
+        "Monsu' Giusto",
+        "Monsu` Giusto",
+        "Monsù Giusto",
+        "Monsù Just",
+        "Mr. Giusto",
+        "Soutermans",
+        "Souttermans",
+        "Substermans",
+        "Subtermans",
+        "Sustermans",
+        "Suterman",
+        "Sutterman",
+        "Suttermann",
+        "Suttermans",
+        "j. sustermans",
+        "j. suttermans",
+        "jacob sustermans",
+        "joost sustermann",
+        "joost suttermans",
+        "justus susterman",
+        "justus sustermans",
+        "monsù Giusti",
+        "sustermann",
+        "sustermanns"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1597-09-28T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1681-04-23T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q12892"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q1031430"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Justus Sustermans - Self-portrait.jpg",
+      "ulan": "500022236",
+      "dbi": null,
+      "treccani": "justus-sustermans",
+      "rkd": "76099",
+      "enwiki": "Justus Sustermans",
+      "itwiki": "Justus Sustermans",
+      "source_url": "https://www.wikidata.org/wiki/Q974195",
+      "retrieved": "2026-12-03"
+    },
+    "pittoni": {
+      "qid": "Q982011",
+      "label": "Giambattista Pittoni",
+      "description": "Italian Old Master painter (1687-1767)",
+      "aliases": [
+        "Bitoni",
+        "G. B. Pittoni",
+        "G. Pittoni",
+        "Giambattista Pittoni",
+        "Gio. B. Pittoni",
+        "Gio. Batt. Pittoni",
+        "Giov. Batt. Pittoni",
+        "Giovan Battista Pittoni",
+        "Giovanni Battista (The Younger) Pittoni",
+        "Giovanni Battista II Pittoni",
+        "Giovanni Battista Pettoni",
+        "Giovanni Battista Pittoni",
+        "Giovanni Battista Pittoni the Younger",
+        "Giovanni Battista Pittori",
+        "Giovanni Battista, the Younger Pittoni",
+        "Giovanni Battista, the younger Pittoni",
+        "Jean-Baptiste Pittoni",
+        "Petone",
+        "Pettoni",
+        "Pitoni",
+        "Pittano",
+        "Pittoni",
+        "Pittori",
+        "giovanni Pittoni",
+        "giovanni b. pittoni",
+        "the younger Giovanni Battista Pittoni"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1687-06-06T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1767-11-06T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q641"
+      ],
+      "death_places": [
+        "Q641"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Giambattista Pittoni, portrait from Longhi 1762, cropped.jpg",
+      "ulan": "500003150",
+      "dbi": "giambattista-pittoni",
+      "treccani": null,
+      "rkd": "63733",
+      "enwiki": "Giambattista Pittoni",
+      "itwiki": "Giovanni Battista Pittoni",
+      "source_url": "https://www.wikidata.org/wiki/Q982011",
+      "retrieved": "2026-12-03"
+    },
+    "appiani": {
+      "qid": "Q493349",
+      "label": "Andrea Appiani",
+      "description": "Italian painter (1754-1817)",
+      "aliases": [
+        "Andrea Appiani I",
+        "Andrea Appiani the Elder",
+        "Andrea I Appiani",
+        "Andrea, I Appiani",
+        "Andrea, the Elder Appiani",
+        "Andrea, the elder Appiani",
+        "Appiani",
+        "M. Appiani",
+        "a. appiani",
+        "apiani",
+        "the Elder Andrea Appiani"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1754-05-23T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1754-05-31T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1817-11-08T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q490"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [
+        "Q153529",
+        "Q729481",
+        "Q213353",
+        "Q723118",
+        "Q223936",
+        "Q131964",
+        "Q209857"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Appiani-Autoritratto 1790 - 1799 Brera.jpg",
+      "ulan": "500009406",
+      "dbi": "andrea-appiani",
+      "treccani": "andrea-appiani",
+      "rkd": "2233",
+      "enwiki": "Andrea Appiani",
+      "itwiki": "Andrea Appiani",
+      "source_url": "https://www.wikidata.org/wiki/Q493349",
+      "retrieved": "2026-12-03"
+    },
+    "piermarini": {
+      "qid": "Q647911",
+      "label": "Giuseppe Piermarini",
+      "description": "Italian architect (1734-1808)",
+      "aliases": [
+        "Joseph Piermarini"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1734-07-18T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1808-02-18T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q20436"
+      ],
+      "death_places": [
+        "Q20436"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Giuseppe Piermarini, ritratto di Martin Knoller.jpg",
+      "ulan": "500025652",
+      "dbi": "giuseppe-piermarini",
+      "treccani": "giuseppe-piermarini",
+      "rkd": "321633",
+      "enwiki": "Giuseppe Piermarini",
+      "itwiki": "Giuseppe Piermarini",
+      "source_url": "https://www.wikidata.org/wiki/Q647911",
+      "retrieved": "2026-12-03"
+    },
+    "conca": {
+      "qid": "Q774781",
+      "label": "Sebastiano Conca",
+      "description": "Italian painter (1680-1764)",
+      "aliases": [
+        "C. Conca",
+        "Cancha Sebast.",
+        "Cav.e Conca",
+        "Cav.e Sebastiano Conca",
+        "Cavalier Conca",
+        "Cavalier Sebastiano Conca",
+        "Cavaliere Conca",
+        "Conca",
+        "Conca. S.",
+        "Conco",
+        "Le Chevalier Sebastien Conca",
+        "S. Canea",
+        "S. Conca",
+        "S. Concha",
+        "S. Concla",
+        "S. Conea",
+        "Seb Conca",
+        "Seb. Conca",
+        "Seb. Concha",
+        "Seb. Coura",
+        "Seb. Gonca",
+        "Seb: Conca",
+        "Sebasitan Conca",
+        "Sebasitan Conche",
+        "Sebast. Conca",
+        "Sebastian Conca",
+        "Sebastian Conche",
+        "Sebastian Conqa",
+        "Sebastiano Conca di Gaeta",
+        "Sebastiano Concha",
+        "Sebastien Conca",
+        "Sebbastiano Conca",
+        "Sébastien Conca",
+        "s. conca",
+        "scuola romana Conca",
+        "seb. conca",
+        "sebast. conca"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1680-01-08T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1764-09-01T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q128089"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Sebastian Conca Litho.jpg",
+      "ulan": "500115378",
+      "dbi": "sebastiano-conca",
+      "treccani": "sebastiano-conca",
+      "rkd": "17914",
+      "enwiki": "Sebastiano Conca",
+      "itwiki": "Sebastiano Conca",
+      "source_url": "https://www.wikidata.org/wiki/Q774781",
+      "retrieved": "2026-12-03"
+    },
+    "de-mura": {
+      "qid": "Q1441279",
+      "label": "Francesco de Mura",
+      "description": "Italian painter (1696-1782)",
+      "aliases": [
+        "Elève de Solimène Francesco Mura",
+        "Franceschiello",
+        "Franceschiello Muro",
+        "Francesco De Mura",
+        "Francesco Muro",
+        "Francesco de Lamura",
+        "Francesco de Mura",
+        "Francesco de Muro",
+        "Francesco della Mura",
+        "Francesco di Mura",
+        "Francesco di Muro",
+        "Francischello",
+        "Francischello Muro",
+        "Francischiello",
+        "Francischiello Muro",
+        "francesco la mura",
+        "francesco mura"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1696-04-21T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1782-08-19T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1784-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2634"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [
+        "Q173065"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Francesco de Mura - Self-Portrait - 62.48 - Minneapolis Institute of Arts.jpg",
+      "ulan": "500016904",
+      "dbi": "francesco-de-mura",
+      "treccani": "francesco-de-mura",
+      "rkd": "58522",
+      "enwiki": "Francesco de Mura",
+      "itwiki": "Francesco De Mura",
+      "source_url": "https://www.wikidata.org/wiki/Q1441279",
+      "retrieved": "2026-12-03"
+    },
+    "rinaldi": {
+      "qid": "Q19165",
+      "label": "Antonio Rinaldi",
+      "description": "Italian architect",
+      "aliases": [
+        "Rinaldi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1710-08-25T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1794-04-10T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2656"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [
+        "Q173065",
+        "Q170174"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Shubin Rinaldi medaillon in Gathina Palace 1782.jpg",
+      "ulan": "500054933",
+      "dbi": "antonio-rinaldi",
+      "treccani": "antonio-rinaldi",
+      "rkd": null,
+      "enwiki": "Antonio Rinaldi (architect)",
+      "itwiki": "Antonio Rinaldi (architetto)",
+      "source_url": "https://www.wikidata.org/wiki/Q19165",
+      "retrieved": "2026-12-03"
     }
   }
 }

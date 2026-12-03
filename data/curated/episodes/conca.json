@@ -1,0 +1,107 @@
+{
+  "artist_id": "conca",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1693,
+      "end_year": 1706,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Trained in Francesco Solimena's Neapolitan school.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Sebastiano_Conca",
+          "excerpt": "Si formò alla scuola napoletana di Francesco Solimena a partire dal 1693."
+        }
+      ],
+      "notes": "",
+      "episode_id": "conca-001",
+      "artist_id": "conca"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1706,
+      "end_year": 1752,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Rome with his brother; academy (1710); Accademia di San Luca (1718), its Principe 1729-31 and 1739-41.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Conca",
+          "excerpt": "In 1706, along with his brother Giovanni, who acted as his assistant, he settled in Rome"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Sebastiano_Conca",
+          "excerpt": "Dal 1707 si trasferì a Roma col fratello Giovanni"
+        }
+      ],
+      "notes": "1706 (English) or 1707 (Italian).",
+      "episode_id": "conca-002",
+      "artist_id": "conca"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1721,
+      "end_year": 1726,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Worked for the Savoy (Venaria 1721-1725, Superga 1726).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Conca",
+          "excerpt": "He worked for a period of time for the Savoy family in Turin"
+        }
+      ],
+      "notes": "",
+      "episode_id": "conca-003",
+      "artist_id": "conca"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1752,
+      "end_year": 1764,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Naples under Charles III (Santa Chiara frescoes); died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Conca",
+          "excerpt": "He returned to Naples in 1752"
+        }
+      ],
+      "notes": "",
+      "episode_id": "conca-004",
+      "artist_id": "conca"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

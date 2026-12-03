@@ -1,0 +1,107 @@
+{
+  "artist_id": "alessandro-allori",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1541,
+      "end_year": 1554,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Raised and trained by Bronzino after his father's death.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alessandro_Allori",
+          "excerpt": "After the death of his father in 1541, Allori was brought up and trained in art by the mannerist painter Agnolo Bronzino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "alessandro-allori-001",
+      "artist_id": "alessandro-allori"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1554,
+      "end_year": 1560,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Study trip to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alessandro_Allori",
+          "excerpt": "Allori supplemented his training with a study trip to Rome between 1554 and 1560"
+        }
+      ],
+      "notes": "",
+      "episode_id": "alessandro-allori-002",
+      "artist_id": "alessandro-allori"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1560,
+      "end_year": 1607,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned to Florence (Montauto chapel); First Consul of the Accademia del Disegno (1573); head of the Medici tapestry works (1581); died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Alessandro_Allori",
+          "excerpt": "Ritorna a Firenze nel 1560"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alessandro_Allori",
+          "excerpt": "He served as First Consul of the Accademia del Disegno in 1573"
+        }
+      ],
+      "notes": "",
+      "episode_id": "alessandro-allori-003",
+      "artist_id": "alessandro-allori"
+    },
+    {
+      "place_id": "poggio-a-caiano",
+      "place_name_in_source": null,
+      "start_year": 1578,
+      "end_year": 1582,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes at the Medici villa.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alessandro_Allori",
+          "excerpt": "Between 1578 and 1582 he worked in the Medici Villa di Poggio a Caiano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "alessandro-allori-004",
+      "artist_id": "alessandro-allori"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,217 @@
+{
+  "artist_id": "albani",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1591,
+      "end_year": 1600,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Training with Calvaert and in the Carracci academy.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Albani",
+          "excerpt": "Francesco Albani or Albano (17 March or 17 August 1578 - 4 October 1660) was an Italian Baroque painter of Albanian descent who was active in Bologna (1591-1600; 1609; 1610; 1618-1622), Rome (1600-1609; 1610-1617; 1623-1625), Viterbo (1609-1610), Mantua (1621-1622) and Florence (1633)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "albani-001",
+      "artist_id": "albani"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1600,
+      "end_year": 1609,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "First Roman period (San Diego chapel with Annibale's designs).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Albani",
+          "excerpt": "Francesco Albani or Albano (17 March or 17 August 1578 - 4 October 1660) was an Italian Baroque painter of Albanian descent who was active in Bologna (1591-1600; 1609; 1610; 1618-1622), Rome (1600-1609; 1610-1617; 1623-1625), Viterbo (1609-1610), Mantua (1621-1622) and Florence (1633)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "albani-002",
+      "artist_id": "albani"
+    },
+    {
+      "place_id": "viterbo",
+      "place_name_in_source": null,
+      "start_year": 1609,
+      "end_year": 1610,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Active in Viterbo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Albani",
+          "excerpt": "Francesco Albani or Albano (17 March or 17 August 1578 - 4 October 1660) was an Italian Baroque painter of Albanian descent who was active in Bologna (1591-1600; 1609; 1610; 1618-1622), Rome (1600-1609; 1610-1617; 1623-1625), Viterbo (1609-1610), Mantua (1621-1622) and Florence (1633)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "albani-003",
+      "artist_id": "albani"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1610,
+      "end_year": 1617,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Second Roman period (Palazzo Verospi, 1616).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Albani",
+          "excerpt": "Francesco Albani or Albano (17 March or 17 August 1578 - 4 October 1660) was an Italian Baroque painter of Albanian descent who was active in Bologna (1591-1600; 1609; 1610; 1618-1622), Rome (1600-1609; 1610-1617; 1623-1625), Viterbo (1609-1610), Mantua (1621-1622) and Florence (1633)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "albani-004",
+      "artist_id": "albani"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1618,
+      "end_year": 1622,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Back in Bologna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Albani",
+          "excerpt": "Francesco Albani or Albano (17 March or 17 August 1578 - 4 October 1660) was an Italian Baroque painter of Albanian descent who was active in Bologna (1591-1600; 1609; 1610; 1618-1622), Rome (1600-1609; 1610-1617; 1623-1625), Viterbo (1609-1610), Mantua (1621-1622) and Florence (1633)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "albani-005",
+      "artist_id": "albani"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1621,
+      "end_year": 1622,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Active in Mantua.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Albani",
+          "excerpt": "Francesco Albani or Albano (17 March or 17 August 1578 - 4 October 1660) was an Italian Baroque painter of Albanian descent who was active in Bologna (1591-1600; 1609; 1610; 1618-1622), Rome (1600-1609; 1610-1617; 1623-1625), Viterbo (1609-1610), Mantua (1621-1622) and Florence (1633)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "albani-006",
+      "artist_id": "albani"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1623,
+      "end_year": 1625,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Third Roman period.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Albani",
+          "excerpt": "Francesco Albani or Albano (17 March or 17 August 1578 - 4 October 1660) was an Italian Baroque painter of Albanian descent who was active in Bologna (1591-1600; 1609; 1610; 1618-1622), Rome (1600-1609; 1610-1617; 1623-1625), Viterbo (1609-1610), Mantua (1621-1622) and Florence (1633)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "albani-007",
+      "artist_id": "albani"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1633,
+      "end_year": 1633,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Active in Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Albani",
+          "excerpt": "Francesco Albani or Albano (17 March or 17 August 1578 - 4 October 1660) was an Italian Baroque painter of Albanian descent who was active in Bologna (1591-1600; 1609; 1610; 1618-1622), Rome (1600-1609; 1610-1617; 1623-1625), Viterbo (1609-1610), Mantua (1621-1622) and Florence (1633)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "albani-008",
+      "artist_id": "albani"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1625,
+      "end_year": 1660,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Later career in Bologna; died there.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "Residence after 1625 inferred from his death in Bologna; the 1633 Florence stay interrupts it.",
+      "episode_id": "albani-009",
+      "artist_id": "albani"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -2381,6 +2381,116 @@
         "Italy"
       ],
       "retrieved": "2026-12-03"
+    },
+    "Q128089": {
+      "qid": "Q128089",
+      "label": "Gaeta",
+      "lat": 41.21667,
+      "lon": 13.56667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q251731": {
+      "qid": "Q251731",
+      "label": "Coulommiers",
+      "lat": 48.81556,
+      "lon": 3.08361,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q43003": {
+      "qid": "Q43003",
+      "label": "Ostiano",
+      "lat": 45.21667,
+      "lon": 10.25,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q58940": {
+      "qid": "Q58940",
+      "label": "Capolago",
+      "lat": 45.90282,
+      "lon": 8.9795,
+      "country": [
+        "Switzerland"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q69981": {
+      "qid": "Q69981",
+      "label": "Melide",
+      "lat": 45.95,
+      "lon": 8.95,
+      "country": [
+        "Switzerland"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q8621": {
+      "qid": "Q8621",
+      "label": "Terni",
+      "lat": 42.56077,
+      "lon": 12.64678,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q91142": {
+      "qid": "Q91142",
+      "label": "Castelnuovo Berardenga",
+      "lat": 43.34722,
+      "lon": 11.50417,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q157688": {
+      "qid": "Q157688",
+      "label": "Lomonosov",
+      "lat": 59.91667,
+      "lon": 29.76667,
+      "country": [
+        "Russia"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1735": {
+      "qid": "Q1735",
+      "label": "Innsbruck",
+      "lat": 47.26833,
+      "lon": 11.39333,
+      "country": [
+        "Austria"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q244188": {
+      "qid": "Q244188",
+      "label": "Caglio",
+      "lat": 45.87116,
+      "lon": 9.22517,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q55416": {
+      "qid": "Q55416",
+      "label": "Chioggia",
+      "lat": 45.21891,
+      "lon": 12.27854,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
     }
   },
   "enwiki_to_qid": {
@@ -2596,6 +2706,10 @@
     "Lanciano": "Q8645",
     "Teramo": "Q13137",
     "Salerno": "Q1083",
-    "Montepulciano": "Q91217"
+    "Montepulciano": "Q91217",
+    "Innsbruck": "Q1735",
+    "Chioggia": "Q55416",
+    "Caglio": "Q244188",
+    "Lomonosov, Russia": "Q157688"
   }
 }

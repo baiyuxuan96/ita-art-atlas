@@ -1,0 +1,80 @@
+{
+  "artist_id": "fetti",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1604,
+      "end_year": 1613,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Born and apprenticed in Rome (Cigoli or Commodi).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_Fetti",
+          "excerpt": "is said to have apprenticed initially under Ludovico Cigoli, or his pupil Andrea Commodi in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "fetti-001",
+      "artist_id": "fetti"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1613,
+      "end_year": 1622,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Court painter to Ferdinando Gonzaga.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_Fetti",
+          "excerpt": "He then worked in Mantua from 1613 to 1622, patronized by the Cardinal, later Duke Ferdinando I Gonzaga."
+        }
+      ],
+      "notes": "Italian Wikipedia dates the move to 1614.",
+      "episode_id": "fetti-002",
+      "artist_id": "fetti"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1622,
+      "end_year": 1623,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Venice after feuds in Mantua; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_Fetti",
+          "excerpt": "In August or September 1622, his feuds with some prominent Mantuans led him to move to Venice"
+        }
+      ],
+      "notes": "",
+      "episode_id": "fetti-003",
+      "artist_id": "fetti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

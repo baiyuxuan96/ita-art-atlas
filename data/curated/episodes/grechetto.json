@@ -1,0 +1,133 @@
+{
+  "artist_id": "grechetto",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1609,
+      "end_year": 1632,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Early career in Genoa (studied van Dyck and Rubens).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Benedetto_Castiglione",
+          "excerpt": "was an Italian Baroque painter, printmaker and draftsman, of the Genoese school"
+        }
+      ],
+      "notes": "",
+      "episode_id": "grechetto-001",
+      "artist_id": "grechetto"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1634,
+      "end_year": 1645,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Lived in Rome (Accademia di San Luca 1634).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Benedetto_Castiglione",
+          "excerpt": "He lived in Rome from 1634 to about 1645, then returned to Genoa."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Benedetto_Castiglione",
+          "excerpt": "viene ammesso nell'Accademia di San Luca (1634)"
+        }
+      ],
+      "notes": "Italian Wikipedia dates the move to 1632.",
+      "episode_id": "grechetto-002",
+      "artist_id": "grechetto"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1645,
+      "end_year": 1647,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to Genoa (Nativity for San Luca, 1645).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Benedetto_Castiglione",
+          "excerpt": "then returned to Genoa."
+        }
+      ],
+      "notes": "",
+      "episode_id": "grechetto-003",
+      "artist_id": "grechetto"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1647,
+      "end_year": 1651,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Benedetto_Castiglione",
+          "excerpt": "He was back in Rome in 1647, before moving in 1651 to be a court artist in Mantua"
+        }
+      ],
+      "notes": "",
+      "episode_id": "grechetto-004",
+      "artist_id": "grechetto"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1651,
+      "end_year": 1664,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Court artist to Duke Carlo II Gonzaga; died in Mantua.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Benedetto_Castiglione",
+          "excerpt": "before moving in 1651 to be a court artist in Mantua for Duke Carlo II"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "grechetto-005",
+      "artist_id": "grechetto"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,65 @@
+{
+  "artist_id": "beccafumi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1510,
+      "end_year": 1512,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Went to Rome around 1510 to study (Michelangelo, Raphael); soon returned to Siena.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Domenico_Beccafumi",
+          "excerpt": "A Roma Intorno al 1510 Domenico andò a Roma"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_Beccafumi",
+          "excerpt": "In 1509 he travelled to Rome, where he learned from the artists who had just done their first work in the Vatican, but soon returned to Siena."
+        }
+      ],
+      "notes": "1509 (English Wikipedia) or c. 1510 (Italian Wikipedia).",
+      "episode_id": "beccafumi-001",
+      "artist_id": "beccafumi"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1551,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Active predominantly in Siena; directed the Cathedral pavement 1517-1544; died there.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_Beccafumi",
+          "excerpt": "he also directed the celebrated pavement of the cathedral of Siena from 1517 to 1544"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_Beccafumi",
+          "excerpt": "was an Italian Renaissance-Mannerist painter active predominantly in Siena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "beccafumi-002",
+      "artist_id": "beccafumi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

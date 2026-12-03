@@ -1,31 +1,31 @@
 {
   "artists": 3379,
-  "episodes": 9472,
-  "curated_episodes": 898,
-  "wikidata_episodes": 433,
-  "episodes_with_text_evidence": 876,
-  "undated_episodes": 1640,
+  "episodes": 9489,
+  "curated_episodes": 978,
+  "wikidata_episodes": 487,
+  "episodes_with_text_evidence": 952,
+  "undated_episodes": 1615,
   "by_confidence": {
-    "approximate": 5786,
-    "well_documented": 2976,
+    "approximate": 5740,
+    "well_documented": 3022,
     "disputed": 504,
-    "confirmed": 180,
+    "confirmed": 197,
     "inferred": 26
   },
   "by_event_type": {
     "birth": 3077,
-    "documented_presence": 14,
-    "final_residence": 108,
+    "documented_presence": 15,
+    "final_residence": 125,
     "death": 2741,
-    "long_term_residence": 144,
-    "professional_activity": 2965,
-    "appointment": 125,
-    "temporary_visit": 88,
+    "long_term_residence": 160,
+    "professional_activity": 2914,
+    "appointment": 135,
+    "temporary_visit": 90,
     "uncertain_presence": 25,
-    "workshop": 59,
-    "education": 66,
+    "workshop": 64,
+    "education": 79,
     "childhood": 12,
-    "journey": 34,
+    "journey": 38,
     "exile": 14
   },
   "by_period": {
@@ -42,22 +42,22 @@
     "U": 297
   },
   "by_discipline": {
-    "painter": 2819,
+    "painter": 2818,
     "mosaicist": 6,
-    "architect": 593,
-    "sculptor": 463,
+    "architect": 592,
+    "sculptor": 459,
     "goldsmith": 38,
     "illuminator": 9,
     "engraver": 296,
     "other": 6
   },
   "by_birth_country": {
-    "Italy": 2756,
+    "Italy": 2757,
     "Germany": 6,
     "Belgium": 118,
     "France": 37,
     "Switzerland": 10,
-    "null": 412,
+    "null": 411,
     "?": 1,
     "Croatia": 5,
     "Greece": 4,
@@ -90,6 +90,7 @@
     "bonanno-pisano",
     "brunelleschi",
     "cambiaso",
+    "carlo-crivelli",
     "carpaccio",
     "cennini",
     "cima",
@@ -114,6 +115,7 @@
     "giorgione",
     "giovanni-bellini",
     "giovannino-de-grassi",
+    "giuliano-da-sangallo",
     "honthorst",
     "jacopo-torriti",
     "jacques-louis-david",
@@ -140,6 +142,7 @@
     "pellegrini",
     "perugino",
     "peruzzi",
+    "piermarini",
     "piero-della-francesca",
     "piero-di-cosimo",
     "pierpaolo-dalle-masegne",
@@ -170,7 +173,7 @@
     "wiligelmo"
   ],
   "auto_places_needing_review": [],
-  "auto_places": 631,
+  "auto_places": 622,
   "by_batch": {
     "pilot": 44,
     "phase4-1000-1400": 21,
@@ -180,38 +183,39 @@
     "phase4-1600-1700": 26,
     "phase4-1700-1799": 27,
     "promotion-1-1375-1425": 25,
-    "automatic": 3159
+    "promotion-2-documented": 27,
+    "automatic": 3132
   },
   "by_tier": {
-    "reviewed": 220,
-    "automatic": 3159
+    "reviewed": 247,
+    "automatic": 3132
   },
   "episodes_by_tier": {
-    "reviewed": 1331,
-    "automatic": 8141
+    "reviewed": 1465,
+    "automatic": 8024
   },
   "auto_tier": {
-    "included": 3159,
-    "category A": 2669,
-    "birth/death only": 2530,
+    "included": 3132,
+    "category A": 2646,
+    "birth/death only": 2511,
     "excluded: born abroad, no work recorded in Italy": 535,
     "excluded: birthplace unknown, no Italian link": 57,
-    "work episodes (undated)": 1456,
+    "work episodes (undated)": 1429,
     "excluded: no visual-art occupation": 75,
-    "places refused: country/region": 223,
+    "places refused: country/region": 220,
     "excluded: no usable dates": 450,
-    "work episodes (dated)": 1314,
-    "with dated work location": 629,
+    "work episodes (dated)": 1279,
+    "with dated work location": 621,
     "category U": 297,
-    "category B": 193,
+    "category B": 189,
     "places refused: no coordinates": 7
   },
-  "associations": 47,
+  "associations": 50,
   "excluded_candidates": 8,
   "sources": {
-    "Encyclopedia (English Wikipedia)": 220,
-    "Structured data (Wikidata)": 218,
-    "Encyclopedia (Italian Wikipedia)": 54,
+    "Encyclopedia (English Wikipedia)": 247,
+    "Structured data (Wikidata)": 245,
+    "Encyclopedia (Italian Wikipedia)": 76,
     "Structured data (Wikidata, automatic tier)": 1
   }
 }

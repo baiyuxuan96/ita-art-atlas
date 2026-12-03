@@ -2289,6 +2289,285 @@
       ],
       "period": "medieval",
       "batch": "promotion-1-1375-1425"
+    },
+    {
+      "artist_id": "bernardo-daddi",
+      "enwiki": "Bernardo Daddi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "antonio-del-pollaiuolo",
+      "enwiki": "Antonio del Pollaiuolo",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "sculptor",
+        "goldsmith",
+        "engraver"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "carlo-crivelli",
+      "enwiki": "Carlo Crivelli",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "giuliano-da-sangallo",
+      "enwiki": "Giuliano da Sangallo",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "beccafumi",
+      "enwiki": "Domenico Beccafumi",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "sculptor",
+        "engraver"
+      ],
+      "period": "high_renaissance",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "sanmicheli",
+      "enwiki": "Michele Sanmicheli",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "high_renaissance",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "antonio-da-sangallo-younger",
+      "enwiki": "Antonio da Sangallo the Younger",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "high_renaissance",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "alessandro-allori",
+      "enwiki": "Alessandro Allori",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "domenico-fontana",
+      "enwiki": "Domenico Fontana",
+      "category": "B",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "late_renaissance",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "maderno",
+      "enwiki": "Carlo Maderno",
+      "category": "B",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "late_renaissance",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "palma-giovane",
+      "enwiki": "Palma il Giovane",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "late_renaissance",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "ligorio",
+      "enwiki": "Pirro Ligorio",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "albani",
+      "enwiki": "Francesco Albani",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "longhena",
+      "enwiki": "Baldassare Longhena",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "baroque",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "carlo-dolci",
+      "enwiki": "Carlo Dolci",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "manfredi",
+      "enwiki": "Bartolomeo Manfredi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "fetti",
+      "enwiki": "Domenico Fetti",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "grechetto",
+      "enwiki": "Giovanni Benedetto Castiglione",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "baroque",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "magnasco",
+      "enwiki": "Alessandro Magnasco",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "valentin",
+      "enwiki": "Valentin de Boulogne",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "sustermans",
+      "enwiki": "Justus Sustermans",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "pittoni",
+      "enwiki": "Giambattista Pittoni",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "appiani",
+      "enwiki": "Andrea Appiani",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "piermarini",
+      "enwiki": "Giuseppe Piermarini",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "conca",
+      "enwiki": "Sebastiano Conca",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "de-mura",
+      "enwiki": "Francesco de Mura",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "promotion-2-documented"
+    },
+    {
+      "artist_id": "rinaldi",
+      "enwiki": "Antonio Rinaldi (architect)",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "promotion-2-documented"
     }
   ]
 }

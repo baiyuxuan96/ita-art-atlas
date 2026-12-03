@@ -1,0 +1,63 @@
+{
+  "artist_id": "antonio-da-sangallo-younger",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1503,
+      "end_year": 1546,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Followed his uncles to Rome (1503); assistant to Bramante; architect of St Peter's (1520) and of all papal buildings (1536).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_da_Sangallo_il_Giovane",
+          "excerpt": "Nel 1503, molto giovane, si recò a Roma con lo zio Giuliano"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_da_Sangallo_il_Giovane",
+          "excerpt": "Fu nominato da papa Paolo III architetto di tutte le fabbriche pontificie nel 1536."
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-da-sangallo-younger-001",
+      "artist_id": "antonio-da-sangallo-younger"
+    },
+    {
+      "place_id": "terni",
+      "place_name_in_source": null,
+      "start_year": 1546,
+      "end_year": 1546,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "confirmed",
+      "description": "Died at Terni.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "wikidata_property": "P20"
+        },
+        {
+          "wikidata_property": "P570"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-da-sangallo-younger-002",
+      "artist_id": "antonio-da-sangallo-younger"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

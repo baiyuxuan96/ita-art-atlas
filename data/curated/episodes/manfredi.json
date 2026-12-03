@@ -1,0 +1,61 @@
+{
+  "artist_id": "manfredi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1596,
+      "end_year": 1596,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Charged in Mantua at fourteen for carrying weapons at night.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bartolomeo_Manfredi",
+          "excerpt": "Al 1596 è documentata una denuncia che l'allora quattordicenne ebbe a Mantova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "manfredi-001",
+      "artist_id": "manfredi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1603,
+      "end_year": 1622,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "In Rome (trained with Pomarancio; Caravaggist career c. 1609-1622); died there.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bartolomeo_Manfredi",
+          "excerpt": "Nella città pontificia il Manfredi si perfezionò nel disegno al seguito di Cristoforo Roncalli"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bartolomeo_Manfredi",
+          "excerpt": "Manfredi died in Rome in 1622."
+        }
+      ],
+      "notes": "Start bounded by the 1603 trial mention ('may have been a pupil of Caravaggio in Rome').",
+      "episode_id": "manfredi-002",
+      "artist_id": "manfredi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

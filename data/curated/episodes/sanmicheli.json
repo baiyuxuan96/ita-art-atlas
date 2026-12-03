@@ -1,0 +1,111 @@
+{
+  "artist_id": "sanmicheli",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Between 1537 and 1540 he 'travelled almost continuously' to inspect the Republic's eastern fortifications (places not itemised).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "orvieto",
+      "place_name_in_source": null,
+      "start_year": 1509,
+      "end_year": 1527,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Went to Orvieto, where he stayed two decades (capomaestro of the Cathedral from 1512).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Michele_Sanmicheli",
+          "excerpt": "Nel 1509 si recò quindi a Orvieto, dove rimase per i successivi due decenni."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Michele_Sanmicheli",
+          "excerpt": "In 1512, a great opportunity presented itself to him: he was offered the role of master builder at the construction site of the Orvieto Cathedral"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sanmicheli-001",
+      "artist_id": "sanmicheli"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1527,
+      "end_year": 1559,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned to Verona; superintendent of its military works (1530) for the Venetian Republic; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michele_Sanmicheli",
+          "excerpt": "After finishing his service for Clement VII Sanmicheli decided to return, in 1527, to Verona"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Michele_Sanmicheli",
+          "excerpt": "he was officially appointed superintendent of the military factories of Verona (a position he would hold until his death)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sanmicheli-002",
+      "artist_id": "sanmicheli"
+    },
+    {
+      "place_id": "zadar",
+      "place_name_in_source": null,
+      "start_year": 1534,
+      "end_year": 1534,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Left for Zadar at the request of the Venetian Senate (fortifications).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michele_Sanmicheli",
+          "excerpt": "In October 1534 Sanmicheli left for Zadar at the request of the Senate of the Republic"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sanmicheli-003",
+      "artist_id": "sanmicheli"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1541,
+      "end_year": 1541,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Palazzo Corner Mocenigo in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michele_Sanmicheli",
+          "excerpt": "In 1541 he designed the Corner Mocenigo Palace in Venice"
+        }
+      ],
+      "notes": "Venetian works are designs; presence in Venice is inferred.",
+      "episode_id": "sanmicheli-004",
+      "artist_id": "sanmicheli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

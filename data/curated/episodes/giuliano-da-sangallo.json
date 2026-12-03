@@ -1,0 +1,120 @@
+{
+  "artist_id": "giuliano-da-sangallo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Died in Florence in 1516.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1465,
+      "end_year": 1469,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Youthful stay in Rome studying and drawing antiquities.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giuliano_da_Sangallo",
+          "excerpt": "Durante un giovanile soggiorno romano tra il 1465 e il 1469, studiò e disegnò le antichità"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giuliano-da-sangallo-001",
+      "artist_id": "giuliano-da-sangallo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1470,
+      "end_year": 1494,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Architect in Florence with his brother; Lorenzo de' Medici's favourite architect (Poggio a Caiano villa from 1480/1485).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giuliano_da_Sangallo",
+          "excerpt": "A partire dal 1470, lavorò come architetto a Firenze, in collaborazione con il fratello"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giuliano-da-sangallo-002",
+      "artist_id": "giuliano-da-sangallo"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1488,
+      "end_year": 1488,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Sent by Lorenzo to Naples (palace design for Ferrante of Aragon).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giuliano_da_Sangallo",
+          "excerpt": "Nel 1488 Lorenzo"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuliano_da_Sangallo",
+          "excerpt": "In 1488, after the initial plans were set for the villa in Poggia a Caiano, Lorenzo de' Medici commissioned Giuliano to build a castle for Ferrante of Aragon"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giuliano-da-sangallo-003",
+      "artist_id": "giuliano-da-sangallo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1515,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Recalled to Rome under Leo X to work on St Peter's after Bramante's death.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuliano_da_Sangallo",
+          "excerpt": "Giuliano was recalled to Rome from Floren"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giuliano-da-sangallo-004",
+      "artist_id": "giuliano-da-sangallo"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "poggio-a-caiano",
+      "year": 1485,
+      "kind": "design",
+      "description": "Medici villa at Poggio a Caiano.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuliano_da_Sangallo",
+          "excerpt": "Construction on the villa began in 1485"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

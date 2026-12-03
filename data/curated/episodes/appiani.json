@@ -1,0 +1,110 @@
+{
+  "artist_id": "appiani",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1769,
+      "end_year": 1783,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Trained in Milan (Carlo Maria Giudici; Brera Academy from 1776).",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Appiani",
+          "excerpt": "In 1776, he entered the Brera Academy of Fine Arts"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_Appiani",
+          "excerpt": "nel 1769, allocò il giovane figlio dapprima sotto la guida di un «maestro mediocrissimo», e poi nella scuola privata di Carlo Maria Giudici"
+        }
+      ],
+      "notes": "",
+      "episode_id": "appiani-001",
+      "artist_id": "appiani"
+    },
+    {
+      "place_id": "caglio",
+      "place_name_in_source": null,
+      "start_year": 1776,
+      "end_year": 1777,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Début fresco of Saints Gervasio and Protasio.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Appiani",
+          "excerpt": "Appiani made his début with the fresco dedicated to Saints Gervasio and Protasio, executed in 1776-7 for the church at Caglio."
+        }
+      ],
+      "notes": "",
+      "episode_id": "appiani-002",
+      "artist_id": "appiani"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1783,
+      "end_year": 1784,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Stage designer in Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Appiani",
+          "excerpt": "Between 1783 and 1784, he worked successfully in Florence as a stage designer."
+        }
+      ],
+      "notes": "",
+      "episode_id": "appiani-003",
+      "artist_id": "appiani"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1784,
+      "end_year": 1817,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Milanese career (director of the Brera Pinacoteca 1807); died in Milan.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_Appiani",
+          "excerpt": "Nel 1807 viene nominato direttore della Pinacoteca di Brera."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "appiani-004",
+      "artist_id": "appiani"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

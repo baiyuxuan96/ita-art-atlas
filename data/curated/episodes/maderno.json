@@ -1,0 +1,37 @@
+{
+  "artist_id": "maderno",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born at Capolago (Swiss bailiwick, today Ticino): foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1576,
+      "end_year": 1629,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Rome with his uncle Domenico Fontana from the years of Gregory XIII; Santa Susanna façade (1597-1603), St Peter's façade (completed 1612); died in Rome.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Carlo_Maderno",
+          "excerpt": "alcuni documenti ne attestano la presenza sin dagli anni del pontificato di papa Gregorio XIII (1572-1"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "Arrival 'from the years of Gregory XIII (1572-1585)'; start placed c. 1576.",
+      "episode_id": "maderno-001",
+      "artist_id": "maderno"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,79 @@
+{
+  "artist_id": "de-mura",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1708,
+      "end_year": 1741,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Solimena's studio until 1730, then independent Neapolitan career (Nunziatella dome 1732).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_De_Mura",
+          "excerpt": "a partire dal 1708 entrò a far parte dello studio di Francesco Solimena, dove rimase fino al 1730"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-mura-001",
+      "artist_id": "de-mura"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1741,
+      "end_year": 1743,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Lived in Turin, working in the Royal Palace.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_de_Mura",
+          "excerpt": "From 1741 to 1743, de Mura lived in Turin"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-mura-002",
+      "artist_id": "de-mura"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1743,
+      "end_year": 1782,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Back in Naples; died there.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-mura-003",
+      "artist_id": "de-mura"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

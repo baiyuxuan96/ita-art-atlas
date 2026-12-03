@@ -1,0 +1,61 @@
+{
+  "artist_id": "carlo-dolci",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1616,
+      "end_year": 1686,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Born and active in Florence (studio at Casa Zuccari; Accademia del Disegno 1648); died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Dolci",
+          "excerpt": "Carlo Dolci was born in Florence on 25 May 1616"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Carlo_Dolci",
+          "excerpt": "aprì un proprio studio a Firenze presso Casa Zuccari e nel 1648 fu ammesso all'Accademia del Disegno"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlo-dolci-001",
+      "artist_id": "carlo-dolci"
+    },
+    {
+      "place_id": "innsbruck",
+      "place_name_in_source": null,
+      "start_year": 1672,
+      "end_year": 1672,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Travelled to Innsbruck to portray Archduchess Claudia de' Medici.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Dolci",
+          "excerpt": "In 1672 Dolci travelled to Innsbruck to paint the Archduchess Claudia de' Medici"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlo-dolci-002",
+      "artist_id": "carlo-dolci"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

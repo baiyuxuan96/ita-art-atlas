@@ -1,0 +1,68 @@
+{
+  "artist_id": "domenico-fontana",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born at Melide, then a Swiss bailiwick (today Ticino): foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1563,
+      "end_year": 1592,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Joined his brother in Rome (1563); architect to Sixtus V (Vatican obelisk 1586, Lateran Palace); dismissed and driven to Naples.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_Fontana",
+          "excerpt": "He went to Rome in 1563, to join his elder brother."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_Fontana",
+          "excerpt": "In 1586 he erected the 320-ton Vatican obelisk"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_Fontana",
+          "excerpt": "he was driven to Naples."
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenico-fontana-001",
+      "artist_id": "domenico-fontana"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1592,
+      "end_year": 1607,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Driven to Naples after his dismissal; worked there until his death.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_Fontana",
+          "excerpt": "caused him to be dismissed from his post, and he was driven to Naples."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "Year of the move not given in the cited text.",
+      "episode_id": "domenico-fontana-002",
+      "artist_id": "domenico-fontana"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

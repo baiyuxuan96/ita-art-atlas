@@ -1,0 +1,88 @@
+{
+  "artist_id": "carlo-crivelli",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1444,
+      "end_year": 1457,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Son of a painter in the parish of San Moisè, Venice; trained in Venice (and Padua); imprisoned for adultery in 1457.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Carlo_Crivelli",
+          "excerpt": "Un documento del 13 ottobre 1444 attesta che Carlo Crivelli è figlio del pittore Iachobus de Chriveris, abitante a Venezia nella parrocchia di San Moisè"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Crivelli",
+          "excerpt": "He was master of his own shop when sent to prison for adultery in 1457."
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlo-crivelli-001",
+      "artist_id": "carlo-crivelli"
+    },
+    {
+      "place_id": "zadar",
+      "place_name_in_source": null,
+      "start_year": 1463,
+      "end_year": 1465,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Master painter, citizen and resident of Zadar in Venetian Dalmatia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Carlo_Crivelli",
+          "excerpt": "Qui Crivelli è citato in due atti notarili del 23 giugno 1463 e dell'11 settembre 1465, come maestro pittore, cittadino e abitante della città dalmata"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlo-crivelli-002",
+      "artist_id": "carlo-crivelli"
+    },
+    {
+      "place_id": "ascoli-piceno",
+      "place_name_in_source": null,
+      "start_year": 1468,
+      "end_year": 1495,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Career in the Marche from 1468 (Ascoli Piceno altarpiece 1473 still in situ); died there (probably) c. 1495.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Crivelli",
+          "excerpt": "Carlo Crivelli died in the Marche (probably Ascoli Piceno) around 1495."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Crivelli",
+          "excerpt": "The dates he signed on the pictures that survive extend from 1468"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlo-crivelli-003",
+      "artist_id": "carlo-crivelli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,179 @@
+{
+  "artist_id": "sustermans",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born in Antwerp: foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1609,
+      "end_year": 1616,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Pupil of Willem de Vos in the Antwerp guild.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Justus_Sustermans",
+          "excerpt": "He was in 1609 registered as a pupil of Willem (or Gilliam) de Vos"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sustermans-001",
+      "artist_id": "sustermans"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1616,
+      "end_year": 1618,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Frans Pourbus the Younger's workshop.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Justus_Sustermans",
+          "excerpt": "He left Antwerp for Paris in 1616, where he spent about two years in the workshop of Frans Pourbus the Younger"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sustermans-002",
+      "artist_id": "sustermans"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1620,
+      "end_year": 1621,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Active in Mantua.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Justus_Sustermans",
+          "excerpt": "In 1620 to early 1621 he was active in Mantua"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sustermans-003",
+      "artist_id": "sustermans"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1620,
+      "end_year": 1681,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Reached Florence with the Medici tapestry weavers (October 1620); Medici court painter for six decades; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Justus_Sustermans",
+          "excerpt": "The party likely reached Florence in October 1620."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Justus_Sustermans",
+          "excerpt": "On 20 April 1621 he is first documented in Florence"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sustermans-004",
+      "artist_id": "sustermans"
+    },
+    {
+      "place_id": "vienna",
+      "place_name_in_source": null,
+      "start_year": 1623,
+      "end_year": 1624,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Commissions for Emperor Ferdinand II.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Justus_Sustermans",
+          "excerpt": "In 1623 and 1624 he worked in Vienna on commissions from the Holy Roman Emperor Ferdinand II."
+        }
+      ],
+      "notes": "",
+      "episode_id": "sustermans-005",
+      "artist_id": "sustermans"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1627,
+      "end_year": 1627,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Portraits of Urban VIII and the cardinals.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Justus_Sustermans",
+          "excerpt": "where in 1627 he painted portraits of Pope Urban VIII and most of the cardinals at the Vatican."
+        }
+      ],
+      "notes": "",
+      "episode_id": "sustermans-006",
+      "artist_id": "sustermans"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1639,
+      "end_year": 1639,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Stay at the Farnese court.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Justus_Sustermans",
+          "excerpt": "Other travels included a 1639 stay at the Farnese court in Parma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sustermans-007",
+      "artist_id": "sustermans"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,41 @@
+{
+  "artist_id": "pittoni",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "A possible 1720 journey to France is only 'may have' and is not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1687,
+      "end_year": 1767,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Born in Venice and 'unwilling to leave Venice'; guild member 1716, president of the Academy 1758; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giambattista_Pittoni",
+          "excerpt": "Pittoni was unwilling to leave Venice and travelled little"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giambattista_Pittoni",
+          "excerpt": "Pittoni was born in Venice on 6 June 1687."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pittoni-001",
+      "artist_id": "pittoni"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

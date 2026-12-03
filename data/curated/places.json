@@ -5824,6 +5824,301 @@
           "name": "Grand Duchy of Tuscany"
         }
       ]
+    },
+    {
+      "place_id": "castelnuovo-berardenga",
+      "name": "Castelnuovo Berardenga",
+      "enwiki": null,
+      "aliases": [
+        "Monteaperti"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1124,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1125,
+          "end": 1554,
+          "name": "Republic of Siena"
+        },
+        {
+          "start": 1555,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ],
+      "qid": "Q91142"
+    },
+    {
+      "place_id": "melide",
+      "name": "Melide",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Switzerland",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1512,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1513,
+          "end": 1797,
+          "name": "Swiss Confederacy (Lugano bailiwick)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Helvetic Republic"
+        }
+      ],
+      "qid": "Q69981"
+    },
+    {
+      "place_id": "capolago",
+      "name": "Capolago",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Switzerland",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1512,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1513,
+          "end": 1797,
+          "name": "Swiss Confederacy (Lugano bailiwick)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Helvetic Republic"
+        }
+      ],
+      "qid": "Q58940"
+    },
+    {
+      "place_id": "ostiano",
+      "name": "Ostiano",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1327,
+          "name": "Commune of Mantua"
+        },
+        {
+          "start": 1328,
+          "end": 1432,
+          "name": "Lordship of Mantua (Gonzaga)"
+        },
+        {
+          "start": 1433,
+          "end": 1529,
+          "name": "Marquisate of Mantua"
+        },
+        {
+          "start": 1530,
+          "end": 1707,
+          "name": "Duchy of Mantua"
+        },
+        {
+          "start": 1708,
+          "end": 1796,
+          "name": "Duchy of Mantua (Austrian Habsburg)"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ],
+      "qid": "Q43003"
+    },
+    {
+      "place_id": "coulommiers",
+      "name": "Coulommiers",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ],
+      "qid": "Q251731"
+    },
+    {
+      "place_id": "innsbruck",
+      "name": "Innsbruck",
+      "enwiki": "Innsbruck",
+      "aliases": [],
+      "modern_country": "Austria",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "County of Tyrol (Habsburg)"
+        }
+      ]
+    },
+    {
+      "place_id": "chioggia",
+      "name": "Chioggia",
+      "enwiki": "Chioggia",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "caglio",
+      "name": "Caglio",
+      "enwiki": "Caglio",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "gaeta",
+      "name": "Gaeta",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ],
+      "qid": "Q128089"
+    },
+    {
+      "place_id": "oranienbaum",
+      "name": "Oranienbaum",
+      "enwiki": "Lomonosov, Russia",
+      "aliases": [
+        "Lomonosov"
+      ],
+      "modern_country": "Russia",
+      "territories": [
+        {
+          "start": 1710,
+          "end": 1720,
+          "name": "Tsardom of Russia"
+        },
+        {
+          "start": 1721,
+          "end": 1799,
+          "name": "Russian Empire"
+        }
+      ]
+    },
+    {
+      "place_id": "terni",
+      "name": "Terni",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ],
+      "qid": "Q8621"
     }
   ]
 }

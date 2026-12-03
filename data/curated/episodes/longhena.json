@@ -1,0 +1,55 @@
+{
+  "artist_id": "longhena",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1621,
+      "end_year": 1682,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Venetian architect from the early 1620s (Palazzo Malipiero 1621-22; Santa Maria della Salute from 1631); Proto of the Procurators (1640); died at his home at San Severo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Baldassare_Longhena",
+          "excerpt": "Iniziò poco più che ventenne a mettersi in luce con i rifacimenti del palazzo Malipiero (1621-1622)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Baldassare_Longhena",
+          "excerpt": "On 16 December 1640, Longhena was appointed Proto dei Procuratori"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Baldassare_Longhena",
+          "excerpt": "Baldassare Longhena died at his home in Corte Rotto at San Severo in 1682."
+        }
+      ],
+      "notes": "",
+      "episode_id": "longhena-001",
+      "artist_id": "longhena"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "chioggia",
+      "year": 1624,
+      "kind": "design",
+      "description": "Chioggia Cathedral (1624-1647).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baldassare_Longhena",
+          "excerpt": "One of his largest designs was the Chioggia Cathedral, executed between 1624 and 1647."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

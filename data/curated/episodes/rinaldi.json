@@ -1,0 +1,84 @@
+{
+  "artist_id": "rinaldi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "saint-petersburg",
+      "place_name_in_source": null,
+      "start_year": 1751,
+      "end_year": 1754,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Arrived in St Petersburg (22 June 1751); worked for Hetman Razumovsky.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Rinaldi_(architetto)",
+          "excerpt": "Antonio Rinaldi giunse a San Pietroburgo il 22 giugno 1751"
+        }
+      ],
+      "notes": "Both articles also mention a 1751 trip to England; residences in today's Ukraine are not located in the cited text.",
+      "episode_id": "rinaldi-001",
+      "artist_id": "rinaldi"
+    },
+    {
+      "place_id": "oranienbaum",
+      "place_name_in_source": null,
+      "start_year": 1754,
+      "end_year": 1784,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Chief architect of the young court of the future Peter III and Catherine II at Oranienbaum (Chinese Palace 1762-1768).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Rinaldi_(architect)",
+          "excerpt": "In 1754, he was appointed chief architect of the young court, i.e., the future Peter III and Catherine II, who resided at Oranienbaum."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Rinaldi_(architect)",
+          "excerpt": "In 1784, the old master resigned his posts on account of bad health and returned to Italy."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rinaldi-002",
+      "artist_id": "rinaldi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1784,
+      "end_year": 1794,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to Italy; died in Rome.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Rinaldi_(architect)",
+          "excerpt": "He died in Rome in 1794."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rinaldi-003",
+      "artist_id": "rinaldi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}
