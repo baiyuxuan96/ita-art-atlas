@@ -1,0 +1,61 @@
+{
+  "artist_id": "lavinia-fontana",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1552,
+      "end_year": 1604,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Born in Bologna, where she trained with her father and built her career.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lavinia_Fontana",
+          "excerpt": "Education and career in Bologna Lavinia Fontana was born in Bologna in 1552"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lavinia-fontana-001",
+      "artist_id": "lavinia-fontana"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1604,
+      "end_year": 1614,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Rome at the invitation of Clement VIII; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lavinia_Fontana",
+          "excerpt": "Fontana and her family moved to Rome in 1604 at the invitation of Pope Clement VIII."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lavinia_Fontana",
+          "excerpt": "She died in the city of Rome on 11 August 1614"
+        }
+      ],
+      "notes": "The section heading gives 1603-1614.",
+      "episode_id": "lavinia-fontana-002",
+      "artist_id": "lavinia-fontana"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

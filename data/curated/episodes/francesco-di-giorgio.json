@@ -1,0 +1,116 @@
+{
+  "artist_id": "francesco-di-giorgio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1471,
+      "end_year": 1475,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Early career as artist, architect and engineer in Siena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_di_Giorgio_Martini",
+          "excerpt": "Early work in Siena (1471-1475)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-di-giorgio-001",
+      "artist_id": "francesco-di-giorgio"
+    },
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": 1475,
+      "end_year": 1484,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In the service of Federico da Montefeltro.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_di_Giorgio_Martini",
+          "excerpt": "Urbino (1475-1484) During the mid-1470s, Di Giorgio came into the employ of Federico da Montefeltro, Duke of Urbino."
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-di-giorgio-002",
+      "artist_id": "francesco-di-giorgio"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1486,
+      "end_year": 1501,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned as official city engineer of Siena; died near Siena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_di_Giorgio_Martini",
+          "excerpt": "He did return to the city in 1486 and began receiving an annual salary of 800 florins"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-di-giorgio-003",
+      "artist_id": "francesco-di-giorgio"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1494,
+      "end_year": 1498,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "War engineer for Ferdinand II of Naples.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_di_Giorgio_Martini",
+          "excerpt": "when he was in the employ of Ferdinand II of Naples"
+        }
+      ],
+      "notes": "Employment does not establish continuous presence in Naples; overlaps the Siena post.",
+      "episode_id": "francesco-di-giorgio-004",
+      "artist_id": "francesco-di-giorgio"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "milan",
+      "year": 1490,
+      "kind": "commission",
+      "description": "Model for the dome (tiburio) of Milan Cathedral.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_di_Giorgio_Martini",
+          "excerpt": "In 1490, he was commissioned by the government of Milan to produce a model for the dome of the Milan Cathedral."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

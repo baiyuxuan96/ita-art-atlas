@@ -1,0 +1,61 @@
+{
+  "artist_id": "solimena",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1674,
+      "end_year": 1747,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Naples, encouraged by Cardinal Orsini; leading Neapolitan painter after Luca Giordano.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Solimena",
+          "excerpt": "Encouraged by Cardinal Orsini, he moved to Naples in 1674"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Solimena",
+          "excerpt": "He died at Barra, near Naples, in 1747 at the age of 89."
+        }
+      ],
+      "notes": "",
+      "episode_id": "solimena-001",
+      "artist_id": "solimena"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1701,
+      "end_year": 1701,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Probable visit to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Solimena",
+          "excerpt": "It seems probable that Solimena visited Rome in 1701."
+        }
+      ],
+      "notes": "",
+      "episode_id": "solimena-002",
+      "artist_id": "solimena"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

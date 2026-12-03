@@ -1,0 +1,42 @@
+{
+  "artist_id": "plautilla-nelli",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "First known woman Renaissance painter of Florence; self-taught in the convent.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1538,
+      "end_year": 1588,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Took vows at fourteen (1538) in the Dominican convent of Santa Caterina da Siena, Florence; prioress three times; painted there until her death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Plautilla_Nelli",
+          "excerpt": "entrò adolescente nel monastero domenicano di Santa Caterina da Siena a Firenze dove pronunciò i voti quattordicenne nel 1538"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Plautilla_Nelli",
+          "excerpt": "She became a nun at the age of fourteen, taking on the name Suor Plautilla, at the convent of Santa Caterina di Cafaggio; she would later be prioress on three occasions."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Plautilla_Nelli",
+          "excerpt": "Plautilla Nelli al secolo Polissena de' Nelli (Firenze, 1524 - Firenze, 1588)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "plautilla-nelli-001",
+      "artist_id": "plautilla-nelli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

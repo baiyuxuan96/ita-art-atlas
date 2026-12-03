@@ -1,0 +1,34 @@
+{
+  "artist_id": "fede-galizia",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Wikidata lists Milan and Trento as birthplaces. Her career in Milan is not dated as residence in the cited text.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1630,
+      "end_year": 1630,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "approximate",
+      "description": "Made her will in Milan (21 June 1630); thought to have died of plague there shortly afterwards.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fede_Galizia",
+          "excerpt": "On June 21, 1630, she made her will, and is thought to have died of the plague in Milan shortly afterward."
+        }
+      ],
+      "notes": "",
+      "episode_id": "fede-galizia-001",
+      "artist_id": "fede-galizia"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

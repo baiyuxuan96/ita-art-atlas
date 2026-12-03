@@ -1,0 +1,84 @@
+{
+  "artist_id": "piranesi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Wikidata lists two birthplaces (Venice / San Moisè parish) and two places of death (Rome / Venice); the article states he died in Rome.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1740,
+      "end_year": 1743,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Draughtsman for the Venetian ambassador Marco Foscarini in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Piranesi",
+          "excerpt": "From 1740, he had an opportunity to work in Rome as a draughtsman for Marco Foscarini"
+        }
+      ],
+      "notes": "",
+      "episode_id": "piranesi-001",
+      "artist_id": "piranesi"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1743,
+      "end_year": 1747,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Mainly in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Piranesi",
+          "excerpt": "From 1743 to 1747, he was mainly in Venice"
+        }
+      ],
+      "notes": "",
+      "episode_id": "piranesi-002",
+      "artist_id": "piranesi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1747,
+      "end_year": 1778,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Rome and opened a workshop in Via del Corso; died there.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Piranesi",
+          "excerpt": "He then returned to Rome, where he opened a workshop in Via del Corso."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Piranesi",
+          "excerpt": "He died in Rome in 1778 after a long illness"
+        }
+      ],
+      "notes": "",
+      "episode_id": "piranesi-003",
+      "artist_id": "piranesi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

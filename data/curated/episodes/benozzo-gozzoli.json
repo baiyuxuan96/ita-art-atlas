@@ -1,0 +1,184 @@
+{
+  "artist_id": "benozzo-gozzoli",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1427,
+      "end_year": 1447,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Family moved to Florence; trained there.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benozzo_Gozzoli",
+          "excerpt": "His family moved to nearby Florence in 1427."
+        }
+      ],
+      "notes": "",
+      "episode_id": "benozzo-gozzoli-001",
+      "artist_id": "benozzo-gozzoli"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1447,
+      "end_year": 1448,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "With Fra Angelico in Rome (Vatican chapel; Niccoline Chapel until June 1448).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benozzo_Gozzoli",
+          "excerpt": "On 23 May 1447, Benozzo was with Fra Angelico in Rome"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Benozzo_Gozzoli",
+          "excerpt": "the pair worked for Nicholas V in the Niccoline Chapel until June 1448"
+        }
+      ],
+      "notes": "",
+      "episode_id": "benozzo-gozzoli-002",
+      "artist_id": "benozzo-gozzoli"
+    },
+    {
+      "place_id": "orvieto",
+      "place_name_in_source": null,
+      "start_year": 1447,
+      "end_year": 1447,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "With Fra Angelico at Orvieto Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Angelico",
+          "excerpt": "In 1447, Angelico and his pupil, Benozzo Gozzoli, travelled to Orvieto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "benozzo-gozzoli-003",
+      "artist_id": "benozzo-gozzoli"
+    },
+    {
+      "place_id": "montefalco",
+      "place_name_in_source": null,
+      "start_year": 1449,
+      "end_year": 1456,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Umbria; probably based at Montefalco (with an interval at Viterbo).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benozzo_Gozzoli",
+          "excerpt": "Gozzoli probably remained at Montefalco (with an interval at Viterbo) until 1456"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Benozzo_Gozzoli",
+          "excerpt": "In 1449, Gozzoli left Fra Angelico and moved to Umbria."
+        }
+      ],
+      "notes": "",
+      "episode_id": "benozzo-gozzoli-004",
+      "artist_id": "benozzo-gozzoli"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1459,
+      "end_year": 1461,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Frescoes of the Magi Chapel, Palazzo Medici.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benozzo_Gozzoli",
+          "excerpt": "Between 1459 and 1461, Gozzoli painted what may be considered his most important works, the frescoes in the Magi Chapel of the Palazzo Medici-Riccardi."
+        }
+      ],
+      "notes": "",
+      "episode_id": "benozzo-gozzoli-005",
+      "artist_id": "benozzo-gozzoli"
+    },
+    {
+      "place_id": "san-gimignano",
+      "place_name_in_source": null,
+      "start_year": 1463,
+      "end_year": 1467,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Left Florence for San Gimignano, probably fearing the plague.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benozzo_Gozzoli",
+          "excerpt": "In 1463, likely in fear of the plague, Gozzoli left Florence for San Gimignano"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Benozzo_Gozzoli",
+          "excerpt": "He stayed in San Gimignano until 1467"
+        }
+      ],
+      "notes": "",
+      "episode_id": "benozzo-gozzoli-006",
+      "artist_id": "benozzo-gozzoli"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1469,
+      "end_year": 1495,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Pisa for the Camposanto mural cycle.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benozzo_Gozzoli",
+          "excerpt": "In 1469, Gozzoli moved to Pisa and began working on his most extensive commission"
+        }
+      ],
+      "notes": "End of the Pisa residence is not stated; he died at Pistoia in 1497.",
+      "episode_id": "benozzo-gozzoli-007",
+      "artist_id": "benozzo-gozzoli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

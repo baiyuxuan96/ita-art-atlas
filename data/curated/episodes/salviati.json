@@ -1,0 +1,157 @@
+{
+  "artist_id": "salviati",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1529,
+      "end_year": 1531,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Final apprenticeship with Andrea del Sarto.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Salviati_(painter)",
+          "excerpt": "and finally (in 1529-1530) Andrea del Sarto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salviati-001",
+      "artist_id": "salviati"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1531,
+      "end_year": 1540,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Travelled to Rome; Annunciation at San Francesco a Ripa (1533-1535); Oratory of San Giovanni Decollato (1538).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Salviati_(painter)",
+          "excerpt": "In 1531, he travelled to Rome"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Salviati_(painter)",
+          "excerpt": "In Rome, he frescoed an Annunciation in the church of San Francesco a Ripa (1533-1535)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "salviati-002",
+      "artist_id": "salviati"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1540,
+      "end_year": 1540,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Painted in Bologna alongside Vasari.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Salviati_(painter)",
+          "excerpt": "Salviati painted in Bologna in 1540 alongside Vasari"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salviati-003",
+      "artist_id": "salviati"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1540,
+      "end_year": 1541,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Brief stay in Venice; frescoes in Palazzo Grimani.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Salviati_(painter)",
+          "excerpt": "stayed for a brief time in Venice, where he frescoed decorations for the Palazzo Grimani"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salviati-004",
+      "artist_id": "salviati"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1543,
+      "end_year": 1548,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Florence.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Salviati_(painter)",
+          "excerpt": "In 1543, Salviati returned to Florence."
+        }
+      ],
+      "notes": "",
+      "episode_id": "salviati-005",
+      "artist_id": "salviati"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1548,
+      "end_year": 1563,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Frequent work in Rome; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Salviati_(painter)",
+          "excerpt": "He often travelled to Rome between 1548 and 1563"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Salviati_(painter)",
+          "excerpt": "He died in Rome on 11 November 1563."
+        }
+      ],
+      "notes": "",
+      "episode_id": "salviati-006",
+      "artist_id": "salviati"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

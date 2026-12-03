@@ -1,0 +1,103 @@
+{
+  "artist_id": "moroni",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": 1540,
+      "end_year": 1546,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Main studio assistant of Moretto in Brescia during the 1540s.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Moroni",
+          "excerpt": "He trained under Alessandro Bonvicino in Brescia, where he was the main studio assistant during the 1540s"
+        }
+      ],
+      "notes": "",
+      "episode_id": "moroni-001",
+      "artist_id": "moroni"
+    },
+    {
+      "place_id": "trento",
+      "place_name_in_source": null,
+      "start_year": 1546,
+      "end_year": 1548,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Painting during the first session of the Council of Trent.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Moroni",
+          "excerpt": "His two short periods in Trento coincided with the first two sessions of the Council of Trent, 1546-48 and 1551-53."
+        }
+      ],
+      "notes": "",
+      "episode_id": "moroni-002",
+      "artist_id": "moroni"
+    },
+    {
+      "place_id": "trento",
+      "place_name_in_source": null,
+      "start_year": 1551,
+      "end_year": 1553,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Painting during the second session of the Council of Trent.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Moroni",
+          "excerpt": "His two short periods in Trento coincided with the first two sessions of the Council of Trent, 1546-48 and 1551-53."
+        }
+      ],
+      "notes": "",
+      "episode_id": "moroni-003",
+      "artist_id": "moroni"
+    },
+    {
+      "place_id": "bergamo",
+      "place_name_in_source": null,
+      "start_year": 1557,
+      "end_year": 1562,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Fashionable portraitist of Bergamo (dated only through inscribed portraits).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Moroni",
+          "excerpt": "Moroni's period as the fashionable portraitist of Bergamo, nowhere documented but in the inscribed dates of his portraits, is unexpectedly condensed, spanning only the years ca. 1557-62"
+        }
+      ],
+      "notes": "Dated from inscribed portraits, not documents.",
+      "episode_id": "moroni-004",
+      "artist_id": "moroni"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

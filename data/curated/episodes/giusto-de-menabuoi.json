@@ -1,0 +1,88 @@
+{
+  "artist_id": "giusto-de-menabuoi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Spent his youth in Tuscany (not mapped: no locality given).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1348,
+      "end_year": 1363,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Activity documented in Lombardy from 1348 (frescoes for the Umiliati at Santa Maria di Brera, Milan).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giusto_de'_Menabuoi",
+          "excerpt": "a partire dal 1348 la sua attività è documentata in Lombardia e a Padova"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giusto_de'_Menabuoi",
+          "excerpt": "La prima opera lombarda del Menabuoi è costituita dagli affreschi eseguiti per l'Ordine degli Umiliati in Santa Maria di Brera a Milano"
+        }
+      ],
+      "notes": "The source gives 'Lombardy'; Milan is the location of his first Lombard work. End inferred from the 1363 polyptych.",
+      "episode_id": "giusto-de-menabuoi-001",
+      "artist_id": "giusto-de-menabuoi"
+    },
+    {
+      "place_id": "viboldone",
+      "place_name_in_source": null,
+      "start_year": 1349,
+      "end_year": 1349,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "inferred",
+      "description": "Last Judgement at Viboldone Abbey, attributed on stylistic grounds.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giusto_de'_Menabuoi",
+          "excerpt": "La sua mano venne riconosciuta anche nel Giudizio universale dipinto nella campata antistante la zona absidale della chiesa abbaziale di Viboldone"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giusto-de-menabuoi-002",
+      "artist_id": "giusto-de-menabuoi"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1370,
+      "end_year": 1390,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Padua: Eremitani frescoes from 1370, Baptistery 1375-1378 for Fina Buzzaccarini; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giusto_de'_Menabuoi",
+          "excerpt": "Si spostò dunque a Padova: suoi gli affreschi nella Chiesa degli Eremitani, datati a partire dal 1370"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giusto_de'_Menabuoi",
+          "excerpt": "Tra il 1375 e il 1378 eseguì la decorazione ad affresco del Battistero di Padova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giusto-de-menabuoi-003",
+      "artist_id": "giusto-de-menabuoi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

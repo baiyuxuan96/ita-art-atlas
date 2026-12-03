@@ -1,0 +1,87 @@
+{
+  "artist_id": "barocci",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Birth year 1528 or 1535.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1548,
+      "end_year": 1548,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "education",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Went to Rome with his uncle Bartolomeo Genga; worked in the Zuccari studio.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Barocci",
+          "excerpt": "then in 1548 to Rome, where he worked in the pre-eminent studio of the day"
+        }
+      ],
+      "notes": "",
+      "episode_id": "barocci-001",
+      "artist_id": "barocci"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1561,
+      "end_year": 1563,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Frescoes in the Casino of Pius IV; left Rome in 1563 believing himself fatally ill.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Federico_Barocci",
+          "excerpt": "dove ritornò in seguito incaricato di partecipare alla realizzazione degli affreschi del Casino di Pio IV Medici nel 1561"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Barocci",
+          "excerpt": "Fearing his illness was terminal, he left Rome in 1563"
+        }
+      ],
+      "notes": "",
+      "episode_id": "barocci-002",
+      "artist_id": "barocci"
+    },
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": 1565,
+      "end_year": 1612,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Retired to his native Urbino, working for patrons all over Italy; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Federico_Barocci",
+          "excerpt": "Ritornò alla sua natia Urbino nel 1565 in una sorta di volontario ritiro"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "barocci-003",
+      "artist_id": "barocci"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,172 @@
+{
+  "artist_id": "pisanello",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Birth (1380-1395) and death (1450-1455) are uncertain.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1422,
+      "end_year": 1422,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "In the service of Ludovico Gonzaga.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pisanello",
+          "excerpt": "In 1422, Pisanello was reported to be in Mantua in the service of young Ludovico Gonzaga"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pisanello-001",
+      "artist_id": "pisanello"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1424,
+      "end_year": 1424,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Again in Verona.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pisanello",
+          "excerpt": "Pisanello stayed again in Verona in 1424."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pisanello-002",
+      "artist_id": "pisanello"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1431,
+      "end_year": 1432,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Completed Gentile da Fabriano's frescoes in St John Lateran (destroyed).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pisanello",
+          "excerpt": "Pisanello completed the frescoes of his former master between 1431 and 1432."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pisanello-003",
+      "artist_id": "pisanello"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1433,
+      "end_year": 1438,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Verona.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pisanello",
+          "excerpt": "Pisanello returned to Verona between 1433 and 1438."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pisanello-004",
+      "artist_id": "pisanello"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1440,
+      "end_year": 1441,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Stay in Milan.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pisanello",
+          "excerpt": "After a stay in Milan between 1440 and 1441, Pisanello went back to Ferrara in 1441."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pisanello-005",
+      "artist_id": "pisanello"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1441,
+      "end_year": 1441,
+      "start_qualifier": "exact",
+      "end_qualifier": "at_least",
+      "event_type": "appointment",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Back at the Este court in Ferrara.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pisanello",
+          "excerpt": "Pisanello went back to Ferrara in 1441."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pisanello-006",
+      "artist_id": "pisanello"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1448,
+      "end_year": 1455,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Lived in Naples at the Aragonese court until the end of his life.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pisanello",
+          "excerpt": "From December 1448 until the end of his life he lived in Naples, where he enjoyed great repute at the Aragon court."
+        }
+      ],
+      "notes": "Wikidata gives Rome and Naples as places of death.",
+      "episode_id": "pisanello-007",
+      "artist_id": "pisanello"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

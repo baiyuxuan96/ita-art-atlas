@@ -1,0 +1,2034 @@
+{
+  "_doc": "Curated seed list. category A = born in present-day Italy; B = foreign-born, substantially active in Italy. Biographical facts are pulled from Wikidata by pipeline/fetch_wikidata.py; only selection decisions live here.",
+  "artists": [
+    {
+      "artist_id": "cimabue",
+      "enwiki": "Cimabue",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "mosaicist"
+      ],
+      "period": "medieval",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "giotto",
+      "enwiki": "Giotto",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "architect"
+      ],
+      "period": "medieval",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "duccio",
+      "enwiki": "Duccio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "simone-martini",
+      "enwiki": "Simone Martini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "nicola-pisano",
+      "enwiki": "Nicola Pisano",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "architect"
+      ],
+      "period": "medieval",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "arnolfo-di-cambio",
+      "enwiki": "Arnolfo di Cambio",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "architect"
+      ],
+      "period": "medieval",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "gentile-da-fabriano",
+      "enwiki": "Gentile da Fabriano",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "brunelleschi",
+      "enwiki": "Filippo Brunelleschi",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor",
+        "goldsmith"
+      ],
+      "period": "early_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "donatello",
+      "enwiki": "Donatello",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "masaccio",
+      "enwiki": "Masaccio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "fra-angelico",
+      "enwiki": "Fra Angelico",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "illuminator"
+      ],
+      "period": "early_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "piero-della-francesca",
+      "enwiki": "Piero della Francesca",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "mantegna",
+      "enwiki": "Andrea Mantegna",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "early_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "antonello-da-messina",
+      "enwiki": "Antonello da Messina",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "botticelli",
+      "enwiki": "Sandro Botticelli",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "leonardo",
+      "enwiki": "Leonardo da Vinci",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "sculptor",
+        "architect"
+      ],
+      "period": "high_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "michelangelo",
+      "enwiki": "Michelangelo",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "painter",
+        "architect"
+      ],
+      "period": "high_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "raphael",
+      "enwiki": "Raphael",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "architect"
+      ],
+      "period": "high_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "perugino",
+      "enwiki": "Pietro Perugino",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "titian",
+      "enwiki": "Titian",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "durer",
+      "enwiki": "Albrecht Dürer",
+      "category": "B",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "high_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "rosso-fiorentino",
+      "enwiki": "Rosso Fiorentino",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "giulio-romano",
+      "enwiki": "Giulio Romano",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "architect"
+      ],
+      "period": "late_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "cellini",
+      "enwiki": "Benvenuto Cellini",
+      "category": "A",
+      "disciplines": [
+        "goldsmith",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "vasari",
+      "enwiki": "Giorgio Vasari",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "architect"
+      ],
+      "period": "late_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "sofonisba-anguissola",
+      "enwiki": "Sofonisba Anguissola",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "lavinia-fontana",
+      "enwiki": "Lavinia Fontana",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "caravaggio",
+      "enwiki": "Caravaggio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "orazio-gentileschi",
+      "enwiki": "Orazio Gentileschi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "artemisia-gentileschi",
+      "enwiki": "Artemisia Gentileschi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "rubens",
+      "enwiki": "Peter Paul Rubens",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "van-dyck",
+      "enwiki": "Anthony van Dyck",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "poussin",
+      "enwiki": "Nicolas Poussin",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "bernini",
+      "enwiki": "Gian Lorenzo Bernini",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "architect"
+      ],
+      "period": "baroque",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "borromini",
+      "enwiki": "Francesco Borromini",
+      "category": "B",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "baroque",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "guido-reni",
+      "enwiki": "Guido Reni",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "luca-giordano",
+      "enwiki": "Luca Giordano",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "tiepolo",
+      "enwiki": "Giovanni Battista Tiepolo",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "eighteenth_century",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "canaletto",
+      "enwiki": "Canaletto",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "bellotto",
+      "enwiki": "Bernardo Bellotto",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "rosalba-carriera",
+      "enwiki": "Rosalba Carriera",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "kauffman",
+      "enwiki": "Angelica Kauffman",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "piranesi",
+      "enwiki": "Giovanni Battista Piranesi",
+      "category": "A",
+      "disciplines": [
+        "engraver",
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "canova",
+      "enwiki": "Antonio Canova",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "eighteenth_century",
+      "batch": "pilot"
+    },
+    {
+      "artist_id": "ambrogio-lorenzetti",
+      "enwiki": "Ambrogio Lorenzetti",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "pietro-lorenzetti",
+      "enwiki": "Pietro Lorenzetti",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "giovanni-pisano",
+      "enwiki": "Giovanni Pisano",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "architect"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "andrea-pisano",
+      "enwiki": "Andrea Pisano",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "architect",
+        "goldsmith"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "taddeo-gaddi",
+      "enwiki": "Taddeo Gaddi",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "architect"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "pietro-cavallini",
+      "enwiki": "Pietro Cavallini",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "mosaicist"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "orcagna",
+      "enwiki": "Orcagna",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "sculptor",
+        "architect"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "altichiero",
+      "enwiki": "Altichiero",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "lippo-memmi",
+      "enwiki": "Lippo Memmi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "tino-di-camaino",
+      "enwiki": "Tino di Camaino",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "architect"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "tommaso-da-modena",
+      "enwiki": "Tommaso da Modena",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "paolo-veneziano",
+      "enwiki": "Paolo Veneziano",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "benedetto-antelami",
+      "enwiki": "Benedetto Antelami",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "architect"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "bonanno-pisano",
+      "enwiki": "Bonanno Pisano",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "architect"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "wiligelmo",
+      "enwiki": "Wiligelmo",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "matteo-giovanetti",
+      "enwiki": "Matteo Giovanetti",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "giovanni-di-balduccio",
+      "enwiki": "Giovanni di Balduccio",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "vitale-da-bologna",
+      "enwiki": "Vitale da Bologna",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "guariento",
+      "enwiki": "Guariento di Arpo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "giusto-de-menabuoi",
+      "enwiki": "Giusto de' Menabuoi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "jacopo-torriti",
+      "enwiki": "Jacopo Torriti",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "mosaicist"
+      ],
+      "period": "medieval",
+      "batch": "phase4-1000-1400"
+    },
+    {
+      "artist_id": "uccello",
+      "enwiki": "Paolo Uccello",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "mosaicist"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "giovanni-bellini",
+      "enwiki": "Giovanni Bellini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "verrocchio",
+      "enwiki": "Andrea del Verrocchio",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "painter",
+        "goldsmith"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "signorelli",
+      "enwiki": "Luca Signorelli",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "alberti",
+      "enwiki": "Leon Battista Alberti",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "ghiberti",
+      "enwiki": "Lorenzo Ghiberti",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "goldsmith",
+        "architect"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "filippo-lippi",
+      "enwiki": "Filippo Lippi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "pisanello",
+      "enwiki": "Pisanello",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "goldsmith"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "gentile-bellini",
+      "enwiki": "Gentile Bellini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "jacopo-bellini",
+      "enwiki": "Jacopo Bellini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "ghirlandaio",
+      "enwiki": "Domenico Ghirlandaio",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "mosaicist"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "benozzo-gozzoli",
+      "enwiki": "Benozzo Gozzoli",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "andrea-del-castagno",
+      "enwiki": "Andrea del Castagno",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "cosimo-tura",
+      "enwiki": "Cosimo Tura",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "francesco-laurana",
+      "enwiki": "Francesco Laurana",
+      "category": "B",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "giorgio-da-sebenico",
+      "enwiki": "Giorgio da Sebenico",
+      "category": "B",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "luca-della-robbia",
+      "enwiki": "Luca della Robbia",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "michelozzo",
+      "enwiki": "Michelozzo",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "filarete",
+      "enwiki": "Filarete",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "fioravanti",
+      "enwiki": "Aristotele Fioravanti",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "colantonio",
+      "enwiki": "Niccolò Antonio Colantonio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "francesco-di-giorgio",
+      "enwiki": "Francesco di Giorgio Martini",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter",
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "melozzo",
+      "enwiki": "Melozzo da Forlì",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "foppa",
+      "enwiki": "Vincenzo Foppa",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "caterina-vigri",
+      "enwiki": "Catherine of Bologna",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "illuminator"
+      ],
+      "period": "early_renaissance",
+      "batch": "phase4-1400-1490"
+    },
+    {
+      "artist_id": "giorgione",
+      "enwiki": "Giorgione",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "bramante",
+      "enwiki": "Donato Bramante",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "pinturicchio",
+      "enwiki": "Pinturicchio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "filippino-lippi",
+      "enwiki": "Filippino Lippi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "piero-di-cosimo",
+      "enwiki": "Piero di Cosimo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "correggio",
+      "enwiki": "Antonio da Correggio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "sebastiano-del-piombo",
+      "enwiki": "Sebastiano del Piombo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "fra-bartolomeo",
+      "enwiki": "Fra Bartolomeo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "andrea-del-sarto",
+      "enwiki": "Andrea del Sarto",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "lotto",
+      "enwiki": "Lorenzo Lotto",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "carpaccio",
+      "enwiki": "Vittore Carpaccio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "cima",
+      "enwiki": "Giovanni Battista Cima da Conegliano",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "andrea-sansovino",
+      "enwiki": "Andrea Sansovino",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "architect"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "sodoma",
+      "enwiki": "Il Sodoma",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "peruzzi",
+      "enwiki": "Baldassare Peruzzi",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "marcantonio-raimondi",
+      "enwiki": "Marcantonio Raimondi",
+      "category": "A",
+      "disciplines": [
+        "engraver"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "properzia-de-rossi",
+      "enwiki": "Properzia de' Rossi",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "dosso-dossi",
+      "enwiki": "Dosso Dossi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "pordenone",
+      "enwiki": "Il Pordenone",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "palma-vecchio",
+      "enwiki": "Palma Vecchio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "torrigiano",
+      "enwiki": "Pietro Torrigiano",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "luini",
+      "enwiki": "Bernardino Luini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "gaudenzio-ferrari",
+      "enwiki": "Gaudenzio Ferrari",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "sculptor"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "gossaert",
+      "enwiki": "Jan Gossaert",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "melzi",
+      "enwiki": "Francesco Melzi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "phase4-1490-1530"
+    },
+    {
+      "artist_id": "tintoretto",
+      "enwiki": "Tintoretto",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "veronese",
+      "enwiki": "Paolo Veronese",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "parmigianino",
+      "enwiki": "Parmigianino",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "pontormo",
+      "enwiki": "Pontormo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "bronzino",
+      "enwiki": "Bronzino",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "barocci",
+      "enwiki": "Federico Barocci",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "el-greco",
+      "enwiki": "El Greco",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "bruegel",
+      "enwiki": "Pieter Bruegel the Elder",
+      "category": "B",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "giambologna",
+      "enwiki": "Giambologna",
+      "category": "B",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "clovio",
+      "enwiki": "Giulio Clovio",
+      "category": "B",
+      "disciplines": [
+        "illuminator",
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "stradanus",
+      "enwiki": "Stradanus",
+      "category": "B",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "palladio",
+      "enwiki": "Andrea Palladio",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "arcimboldo",
+      "enwiki": "Giuseppe Arcimboldo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "primaticcio",
+      "enwiki": "Francesco Primaticcio",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "architect",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "niccolo-dellabbate",
+      "enwiki": "Niccolò dell'Abbate",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "federico-zuccari",
+      "enwiki": "Federico Zuccari",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "architect"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "tibaldi",
+      "enwiki": "Pellegrino Tibaldi",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "architect"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600",
+      "display_name": "Pellegrino Tibaldi",
+      "display_name_reason": "Wikidata English label misspelt ('Pellegrini Tiballdi') at retrieval"
+    },
+    {
+      "artist_id": "cambiaso",
+      "enwiki": "Luca Cambiaso",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "vignola",
+      "enwiki": "Giacomo Barozzi da Vignola",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "jacopo-sansovino",
+      "enwiki": "Jacopo Sansovino",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "salviati",
+      "enwiki": "Francesco Salviati (painter)",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "jacopo-bassano",
+      "enwiki": "Jacopo Bassano",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "moroni",
+      "enwiki": "Giovanni Battista Moroni",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "plautilla-nelli",
+      "enwiki": "Plautilla Nelli",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "marietta-robusti",
+      "enwiki": "Marietta Robusti",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "barbara-longhi",
+      "enwiki": "Barbara Longhi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "diana-scultori",
+      "enwiki": "Diana Scultori",
+      "category": "A",
+      "disciplines": [
+        "engraver"
+      ],
+      "period": "late_renaissance",
+      "batch": "phase4-1530-1600"
+    },
+    {
+      "artist_id": "annibale-carracci",
+      "enwiki": "Annibale Carracci",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "agostino-carracci",
+      "enwiki": "Agostino Carracci",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "ludovico-carracci",
+      "enwiki": "Ludovico Carracci",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "pietro-da-cortona",
+      "enwiki": "Pietro da Cortona",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "architect"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "guercino",
+      "enwiki": "Guercino",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "salvator-rosa",
+      "enwiki": "Salvator Rosa",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "algardi",
+      "enwiki": "Alessandro Algardi",
+      "category": "A",
+      "disciplines": [
+        "sculptor",
+        "architect"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "pozzo",
+      "enwiki": "Andrea Pozzo",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "architect"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "claude-lorrain",
+      "enwiki": "Claude Lorrain",
+      "category": "B",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "velazquez",
+      "enwiki": "Diego Velázquez",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "ribera",
+      "enwiki": "Jusepe de Ribera",
+      "category": "B",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "vouet",
+      "enwiki": "Simon Vouet",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "honthorst",
+      "enwiki": "Gerard van Honthorst",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "elsheimer",
+      "enwiki": "Adam Elsheimer",
+      "category": "B",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "duquesnoy",
+      "enwiki": "François Duquesnoy",
+      "category": "B",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "elisabetta-sirani",
+      "enwiki": "Elisabetta Sirani",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "fede-galizia",
+      "enwiki": "Fede Galizia",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "giovanna-garzoni",
+      "enwiki": "Giovanna Garzoni",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "illuminator"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "plautilla-bricci",
+      "enwiki": "Plautilla Bricci",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "domenichino",
+      "enwiki": "Domenichino",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "mattia-preti",
+      "enwiki": "Mattia Preti",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "maratta",
+      "enwiki": "Carlo Maratta",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "gaulli",
+      "enwiki": "Giovanni Battista Gaulli",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "bernardo-strozzi",
+      "enwiki": "Bernardo Strozzi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "lanfranco",
+      "enwiki": "Giovanni Lanfranco",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "guarini",
+      "enwiki": "Guarino Guarini",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "baroque",
+      "batch": "phase4-1600-1700"
+    },
+    {
+      "artist_id": "guardi",
+      "enwiki": "Francesco Guardi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "batoni",
+      "enwiki": "Pompeo Batoni",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "crespi",
+      "enwiki": "Giuseppe Maria Crespi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "panini",
+      "enwiki": "Giovanni Paolo Panini",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "solimena",
+      "enwiki": "Francesco Solimena",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "sebastiano-ricci",
+      "enwiki": "Sebastiano Ricci",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "amigoni",
+      "enwiki": "Jacopo Amigoni",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "pellegrini",
+      "enwiki": "Giovanni Antonio Pellegrini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "zuccarelli",
+      "enwiki": "Francesco Zuccarelli",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "domenico-tiepolo",
+      "enwiki": "Giovanni Domenico Tiepolo",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "carlevarijs",
+      "enwiki": "Luca Carlevarijs",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "piazzetta",
+      "enwiki": "Giovanni Battista Piazzetta",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "pietro-longhi",
+      "enwiki": "Pietro Longhi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "giulia-lama",
+      "enwiki": "Giulia Lama",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "castiglione",
+      "enwiki": "Giuseppe Castiglione (Jesuit painter)",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "quarenghi",
+      "enwiki": "Giacomo Quarenghi",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "bacciarelli",
+      "enwiki": "Marcello Bacciarelli",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "juvarra",
+      "enwiki": "Filippo Juvarra",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "vanvitelli",
+      "enwiki": "Luigi Vanvitelli",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "giaquinto",
+      "enwiki": "Corrado Giaquinto",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "nasoni",
+      "enwiki": "Nicolau Nasoni",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "morandi-manzolini",
+      "enwiki": "Anna Morandi Manzolini",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "maria-cosway",
+      "enwiki": "Maria Cosway",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "engraver"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "mengs",
+      "enwiki": "Anton Raphael Mengs",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "jacques-louis-david",
+      "enwiki": "Jacques-Louis David",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "van-wittel",
+      "enwiki": "Gaspar van Wittel",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    },
+    {
+      "artist_id": "gavin-hamilton",
+      "enwiki": "Gavin Hamilton (artist)",
+      "category": "B",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "phase4-1700-1799"
+    }
+  ]
+}

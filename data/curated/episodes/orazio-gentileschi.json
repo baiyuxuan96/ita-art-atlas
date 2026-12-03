@@ -1,0 +1,111 @@
+{
+  "artist_id": "orazio-gentileschi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1576,
+      "end_year": 1621,
+      "start_qualifier": "between",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Rome in 1576 or 1578; career there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Orazio_Gentileschi",
+          "excerpt": "after moving to Rome in either 1576 or 1578"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Orazio_Gentileschi",
+          "excerpt": "In 1612 he was again called to the Tribunal of Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "orazio-gentileschi-001",
+      "artist_id": "orazio-gentileschi"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1621,
+      "end_year": 1624,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Moved to Genoa at the invitation of Giovanni Antonio Sauli.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Orazio_Gentileschi",
+          "excerpt": "In 1621, Gentileschi moved to Genoa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "orazio-gentileschi-002",
+      "artist_id": "orazio-gentileschi"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1624,
+      "end_year": 1626,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "At the court of Marie de' Medici.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Orazio_Gentileschi",
+          "excerpt": "In the summer or autumn of 1624, Gentileschi left Genoa for Paris, and the court of the Queen Mother, Marie de' Medici."
+        }
+      ],
+      "notes": "",
+      "episode_id": "orazio-gentileschi-003",
+      "artist_id": "orazio-gentileschi"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1626,
+      "end_year": 1639,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "In England in the Duke of Buckingham's household, then at court; died in London.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Orazio_Gentileschi",
+          "excerpt": "In 1626, Gentileschi, accompanied by his three sons, left France for England"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Orazio_Gentileschi",
+          "excerpt": "Gentileschi died in London on 7 February 1639"
+        }
+      ],
+      "notes": "",
+      "episode_id": "orazio-gentileschi-004",
+      "artist_id": "orazio-gentileschi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

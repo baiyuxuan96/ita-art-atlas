@@ -1,0 +1,83 @@
+{
+  "artist_id": "primaticcio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1526,
+      "end_year": 1530,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Pupil and collaborator of Giulio Romano at Palazzo Te.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Primaticcio",
+          "excerpt": "Allievo di Giulio Romano, del quale fu collaboratore nella decorazione del Palazzo Te a Mantova, tra il 1526 e il 1530"
+        }
+      ],
+      "notes": "",
+      "episode_id": "primaticcio-001",
+      "artist_id": "primaticcio"
+    },
+    {
+      "place_id": "fontainebleau",
+      "place_name_in_source": null,
+      "start_year": 1532,
+      "end_year": 1570,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Invited by Francis I to Fontainebleau; led the decoration after Rosso's death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Primaticcio",
+          "excerpt": "Nel 1532, ancora ventottenne, si recò al castello di Fontainebleau su invito del re Francesco I di Francia"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "Died in Paris (Wikidata gives 1560 or 1570).",
+      "episode_id": "primaticcio-002",
+      "artist_id": "primaticcio"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1540,
+      "end_year": 1540,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Sent to Rome by the king to make casts of the Belvedere statues.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Primaticcio",
+          "excerpt": "Nel 1540 si recò a Roma su incarico del re per ricavare calchi dalla collezione di statue del Cortile del Belvedere."
+        }
+      ],
+      "notes": "",
+      "episode_id": "primaticcio-003",
+      "artist_id": "primaticcio"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

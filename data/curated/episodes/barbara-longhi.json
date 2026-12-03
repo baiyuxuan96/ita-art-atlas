@@ -1,0 +1,37 @@
+{
+  "artist_id": "barbara-longhi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "ravenna",
+      "place_name_in_source": null,
+      "start_year": 1552,
+      "end_year": 1638,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Born in Ravenna, where she spent her entire life working in her father's workshop.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barbara_Longhi",
+          "excerpt": "Barbara Longhi was born on 21 September 1552 in the northern Italian city of Ravenna, where she spent her entire life."
+        },
+        {
+          "wikidata_property": "P570"
+        }
+      ],
+      "notes": "",
+      "episode_id": "barbara-longhi-001",
+      "artist_id": "barbara-longhi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

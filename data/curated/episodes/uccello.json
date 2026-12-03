@@ -1,0 +1,203 @@
+{
+  "artist_id": "uccello",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "His daughter Antonia Uccello (1456-1491), a Carmelite nun recorded as a painter, has no Wikipedia article of her own; she is a candidate for future research.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1412,
+      "end_year": 1416,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Apprenticed to Lorenzo Ghiberti; joined the painters' guilds (1414, 1415).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Uccello",
+          "excerpt": "From 1412 until 1416 he was apprenticed to the famous sculptor Lorenzo Ghiberti."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Uccello",
+          "excerpt": "in 1415, he joined the official painter's guild of Florence Arte dei Medici e degli Speziali"
+        }
+      ],
+      "notes": "",
+      "episode_id": "uccello-001",
+      "artist_id": "uccello"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1425,
+      "end_year": 1430,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Mosaics (lost) for the façade of San Marco.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Uccello",
+          "excerpt": "In 1425, Uccello travelled to Venice, where he worked on the mosaics for the façade of San Marco"
+        }
+      ],
+      "notes": "End bounded by his return to Florence in 1431.",
+      "episode_id": "uccello-002",
+      "artist_id": "uccello"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1431,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Possible visit to Rome with Donatello.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Uccello",
+          "excerpt": "Some suggest he visited Rome with his friend Donatello before returning to Florence in 1431."
+        }
+      ],
+      "notes": "",
+      "episode_id": "uccello-003",
+      "artist_id": "uccello"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1431,
+      "end_year": 1465,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Florence; the base for his later career.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Uccello",
+          "excerpt": "before returning to Florence in 1431"
+        }
+      ],
+      "notes": "End bounded by the Urbino stay; absences in Prato and Padua.",
+      "episode_id": "uccello-004",
+      "artist_id": "uccello"
+    },
+    {
+      "place_id": "prato",
+      "place_name_in_source": null,
+      "start_year": 1435,
+      "end_year": 1440,
+      "start_qualifier": "after",
+      "end_qualifier": "circa",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Likely visit to Prato for the Cappella dell'Assunta frescoes (attributed).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Uccello",
+          "excerpt": "so he likely visited nearby Prato sometime between 1435 and 14"
+        }
+      ],
+      "notes": "",
+      "episode_id": "uccello-005",
+      "artist_id": "uccello"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1444,
+      "end_year": 1445,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "At work in Padua; returned in 1445 at Donatello's invitation.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Uccello",
+          "excerpt": "In 1444 he was also at work in Padua, and he travelled to Padua again in 1445 at Donatello's invitation."
+        }
+      ],
+      "notes": "",
+      "episode_id": "uccello-006",
+      "artist_id": "uccello"
+    },
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": 1465,
+      "end_year": 1469,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Worked for the Confraternity of Corpus Domini with his son Donato.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Uccello",
+          "excerpt": "From 1465 to 1469, Uccello was in Urbino with his son Donato"
+        }
+      ],
+      "notes": "",
+      "episode_id": "uccello-007",
+      "artist_id": "uccello"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1469,
+      "end_year": 1475,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Florentine tax return of 1469; died at the hospital of Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Uccello",
+          "excerpt": "In his Florentine tax return of August 1469"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Uccello",
+          "excerpt": "died shortly afterwards on 10 December 1475 at the hospital of Florence"
+        }
+      ],
+      "notes": "",
+      "episode_id": "uccello-008",
+      "artist_id": "uccello"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

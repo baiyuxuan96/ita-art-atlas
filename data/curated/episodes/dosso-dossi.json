@@ -1,0 +1,106 @@
+{
+  "artist_id": "dosso-dossi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1510,
+      "end_year": 1510,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "In Gonzaga service in Mantua.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Dosso_Dossi",
+          "excerpt": "Nel 1510 si trovava a Mantova al servizio dei Gonzaga"
+        }
+      ],
+      "notes": "",
+      "episode_id": "dosso-dossi-001",
+      "artist_id": "dosso-dossi"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1514,
+      "end_year": 1542,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Court painter at Ferrara until his death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Dosso_Dossi",
+          "excerpt": "nel 1514 fu nominato pittore di corte a Ferrara"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "dosso-dossi-002",
+      "artist_id": "dosso-dossi"
+    },
+    {
+      "place_id": "pesaro",
+      "place_name_in_source": null,
+      "start_year": 1530,
+      "end_year": 1530,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoes in the Villa Imperiale for the Della Rovere.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Dosso_Dossi",
+          "excerpt": "Verso il 1530, per i Della Rovere, affrescò la Villa Imperiale di Pesaro."
+        }
+      ],
+      "notes": "",
+      "episode_id": "dosso-dossi-003",
+      "artist_id": "dosso-dossi"
+    },
+    {
+      "place_id": "trento",
+      "place_name_in_source": null,
+      "start_year": 1531,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Over a year frescoing some twenty rooms of the Castello del Buonconsiglio for Bernardo Cles.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Dosso_Dossi",
+          "excerpt": "Nel 1531 Il Principe Vescovo di Trento Bernardo Cles richiese ad Alfonso d'Este l'attività del Dosso, che per oltre un anno attese alla decorazione ad affresco"
+        }
+      ],
+      "notes": "",
+      "episode_id": "dosso-dossi-004",
+      "artist_id": "dosso-dossi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

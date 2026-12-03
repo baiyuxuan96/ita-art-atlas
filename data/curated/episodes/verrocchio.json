@@ -1,0 +1,101 @@
+{
+  "artist_id": "verrocchio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1467,
+      "end_year": 1483,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Workshop in Florence (Leonardo, Lorenzo di Credi among apprentices).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Verrocchio",
+          "excerpt": "His workshop was in Florence where he was a member of the Guild of St Luke."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Verrocchio",
+          "excerpt": "In 1467 the Tribunale della Mercanzia, the judicial organ of the Guilds in Florence, commissioned from Verrocchio"
+        }
+      ],
+      "notes": "Dates bracketed by the 1467 Mercanzia commission and the 1483 Colleoni contract.",
+      "episode_id": "verrocchio-001",
+      "artist_id": "verrocchio"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1472,
+      "end_year": 1472,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Journey to Rome (Tornabuoni monument relief).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Verrocchio",
+          "excerpt": "In the early 1470s he made a voyage to Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "verrocchio-002",
+      "artist_id": "verrocchio"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1483,
+      "end_year": 1488,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Opened a workshop in Venice for the Colleoni monument; died there.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Verrocchio",
+          "excerpt": "At the end of his life, Verrocchio opened a new workshop in Venice, where he was working on the statue of Bartolomeo Colleoni"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Verrocchio",
+          "excerpt": "The three models were exhibited in Venice in 1483 and the contract was awarded to Verrocchio."
+        }
+      ],
+      "notes": "",
+      "episode_id": "verrocchio-003",
+      "artist_id": "verrocchio"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "pistoia",
+      "year": 1474,
+      "kind": "commission",
+      "description": "Forteguerri monument, Pistoia Cathedral (unfinished).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Verrocchio",
+          "excerpt": "In 1474 he executed the Funerary Monument to Cardinal Niccolo Forteguerri for the Cathedral of Pistoia"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

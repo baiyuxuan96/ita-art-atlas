@@ -1,0 +1,107 @@
+{
+  "artist_id": "guardi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1716,
+      "end_year": 1735,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Family workshop, inherited by his brothers after the father's death in 1716.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Guardi",
+          "excerpt": "later inheriting the family workshop after the father's death in 1716"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guardi-001",
+      "artist_id": "guardi"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1735,
+      "end_year": 1743,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In the workshop of Michele Marieschi.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Guardi",
+          "excerpt": "In 1735, Guardi moved to the workshop of Michele Marieschi, where he remained until 1743."
+        }
+      ],
+      "notes": "",
+      "episode_id": "guardi-002",
+      "artist_id": "guardi"
+    },
+    {
+      "place_id": "murano",
+      "place_name_in_source": null,
+      "start_year": 1763,
+      "end_year": 1763,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Miracle of a Dominican Saint for San Pietro Martire.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Guardi",
+          "excerpt": "In 1763 he worked in Murano, in the church of San Pietro Martire"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guardi-003",
+      "artist_id": "guardi"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1782,
+      "end_year": 1793,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Commissioned by the Venetian government (1782); died at Campiello de la Madona, Cannaregio.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Guardi",
+          "excerpt": "In 1782, Guardi was commissioned by the Venetian government six canvases to celebrate the visit of the Russian Grand Dukes"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Guardi",
+          "excerpt": "Guardi died at Campiello de la Madona in Cannaregio (Venice) in 1793."
+        }
+      ],
+      "notes": "",
+      "episode_id": "guardi-004",
+      "artist_id": "guardi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

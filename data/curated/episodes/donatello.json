@@ -1,0 +1,297 @@
+{
+  "artist_id": "donatello",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1403,
+      "end_year": 1404,
+      "start_qualifier": "circa",
+      "end_qualifier": "at_least",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Study trip to Rome with Brunelleschi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "they seem to have left for Rome together, staying until at least the next year"
+        }
+      ],
+      "notes": "Departure 'late 1402, or early 1403'.",
+      "episode_id": "donatello-001",
+      "artist_id": "donatello"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1404,
+      "end_year": 1407,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Apprentice, then salaried assistant, in Lorenzo Ghiberti's workshop.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "Donatello is recorded as working as an apprentice, and for the last few months on a salary, in the studio of Lorenzo Ghiberti in 1404-1407"
+        }
+      ],
+      "notes": "",
+      "episode_id": "donatello-002",
+      "artist_id": "donatello"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1407,
+      "end_year": 1430,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Long period of steady work and residence in Florence.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "after a long period of steady work and residence in Florence after his return from Rome"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "A factor in the delay was probably Donatello's travelling, which increased from about 1430"
+        }
+      ],
+      "notes": "",
+      "episode_id": "donatello-003",
+      "artist_id": "donatello"
+    },
+    {
+      "place_id": "lucca",
+      "place_name_in_source": null,
+      "start_year": 1430,
+      "end_year": 1430,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Worked with Brunelleschi on a defensive dyke and wall at Lucca.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "In 1430, he worked with Brunelleschi at Lucca on the construction of a defensive dyke and wall"
+        }
+      ],
+      "notes": "",
+      "episode_id": "donatello-004",
+      "artist_id": "donatello"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1430,
+      "end_year": 1430,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Visited Pisa.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "later in the year visited Pisa, Lucca again and finished the year in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "donatello-005",
+      "artist_id": "donatello"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1430,
+      "end_year": 1433,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Spent much of his time in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "finished the year in Rome, where he spent much of his time until 1433."
+        }
+      ],
+      "notes": "",
+      "episode_id": "donatello-006",
+      "artist_id": "donatello"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1443,
+      "end_year": 1453,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Called to Padua for the Gattamelata monument; based there ten years, with visits to Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "In 1443, Donatello was called to Padua by the heirs of the famous condottiere Erasmo da Narni"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "Donatello was based in Padua for ten years, though he returned to Florence soon after the Gattamelata was finally in place in 1453."
+        }
+      ],
+      "notes": "",
+      "episode_id": "donatello-007",
+      "artist_id": "donatello"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1450,
+      "end_year": 1450,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Visited Mantua for a commission that came to nothing.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "in 1450 is recorded visiting Mantua and Modena for commissions that never came off"
+        }
+      ],
+      "notes": "",
+      "episode_id": "donatello-008",
+      "artist_id": "donatello"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1450,
+      "end_year": 1450,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Visited Modena for a commission that came to nothing.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "in 1450 is recorded visiting Mantua and Modena for commissions that never came off"
+        }
+      ],
+      "notes": "",
+      "episode_id": "donatello-009",
+      "artist_id": "donatello"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1457,
+      "end_year": 1461,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Active in and for Siena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "Between 1457 and 1461, Donatello was active in and for Siena"
+        }
+      ],
+      "notes": "'In and for' leaves the extent of physical presence open.",
+      "episode_id": "donatello-010",
+      "artist_id": "donatello"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1461,
+      "end_year": 1466,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Remained in Florence until his death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "After returning from Siena he remained in Florence until his death on 13 December 1466."
+        }
+      ],
+      "notes": "",
+      "episode_id": "donatello-011",
+      "artist_id": "donatello"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "naples",
+      "year": 1427,
+      "kind": "commission",
+      "description": "Brancacci funerary monument for Sant'Angelo a Nilo, Naples (made in partnership with Michelozzo).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "the partnership took on the funerary monument of Cardinal Rainaldo Brancacci"
+        }
+      ]
+    },
+    {
+      "place_id": "ferrara",
+      "year": 1451,
+      "kind": "commission",
+      "description": "Paid by the Bishop of Ferrara for an unfinished work.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donatello",
+          "excerpt": "in 1451 he was paid by the Bishop of Ferrara for a work he never finished."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

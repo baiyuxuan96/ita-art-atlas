@@ -1,0 +1,64 @@
+{
+  "artist_id": "rosso-fiorentino",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1523,
+      "end_year": 1527,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Rome; left after the Sack of 1527.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rosso_Fiorentino",
+          "excerpt": "In late 1523, Rosso moved to Rome"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Rosso_Fiorentino",
+          "excerpt": "Fleeing Rome after the Sacking of 1527"
+        }
+      ],
+      "notes": "",
+      "episode_id": "rosso-fiorentino-001",
+      "artist_id": "rosso-fiorentino"
+    },
+    {
+      "place_id": "fontainebleau",
+      "place_name_in_source": null,
+      "start_year": 1530,
+      "end_year": 1540,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Position at the court of Francis I, remaining until his death.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rosso_Fiorentino",
+          "excerpt": "Rosso eventually went to France where he secured a position at the court of Francis I in 1530, remaining there until his death."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "The text says 'France'/'court of Francis I'; Fontainebleau is his Wikidata place of death. 1527-1530 movements are not recorded here.",
+      "episode_id": "rosso-fiorentino-002",
+      "artist_id": "rosso-fiorentino"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

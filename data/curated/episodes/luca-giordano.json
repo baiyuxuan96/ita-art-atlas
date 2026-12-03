@@ -1,0 +1,230 @@
+{
+  "artist_id": "luca-giordano",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1650,
+      "end_year": 1652,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Apprenticed to Jusepe de Ribera.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Giordano",
+          "excerpt": "In around 1650 he was apprenticed to Ribera on the recommendation of the viceroy of Naples"
+        }
+      ],
+      "notes": "",
+      "episode_id": "luca-giordano-001",
+      "artist_id": "luca-giordano"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1652,
+      "end_year": 1653,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "First journey to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Giordano",
+          "excerpt": "About 1652 Giordano made his first journey to Rome."
+        }
+      ],
+      "notes": "",
+      "episode_id": "luca-giordano-002",
+      "artist_id": "luca-giordano"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1653,
+      "end_year": 1682,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Naples; joined the painters' confraternity 1665.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Giordano",
+          "excerpt": "In 1653 Giordano returned to Naples"
+        }
+      ],
+      "notes": "Includes travels to Florence and Venice in 1665.",
+      "episode_id": "luca-giordano-003",
+      "artist_id": "luca-giordano"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1665,
+      "end_year": 1665,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Travelled to Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Giordano",
+          "excerpt": "he travelled to Florence and afterwards to Venice."
+        }
+      ],
+      "notes": "",
+      "episode_id": "luca-giordano-004",
+      "artist_id": "luca-giordano"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1665,
+      "end_year": 1665,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Travelled on to Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Giordano",
+          "excerpt": "he travelled to Florence and afterwards to Venice."
+        }
+      ],
+      "notes": "",
+      "episode_id": "luca-giordano-005",
+      "artist_id": "luca-giordano"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1682,
+      "end_year": 1686,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Fresco cycles in Florence (Corsini Chapel, Palazzo Medici-Riccardi).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Giordano",
+          "excerpt": "Early in 1682 Giordano himself arrived in Florence"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Giordano",
+          "excerpt": "Florence, 1682-1686"
+        }
+      ],
+      "notes": "",
+      "episode_id": "luca-giordano-006",
+      "artist_id": "luca-giordano"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1686,
+      "end_year": 1692,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Back in Naples.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Giordano",
+          "excerpt": "Giordano returned to Naples in 1686"
+        }
+      ],
+      "notes": "",
+      "episode_id": "luca-giordano-007",
+      "artist_id": "luca-giordano"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1692,
+      "end_year": 1702,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Court painter to Charles II of Spain.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Giordano",
+          "excerpt": "In 1692 Giordano went to Spain at the invitation of Charles II."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Giordano",
+          "excerpt": "On 8 February 1702 he left Madrid and returned to Naples"
+        }
+      ],
+      "notes": "",
+      "episode_id": "luca-giordano-008",
+      "artist_id": "luca-giordano"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1702,
+      "end_year": 1705,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Late work in Naples; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Giordano",
+          "excerpt": "Late work in Naples, 1702-1705"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Giordano",
+          "excerpt": "Giordano died in Naples in 1705."
+        }
+      ],
+      "notes": "",
+      "episode_id": "luca-giordano-009",
+      "artist_id": "luca-giordano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

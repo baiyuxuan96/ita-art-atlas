@@ -1,0 +1,88 @@
+{
+  "artist_id": "melzi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "The cited revision gives his birth as both 1491 and 1481. After 1519 he 'returned to Italy' (place not stated); Wikidata places his death at Vaprio d'Adda.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1507,
+      "end_year": 1513,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Pupil and companion of Leonardo, who stayed with the Melzi family; followed him in Milan.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Melzi",
+          "excerpt": "He accompanied the master painter to Milan, where the French governor of Milan Charles d'Amboise was Leonardo's patron"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Melzi",
+          "excerpt": "Leonardo returned to Milan for some time around 1505 and stayed with the Melzi family."
+        }
+      ],
+      "notes": "",
+      "episode_id": "melzi-001",
+      "artist_id": "melzi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1516,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Left Milan for Rome with Leonardo on 24 September 1513.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Melzi",
+          "excerpt": "I left Milan for Rome on the 24th day of September 1513, with Giovanni Boltraffio, Francesco de' Melzi"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Melzi",
+          "excerpt": "After three years in Rome, Francesco accompanied Leonardo to France in 1516"
+        }
+      ],
+      "notes": "",
+      "episode_id": "melzi-002",
+      "artist_id": "melzi"
+    },
+    {
+      "place_id": "amboise",
+      "place_name_in_source": null,
+      "start_year": 1516,
+      "end_year": 1519,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "With Leonardo at the Château de Cloux (Clos Lucé), Amboise.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Melzi",
+          "excerpt": "Francesco accompanied Leonardo to France in 1516 where they stayed in the Chateau de Cloux in Amboise."
+        }
+      ],
+      "notes": "",
+      "episode_id": "melzi-003",
+      "artist_id": "melzi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,61 @@
+{
+  "artist_id": "jacques-louis-david",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born in Paris: foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1775,
+      "end_year": 1780,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Pensionnaire at the French Academy in Rome with Joseph-Marie Vien.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacques-Louis_David",
+          "excerpt": "In October 1775 he made the journey to Italy with his mentor, Joseph-Marie Vien"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacques-Louis_David",
+          "excerpt": "In July 1780, he returned to Paris."
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacques-louis-david-001",
+      "artist_id": "jacques-louis-david"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1780,
+      "end_year": 1799,
+      "start_qualifier": "exact",
+      "end_qualifier": "at_least",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Paris (revolutionary career).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacques-Louis_David",
+          "excerpt": "In July 1780, he returned to Paris."
+        }
+      ],
+      "notes": "Truncated at the end of the project's time span; a later Roman stay (1784) and exile in Brussels are not curated here.",
+      "episode_id": "jacques-louis-david-002",
+      "artist_id": "jacques-louis-david"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,103 @@
+{
+  "artist_id": "mengs",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born at Ústí nad Labem (Bohemia): foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1741,
+      "end_year": 1749,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Family moved from Dresden to Rome.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anton_Raphael_Mengs",
+          "excerpt": "In 1741, Ismael moved his family from Dresden to Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mengs-001",
+      "artist_id": "mengs"
+    },
+    {
+      "place_id": "dresden",
+      "place_name_in_source": null,
+      "start_year": 1749,
+      "end_year": 1749,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Appointed first painter to the Elector of Saxony, while continuing to spend much time in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anton_Raphael_Mengs",
+          "excerpt": "In 1749, Anton Raphael Mengs was appointed the first painter to Frederick Augustus, Elector of Saxony"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mengs-002",
+      "artist_id": "mengs"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1761,
+      "end_year": 1761,
+      "start_qualifier": "exact",
+      "end_qualifier": "at_least",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First of two invitations from Charles III to Madrid.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anton_Raphael_Mengs",
+          "excerpt": "On two occasions he accepted invitations from Charles III of Spain to go to Madrid, first in 1761."
+        }
+      ],
+      "notes": "",
+      "episode_id": "mengs-003",
+      "artist_id": "mengs"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1777,
+      "end_year": 1779,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned to Rome, where he died.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anton_Raphael_Mengs",
+          "excerpt": "After the completion of this work in 1777, Mengs returned to Rome, where he died two years later"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mengs-004",
+      "artist_id": "mengs"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,147 @@
+{
+  "artist_id": "tino-di-camaino",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "education",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Pupil of Giovanni Pisano during work on the Siena Cathedral façade.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tino_di_Camaino",
+          "excerpt": "He was a pupil of Giovanni Pisano, when the façade of the Cathedral of Siena was in progress."
+        }
+      ],
+      "notes": "",
+      "episode_id": "tino-di-camaino-001",
+      "artist_id": "tino-di-camaino"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1305,
+      "end_year": 1315,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Followed Giovanni Pisano to Pisa; font (1311-1312); capomaestro of the cathedral works and tomb of Henry VII (paid July 1315).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tino_di_Camaino",
+          "excerpt": "Later Tino followed his master to Pisa, where his first known commission he executed by himself was the altarpiece for the pisan patron saint Rainerius around 1305."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tino_di_Camaino",
+          "excerpt": "in July 1315 a receipt documents his almost full payment (375 out of 400 lire)"
+        }
+      ],
+      "notes": "The cited revision says Giovanni Pisano died 'in 1914' - an evident typo for c. 1314.",
+      "episode_id": "tino-di-camaino-002",
+      "artist_id": "tino-di-camaino"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1318,
+      "end_year": 1318,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "confirmed",
+      "description": "Documented working with his father at Siena Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tino_di_Camaino",
+          "excerpt": "with whom he is documented to have worked with at Siena Cathedral in 1318"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tino-di-camaino-003",
+      "artist_id": "tino-di-camaino"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1322,
+      "end_year": 1322,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Worked on the Pisa Baptistery.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tino_di_Camaino",
+          "excerpt": "in 1322 he had worked on Pisa Baptistery"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tino-di-camaino-004",
+      "artist_id": "tino-di-camaino"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1323,
+      "end_year": 1337,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked for King Robert of Anjou; died in Naples.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tino_di_Camaino",
+          "excerpt": "From 1323 he worked in Naples, under King Robert of Anjou."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tino_di_Camaino",
+          "excerpt": "Tino di Camaino died in Naples around 1337."
+        }
+      ],
+      "notes": "",
+      "episode_id": "tino-di-camaino-005",
+      "artist_id": "tino-di-camaino"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "florence",
+      "year": 1323,
+      "kind": "commission",
+      "description": "Tomb of Bishop Antonio d'Orso, Florence Cathedral.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tino_di_Camaino",
+          "excerpt": "the monumental tomb of Bishop Antonio d'Orso (1323)"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

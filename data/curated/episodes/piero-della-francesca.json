@@ -1,0 +1,126 @@
+{
+  "artist_id": "piero-della-francesca",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "sansepolcro",
+      "place_name_in_source": null,
+      "start_year": 1432,
+      "end_year": 1438,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Probably apprenticed to the local painter Antonio d'Anghiari.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Piero_della_Francesca",
+          "excerpt": "He was most probably apprenticed to the local painter Antonio di Giovanni d'Anghiari, because in documents about payments it is noted that he was working with Antonio in 1432 and May 1438."
+        }
+      ],
+      "notes": "",
+      "episode_id": "piero-della-francesca-001",
+      "artist_id": "piero-della-francesca"
+    },
+    {
+      "place_id": "sansepolcro",
+      "place_name_in_source": null,
+      "start_year": 1442,
+      "end_year": 1442,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned home and was elected to the City Council.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Piero_della_Francesca",
+          "excerpt": "Piero returned to his hometown in 1442 and was elected to the City Council of Sansepolcro."
+        }
+      ],
+      "notes": "",
+      "episode_id": "piero-della-francesca-002",
+      "artist_id": "piero-della-francesca"
+    },
+    {
+      "place_id": "arezzo",
+      "place_name_in_source": null,
+      "start_year": 1452,
+      "end_year": 1452,
+      "start_qualifier": "exact",
+      "end_qualifier": "at_least",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Called to paint the frescoes of San Francesco, Arezzo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Piero_della_Francesca",
+          "excerpt": "In 1452, Piero della Francesca was called to Arezzo to replace Bicci di Lorenzo"
+        }
+      ],
+      "notes": "The fresco cycle took years; only the start is dated here.",
+      "episode_id": "piero-della-francesca-003",
+      "artist_id": "piero-della-francesca"
+    },
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "appointment",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Commissions for Duke Federico da Montefeltro in Urbino.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Piero_della_Francesca",
+          "excerpt": "At some point, Giovanni Santi invited Piero to Urbino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "piero-della-francesca-004",
+      "artist_id": "piero-della-francesca"
+    },
+    {
+      "place_id": "sansepolcro",
+      "place_name_in_source": null,
+      "start_year": 1487,
+      "end_year": 1492,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Made his will in 1487; died in his house in Sansepolcro.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Piero_della_Francesca",
+          "excerpt": "he died five years later, on 12 October 1492, in his own house in Sansepolcro"
+        }
+      ],
+      "notes": "Start is the date of his will; residence during these years is inferred.",
+      "episode_id": "piero-della-francesca-005",
+      "artist_id": "piero-della-francesca"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,84 @@
+{
+  "artist_id": "pietro-cavallini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1293,
+      "end_year": 1293,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Frescoes in Santa Cecilia in Trastevere (generally dated 1293).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Cavallini",
+          "excerpt": "Con questi affreschi (generalmente datati 1293, quando vi lavorava ancora Arnolfo ad un altro ciborio)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-cavallini-001",
+      "artist_id": "pietro-cavallini"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1308,
+      "end_year": 1317,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "At the Angevin court of Charles II; Brancaccio chapel (1308), Santa Maria Donnaregina (1317).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Cavallini",
+          "excerpt": "Intorno al 1308, Pietro Cavallini si trovò a Napoli presso Carlo II d'Angiò"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Cavallini",
+          "excerpt": "Cavallini lavorò alla cappella Brancaccio in San Domenico Maggiore nel 1308 e a Santa Maria Donnaregina nel 1317"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-cavallini-002",
+      "artist_id": "pietro-cavallini"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1321,
+      "end_year": 1330,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Back in Rome before 1325; façade mosaics of San Paolo fuori le mura from 1321.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Cavallini",
+          "excerpt": "Tornò a Roma sicuramente prima del 1325, nel 1321 iniziò la decorazione esterna della Basilica di San Paolo fuori le mura"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-cavallini-003",
+      "artist_id": "pietro-cavallini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

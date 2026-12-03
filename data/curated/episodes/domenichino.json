@@ -1,0 +1,129 @@
+{
+  "artist_id": "domenichino",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1602,
+      "end_year": 1617,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Left Bologna for Rome; apprentice in Annibale Carracci's workshop (San Luigi dei Francesi frescoes 1612-1615).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenichino",
+          "excerpt": "He left Bologna for Rome in 1602"
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenichino-001",
+      "artist_id": "domenichino"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1617,
+      "end_year": 1621,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Absent from Rome, working in Bologna and Fano.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenichino",
+          "excerpt": "From 1617 until 1621, Domenichino was absent from Rome, working in Bologna and at Fano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenichino-002",
+      "artist_id": "domenichino"
+    },
+    {
+      "place_id": "fano",
+      "place_name_in_source": null,
+      "start_year": 1618,
+      "end_year": 1619,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Nolfi chapel frescoes, Fano Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenichino",
+          "excerpt": "during 1618-19 he frescoed the Nolfi chapel of the Fano Cathedral"
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenichino-003",
+      "artist_id": "domenichino"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1621,
+      "end_year": 1631,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned under Gregory XV; Papal Architect; Sant'Andrea della Valle.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenichino",
+          "excerpt": "With the election of a Bolognese pope (Gregory XV) in 1621, Domenichino returned to Rome."
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenichino-004",
+      "artist_id": "domenichino"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1631,
+      "end_year": 1641,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Left Rome for the Cappella del Tesoro commission in Naples; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenichino",
+          "excerpt": "Domenichino decided to leave the city in 1631 to take up the most prestigious, and very lucrative, commission in Naples"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenichino-005",
+      "artist_id": "domenichino"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,100 @@
+{
+  "artist_id": "masaccio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1422,
+      "end_year": 1427,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Documented in Florence from his enrolment as an independent master in the painters' guild; Brancacci Chapel frescoes from 1424.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Masaccio",
+          "excerpt": "he was not documented in the city until he joined the painters guild (the Arte de' Medici e Speziali) as an independent master on January 7, 1422"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Masaccio",
+          "excerpt": "Masaccio returned in 1427 to work again in the Carmine"
+        }
+      ],
+      "notes": "",
+      "episode_id": "masaccio-001",
+      "artist_id": "masaccio"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1423,
+      "end_year": 1423,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Travelled to Rome with Masolino (according to Vasari).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Masaccio",
+          "excerpt": "According to Vasari, at their prompting in 1423 Masaccio travelled to Rome with Masolino"
+        }
+      ],
+      "notes": "Single late source (Vasari).",
+      "episode_id": "masaccio-002",
+      "artist_id": "masaccio"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1428,
+      "end_year": 1428,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Died at the end of 1428 (Wikidata: in Rome).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Masaccio",
+          "excerpt": "Masaccio died at the end of 1428."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "The Wikipedia text gives the date; the place comes from Wikidata.",
+      "episode_id": "masaccio-003",
+      "artist_id": "masaccio"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "pisa",
+      "year": 1426,
+      "kind": "commission",
+      "description": "Pisa Altarpiece for the Carmine, Pisa.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Masaccio",
+          "excerpt": "On February 19, 1426, Masaccio was commissioned by Giuliano di Colino degli Scarsi da San Giusto"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

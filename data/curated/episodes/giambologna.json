@@ -1,0 +1,83 @@
+{
+  "artist_id": "giambologna",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born at Douai (Habsburg Netherlands, today France): foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1550,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "education",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Studied with Jacques Du Brœucq.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giambologna",
+          "excerpt": "After youthful studies in Antwerp with the architect-sculptor Jacques Du Brœucq"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giambologna-001",
+      "artist_id": "giambologna"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1550,
+      "end_year": 1553,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Italy and studied antique sculpture in Rome.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giambologna",
+          "excerpt": "he moved to Italy in 1550 and studied in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giambologna-002",
+      "artist_id": "giambologna"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1553,
+      "end_year": 1608,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Settled in Florence, his base for the rest of his life (Medici court sculptor).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giambologna",
+          "excerpt": "Giambologna spent his most productive years in Florence, where he had settled in 1553"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giambologna-003",
+      "artist_id": "giambologna"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,110 @@
+{
+  "artist_id": "annibale-carracci",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1582,
+      "end_year": 1595,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Opened the Carracci academy (Incamminati) with Agostino and Ludovico; Palazzo Fava and Magnani cycles.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "excerpt": "In 1582, the Annibale, Agostino, and Ludovico opened a painters' studio"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "excerpt": "From 1589 to 1592, the three Carracci brothers completed the frescoes on the Founding of Rome for Palazzo Magnani in Bologna."
+        }
+      ],
+      "notes": "",
+      "episode_id": "annibale-carracci-001",
+      "artist_id": "annibale-carracci"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1587,
+      "end_year": 1587,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Travelled to Parma.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "excerpt": "In 1587-88, Annibale is known to have travelled to Parma and then Venice, where he joined his brother Agostino."
+        }
+      ],
+      "notes": "",
+      "episode_id": "annibale-carracci-002",
+      "artist_id": "annibale-carracci"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1588,
+      "end_year": 1588,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Joined Agostino in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "excerpt": "In 1587-88, Annibale is known to have travelled to Parma and then Venice, where he joined his brother Agostino."
+        }
+      ],
+      "notes": "",
+      "episode_id": "annibale-carracci-003",
+      "artist_id": "annibale-carracci"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1595,
+      "end_year": 1609,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Went to Rome to decorate the Palazzo Farnese (Camerino, then Galleria); died in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "excerpt": "In November-December 1595, Annibale and Agostino traveled to Rome to begin decorating the Camerino"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "annibale-carracci-004",
+      "artist_id": "annibale-carracci"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

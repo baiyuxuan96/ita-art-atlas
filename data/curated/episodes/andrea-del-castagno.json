@@ -1,0 +1,88 @@
+{
+  "artist_id": "andrea-del-castagno",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1440,
+      "end_year": 1442,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Florence under Bernadetto de' Medici's protection.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Castagno",
+          "excerpt": "In 1440 he moved to Florence under the protection of Bernadetto de' Medici."
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-del-castagno-001",
+      "artist_id": "andrea-del-castagno"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1442,
+      "end_year": 1443,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes in San Zaccaria (San Tarasio chapel) and St Mark's.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Castagno",
+          "excerpt": "In 1442 he was in Venice where he executed frescoes in the San Tarasio Chapel of the church of San Zaccaria."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Castagno",
+          "excerpt": "leaving a fresco of the Death of the Virgin (1442-1443)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-del-castagno-002",
+      "artist_id": "andrea-del-castagno"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1445,
+      "end_year": 1457,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Florentine career: guild member 1445, Sant'Apollonia Last Supper (1447), Sant'Egidio (1451-1453), Santissima Annunziata (1455).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Castagno",
+          "excerpt": "On 30 May 1445 he became a member of the Guild of the Medicians."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Castagno",
+          "excerpt": "In 1447 Castagno worked in the refectory of the Benedictine nuns at Sant'Apollonia in Florence"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-del-castagno-003",
+      "artist_id": "andrea-del-castagno"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

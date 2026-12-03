@@ -1,0 +1,84 @@
+{
+  "artist_id": "ribera",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born at Xàtiva (Valencia): foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1611,
+      "end_year": 1611,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "In Parma in June 1611 (St Martin for San Prospero).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jusepe_de_Ribera",
+          "excerpt": "Records show Ribera was in Parma, Italy in June 1611"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ribera-001",
+      "artist_id": "ribera"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1613,
+      "end_year": 1616,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Member of the Accademia di San Luca by October 1613; lived in Via Margutta 1615-16.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jusepe_de_Ribera",
+          "excerpt": "Documents show he was a member of the Accademia di San Luca in Rome by October 1613 and living in a house in the Via Margutta in 1615-16"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ribera-002",
+      "artist_id": "ribera"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1616,
+      "end_year": 1652,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Moved permanently to Naples (then Spanish), married Caterina Azzolino; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jusepe_de_Ribera",
+          "excerpt": "In 1616, Ribera moved to Naples permanently"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Jusepe_de_Ribera",
+          "excerpt": "was in dire financial straits by the time of his death in September 1652."
+        }
+      ],
+      "notes": "",
+      "episode_id": "ribera-003",
+      "artist_id": "ribera"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

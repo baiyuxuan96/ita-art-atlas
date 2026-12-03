@@ -1,0 +1,5394 @@
+{
+  "_doc": "Curated gazetteer. Coordinates and QIDs are filled from Wikidata by pipeline/fetch_wikidata.py; 'territories' are approximate period-by-period political affiliations (modern borders are never imposed). Verify ambiguous names manually.",
+  "places": [
+    {
+      "place_id": "florence",
+      "name": "Florence",
+      "enwiki": "Florence",
+      "aliases": [
+        "Firenze"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "rome",
+      "name": "Rome",
+      "enwiki": "Rome",
+      "aliases": [
+        "Trastevere"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "venice",
+      "name": "Venice",
+      "enwiki": "Venice",
+      "aliases": [
+        "Cannaregio",
+        "San Moisè"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "milan",
+      "name": "Milan",
+      "enwiki": "Milan",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "naples",
+      "name": "Naples",
+      "enwiki": "Naples",
+      "aliases": [
+        "Barra"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "siena",
+      "name": "Siena",
+      "enwiki": "Siena",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1124,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1125,
+          "end": 1554,
+          "name": "Republic of Siena"
+        },
+        {
+          "start": 1555,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "pisa",
+      "name": "Pisa",
+      "enwiki": "Pisa",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1405,
+          "name": "Republic of Pisa"
+        },
+        {
+          "start": 1406,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "bologna",
+      "name": "Bologna",
+      "enwiki": "Bologna",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1505,
+          "name": "Commune / Signoria of Bologna (nominally Papal)"
+        },
+        {
+          "start": 1506,
+          "end": 1796,
+          "name": "Papal States"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "mantua",
+      "name": "Mantua",
+      "enwiki": "Mantua",
+      "aliases": [
+        "Mantova"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1327,
+          "name": "Commune of Mantua"
+        },
+        {
+          "start": 1328,
+          "end": 1432,
+          "name": "Lordship of Mantua (Gonzaga)"
+        },
+        {
+          "start": 1433,
+          "end": 1529,
+          "name": "Marquisate of Mantua"
+        },
+        {
+          "start": 1530,
+          "end": 1707,
+          "name": "Duchy of Mantua"
+        },
+        {
+          "start": 1708,
+          "end": 1796,
+          "name": "Duchy of Mantua (Austrian Habsburg)"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "urbino",
+      "name": "Urbino",
+      "enwiki": "Urbino",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1442,
+          "name": "County of Urbino"
+        },
+        {
+          "start": 1443,
+          "end": 1630,
+          "name": "Duchy of Urbino"
+        },
+        {
+          "start": 1631,
+          "end": 1799,
+          "name": "Papal States"
+        }
+      ]
+    },
+    {
+      "place_id": "padua",
+      "name": "Padua",
+      "enwiki": "Padua",
+      "aliases": [
+        "Padova"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1404,
+          "name": "Commune / Lordship of Padua (Carrara)"
+        },
+        {
+          "start": 1405,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "ferrara",
+      "name": "Ferrara",
+      "enwiki": "Ferrara",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1470,
+          "name": "Lordship / Marquisate of Ferrara (Este)"
+        },
+        {
+          "start": 1471,
+          "end": 1597,
+          "name": "Duchy of Ferrara"
+        },
+        {
+          "start": 1598,
+          "end": 1796,
+          "name": "Papal States"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "genoa",
+      "name": "Genoa",
+      "enwiki": "Genoa",
+      "aliases": [
+        "Genova",
+        "Génova"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1796,
+          "name": "Republic of Genoa"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Ligurian Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "assisi",
+      "name": "Assisi",
+      "enwiki": "Assisi",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States (Duchy of Spoleto)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "perugia",
+      "name": "Perugia",
+      "enwiki": "Perugia",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1539,
+          "name": "Commune of Perugia (nominally Papal)"
+        },
+        {
+          "start": 1540,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "arezzo",
+      "name": "Arezzo",
+      "enwiki": "Arezzo",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1383,
+          "name": "Tuscan commune (Holy Roman Empire)"
+        },
+        {
+          "start": 1384,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "cortona",
+      "name": "Cortona",
+      "enwiki": "Cortona",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1410,
+          "name": "Tuscan commune (Holy Roman Empire)"
+        },
+        {
+          "start": 1411,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "prato",
+      "name": "Prato",
+      "enwiki": "Prato",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1350,
+          "name": "Tuscan commune (Holy Roman Empire)"
+        },
+        {
+          "start": 1351,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "lucca",
+      "name": "Lucca",
+      "enwiki": "Lucca",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Republic of Lucca"
+        }
+      ]
+    },
+    {
+      "place_id": "orvieto",
+      "name": "Orvieto",
+      "enwiki": "Orvieto",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "cremona",
+      "name": "Cremona",
+      "enwiki": "Cremona",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "parma",
+      "name": "Parma",
+      "enwiki": "Parma",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1544,
+          "name": "Commune of Parma / Duchy of Milan / Papal States"
+        },
+        {
+          "start": 1545,
+          "end": 1799,
+          "name": "Duchy of Parma and Piacenza"
+        }
+      ]
+    },
+    {
+      "place_id": "messina",
+      "name": "Messina",
+      "enwiki": "Messina",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "palermo",
+      "name": "Palermo",
+      "enwiki": "Palermo",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "malta",
+      "name": "Malta",
+      "enwiki": "Malta",
+      "aliases": [],
+      "modern_country": "Malta",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1529,
+          "name": "County of Malta (Kingdom of Sicily)"
+        },
+        {
+          "start": 1530,
+          "end": 1797,
+          "name": "Hospitaller Malta (Order of St John)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Malta"
+        }
+      ]
+    },
+    {
+      "place_id": "valletta",
+      "name": "Valletta",
+      "enwiki": "Valletta",
+      "aliases": [],
+      "modern_country": "Malta",
+      "territories": [
+        {
+          "start": 1566,
+          "end": 1797,
+          "name": "Hospitaller Malta (Order of St John)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Malta"
+        }
+      ]
+    },
+    {
+      "place_id": "syracuse",
+      "name": "Syracuse",
+      "enwiki": "Syracuse, Sicily",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "porto-ercole",
+      "name": "Porto Ercole",
+      "enwiki": "Porto Ercole",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1557,
+          "end": 1799,
+          "name": "State of the Presidi (Spanish)"
+        }
+      ]
+    },
+    {
+      "place_id": "sansepolcro",
+      "name": "Sansepolcro",
+      "enwiki": "Sansepolcro",
+      "aliases": [
+        "Borgo San Sepolcro"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1440,
+          "name": "Tuscan commune (Holy Roman Empire)"
+        },
+        {
+          "start": 1441,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "rimini",
+      "name": "Rimini",
+      "enwiki": "Rimini",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1527,
+          "name": "Lordship of Rimini (Malatesta)"
+        },
+        {
+          "start": 1528,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "turin",
+      "name": "Turin",
+      "enwiki": "Turin",
+      "aliases": [
+        "Torino"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1415,
+          "name": "County of Savoy"
+        },
+        {
+          "start": 1416,
+          "end": 1712,
+          "name": "Duchy of Savoy"
+        },
+        {
+          "start": 1713,
+          "end": 1797,
+          "name": "Kingdom of Sardinia (Savoyard)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Piedmont"
+        }
+      ]
+    },
+    {
+      "place_id": "vicchio",
+      "name": "Vicchio",
+      "enwiki": "Vicchio",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1299,
+          "name": "Tuscan commune (Holy Roman Empire)"
+        },
+        {
+          "start": 1300,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "possagno",
+      "name": "Possagno",
+      "enwiki": "Possagno",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1387,
+          "name": "Treviso (Holy Roman Empire / Carrara)"
+        },
+        {
+          "start": 1388,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "pieve-di-cadore",
+      "name": "Pieve di Cadore",
+      "enwiki": "Pieve di Cadore",
+      "aliases": [
+        "Cadore"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1419,
+          "name": "Patriarchate of Aquileia"
+        },
+        {
+          "start": 1420,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "bassano-del-grappa",
+      "name": "Bassano del Grappa",
+      "enwiki": "Bassano del Grappa",
+      "aliases": [
+        "Bassano"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1403,
+          "name": "Lordship of Bassano"
+        },
+        {
+          "start": 1404,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "wurzburg",
+      "name": "Würzburg",
+      "enwiki": "Würzburg",
+      "aliases": [
+        "Wurzburg"
+      ],
+      "modern_country": "Germany",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Prince-Bishopric of Würzburg (Holy Roman Empire)"
+        }
+      ]
+    },
+    {
+      "place_id": "madrid",
+      "name": "Madrid",
+      "enwiki": "Madrid",
+      "aliases": [],
+      "modern_country": "Spain",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1515,
+          "name": "Crown of Castile"
+        },
+        {
+          "start": 1516,
+          "end": 1799,
+          "name": "Spanish Monarchy (Crown of Castile)"
+        }
+      ]
+    },
+    {
+      "place_id": "paris",
+      "name": "Paris",
+      "enwiki": "Paris",
+      "aliases": [],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "fontainebleau",
+      "name": "Fontainebleau",
+      "enwiki": "Fontainebleau",
+      "aliases": [],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "amboise",
+      "name": "Amboise",
+      "enwiki": "Amboise",
+      "aliases": [
+        "Clos Lucé"
+      ],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "avignon",
+      "name": "Avignon",
+      "enwiki": "Avignon",
+      "aliases": [],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1347,
+          "name": "County of Provence (papal seat from 1309)"
+        },
+        {
+          "start": 1348,
+          "end": 1790,
+          "name": "Papal enclave of Avignon"
+        },
+        {
+          "start": 1791,
+          "end": 1799,
+          "name": "French Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "london",
+      "name": "London",
+      "enwiki": "London",
+      "aliases": [],
+      "modern_country": "United Kingdom",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1706,
+          "name": "Kingdom of England"
+        },
+        {
+          "start": 1707,
+          "end": 1799,
+          "name": "Kingdom of Great Britain"
+        }
+      ]
+    },
+    {
+      "place_id": "antwerp",
+      "name": "Antwerp",
+      "enwiki": "Antwerp",
+      "aliases": [],
+      "modern_country": "Belgium",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1555,
+          "name": "Duchy of Brabant (Burgundian / Habsburg Netherlands)"
+        },
+        {
+          "start": 1556,
+          "end": 1713,
+          "name": "Spanish Netherlands"
+        },
+        {
+          "start": 1714,
+          "end": 1794,
+          "name": "Austrian Netherlands"
+        },
+        {
+          "start": 1795,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "nuremberg",
+      "name": "Nuremberg",
+      "enwiki": "Nuremberg",
+      "aliases": [],
+      "modern_country": "Germany",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Imperial City of Nuremberg (Holy Roman Empire)"
+        }
+      ]
+    },
+    {
+      "place_id": "dresden",
+      "name": "Dresden",
+      "enwiki": "Dresden",
+      "aliases": [],
+      "modern_country": "Germany",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Electorate of Saxony (Holy Roman Empire)"
+        }
+      ]
+    },
+    {
+      "place_id": "warsaw",
+      "name": "Warsaw",
+      "enwiki": "Warsaw",
+      "aliases": [],
+      "modern_country": "Poland",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1568,
+          "name": "Duchy of Masovia / Kingdom of Poland"
+        },
+        {
+          "start": 1569,
+          "end": 1794,
+          "name": "Polish–Lithuanian Commonwealth"
+        },
+        {
+          "start": 1795,
+          "end": 1799,
+          "name": "Kingdom of Prussia"
+        }
+      ]
+    },
+    {
+      "place_id": "vienna",
+      "name": "Vienna",
+      "enwiki": "Vienna",
+      "aliases": [],
+      "modern_country": "Austria",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg)"
+        }
+      ]
+    },
+    {
+      "place_id": "munich",
+      "name": "Munich",
+      "enwiki": "Munich",
+      "aliases": [],
+      "modern_country": "Germany",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Electorate of Bavaria (Holy Roman Empire)"
+        }
+      ]
+    },
+    {
+      "place_id": "chur",
+      "name": "Chur",
+      "enwiki": "Chur",
+      "aliases": [],
+      "modern_country": "Switzerland",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Three Leagues (Grisons)"
+        }
+      ]
+    },
+    {
+      "place_id": "bissone",
+      "name": "Bissone",
+      "enwiki": "Bissone",
+      "aliases": [],
+      "modern_country": "Switzerland",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1512,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1513,
+          "end": 1797,
+          "name": "Swiss Confederacy (Lugano bailiwick)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Helvetic Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "siegen",
+      "name": "Siegen",
+      "enwiki": "Siegen",
+      "aliases": [],
+      "modern_country": "Germany",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "County of Nassau-Siegen (Holy Roman Empire)"
+        }
+      ]
+    },
+    {
+      "place_id": "cologne",
+      "name": "Cologne",
+      "enwiki": "Cologne",
+      "aliases": [],
+      "modern_country": "Germany",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Free Imperial City of Cologne"
+        }
+      ]
+    },
+    {
+      "place_id": "les-andelys",
+      "name": "Les Andelys",
+      "enwiki": "Les Andelys",
+      "aliases": [],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "valladolid",
+      "name": "Valladolid",
+      "enwiki": "Valladolid",
+      "aliases": [],
+      "modern_country": "Spain",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1515,
+          "name": "Crown of Castile"
+        },
+        {
+          "start": 1516,
+          "end": 1799,
+          "name": "Spanish Monarchy (Crown of Castile)"
+        }
+      ]
+    },
+    {
+      "place_id": "toledo",
+      "name": "Toledo",
+      "enwiki": "Toledo, Spain",
+      "aliases": [],
+      "modern_country": "Spain",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1515,
+          "name": "Crown of Castile"
+        },
+        {
+          "start": 1516,
+          "end": 1799,
+          "name": "Spanish Monarchy (Crown of Castile)"
+        }
+      ]
+    },
+    {
+      "place_id": "el-escorial",
+      "name": "El Escorial",
+      "enwiki": "El Escorial",
+      "aliases": [
+        "Escorial",
+        "Royal Monastery of San Lorenzo de El Escorial"
+      ],
+      "modern_country": "Spain",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1515,
+          "name": "Crown of Castile"
+        },
+        {
+          "start": 1516,
+          "end": 1799,
+          "name": "Spanish Monarchy (Crown of Castile)"
+        }
+      ]
+    },
+    {
+      "place_id": "brussels",
+      "name": "Brussels",
+      "enwiki": "Brussels",
+      "aliases": [],
+      "modern_country": "Belgium",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1555,
+          "name": "Duchy of Brabant (Burgundian / Habsburg Netherlands)"
+        },
+        {
+          "start": 1556,
+          "end": 1713,
+          "name": "Spanish Netherlands"
+        },
+        {
+          "start": 1714,
+          "end": 1794,
+          "name": "Austrian Netherlands"
+        },
+        {
+          "start": 1795,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "the-hague",
+      "name": "The Hague",
+      "enwiki": "The Hague",
+      "aliases": [],
+      "modern_country": "Netherlands",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1580,
+          "name": "County of Holland"
+        },
+        {
+          "start": 1581,
+          "end": 1794,
+          "name": "Dutch Republic"
+        },
+        {
+          "start": 1795,
+          "end": 1799,
+          "name": "Batavian Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "augsburg",
+      "name": "Augsburg",
+      "enwiki": "Augsburg",
+      "aliases": [],
+      "modern_country": "Germany",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Free Imperial City of Augsburg"
+        }
+      ]
+    },
+    {
+      "place_id": "constantinople",
+      "name": "Constantinople",
+      "enwiki": "Constantinople",
+      "aliases": [
+        "Istanbul"
+      ],
+      "modern_country": "Turkey",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1452,
+          "name": "Byzantine Empire"
+        },
+        {
+          "start": 1453,
+          "end": 1799,
+          "name": "Ottoman Empire"
+        }
+      ]
+    },
+    {
+      "place_id": "lyon",
+      "name": "Lyon",
+      "enwiki": "Lyon",
+      "aliases": [
+        "Lyons"
+      ],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "treviso",
+      "name": "Treviso",
+      "enwiki": "Treviso",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1387,
+          "name": "Treviso (Carrara)"
+        },
+        {
+          "start": 1388,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "loreto",
+      "name": "Loreto",
+      "enwiki": "Loreto, Marche",
+      "aliases": [
+        "Loreto"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "fabriano",
+      "name": "Fabriano",
+      "enwiki": "Fabriano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "brescia",
+      "name": "Brescia",
+      "enwiki": "Brescia",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1425,
+          "name": "Lordship of Brescia / Duchy of Milan"
+        },
+        {
+          "start": 1426,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "fiesole",
+      "name": "Fiesole",
+      "enwiki": "Fiesole",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "foggia",
+      "name": "Foggia",
+      "enwiki": "Foggia",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "colle-di-val-d-elsa",
+      "name": "Colle di Val d'Elsa",
+      "enwiki": "Colle di Val d'Elsa",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1332,
+          "name": "Tuscan commune (Holy Roman Empire)"
+        },
+        {
+          "start": 1333,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "san-giovanni-valdarno",
+      "name": "San Giovanni Valdarno",
+      "enwiki": "San Giovanni Valdarno",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "isola-mantegna",
+      "name": "Isola Mantegna",
+      "enwiki": "Isola Mantegna",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1404,
+          "name": "Commune / Lordship of Padua (Carrara)"
+        },
+        {
+          "start": 1405,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "anchiano",
+      "name": "Anchiano",
+      "enwiki": "Anchiano",
+      "aliases": [
+        "Vinci"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "caprese-michelangelo",
+      "name": "Caprese Michelangelo",
+      "enwiki": "Caprese Michelangelo",
+      "aliases": [
+        "Caprese"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "citta-della-pieve",
+      "name": "Città della Pieve",
+      "enwiki": "Città della Pieve",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "fontignano",
+      "name": "Fontignano",
+      "enwiki": "Fontignano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "blackfriars",
+      "name": "Blackfriars",
+      "enwiki": "Blackfriars, London",
+      "aliases": [],
+      "modern_country": "United Kingdom",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1706,
+          "name": "Kingdom of England"
+        },
+        {
+          "start": 1707,
+          "end": 1799,
+          "name": "Kingdom of Great Britain"
+        }
+      ]
+    },
+    {
+      "place_id": "caravaggio-town",
+      "name": "Caravaggio (town)",
+      "enwiki": "Caravaggio, Lombardy",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "colmar",
+      "name": "Colmar",
+      "enwiki": "Colmar",
+      "aliases": [],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1647,
+          "name": "Imperial City of Colmar (Holy Roman Empire)"
+        },
+        {
+          "start": 1648,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "como",
+      "name": "Como",
+      "enwiki": "Como",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "dublin",
+      "name": "Dublin",
+      "enwiki": "Dublin",
+      "aliases": [],
+      "modern_country": "Ireland",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1170,
+          "name": "Kingdom of Dublin"
+        },
+        {
+          "start": 1171,
+          "end": 1541,
+          "name": "Lordship of Ireland (English crown)"
+        },
+        {
+          "start": 1542,
+          "end": 1799,
+          "name": "Kingdom of Ireland"
+        }
+      ]
+    },
+    {
+      "place_id": "foligno",
+      "name": "Foligno",
+      "enwiki": "Foligno",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1438,
+          "name": "Lordship of Foligno (Trinci, nominally Papal)"
+        },
+        {
+          "start": 1439,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "lastra-a-signa",
+      "name": "Lastra a Signa",
+      "enwiki": "Lastra a Signa",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "modena",
+      "name": "Modena",
+      "enwiki": "Modena",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1287,
+          "name": "Commune of Modena"
+        },
+        {
+          "start": 1288,
+          "end": 1451,
+          "name": "Lordship of Modena (Este)"
+        },
+        {
+          "start": 1452,
+          "end": 1795,
+          "name": "Duchy of Modena"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cispadane / Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "morbegno",
+      "name": "Morbegno",
+      "enwiki": "Morbegno",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1511,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1512,
+          "end": 1796,
+          "name": "Three Leagues (Valtellina subject land)"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "paterno",
+      "name": "Paternò",
+      "enwiki": "Paternò",
+      "aliases": [
+        "Paterno"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "pavia",
+      "name": "Pavia",
+      "enwiki": "Pavia",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "pistoia",
+      "name": "Pistoia",
+      "enwiki": "Pistoia",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1328,
+          "name": "Commune of Pistoia"
+        },
+        {
+          "start": 1329,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "settignano",
+      "name": "Settignano",
+      "enwiki": "Settignano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "staggia",
+      "name": "Staggia",
+      "enwiki": "Staggia",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1124,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1125,
+          "end": 1554,
+          "name": "Republic of Siena"
+        },
+        {
+          "start": 1555,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "strasbourg",
+      "name": "Strasbourg",
+      "enwiki": "Strasbourg",
+      "aliases": [
+        "Strassburg"
+      ],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1680,
+          "name": "Free Imperial City of Strasbourg (Holy Roman Empire)"
+        },
+        {
+          "start": 1681,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "vaprio-d-adda",
+      "name": "Vaprio d'Adda",
+      "enwiki": "Vaprio d'Adda",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "chiusdino",
+      "name": "Chiusdino (Montesiepi)",
+      "enwiki": "Chiusdino",
+      "aliases": [
+        "Montesiepi",
+        "San Galgano"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1124,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1125,
+          "end": 1554,
+          "name": "Republic of Siena"
+        },
+        {
+          "start": 1555,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "san-gimignano",
+      "name": "San Gimignano",
+      "enwiki": "San Gimignano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1352,
+          "name": "Commune of San Gimignano"
+        },
+        {
+          "start": 1353,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "verona",
+      "name": "Verona",
+      "enwiki": "Verona",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1135,
+          "name": "March of Verona (Holy Roman Empire)"
+        },
+        {
+          "start": 1136,
+          "end": 1259,
+          "name": "Commune of Verona"
+        },
+        {
+          "start": 1260,
+          "end": 1386,
+          "name": "Lordship of Verona (della Scala)"
+        },
+        {
+          "start": 1387,
+          "end": 1404,
+          "name": "Duchy of Milan (Visconti)"
+        },
+        {
+          "start": 1405,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "zevio",
+      "name": "Zevio",
+      "enwiki": "Zevio",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1135,
+          "name": "March of Verona (Holy Roman Empire)"
+        },
+        {
+          "start": 1136,
+          "end": 1259,
+          "name": "Commune of Verona"
+        },
+        {
+          "start": 1260,
+          "end": 1386,
+          "name": "Lordship of Verona (della Scala)"
+        },
+        {
+          "start": 1387,
+          "end": 1404,
+          "name": "Duchy of Milan (Visconti)"
+        },
+        {
+          "start": 1405,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "vicenza",
+      "name": "Vicenza",
+      "enwiki": "Vicenza",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1403,
+          "name": "Commune / Lordship of Vicenza (Scaligeri, Visconti)"
+        },
+        {
+          "start": 1404,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "piove-di-sacco",
+      "name": "Piove di Sacco",
+      "enwiki": "Piove di Sacco",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1404,
+          "name": "Commune / Lordship of Padua (Carrara)"
+        },
+        {
+          "start": 1405,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "udine",
+      "name": "Udine",
+      "enwiki": "Udine",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1419,
+          "name": "Patriarchate of Aquileia"
+        },
+        {
+          "start": 1420,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "pomposa",
+      "name": "Pomposa Abbey",
+      "enwiki": "Pomposa Abbey",
+      "aliases": [
+        "Pomposa"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1470,
+          "name": "Lordship / Marquisate of Ferrara (Este)"
+        },
+        {
+          "start": 1471,
+          "end": 1597,
+          "name": "Duchy of Ferrara"
+        },
+        {
+          "start": 1598,
+          "end": 1796,
+          "name": "Papal States"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "viboldone",
+      "name": "Viboldone Abbey",
+      "enwiki": "Viboldone Abbey",
+      "aliases": [
+        "Viboldone"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "viterbo",
+      "name": "Viterbo",
+      "enwiki": "Viterbo",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "karlstejn",
+      "name": "Karlštejn",
+      "enwiki": "Karlštejn Castle",
+      "aliases": [
+        "Karlstein"
+      ],
+      "modern_country": "Czech Republic",
+      "territories": [
+        {
+          "start": 1348,
+          "end": 1799,
+          "name": "Kingdom of Bohemia (Holy Roman Empire)"
+        }
+      ]
+    },
+    {
+      "place_id": "sarzana",
+      "name": "Sarzana",
+      "enwiki": "Sarzana",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1313,
+          "name": "Bishopric of Luni / Commune of Sarzana"
+        },
+        {
+          "start": 1314,
+          "end": 1467,
+          "name": "Contested (Lucca, Pisa, Milan, Genoa, Florence)"
+        },
+        {
+          "start": 1468,
+          "end": 1486,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1487,
+          "end": 1796,
+          "name": "Republic of Genoa"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Ligurian Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "san-casciano",
+      "name": "San Casciano in Val di Pesa",
+      "enwiki": "San Casciano in Val di Pesa",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "fidenza",
+      "name": "Fidenza",
+      "enwiki": "Fidenza",
+      "aliases": [
+        "Borgo San Donnino"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1544,
+          "name": "Commune of Parma / Duchy of Milan / Papal States"
+        },
+        {
+          "start": 1545,
+          "end": 1799,
+          "name": "Duchy of Parma and Piacenza"
+        }
+      ]
+    },
+    {
+      "place_id": "nonantola",
+      "name": "Nonantola",
+      "enwiki": "Nonantola",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1287,
+          "name": "Commune of Modena"
+        },
+        {
+          "start": 1288,
+          "end": 1451,
+          "name": "Lordship of Modena (Este)"
+        },
+        {
+          "start": 1452,
+          "end": 1795,
+          "name": "Duchy of Modena"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cispadane / Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "monreale",
+      "name": "Monreale",
+      "enwiki": "Monreale",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "pontedera",
+      "name": "Pontedera",
+      "enwiki": "Pontedera",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1405,
+          "name": "Republic of Pisa"
+        },
+        {
+          "start": 1406,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "val-d-intelvi",
+      "name": "Val d'Intelvi",
+      "enwiki": null,
+      "aliases": [
+        "Intelvi"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ],
+      "qid": "Q4007450"
+    },
+    {
+      "place_id": "pratovecchio",
+      "name": "Pratovecchio",
+      "enwiki": "Pratovecchio",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "san-godenzo",
+      "name": "San Godenzo",
+      "enwiki": "San Godenzo",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "pelago",
+      "name": "Pelago",
+      "enwiki": "Pelago",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "zadar",
+      "name": "Zadar",
+      "enwiki": "Zadar",
+      "aliases": [
+        "Zara"
+      ],
+      "modern_country": "Croatia",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1408,
+          "name": "Kingdom of Croatia-Hungary"
+        },
+        {
+          "start": 1409,
+          "end": 1796,
+          "name": "Republic of Venice (Venetian Dalmatia)"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg)"
+        }
+      ]
+    },
+    {
+      "place_id": "sibenik",
+      "name": "Šibenik",
+      "enwiki": "Šibenik",
+      "aliases": [
+        "Sebenico"
+      ],
+      "modern_country": "Croatia",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1411,
+          "name": "Kingdom of Croatia-Hungary"
+        },
+        {
+          "start": 1412,
+          "end": 1796,
+          "name": "Republic of Venice (Venetian Dalmatia)"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg)"
+        }
+      ]
+    },
+    {
+      "place_id": "ancona",
+      "name": "Ancona",
+      "enwiki": "Ancona",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1531,
+          "name": "Republic of Ancona (nominally Papal)"
+        },
+        {
+          "start": 1532,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "dubrovnik",
+      "name": "Dubrovnik",
+      "enwiki": "Dubrovnik",
+      "aliases": [
+        "Ragusa"
+      ],
+      "modern_country": "Croatia",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1357,
+          "name": "Ragusa under Venetian / Byzantine suzerainty"
+        },
+        {
+          "start": 1358,
+          "end": 1799,
+          "name": "Republic of Ragusa"
+        }
+      ]
+    },
+    {
+      "place_id": "ston",
+      "name": "Ston",
+      "enwiki": "Ston",
+      "aliases": [
+        "Stagno"
+      ],
+      "modern_country": "Croatia",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1332,
+          "name": "Serbian / Bosnian lands"
+        },
+        {
+          "start": 1333,
+          "end": 1799,
+          "name": "Republic of Ragusa"
+        }
+      ]
+    },
+    {
+      "place_id": "aix-en-provence",
+      "name": "Aix-en-Provence",
+      "enwiki": "Aix-en-Provence",
+      "aliases": [
+        "Aix"
+      ],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1480,
+          "name": "County of Provence"
+        },
+        {
+          "start": 1481,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "marseille",
+      "name": "Marseille",
+      "enwiki": "Marseille",
+      "aliases": [
+        "Marseilles"
+      ],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1480,
+          "name": "County of Provence"
+        },
+        {
+          "start": 1481,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "moscow",
+      "name": "Moscow",
+      "enwiki": "Moscow",
+      "aliases": [],
+      "modern_country": "Russia",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1546,
+          "name": "Grand Duchy of Moscow"
+        },
+        {
+          "start": 1547,
+          "end": 1720,
+          "name": "Tsardom of Russia"
+        },
+        {
+          "start": 1721,
+          "end": 1799,
+          "name": "Russian Empire"
+        }
+      ]
+    },
+    {
+      "place_id": "buda",
+      "name": "Buda",
+      "enwiki": "Buda",
+      "aliases": [
+        "Budapest"
+      ],
+      "modern_country": "Hungary",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1540,
+          "name": "Kingdom of Hungary"
+        },
+        {
+          "start": 1541,
+          "end": 1685,
+          "name": "Ottoman Empire (Budin Eyalet)"
+        },
+        {
+          "start": 1686,
+          "end": 1799,
+          "name": "Kingdom of Hungary (Habsburg)"
+        }
+      ]
+    },
+    {
+      "place_id": "montefalco",
+      "name": "Montefalco",
+      "enwiki": "Montefalco",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "spoleto",
+      "name": "Spoleto",
+      "enwiki": "Spoleto",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "forli",
+      "name": "Forlì",
+      "enwiki": "Forlì",
+      "aliases": [
+        "Forli"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1503,
+          "name": "Lordship of Forlì (Ordelaffi / Riario, nominally Papal)"
+        },
+        {
+          "start": 1504,
+          "end": 1796,
+          "name": "Papal States"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "bagnolo-mella",
+      "name": "Bagnolo Mella",
+      "enwiki": "Bagnolo Mella",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1425,
+          "name": "Lordship of Brescia / Duchy of Milan"
+        },
+        {
+          "start": 1426,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "monte-oliveto-maggiore",
+      "name": "Monte Oliveto Maggiore",
+      "enwiki": "Monte Oliveto Maggiore",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1124,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1125,
+          "end": 1554,
+          "name": "Republic of Siena"
+        },
+        {
+          "start": 1555,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "pesaro",
+      "name": "Pesaro",
+      "enwiki": "Pesaro",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1512,
+          "name": "Lordship of Pesaro (Malatesta, Sforza)"
+        },
+        {
+          "start": 1513,
+          "end": 1630,
+          "name": "Duchy of Urbino"
+        },
+        {
+          "start": 1631,
+          "end": 1799,
+          "name": "Papal States"
+        }
+      ]
+    },
+    {
+      "place_id": "castelfranco-veneto",
+      "name": "Castelfranco Veneto",
+      "enwiki": "Castelfranco Veneto",
+      "aliases": [
+        "Castelfranco"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1338,
+          "name": "Treviso (Carrara)"
+        },
+        {
+          "start": 1339,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "koper",
+      "name": "Koper",
+      "enwiki": "Koper",
+      "aliases": [
+        "Capodistria",
+        "Capo d'Istria"
+      ],
+      "modern_country": "Slovenia",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1278,
+          "name": "Patriarchate of Aquileia"
+        },
+        {
+          "start": 1279,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "conegliano",
+      "name": "Conegliano",
+      "enwiki": "Conegliano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1336,
+          "name": "Treviso (Carrara)"
+        },
+        {
+          "start": 1337,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "recanati",
+      "name": "Recanati",
+      "enwiki": "Recanati",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "jesi",
+      "name": "Jesi",
+      "enwiki": "Jesi",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "bergamo",
+      "name": "Bergamo",
+      "enwiki": "Bergamo",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1427,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1428,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "piacenza",
+      "name": "Piacenza",
+      "enwiki": "Piacenza",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1336,
+          "name": "Commune of Piacenza"
+        },
+        {
+          "start": 1337,
+          "end": 1511,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1512,
+          "end": 1544,
+          "name": "Papal States"
+        },
+        {
+          "start": 1545,
+          "end": 1799,
+          "name": "Duchy of Parma and Piacenza"
+        }
+      ]
+    },
+    {
+      "place_id": "varallo",
+      "name": "Varallo",
+      "enwiki": "Varallo Sesia",
+      "aliases": [
+        "Varallo Sesia"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "vercelli",
+      "name": "Vercelli",
+      "enwiki": "Vercelli",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1426,
+          "name": "Commune of Vercelli / Visconti"
+        },
+        {
+          "start": 1427,
+          "end": 1797,
+          "name": "Duchy of Savoy (from 1720 Kingdom of Sardinia)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Piedmont"
+        }
+      ]
+    },
+    {
+      "place_id": "saronno",
+      "name": "Saronno",
+      "enwiki": "Saronno",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "lugano",
+      "name": "Lugano",
+      "enwiki": "Lugano",
+      "aliases": [],
+      "modern_country": "Switzerland",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1512,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1513,
+          "end": 1797,
+          "name": "Swiss Confederacy (Lugano bailiwick)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Helvetic Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "correggio-town",
+      "name": "Correggio (town)",
+      "enwiki": "Correggio, Emilia-Romagna",
+      "aliases": [
+        "Correggio"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1451,
+          "name": "Lordship of Correggio"
+        },
+        {
+          "start": 1452,
+          "end": 1634,
+          "name": "County / Principality of Correggio"
+        },
+        {
+          "start": 1635,
+          "end": 1795,
+          "name": "Duchy of Modena"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cispadane / Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "trento",
+      "name": "Trento",
+      "enwiki": "Trento",
+      "aliases": [
+        "Trent"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1802,
+          "name": "Prince-Bishopric of Trent (Holy Roman Empire)"
+        }
+      ]
+    },
+    {
+      "place_id": "lisbon",
+      "name": "Lisbon",
+      "enwiki": "Lisbon",
+      "aliases": [],
+      "modern_country": "Portugal",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1579,
+          "name": "Kingdom of Portugal"
+        },
+        {
+          "start": 1580,
+          "end": 1639,
+          "name": "Kingdom of Portugal (Iberian Union)"
+        },
+        {
+          "start": 1640,
+          "end": 1799,
+          "name": "Kingdom of Portugal"
+        }
+      ]
+    },
+    {
+      "place_id": "coimbra",
+      "name": "Coimbra",
+      "enwiki": "Coimbra",
+      "aliases": [],
+      "modern_country": "Portugal",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1579,
+          "name": "Kingdom of Portugal"
+        },
+        {
+          "start": 1580,
+          "end": 1639,
+          "name": "Kingdom of Portugal (Iberian Union)"
+        },
+        {
+          "start": 1640,
+          "end": 1799,
+          "name": "Kingdom of Portugal"
+        }
+      ]
+    },
+    {
+      "place_id": "granada",
+      "name": "Granada",
+      "enwiki": "Granada",
+      "aliases": [],
+      "modern_country": "Spain",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1491,
+          "name": "Emirate of Granada"
+        },
+        {
+          "start": 1492,
+          "end": 1799,
+          "name": "Crown of Castile (Spanish Monarchy)"
+        }
+      ]
+    },
+    {
+      "place_id": "seville",
+      "name": "Seville",
+      "enwiki": "Seville",
+      "aliases": [],
+      "modern_country": "Spain",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1247,
+          "name": "Taifa of Seville / Almohad Caliphate"
+        },
+        {
+          "start": 1248,
+          "end": 1799,
+          "name": "Crown of Castile (Spanish Monarchy)"
+        }
+      ]
+    },
+    {
+      "place_id": "middelburg",
+      "name": "Middelburg",
+      "enwiki": "Middelburg, Zeeland",
+      "aliases": [],
+      "modern_country": "Netherlands",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1580,
+          "name": "County of Zeeland (Burgundian / Habsburg Netherlands)"
+        },
+        {
+          "start": 1581,
+          "end": 1794,
+          "name": "Dutch Republic"
+        },
+        {
+          "start": 1795,
+          "end": 1799,
+          "name": "Batavian Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "wijk-bij-duurstede",
+      "name": "Wijk bij Duurstede",
+      "enwiki": "Wijk bij Duurstede",
+      "aliases": [
+        "Duurstede"
+      ],
+      "modern_country": "Netherlands",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1527,
+          "name": "Prince-Bishopric of Utrecht"
+        },
+        {
+          "start": 1528,
+          "end": 1580,
+          "name": "Lordship of Utrecht (Habsburg Netherlands)"
+        },
+        {
+          "start": 1581,
+          "end": 1794,
+          "name": "Dutch Republic"
+        },
+        {
+          "start": 1795,
+          "end": 1799,
+          "name": "Batavian Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "luco-di-mugello",
+      "name": "Luco di Mugello",
+      "enwiki": "Borgo San Lorenzo",
+      "aliases": [
+        "Luco"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "breda",
+      "name": "Breda",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Netherlands",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1580,
+          "name": "Duchy of Brabant (Barony of Breda)"
+        },
+        {
+          "start": 1581,
+          "end": 1794,
+          "name": "Dutch Republic (Generality Lands)"
+        },
+        {
+          "start": 1795,
+          "end": 1799,
+          "name": "Batavian Republic"
+        }
+      ],
+      "qid": "Q40844"
+    },
+    {
+      "place_id": "fermignano",
+      "name": "Fermignano",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1442,
+          "name": "County of Urbino"
+        },
+        {
+          "start": 1443,
+          "end": 1630,
+          "name": "Duchy of Urbino"
+        },
+        {
+          "start": 1631,
+          "end": 1799,
+          "name": "Papal States"
+        }
+      ],
+      "qid": "Q190623"
+    },
+    {
+      "place_id": "maubeuge",
+      "name": "Maubeuge",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1677,
+          "name": "County of Hainaut (Burgundian / Habsburg Netherlands)"
+        },
+        {
+          "start": 1678,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ],
+      "qid": "Q138648"
+    },
+    {
+      "place_id": "mirandola",
+      "name": "Mirandola",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1310,
+          "name": "Commune of Mirandola"
+        },
+        {
+          "start": 1311,
+          "end": 1595,
+          "name": "Lordship / County of Mirandola (Pico)"
+        },
+        {
+          "start": 1596,
+          "end": 1710,
+          "name": "Duchy of Mirandola"
+        },
+        {
+          "start": 1711,
+          "end": 1795,
+          "name": "Duchy of Modena"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cispadane / Cisalpine Republic"
+        }
+      ],
+      "qid": "Q100065"
+    },
+    {
+      "place_id": "molinella",
+      "name": "Molinella",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1505,
+          "name": "Commune / Signoria of Bologna (nominally Papal)"
+        },
+        {
+          "start": 1506,
+          "end": 1796,
+          "name": "Papal States"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ],
+      "qid": "Q94960"
+    },
+    {
+      "place_id": "monte-san-savino",
+      "name": "Monte San Savino",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1384,
+          "name": "Commune of Monte San Savino"
+        },
+        {
+          "start": 1385,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ],
+      "qid": "Q52086"
+    },
+    {
+      "place_id": "pordenone",
+      "name": "Pordenone",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1507,
+          "name": "Habsburg lordship of Pordenone"
+        },
+        {
+          "start": 1508,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ],
+      "qid": "Q6606"
+    },
+    {
+      "place_id": "runo",
+      "name": "Runo",
+      "enwiki": null,
+      "aliases": [
+        "Dumenza"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ],
+      "qid": "Q1091505"
+    },
+    {
+      "place_id": "serina",
+      "name": "Serina",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1427,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1428,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ],
+      "qid": "Q101580"
+    },
+    {
+      "place_id": "valduggia",
+      "name": "Valduggia",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ],
+      "qid": "Q25215"
+    },
+    {
+      "place_id": "casalmaggiore",
+      "name": "Casalmaggiore",
+      "enwiki": "Casalmaggiore",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "viadana",
+      "name": "Viadana",
+      "enwiki": "Viadana, Lombardy",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1327,
+          "name": "Commune of Mantua"
+        },
+        {
+          "start": 1328,
+          "end": 1432,
+          "name": "Lordship of Mantua (Gonzaga)"
+        },
+        {
+          "start": 1433,
+          "end": 1529,
+          "name": "Marquisate of Mantua"
+        },
+        {
+          "start": 1530,
+          "end": 1707,
+          "name": "Duchy of Mantua"
+        },
+        {
+          "start": 1708,
+          "end": 1796,
+          "name": "Duchy of Mantua (Austrian Habsburg)"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "fontanellato",
+      "name": "Fontanellato",
+      "enwiki": "Fontanellato",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1544,
+          "name": "Commune of Parma / Duchy of Milan / Papal States"
+        },
+        {
+          "start": 1545,
+          "end": 1799,
+          "name": "Duchy of Parma and Piacenza"
+        }
+      ]
+    },
+    {
+      "place_id": "poggio-a-caiano",
+      "name": "Poggio a Caiano",
+      "enwiki": "Poggio a Caiano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "galluzzo",
+      "name": "Certosa del Galluzzo",
+      "enwiki": "Florence Charterhouse",
+      "aliases": [
+        "Galluzzo"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "pontorme",
+      "name": "Pontorme",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ],
+      "qid": "Q3908310"
+    },
+    {
+      "place_id": "heraklion",
+      "name": "Heraklion",
+      "enwiki": "Heraklion",
+      "aliases": [
+        "Candia"
+      ],
+      "modern_country": "Greece",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1210,
+          "name": "Byzantine Empire / Emirate of Crete"
+        },
+        {
+          "start": 1211,
+          "end": 1668,
+          "name": "Republic of Venice (Kingdom of Candia)"
+        },
+        {
+          "start": 1669,
+          "end": 1799,
+          "name": "Ottoman Empire"
+        }
+      ]
+    },
+    {
+      "place_id": "mechelen",
+      "name": "Mechelen",
+      "enwiki": "Mechelen",
+      "aliases": [
+        "Malines"
+      ],
+      "modern_country": "Belgium",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1795,
+          "name": "Lordship of Mechelen (Burgundian / Habsburg Netherlands)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "reggio-calabria",
+      "name": "Reggio Calabria",
+      "enwiki": "Reggio Calabria",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "douai",
+      "name": "Douai",
+      "enwiki": "Douai",
+      "aliases": [],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1667,
+          "name": "County of Flanders (Burgundian / Habsburg Netherlands)"
+        },
+        {
+          "start": 1668,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "bruges",
+      "name": "Bruges",
+      "enwiki": "Bruges",
+      "aliases": [],
+      "modern_country": "Belgium",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1794,
+          "name": "County of Flanders (Burgundian / Habsburg Netherlands)"
+        },
+        {
+          "start": 1795,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "grizane",
+      "name": "Grižane",
+      "enwiki": null,
+      "aliases": [
+        "Grižane-Belgrad"
+      ],
+      "modern_country": "Croatia",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1526,
+          "name": "Kingdom of Croatia (in union with Hungary)"
+        },
+        {
+          "start": 1527,
+          "end": 1799,
+          "name": "Kingdom of Croatia (Habsburg)"
+        }
+      ],
+      "qid": "Q985624"
+    },
+    {
+      "place_id": "maser",
+      "name": "Maser",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1387,
+          "name": "Treviso (Carrara)"
+        },
+        {
+          "start": 1388,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ],
+      "qid": "Q47420"
+    },
+    {
+      "place_id": "puria",
+      "name": "Puria",
+      "enwiki": null,
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ],
+      "qid": "Q3925955"
+    },
+    {
+      "place_id": "moneglia",
+      "name": "Moneglia",
+      "enwiki": "Moneglia",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1796,
+          "name": "Republic of Genoa"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Ligurian Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "vignola",
+      "name": "Vignola",
+      "enwiki": "Vignola",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1287,
+          "name": "Commune of Modena"
+        },
+        {
+          "start": 1288,
+          "end": 1451,
+          "name": "Lordship of Modena (Este)"
+        },
+        {
+          "start": 1452,
+          "end": 1795,
+          "name": "Duchy of Modena"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cispadane / Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "albino",
+      "name": "Albino",
+      "enwiki": "Albino, Lombardy",
+      "aliases": [
+        "Albino"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1427,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1428,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "ravenna",
+      "name": "Ravenna",
+      "enwiki": "Ravenna",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1440,
+          "name": "Lordship of Ravenna (da Polenta, nominally Papal)"
+        },
+        {
+          "start": 1441,
+          "end": 1508,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1509,
+          "end": 1796,
+          "name": "Papal States"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "sant-angelo-in-vado",
+      "name": "Sant'Angelo in Vado",
+      "enwiki": "Sant'Angelo in Vado",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1442,
+          "name": "County of Urbino"
+        },
+        {
+          "start": 1443,
+          "end": 1630,
+          "name": "Duchy of Urbino"
+        },
+        {
+          "start": 1631,
+          "end": 1799,
+          "name": "Papal States"
+        }
+      ]
+    },
+    {
+      "place_id": "cento",
+      "name": "Cento",
+      "enwiki": "Cento",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1501,
+          "name": "Bishopric of Bologna (Cento)"
+        },
+        {
+          "start": 1502,
+          "end": 1597,
+          "name": "Duchy of Ferrara"
+        },
+        {
+          "start": 1598,
+          "end": 1796,
+          "name": "Papal States"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "chamagne",
+      "name": "Chamagne",
+      "enwiki": "Chamagne",
+      "aliases": [],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1765,
+          "name": "Duchy of Lorraine (Holy Roman Empire)"
+        },
+        {
+          "start": 1766,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "nancy",
+      "name": "Nancy",
+      "enwiki": "Nancy, France",
+      "aliases": [
+        "Nancy"
+      ],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1765,
+          "name": "Duchy of Lorraine (Holy Roman Empire)"
+        },
+        {
+          "start": 1766,
+          "end": 1791,
+          "name": "Kingdom of France"
+        },
+        {
+          "start": 1792,
+          "end": 1799,
+          "name": "French First Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "xativa",
+      "name": "Xàtiva",
+      "enwiki": "Xàtiva",
+      "aliases": [
+        "Játiva"
+      ],
+      "modern_country": "Spain",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1243,
+          "name": "Taifa / Almohad Valencia"
+        },
+        {
+          "start": 1244,
+          "end": 1715,
+          "name": "Kingdom of Valencia (Crown of Aragon)"
+        },
+        {
+          "start": 1716,
+          "end": 1799,
+          "name": "Spanish Monarchy"
+        }
+      ]
+    },
+    {
+      "place_id": "frankfurt",
+      "name": "Frankfurt",
+      "enwiki": "Frankfurt",
+      "aliases": [],
+      "modern_country": "Germany",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Free Imperial City of Frankfurt (Holy Roman Empire)"
+        }
+      ]
+    },
+    {
+      "place_id": "utrecht",
+      "name": "Utrecht",
+      "enwiki": "Utrecht",
+      "aliases": [],
+      "modern_country": "Netherlands",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1527,
+          "name": "Prince-Bishopric of Utrecht"
+        },
+        {
+          "start": 1528,
+          "end": 1580,
+          "name": "Lordship of Utrecht (Habsburg Netherlands)"
+        },
+        {
+          "start": 1581,
+          "end": 1794,
+          "name": "Dutch Republic"
+        },
+        {
+          "start": 1795,
+          "end": 1799,
+          "name": "Batavian Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "berlin",
+      "name": "Berlin",
+      "enwiki": "Berlin",
+      "aliases": [],
+      "modern_country": "Germany",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1700,
+          "name": "Margraviate / Electorate of Brandenburg"
+        },
+        {
+          "start": 1701,
+          "end": 1799,
+          "name": "Kingdom of Prussia"
+        }
+      ]
+    },
+    {
+      "place_id": "fano",
+      "name": "Fano",
+      "enwiki": "Fano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "volterra",
+      "name": "Volterra",
+      "enwiki": "Volterra",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1114,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1115,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "guastalla",
+      "name": "Guastalla",
+      "enwiki": "Guastalla",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1538,
+          "name": "Lordship / County of Guastalla"
+        },
+        {
+          "start": 1539,
+          "end": 1746,
+          "name": "County / Duchy of Guastalla (Gonzaga)"
+        },
+        {
+          "start": 1747,
+          "end": 1799,
+          "name": "Duchy of Parma"
+        }
+      ]
+    },
+    {
+      "place_id": "mondovi",
+      "name": "Mondovì",
+      "enwiki": "Mondovì",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1415,
+          "name": "County of Savoy"
+        },
+        {
+          "start": 1416,
+          "end": 1712,
+          "name": "Duchy of Savoy"
+        },
+        {
+          "start": 1713,
+          "end": 1797,
+          "name": "Kingdom of Sardinia (Savoyard)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Piedmont"
+        }
+      ]
+    },
+    {
+      "place_id": "taverna",
+      "name": "Taverna",
+      "enwiki": "Taverna, Calabria",
+      "aliases": [
+        "Taverna"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "camerano",
+      "name": "Camerano",
+      "enwiki": "Camerano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "ascoli-piceno",
+      "name": "Ascoli Piceno",
+      "enwiki": "Ascoli Piceno",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "campo-ligure",
+      "name": "Campo Ligure",
+      "enwiki": "Campo Ligure",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1796,
+          "name": "Republic of Genoa"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Ligurian Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "livorno",
+      "name": "Livorno",
+      "enwiki": "Livorno",
+      "aliases": [
+        "Leghorn"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1405,
+          "name": "Republic of Pisa / Genoa"
+        },
+        {
+          "start": 1406,
+          "end": 1420,
+          "name": "Republic of Genoa"
+        },
+        {
+          "start": 1421,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "murano",
+      "name": "Murano",
+      "enwiki": "Murano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "belluno",
+      "name": "Belluno",
+      "enwiki": "Belluno",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1403,
+          "name": "Bishopric / Lordship of Belluno"
+        },
+        {
+          "start": 1404,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "serino",
+      "name": "Serino",
+      "enwiki": "Serino",
+      "aliases": [
+        "Canale di Serino"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "dusseldorf",
+      "name": "Düsseldorf",
+      "enwiki": "Düsseldorf",
+      "aliases": [
+        "Dusseldorf"
+      ],
+      "modern_country": "Germany",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Duchy of Berg (Electoral Palatinate, Holy Roman Empire)"
+        }
+      ]
+    },
+    {
+      "place_id": "montecassino",
+      "name": "Montecassino",
+      "enwiki": "Monte Cassino",
+      "aliases": [
+        "Monte Cassino"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "pitigliano",
+      "name": "Pitigliano",
+      "enwiki": "Pitigliano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1603,
+          "name": "County of Pitigliano (Orsini)"
+        },
+        {
+          "start": 1604,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "macau",
+      "name": "Macau",
+      "enwiki": "Macau",
+      "aliases": [
+        "Macao"
+      ],
+      "modern_country": "China",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1556,
+          "name": "Ming China"
+        },
+        {
+          "start": 1557,
+          "end": 1799,
+          "name": "Portuguese Macau (under Ming / Qing sovereignty)"
+        }
+      ]
+    },
+    {
+      "place_id": "beijing",
+      "name": "Beijing",
+      "enwiki": "Beijing",
+      "aliases": [
+        "Peking"
+      ],
+      "modern_country": "China",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1279,
+          "name": "Song / Jin / Liao dynasties"
+        },
+        {
+          "start": 1280,
+          "end": 1367,
+          "name": "Yuan dynasty"
+        },
+        {
+          "start": 1368,
+          "end": 1643,
+          "name": "Ming dynasty"
+        },
+        {
+          "start": 1644,
+          "end": 1799,
+          "name": "Qing dynasty"
+        }
+      ]
+    },
+    {
+      "place_id": "rota-d-imagna",
+      "name": "Rota d'Imagna",
+      "enwiki": "Rota d'Imagna",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1427,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1428,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "saint-petersburg",
+      "name": "Saint Petersburg",
+      "enwiki": "Saint Petersburg",
+      "aliases": [
+        "St Petersburg",
+        "Tsarskoe Selo"
+      ],
+      "modern_country": "Russia",
+      "territories": [
+        {
+          "start": 1703,
+          "end": 1720,
+          "name": "Tsardom of Russia"
+        },
+        {
+          "start": 1721,
+          "end": 1799,
+          "name": "Russian Empire"
+        }
+      ]
+    },
+    {
+      "place_id": "caserta",
+      "name": "Caserta",
+      "enwiki": "Caserta",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "molfetta",
+      "name": "Molfetta",
+      "enwiki": "Molfetta",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "porto",
+      "name": "Porto",
+      "enwiki": "Porto",
+      "aliases": [
+        "Oporto"
+      ],
+      "modern_country": "Portugal",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1579,
+          "name": "Kingdom of Portugal"
+        },
+        {
+          "start": 1580,
+          "end": 1639,
+          "name": "Kingdom of Portugal (Iberian Union)"
+        },
+        {
+          "start": 1640,
+          "end": 1799,
+          "name": "Kingdom of Portugal"
+        }
+      ]
+    },
+    {
+      "place_id": "lodi",
+      "name": "Lodi",
+      "enwiki": "Lodi, Lombardy",
+      "aliases": [
+        "Lodi"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "usti",
+      "name": "Ústí nad Labem",
+      "enwiki": "Ústí nad Labem",
+      "aliases": [],
+      "modern_country": "Czech Republic",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Kingdom of Bohemia (Habsburg from 1526)"
+        }
+      ]
+    },
+    {
+      "place_id": "amersfoort",
+      "name": "Amersfoort",
+      "enwiki": "Amersfoort",
+      "aliases": [],
+      "modern_country": "Netherlands",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1527,
+          "name": "Prince-Bishopric of Utrecht"
+        },
+        {
+          "start": 1528,
+          "end": 1580,
+          "name": "Lordship of Utrecht (Habsburg Netherlands)"
+        },
+        {
+          "start": 1581,
+          "end": 1794,
+          "name": "Dutch Republic"
+        },
+        {
+          "start": 1795,
+          "end": 1799,
+          "name": "Batavian Republic"
+        }
+      ]
+    }
+  ]
+}

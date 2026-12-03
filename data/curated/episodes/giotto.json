@@ -1,0 +1,299 @@
+{
+  "artist_id": "giotto",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "vicchio",
+      "place_name_in_source": null,
+      "start_year": 1267,
+      "end_year": 1267,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "birth",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "Birth at Vicchio (Mugello), the traditional birthplace recorded in Wikidata.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "wikidata_property": "P19"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "Almost every other aspect of it is subject to controversy: his birth date, his birthplace"
+        }
+      ],
+      "notes": "Birthplace and birth year are both disputed. Wikidata also carries an alternative birth year of 1276.",
+      "episode_id": "giotto-001",
+      "artist_id": "giotto"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1267,
+      "end_year": 1267,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "birth",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "Alternative birthplace: Florence, according to more recent documentary research.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "recent research has presented documentary evidence that he was born in Florence, the son of a blacksmith"
+        }
+      ],
+      "notes": "Alternative to the Vicchio tradition; both versions are retained.",
+      "episode_id": "giotto-002",
+      "artist_id": "giotto"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1301,
+      "end_year": 1337,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Owned a house in Florence and returned there between journeys.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "By 1301, Giotto owned a house in Florence, and when he was not traveling, he would return there and live in comfort with his family."
+        }
+      ],
+      "notes": "Home base overlapping with documented periods of work elsewhere; the map shows the more specific episode by default.",
+      "episode_id": "giotto-003",
+      "artist_id": "giotto"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1305,
+      "end_year": 1305,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoed the Scrovegni (Arena) Chapel in situ.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "Around 1305, Giotto executed his most influential work, the interior frescoes of the Scrovegni Chapel in Padua."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "He was called to work in Padua and also in Rimini"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giotto-004",
+      "artist_id": "giotto"
+    },
+    {
+      "place_id": "rimini",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1309,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Called to work in Rimini; a Crucifix painted before 1309 survives there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "He was called to work in Padua and also in Rimini, where there remains only a Crucifix painted before 1309"
+        }
+      ],
+      "notes": "Only a terminus ante quem is known, so the episode is not placed on the year map.",
+      "episode_id": "giotto-005",
+      "artist_id": "giotto"
+    },
+    {
+      "place_id": "assisi",
+      "place_name_in_source": null,
+      "start_year": 1306,
+      "end_year": 1311,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painting in the Lower Church of San Francesco.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "From 1306 from 1311 Giotto was in Assisi"
+        }
+      ],
+      "notes": "Attribution of the Assisi frescoes is debated in scholarship; the source states his presence.",
+      "episode_id": "giotto-006",
+      "artist_id": "giotto"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1313,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "A 1313 document shows an earlier stay in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "A document from 1313 about his furniture there shows that he had spent a period in Rome sometime beforehand."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giotto-007",
+      "artist_id": "giotto"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1329,
+      "end_year": 1333,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Called to Naples by King Robert of Anjou; worked there with pupils.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "The next year, Giotto was called by King Robert of Anjou to Naples where he remained with a group of pupils until 1333."
+        }
+      ],
+      "notes": "Start year inferred from the article's 'the next year', which follows events of 1328; end year explicit.",
+      "episode_id": "giotto-008",
+      "artist_id": "giotto"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1333,
+      "end_year": 1334,
+      "start_qualifier": "after",
+      "end_qualifier": "before",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Stayed for a while in Bologna after leaving Naples.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "After Naples, Giotto stayed for a while in Bologna"
+        }
+      ],
+      "notes": "Bracketed by the end of the Naples stay (1333) and the Florence appointment (1334).",
+      "episode_id": "giotto-009",
+      "artist_id": "giotto"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1334,
+      "end_year": 1337,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Appointed chief architect of Florence Cathedral; designed the Campanile.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "In 1334, Giotto was appointed chief architect to Florence Cathedral."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "he was chosen by the Commune of Florence in 1334 to design the new campanile"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giotto-010",
+      "artist_id": "giotto"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1334,
+      "end_year": 1337,
+      "start_qualifier": "after",
+      "end_qualifier": "before",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "In Milan with Azzone Visconti; no works survive there.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "Before 1337, he was in Milan with Azzone Visconti"
+        }
+      ],
+      "notes": "Start bounded by the 1334 Florence appointment (inferred); end explicit.",
+      "episode_id": "giotto-011",
+      "artist_id": "giotto"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "florence",
+      "year": 1328,
+      "kind": "commission",
+      "description": "Baroncelli Chapel altarpiece, Santa Croce (largely workshop).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "In 1328, the altarpiece of the Baroncelli Chapel, Santa Croce, Florence, was completed."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "place_id": "assisi",
+      "reason": "Early presence at Assisi with Cimabue is explicitly 'possible, but not certain' and undated.",
+      "sources": [
+        {
+          "excerpt": "it is possible, but not certain, that Giotto went with him",
+          "url": "https://en.wikipedia.org/wiki/Giotto"
+        }
+      ]
+    }
+  ]
+}

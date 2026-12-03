@@ -1,0 +1,89 @@
+{
+  "artist_id": "gavin-hamilton",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born in Lanarkshire, Scotland: foreign-born, category B.",
+  "suppress_auto": [
+    {
+      "kind": "birth",
+      "reason": "Wikidata's place is a region/country, too coarse to map as a point."
+    }
+  ],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1744,
+      "end_year": 1750,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "In Italy by 1744, probably studying with Agostino Masucci in Rome; shared lodgings with Stuart, Brettingham and Revett.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gavin_Hamilton_(artist)",
+          "excerpt": "By 1744 he was in Italy, and probably studied in Rome in the studio of Agostino Masucci."
+        }
+      ],
+      "notes": "",
+      "episode_id": "gavin-hamilton-001",
+      "artist_id": "gavin-hamilton"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1751,
+      "end_year": 1756,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Portrait painting in London.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gavin_Hamilton_(artist)",
+          "excerpt": "he spent several years portrait-painting in London (1751-1756)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "gavin-hamilton-002",
+      "artist_id": "gavin-hamilton"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1756,
+      "end_year": 1798,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Rome and lived there four decades (painter, excavator and dealer; early adviser to Canova).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gavin_Hamilton_(artist)",
+          "excerpt": "He lived there for the next four decades, until his death in 1798."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gavin_Hamilton_(artist)",
+          "excerpt": "He died in Rome on 4 January 1798."
+        }
+      ],
+      "notes": "",
+      "episode_id": "gavin-hamilton-003",
+      "artist_id": "gavin-hamilton"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

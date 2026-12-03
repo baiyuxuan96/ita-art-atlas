@@ -1,0 +1,115 @@
+{
+  "artist_id": "mantegna",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1442,
+      "end_year": 1448,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Apprenticed to Francesco Squarcione from age 11 to 17.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna",
+          "excerpt": "At the age of 11, he became apprenticed to Paduan painter Francesco Squarcione."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna",
+          "excerpt": "However, at the age of 17, Mantegna left Squarcione's workshop."
+        }
+      ],
+      "notes": "Years derived from his ages and a c. 1431 birth.",
+      "episode_id": "mantegna-001",
+      "artist_id": "mantegna"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1466,
+      "end_year": 1488,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Gonzaga court artist; moved with his family to Mantua.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna",
+          "excerpt": "from December 1466 onward, he moved with his family to Mantua"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mantegna-002",
+      "artist_id": "mantegna"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1488,
+      "end_year": 1490,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Called by Pope Innocent VIII to fresco a Belvedere chapel.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna",
+          "excerpt": "Later in life, he was in Rome from 1488 to 1490"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna",
+          "excerpt": "In 1488, Mantegna was called by Pope Innocent VIII to paint frescoes in a chapel Belvedere in the Vatican."
+        }
+      ],
+      "notes": "",
+      "episode_id": "mantegna-003",
+      "artist_id": "mantegna"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1490,
+      "end_year": 1506,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned to Mantua, where he died.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna",
+          "excerpt": "Returned to Mantua in 1490"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Mantegna",
+          "excerpt": "he died in Mantua, on September 13, 1506"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mantegna-004",
+      "artist_id": "mantegna"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

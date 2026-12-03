@@ -1,0 +1,38 @@
+{
+  "artist_id": "elisabetta-sirani",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1638,
+      "end_year": 1665,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Born, trained and active in Bologna (records of her works from 1655); died there at 27.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elisabetta_Sirani",
+          "excerpt": "Elisabetta Sirani was born in Bologna on 8 January 1638"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Elisabetta_Sirani",
+          "excerpt": "Sirani died suddenly in August 1665, in Bologna."
+        }
+      ],
+      "notes": "",
+      "episode_id": "elisabetta-sirani-001",
+      "artist_id": "elisabetta-sirani"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

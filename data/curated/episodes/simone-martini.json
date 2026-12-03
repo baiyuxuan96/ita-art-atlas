@@ -1,0 +1,116 @@
+{
+  "artist_id": "simone-martini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1315,
+      "end_year": 1315,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Maestà in the Palazzo Pubblico, Siena.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simone_Martini",
+          "excerpt": "Among his first documented works is the Maestà of 1315 in the Palazzo Pubblico in Siena."
+        }
+      ],
+      "notes": "Presence inferred from an in-situ mural in his home city.",
+      "episode_id": "simone-martini-001",
+      "artist_id": "simone-martini"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1317,
+      "end_year": 1317,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Painted Saint Louis of Toulouse during a stay in Naples.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simone_Martini",
+          "excerpt": "this work was painted during a stay in Naples"
+        }
+      ],
+      "notes": "",
+      "episode_id": "simone-martini-002",
+      "artist_id": "simone-martini"
+    },
+    {
+      "place_id": "avignon",
+      "place_name_in_source": null,
+      "start_year": 1334,
+      "end_year": 1344,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "In the service of the papal court at Avignon until his death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simone_Martini",
+          "excerpt": "Simone Martini died while in the service of the Papal court at Avignon in 1344, having likely moved there in 1334 or 1335."
+        }
+      ],
+      "notes": "Arrival 1334 or 1335.",
+      "episode_id": "simone-martini-003",
+      "artist_id": "simone-martini"
+    },
+    {
+      "place_id": "assisi",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Frescoes in the San Martino Chapel, Lower Basilica (undated here).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simone_Martini",
+          "excerpt": "frescoes in the San Martino Chapel in the lower church of the Basilica of San Francesco d'Assisi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "simone-martini-004",
+      "artist_id": "simone-martini"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "pisa",
+      "year": 1319,
+      "kind": "commission",
+      "description": "Saint Catherine of Alexandria Polyptych for Pisa.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simone_Martini",
+          "excerpt": "Simone also painted the Saint Catherine of Alexandria Polyptych in Pisa (1319)"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

@@ -1,0 +1,107 @@
+{
+  "artist_id": "clovio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born in Croatia (Grižane): foreign-born, category B. 1527-1538 movements between monasteries and the Grimani household are not located in the cited text.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1516,
+      "end_year": 1523,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "May have lived in Cardinal Domenico Grimani's household in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giulio_Clovio",
+          "excerpt": "Between 1516 and ca 1523 Clovio may have lived with Marino in the residence of the latter's uncle Cardinal Domenico Grimani in Rome."
+        }
+      ],
+      "notes": "",
+      "episode_id": "clovio-001",
+      "artist_id": "clovio"
+    },
+    {
+      "place_id": "buda",
+      "place_name_in_source": null,
+      "start_year": 1524,
+      "end_year": 1526,
+      "start_qualifier": "by",
+      "end_qualifier": "before",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "At the Hungarian court of Louis II.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giulio_Clovio",
+          "excerpt": "By 1524 Clovio was at Buda, at the Hungarian court of King Louis II"
+        }
+      ],
+      "notes": "",
+      "episode_id": "clovio-002",
+      "artist_id": "clovio"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1538,
+      "end_year": 1578,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Rome by late 1538 (Farnese Hours for Cardinal Alessandro Farnese, 1546); died in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giulio_Clovio",
+          "excerpt": "Clovio likely returned to Rome by the end of 1538"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giulio_Clovio",
+          "excerpt": "Giulio Clovio died in Rome on 5 January 1578."
+        }
+      ],
+      "notes": "",
+      "episode_id": "clovio-003",
+      "artist_id": "clovio"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1551,
+      "end_year": 1553,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked in Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giulio_Clovio",
+          "excerpt": "From 1551 to 1553 Clovio is known to have worked in Florence."
+        }
+      ],
+      "notes": "",
+      "episode_id": "clovio-004",
+      "artist_id": "clovio"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

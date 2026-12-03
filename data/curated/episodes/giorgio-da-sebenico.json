@@ -1,0 +1,130 @@
+{
+  "artist_id": "giorgio-da-sebenico",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born at Zadar (Dalmatia, then Venetian), today Croatia: foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1441,
+      "end_year": 1441,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Resident in Venice before his call to Šibenik.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgio_da_Sebenico",
+          "excerpt": "In 1441, when still resident in Venice"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giorgio-da-sebenico-001",
+      "artist_id": "giorgio-da-sebenico"
+    },
+    {
+      "place_id": "sibenik",
+      "place_name_in_source": null,
+      "start_year": 1441,
+      "end_year": 1450,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Master of works of Šibenik Cathedral, bound to reside there at least six years.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgio_da_Sebenico",
+          "excerpt": "Giorgio was summoned to Šibenik in order to take charge of the construction of the Šibenik Cathedral of St James."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgio_da_Sebenico",
+          "excerpt": "in 1443 was awarded the title of master under the condition set in the contract with the procurators of the Cathedral to take up residence there for at least six years"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giorgio-da-sebenico-002",
+      "artist_id": "giorgio-da-sebenico"
+    },
+    {
+      "place_id": "ancona",
+      "place_name_in_source": null,
+      "start_year": 1450,
+      "end_year": 1473,
+      "start_qualifier": "after",
+      "end_qualifier": "before",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Worked in Ancona as well as Šibenik.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgio_da_Sebenico",
+          "excerpt": "After 1450, he worked in both Ancona and Sebenico"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giorgio-da-sebenico-003",
+      "artist_id": "giorgio-da-sebenico"
+    },
+    {
+      "place_id": "dubrovnik",
+      "place_name_in_source": null,
+      "start_year": 1464,
+      "end_year": 1465,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Fortification works in Dubrovnik.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgio_da_Sebenico",
+          "excerpt": "with a period in Dubrovnik between June 1464 and November 1465, mostly working on the fortifications"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giorgio-da-sebenico-004",
+      "artist_id": "giorgio-da-sebenico"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1470,
+      "end_year": 1471,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Travelled to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgio_da_Sebenico",
+          "excerpt": "He travelled to Rome in 1470-71."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giorgio-da-sebenico-005",
+      "artist_id": "giorgio-da-sebenico"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

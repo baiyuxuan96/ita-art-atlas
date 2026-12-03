@@ -1,0 +1,188 @@
+{
+  "artist_id": "artemisia-gentileschi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1593,
+      "end_year": 1612,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Born and trained in Rome in her father's workshop.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi",
+          "excerpt": "Artemisia Lomi Gentileschi was born in Rome on 8 July 1593, although her birth certificate from the Archivio di Stato indicates she was born in 1590."
+        }
+      ],
+      "notes": "Birth year 1593 vs 1590 (birth certificate).",
+      "episode_id": "artemisia-gentileschi-001",
+      "artist_id": "artemisia-gentileschi"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1612,
+      "end_year": 1620,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Florentine period after her marriage to Pierantonio Stiattesi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi",
+          "excerpt": "Florentine period (1612-1620)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi",
+          "excerpt": "dating from about 1616 to 1620"
+        }
+      ],
+      "notes": "",
+      "episode_id": "artemisia-gentileschi-002",
+      "artist_id": "artemisia-gentileschi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1620,
+      "end_year": 1626,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Return to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi",
+          "excerpt": "Return to Rome (1620-1626/27)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "artemisia-gentileschi-003",
+      "artist_id": "artemisia-gentileschi"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1626,
+      "end_year": 1630,
+      "start_qualifier": "between",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Venice, perhaps for richer commissions.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi",
+          "excerpt": "it is certain that between 1626 and 1627, she moved to Venice"
+        }
+      ],
+      "notes": "",
+      "episode_id": "artemisia-gentileschi-004",
+      "artist_id": "artemisia-gentileschi"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1630,
+      "end_year": 1638,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Moved to Naples.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi",
+          "excerpt": "In 1630, Gentileschi moved to Naples"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi",
+          "excerpt": "On 18 March 1634, the traveller Bullen Reymes recorded in his diary visiting Gentileschi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "artemisia-gentileschi-005",
+      "artist_id": "artemisia-gentileschi"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1638,
+      "end_year": 1642,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Expatriate painter at the court of Charles I.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi",
+          "excerpt": "Gentileschi worked as an expatriate painter in the court of Charles I of England from 1638 to 1642"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi",
+          "excerpt": "It is known that Gentileschi had left England by 1642"
+        }
+      ],
+      "notes": "",
+      "episode_id": "artemisia-gentileschi-006",
+      "artist_id": "artemisia-gentileschi"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1649,
+      "end_year": 1654,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Second Neapolitan period; corresponding with Antonio Ruffo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi",
+          "excerpt": "Historians know that in 1649 she was in Naples again"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi",
+          "excerpt": "her last known commission was in January 1654"
+        }
+      ],
+      "notes": "Whereabouts 1642-1649 are not documented here. Death year disputed (1652/53, after 1654, possibly 1656 plague).",
+      "episode_id": "artemisia-gentileschi-007",
+      "artist_id": "artemisia-gentileschi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

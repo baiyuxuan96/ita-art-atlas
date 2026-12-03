@@ -1,0 +1,103 @@
+{
+  "artist_id": "jacopo-bellini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "foligno",
+      "place_name_in_source": null,
+      "start_year": 1411,
+      "end_year": 1412,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "With Gentile da Fabriano on the Palazzo Trinci frescoes.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Bellini",
+          "excerpt": "In 1411-1412, he was in Foligno, where with Gentile, he worked at the Palazzo Trinci frescoes."
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-bellini-001",
+      "artist_id": "jacopo-bellini"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1423,
+      "end_year": 1423,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Florence, where he saw new works by Brunelleschi, Donatello and Masaccio.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Bellini",
+          "excerpt": "In 1423 Bellini was in Florence"
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-bellini-002",
+      "artist_id": "jacopo-bellini"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1424,
+      "end_year": 1470,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Opened a workshop in Venice, run until his death; trained his sons.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Bellini",
+          "excerpt": "In 1424, he opened a workshop in Venice, which he ran right up until his death"
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-bellini-003",
+      "artist_id": "jacopo-bellini"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1460,
+      "end_year": 1460,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Sojourn in Padua (contact with the young Mantegna).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Bellini",
+          "excerpt": "Later, he sojourned in Padua, where he trained a young Andrea Mantegna in perspective and classicist themes and where, in 1460, he finished a portrait"
+        }
+      ],
+      "notes": "Only the 1460 portrait is dated; the sojourn's length is unknown.",
+      "episode_id": "jacopo-bellini-004",
+      "artist_id": "jacopo-bellini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

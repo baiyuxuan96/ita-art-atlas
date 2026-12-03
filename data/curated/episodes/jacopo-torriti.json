@@ -1,0 +1,85 @@
+{
+  "artist_id": "jacopo-torriti",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Birth and death dates are not known (Wikidata: 13th century).",
+  "suppress_auto": [
+    {
+      "kind": "birth",
+      "reason": "Wikidata's place is a region/country, too coarse to map as a point."
+    }
+  ],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1291,
+      "end_year": 1291,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Signed the apse mosaics of San Giovanni in Laterano.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Torriti",
+          "excerpt": "In 1291, he signed the apse mosaics in the basilica San Giovanni in Laterano in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-torriti-001",
+      "artist_id": "jacopo-torriti"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1295,
+      "end_year": 1295,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Apse mosaics of Santa Maria Maggiore.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Torriti",
+          "excerpt": "The mosaics of the apse in Santa Maria Maggiore were executed by him in 1295."
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-torriti-002",
+      "artist_id": "jacopo-torriti"
+    },
+    {
+      "place_id": "assisi",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Probably took part in frescoes in the Upper Church of San Francesco.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Torriti",
+          "excerpt": "Torriti probably participated in the execution of some frescoes in the upper church of Basilica of San Francesco d'Assisi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-torriti-003",
+      "artist_id": "jacopo-torriti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

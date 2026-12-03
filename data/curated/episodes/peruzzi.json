@@ -1,0 +1,60 @@
+{
+  "artist_id": "peruzzi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "His main Roman career (Villa Farnesina for Agostino Chigi) before 1527 is not dated in the cited text. English Wikipedia gives Ancaiano (Sovicille) as birthplace; Wikidata gives Siena.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1527,
+      "end_year": 1535,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Siena after the Sack of Rome; architect to the Republic.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baldassare_Peruzzi",
+          "excerpt": "He returned to his native Siena after the Sack of Rome (1527) where he was employed as architect to the Republic."
+        }
+      ],
+      "notes": "",
+      "episode_id": "peruzzi-001",
+      "artist_id": "peruzzi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1535,
+      "end_year": 1536,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved back to Rome permanently, where he died.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baldassare_Peruzzi",
+          "excerpt": "He seems to have moved back to Rome permanently by 1535."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "peruzzi-002",
+      "artist_id": "peruzzi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

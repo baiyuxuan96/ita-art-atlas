@@ -1,0 +1,34 @@
+{
+  "artist_id": "piero-di-cosimo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born and died in Florence, where he was apprenticed to Cosimo Rosselli; the cited text dates little else.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1482,
+      "end_year": 1482,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Went to Rome with his master Cosimo Rosselli (Sistine Chapel).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Piero_di_Cosimo",
+          "excerpt": "He journeyed to Rome in 1482 with his master, Rosselli."
+        }
+      ],
+      "notes": "",
+      "episode_id": "piero-di-cosimo-001",
+      "artist_id": "piero-di-cosimo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

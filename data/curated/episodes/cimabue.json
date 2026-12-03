@@ -1,0 +1,93 @@
+{
+  "artist_id": "cimabue",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1272,
+      "end_year": 1272,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Documented as present in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cimabue",
+          "excerpt": "Around 1272, Cimabue is documented as being present in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cimabue-001",
+      "artist_id": "cimabue"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1301,
+      "end_year": 1302,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Spent the last period of his life in Pisa, where he died.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cimabue",
+          "excerpt": "Cimabue spent the last period of his life, 1301 to 1302, in Pisa."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cimabue-002",
+      "artist_id": "cimabue"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "pisa",
+      "year": 1280,
+      "kind": "commission",
+      "description": "Maestà painted for San Francesco, Pisa (now Louvre).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cimabue",
+          "excerpt": "Around 1280, Cimabue painted the Maestà, originally displayed in the church of San Francesco at Pisa"
+        }
+      ]
+    },
+    {
+      "place_id": "florence",
+      "year": 1290,
+      "kind": "commission",
+      "description": "Maestà of Santa Trinita, Florence (c. 1290-1300).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cimabue",
+          "excerpt": "The Maestà of Santa Trinita, dated to c. 1290-1300, which was originally painted for the church of Santa Trinita in Florence"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "place_id": "assisi",
+      "reason": "Work at Assisi is mentioned without a date in the Giotto article; not yet dated from a source.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giotto",
+          "excerpt": "Cimabue went to Assisi to paint several large frescoes at the new Basilica of Saint Francis of Assisi"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "artist_id": "kauffman",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born at Chur (Grisons, today Switzerland): foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "morbegno",
+      "place_name_in_source": null,
+      "start_year": 1742,
+      "end_year": 1752,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Family moved to Morbegno.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angelica_Kauffman",
+          "excerpt": "Her family moved to Morbegno in 1742, then to Como in Lombardy in 1752"
+        }
+      ],
+      "notes": "",
+      "episode_id": "kauffman-001",
+      "artist_id": "kauffman"
+    },
+    {
+      "place_id": "como",
+      "place_name_in_source": null,
+      "start_year": 1752,
+      "end_year": 1757,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Family moved to Como (then under Austrian rule).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angelica_Kauffman",
+          "excerpt": "then to Como in Lombardy in 1752 at that time under Austrian rule."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Angelica_Kauffman",
+          "excerpt": "In 1757, her mother died, and her father decided to move to Milan."
+        }
+      ],
+      "notes": "",
+      "episode_id": "kauffman-002",
+      "artist_id": "kauffman"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1757,
+      "end_year": 1762,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved with her father to Milan.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angelica_Kauffman",
+          "excerpt": "In 1757, her mother died, and her father decided to move to Milan."
+        }
+      ],
+      "notes": "",
+      "episode_id": "kauffman-003",
+      "artist_id": "kauffman"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1762,
+      "end_year": 1762,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Moved to Florence, where she discovered Neoclassicism.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angelica_Kauffman",
+          "excerpt": "Kauffman and her family moved to Florence in June 1762"
+        }
+      ],
+      "notes": "",
+      "episode_id": "kauffman-004",
+      "artist_id": "kauffman"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1763,
+      "end_year": 1764,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Rome, introduced to the British community; praised by Winckelmann.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angelica_Kauffman",
+          "excerpt": "Moving to Rome in January 1763, Kauffman was introduced to the British community."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Angelica_Kauffman",
+          "excerpt": "Writing from Rome in August 1764 to his friend Franke, Johann Joachim Winckelmann refers to her popularity."
+        }
+      ],
+      "notes": "",
+      "episode_id": "kauffman-005",
+      "artist_id": "kauffman"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1766,
+      "end_year": 1781,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "London career; founding member of the Royal Academy (1768).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angelica_Kauffman",
+          "excerpt": "the year before her arrival in June 1766"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Angelica_Kauffman",
+          "excerpt": "one of two female painters among the founding members of the Royal Academy of Art in London in 1768"
+        }
+      ],
+      "notes": "",
+      "episode_id": "kauffman-006",
+      "artist_id": "kauffman"
+    },
+    {
+      "place_id": "dublin",
+      "place_name_in_source": "Ireland",
+      "start_year": 1771,
+      "end_year": 1771,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Several months in Ireland as guest of the Lord Lieutenant.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angelica_Kauffman",
+          "excerpt": "She spent several months in Ireland in 1771, as a guest of the Lord Lieutenant of Ireland"
+        }
+      ],
+      "notes": "The source says 'Ireland'; mapped to Dublin, seat of the Lord Lieutenant.",
+      "episode_id": "kauffman-007",
+      "artist_id": "kauffman"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1782,
+      "end_year": 1807,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Retired to Rome after her marriage to Antonio Zucchi; died there.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angelica_Kauffman",
+          "excerpt": "Shortly afterwards, she retired to Rome"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Angelica_Kauffman",
+          "excerpt": "in 1807 she died in Rome, being honoured with a splendid funeral under the direction of Canova."
+        }
+      ],
+      "notes": "",
+      "episode_id": "kauffman-008",
+      "artist_id": "kauffman"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,70 @@
+{
+  "artist_id": "giorgione",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Very few documents survive; birth is given only as 'the 1470s'. Venice was his base, but continuous residence is not documented in the cited text.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1500,
+      "end_year": 1500,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Chosen to paint portraits of Doge Agostino Barbarigo and Consalvo Ferrante.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgione",
+          "excerpt": "In 1500, when he was in his twenties, he was chosen to paint portraits of the Doge Agostino Barbarigo and the condottiere Consalvo Ferrante."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giorgione-001",
+      "artist_id": "giorgione"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1507,
+      "end_year": 1508,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Exterior frescoes of the Fondaco dei Tedeschi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgione",
+          "excerpt": "From 1507 to 1508 he was employed, with other artists of his generation, to decorate with frescoes the exterior of the newly rebuilt Fondaco dei Tedeschi (or German Merchants' Hall) at Venice"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giorgione-002",
+      "artist_id": "giorgione"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "castelfranco-veneto",
+      "year": 1504,
+      "kind": "commission",
+      "description": "Castelfranco altarpiece for the cathedral of his native town.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgione",
+          "excerpt": "In 1504, he was commissioned to paint an altarpiece in memory of another condottiere, Matteo Costanzo, in the cathedral of his native town, Castelfranco."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

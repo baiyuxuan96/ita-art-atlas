@@ -1,0 +1,211 @@
+{
+  "artist_id": "gentile-da-fabriano",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1390,
+      "end_year": 1390,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "At the Visconti court in Pavia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano",
+          "excerpt": "Around 1390 he was in Pavia at the court of Gian Galeazzo Visconti"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gentile-da-fabriano-001",
+      "artist_id": "gentile-da-fabriano"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1405,
+      "end_year": 1414,
+      "start_qualifier": "circa",
+      "end_qualifier": "before",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Working in Venice; painted a (lost) fresco in the Doge's Palace 1408-1409.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano",
+          "excerpt": "About 1405, Gentile da Fabriano was working in Venice."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano",
+          "excerpt": "Between 1408 and 1409, he painted a fresco (now lost) in the Doge's Palace"
+        }
+      ],
+      "notes": "The article's section heading gives 1405-1420, but he is documented in Brescia from 1414.",
+      "episode_id": "gentile-da-fabriano-002",
+      "artist_id": "gentile-da-fabriano"
+    },
+    {
+      "place_id": "foligno",
+      "place_name_in_source": null,
+      "start_year": 1410,
+      "end_year": 1411,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes in Palazzo Trinci.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano",
+          "excerpt": "In 1410-1411, Gentile was in Foligno, where he frescoed some of the walls of Palazzo Trinci."
+        }
+      ],
+      "notes": "",
+      "episode_id": "gentile-da-fabriano-003",
+      "artist_id": "gentile-da-fabriano"
+    },
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": 1414,
+      "end_year": 1419,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In the service of Pandolfo III Malatesta.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano",
+          "excerpt": "In 1414, he moved to Brescia, at the service of Pandolfo III Malatesta."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano",
+          "excerpt": "While in Brescia in 1418"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gentile-da-fabriano-004",
+      "artist_id": "gentile-da-fabriano"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1420,
+      "end_year": 1425,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "In Florence; Strozzi Adoration of the Magi (1423) and Quaratesi Polyptych (1425).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano",
+          "excerpt": "On 6 August 1420, Gentile was in Florence"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano",
+          "excerpt": "Following a visit to Florence in 1419"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gentile-da-fabriano-005",
+      "artist_id": "gentile-da-fabriano"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1425,
+      "end_year": 1425,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Painted a (lost) Madonna for the Palazzo dei Notai.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano",
+          "excerpt": "In June-August 1425, he was in Siena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gentile-da-fabriano-006",
+      "artist_id": "gentile-da-fabriano"
+    },
+    {
+      "place_id": "orvieto",
+      "place_name_in_source": null,
+      "start_year": 1425,
+      "end_year": 1425,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Frescoed a Madonna and Child in the Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano",
+          "excerpt": "Between August and October 1425, he was in Orvieto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gentile-da-fabriano-007",
+      "artist_id": "gentile-da-fabriano"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1427,
+      "end_year": 1427,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Arrived in Rome, where he died before 14 October 1427.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano",
+          "excerpt": "In 1427 Gentile arrived in Rome."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano",
+          "excerpt": "Gentile is known to have died soon thereafter, before 14 October 1427."
+        }
+      ],
+      "notes": "",
+      "episode_id": "gentile-da-fabriano-008",
+      "artist_id": "gentile-da-fabriano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

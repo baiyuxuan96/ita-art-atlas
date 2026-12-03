@@ -1,0 +1,185 @@
+{
+  "artist_id": "pellegrini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "vienna",
+      "place_name_in_source": null,
+      "start_year": 1690,
+      "end_year": 1696,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "journey",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Travelled with his master to Moravia and Vienna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Antonio_Pellegrini",
+          "excerpt": "He travelled with his master to Moravia and Vienna in 1690 and was back in Venice in 1696"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pellegrini-001",
+      "artist_id": "pellegrini"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1696,
+      "end_year": 1699,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Venice; first surviving works.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Antonio_Pellegrini",
+          "excerpt": "was back in Venice in 1696 where he painted his first surviving works."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pellegrini-002",
+      "artist_id": "pellegrini"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1699,
+      "end_year": 1701,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "In Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Antonio_Pellegrini",
+          "excerpt": "He was in Rome from 1699 to 1701."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pellegrini-003",
+      "artist_id": "pellegrini"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": "England",
+      "start_year": 1708,
+      "end_year": 1713,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "In England at the invitation of the Earl of Manchester.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Antonio_Pellegrini",
+          "excerpt": "Pellegrini visited England from 1708 to 1713 at the invitation of the Earl of Manchester."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pellegrini-004",
+      "artist_id": "pellegrini"
+    },
+    {
+      "place_id": "dusseldorf",
+      "place_name_in_source": null,
+      "start_year": 1713,
+      "end_year": 1714,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Allegories of the life of the Elector Johann Wilhelm.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Antonio_Pellegrini",
+          "excerpt": "In 1713-4 he was in Düsseldorf"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pellegrini-005",
+      "artist_id": "pellegrini"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": "England",
+      "start_year": 1719,
+      "end_year": 1719,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Second, less successful visit to England.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Antonio_Pellegrini",
+          "excerpt": "He returned to England in 1719"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pellegrini-006",
+      "artist_id": "pellegrini"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1720,
+      "end_year": 1720,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Ceiling of John Law's bank (destroyed).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Antonio_Pellegrini",
+          "excerpt": "In about 1720 he painted the ceiling of John Law's Bank in Paris"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pellegrini-007",
+      "artist_id": "pellegrini"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "the-hague",
+      "year": null,
+      "kind": "work in place",
+      "description": "Golden Room of the Mauritshuis.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Antonio_Pellegrini",
+          "excerpt": "He decorated the Golden Room in the Mauritshuis in The Hague"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

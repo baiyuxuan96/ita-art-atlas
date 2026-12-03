@@ -1,0 +1,66 @@
+{
+  "artist_id": "paolo-veneziano",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1339,
+      "end_year": 1345,
+      "start_qualifier": "exact",
+      "end_qualifier": "at_least",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Independent master in the parish of San Luca; commission from the Republic (1342); Pala feriale signed 1345.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Paolo_Veneziano",
+          "excerpt": "operava nella parrocchia veneziana di San Luca"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Paolo_Veneziano",
+          "excerpt": "dichiarò di abitare nella contrada di San Luca"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Paolo_Veneziano",
+          "excerpt": "La consegna avvenne il 22 aprile 1345 e l'opera è firmata e datata (MCCCXLV) da Paolo insieme ai figli Luca e Giovanni"
+        }
+      ],
+      "notes": "",
+      "episode_id": "paolo-veneziano-001",
+      "artist_id": "paolo-veneziano"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "vicenza",
+      "year": 1333,
+      "kind": "commission",
+      "description": "Vicenza polyptych, his first securely documented work.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Paolo_Veneziano",
+          "excerpt": "Successive al polittico di Vicenza del 1333"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "place_id": null,
+      "reason": "Possible stay in Dalmatia (1352) is a hypothesis based on a commission recorded in a will; no place of presence is documented.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Paolo_Veneziano",
+          "excerpt": "Un'altra possibilità è invece un soggiorno dell'artista e della sua bottega in Dalmazia"
+        }
+      ]
+    }
+  ]
+}

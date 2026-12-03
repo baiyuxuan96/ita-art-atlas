@@ -1,0 +1,153 @@
+{
+  "artist_id": "bruegel",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Birth year inferred from his entry into the Antwerp guild in 1551; birthplace Breda per Wikidata. Foreign-born, category B (an Italian journey, c. 1552-1554).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1545,
+      "end_year": 1550,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Pupil of Pieter Coecke van Aelst.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder",
+          "excerpt": "Between 1545 and 1550, he was a pupil of Pieter Coecke"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bruegel-001",
+      "artist_id": "bruegel"
+    },
+    {
+      "place_id": "mechelen",
+      "place_name_in_source": null,
+      "start_year": 1550,
+      "end_year": 1551,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Assisting Peeter Baltens on an altarpiece.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder",
+          "excerpt": "he is documented between September 1550 and October 1551 assisting Peeter Baltens on an altarpiece"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bruegel-002",
+      "artist_id": "bruegel"
+    },
+    {
+      "place_id": "reggio-calabria",
+      "place_name_in_source": null,
+      "start_year": 1552,
+      "end_year": 1552,
+      "start_qualifier": "by",
+      "end_qualifier": "by",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Reached Reggio Calabria on his Italian journey; drew the city in flames.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder",
+          "excerpt": "by 1552 had reached Reggio Calabria at the southern tip of the mainland"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bruegel-003",
+      "artist_id": "bruegel"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1553,
+      "end_year": 1553,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Stayed with Giulio Clovio in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giulio_Clovio",
+          "excerpt": "Pieter Bruegel the Elder was a personal friend of Giulio Clovio, and stayed with Clovio in Rome during his Italian trip of 1553."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder",
+          "excerpt": "He visited Rome and, rather adventurously for the period"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bruegel-004",
+      "artist_id": "bruegel"
+    },
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1555,
+      "end_year": 1563,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Lived in Antwerp, designing prints for Hieronymus Cock.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder",
+          "excerpt": "From 1555 until 1563, Bruegel lived in Antwerp"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bruegel-005",
+      "artist_id": "bruegel"
+    },
+    {
+      "place_id": "brussels",
+      "place_name_in_source": null,
+      "start_year": 1563,
+      "end_year": 1569,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Married in Brussels and lived there for the rest of his life.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder",
+          "excerpt": "In 1563, he married Pieter Coecke van Aelst's daughter Mayken Coecke in Brussels, where he lived for the remainder of his short life."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bruegel-006",
+      "artist_id": "bruegel"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

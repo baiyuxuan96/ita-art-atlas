@@ -1,0 +1,61 @@
+{
+  "artist_id": "gaulli",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1657,
+      "end_year": 1709,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Settled in Rome, promoted by Bernini; Accademia di San Luca (1662); Gesù vault; died in Rome.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Gaulli",
+          "excerpt": "In 1662, he was accepted into the Roman artists' guild, the Accademia di San Luca"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Gaulli",
+          "excerpt": "Gaulli died in Rome, shortly after 26 March 1709"
+        }
+      ],
+      "notes": "Arrival after his parents' death in the 1654 plague; the cited text gives no arrival year, so the episode starts at his 1662 admission (qualifier 'by').",
+      "episode_id": "gaulli-001",
+      "artist_id": "gaulli"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1669,
+      "end_year": 1669,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Visited Parma (Correggio's dome).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Gaulli",
+          "excerpt": "after a visit to Parma, Correggio's frescoed dome-ceiling"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gaulli-002",
+      "artist_id": "gaulli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

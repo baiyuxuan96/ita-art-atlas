@@ -1,0 +1,129 @@
+{
+  "artist_id": "salvator-rosa",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1634,
+      "end_year": 1636,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First Roman stay, on Lanfranco's advice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salvator_Rosa",
+          "excerpt": "advised him to relocate to Rome, where he stayed from 1634 until 1636."
+        }
+      ],
+      "notes": "",
+      "episode_id": "salvator-rosa-001",
+      "artist_id": "salvator-rosa"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1638,
+      "end_year": 1640,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Rome, housed by Cardinal Brancaccio.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salvator_Rosa",
+          "excerpt": "He returned to Rome in 1638-39, where he was housed by Cardinal Francesco Maria Brancaccio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salvator-rosa-002",
+      "artist_id": "salvator-rosa"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1640,
+      "end_year": 1649,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Florence at the invitation of Giovanni Carlo de' Medici.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salvator_Rosa",
+          "excerpt": "Around 1640, he accepted an invitation from Giovanni Carlo de' Medici to relocate to Florence, where he stayed until 1649."
+        }
+      ],
+      "notes": "",
+      "episode_id": "salvator-rosa-003",
+      "artist_id": "salvator-rosa"
+    },
+    {
+      "place_id": "volterra",
+      "place_name_in_source": null,
+      "start_year": 1641,
+      "end_year": 1641,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Son Rosalvo probably born at Volterra.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salvator_Rosa",
+          "excerpt": "Their first son, Rosalvo, was born in August 1641, probably in Volterra"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salvator-rosa-004",
+      "artist_id": "salvator-rosa"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1649,
+      "end_year": 1673,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned to stay in Rome; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salvator_Rosa",
+          "excerpt": "He returned to stay in Rome in 1649."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salvator-rosa-005",
+      "artist_id": "salvator-rosa"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

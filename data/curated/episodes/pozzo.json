@@ -1,0 +1,130 @@
+{
+  "artist_id": "pozzo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1668,
+      "end_year": 1676,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Jesuit lay brother at the Casa Professa of San Fedele, Milan.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Pozzo",
+          "excerpt": "In 1668, he was assigned to the Casa Professa of San Fidele in Milan"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pozzo-001",
+      "artist_id": "pozzo"
+    },
+    {
+      "place_id": "mondovi",
+      "place_name_in_source": null,
+      "start_year": 1676,
+      "end_year": 1676,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Decorated the church of San Francesco Saverio.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Pozzo",
+          "excerpt": "In 1676, he decorated the interior of San Francis Xavier church in Mondovì."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pozzo-002",
+      "artist_id": "pozzo"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1678,
+      "end_year": 1678,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Ceiling of the Jesuit church of the Martyrs.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Pozzo",
+          "excerpt": "In Turin (1678), Pozzo painted the ceiling of the Jesuit church of SS."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pozzo-003",
+      "artist_id": "pozzo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1681,
+      "end_year": 1702,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Called to Rome by the Jesuit General Oliva (Sant'Ignazio ceiling).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Pozzo",
+          "excerpt": "In 1681, Pozzo was called to Rome by Giovanni Paolo Oliva, Superior General of the Jesuits."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pozzo-004",
+      "artist_id": "pozzo"
+    },
+    {
+      "place_id": "vienna",
+      "place_name_in_source": null,
+      "start_year": 1702,
+      "end_year": 1709,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Vienna at Leopold I's invitation; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Pozzo",
+          "excerpt": "on the invitation of Leopold I, moved in 1702 (1703?) to Vienna."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Pozzo",
+          "excerpt": "Pozzo died in Vienna in 1709"
+        }
+      ],
+      "notes": "Arrival 1702 or 1703.",
+      "episode_id": "pozzo-005",
+      "artist_id": "pozzo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

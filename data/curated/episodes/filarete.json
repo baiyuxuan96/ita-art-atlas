@@ -1,0 +1,111 @@
+{
+  "artist_id": "filarete",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1433,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "education",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Trained in Lorenzo Ghiberti's workshop (bronze casting).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Filarete",
+          "excerpt": "si formò nella bottega di Lorenzo Ghiberti"
+        }
+      ],
+      "notes": "",
+      "episode_id": "filarete-001",
+      "artist_id": "filarete"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1433,
+      "end_year": 1447,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Bronze doors of St Peter's for Eugene IV (1433-1445); left Rome after a theft accusation.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Filarete",
+          "excerpt": "intorno al 1433 si trasferì a Roma, dove papa Eugenio IV lo incaricò di realizzare i battenti bronzei per la porta centrale della Basilica di San Pietro"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Filarete",
+          "excerpt": "Tra il 1447 ed il 1448 lasciò Roma in seguito alle disavventure per un'accusa di furto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "filarete-002",
+      "artist_id": "filarete"
+    },
+    {
+      "place_id": "bassano-del-grappa",
+      "place_name_in_source": null,
+      "start_year": 1449,
+      "end_year": 1449,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Probably at Bassano for a processional cross commissioned by the commune.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Filarete",
+          "excerpt": "Nel 1449 fu probabilmente a Bassano del Grappa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "filarete-003",
+      "artist_id": "filarete"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1451,
+      "end_year": 1465,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "In Sforza service: Ospedale Maggiore (c. 1456), Castello Sforzesco and the Duomo.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filarete",
+          "excerpt": "he moved to Venice and then eventually to Milan"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Filarete",
+          "excerpt": "In Milan Filarete built the Ospedale Maggiore (c. 1456)"
+        }
+      ],
+      "notes": "Years not stated in the source; bracketed by his departure from Rome and his treatise (c. 1465).",
+      "episode_id": "filarete-004",
+      "artist_id": "filarete"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,61 @@
+{
+  "artist_id": "duquesnoy",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born in Brussels: foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1618,
+      "end_year": 1643,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Arrived in Rome in 1618 and was active there for most of his career (lodged with Poussin from 1624).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/François_Duquesnoy",
+          "excerpt": "when Duquesnoy arrived in Rome in 1618"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/François_Duquesnoy",
+          "excerpt": "In 1624, Nicolas Poussin, who shared his classicly styled, emotionally detached manner of depiction, arrived in Rome, and the two foreign artists lodged together."
+        }
+      ],
+      "notes": "",
+      "episode_id": "duquesnoy-001",
+      "artist_id": "duquesnoy"
+    },
+    {
+      "place_id": "livorno",
+      "place_name_in_source": null,
+      "start_year": 1643,
+      "end_year": 1643,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "confirmed",
+      "description": "Died at Livorno, about to sail (for France).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/François_Duquesnoy",
+          "excerpt": "Duquesnoy was about to sail from Livorno, when he died"
+        }
+      ],
+      "notes": "",
+      "episode_id": "duquesnoy-002",
+      "artist_id": "duquesnoy"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

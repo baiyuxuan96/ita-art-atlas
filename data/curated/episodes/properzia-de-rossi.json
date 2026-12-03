@@ -1,0 +1,42 @@
+{
+  "artist_id": "properzia-de-rossi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "The first woman sculptor in marble recorded by Vasari. Only her Bolognese years are documented.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1525,
+      "end_year": 1530,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Sculptor for San Petronio (1525) and the Madonna del Baraccano (1526); died in Bologna in 1530.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Properzia_de'_Rossi",
+          "excerpt": "In 1525, de' Rossi was one of several artists brought in to work for the Cathedral of San Petronio in Bologna"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Properzia_de'_Rossi",
+          "excerpt": "In 1529 she is documented as an indigent in the Hospital di San Giobbe"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Properzia_de'_Rossi",
+          "excerpt": "She died in the same week as Charles V's coronation by Clement VII in Bologna on 24 February 1530."
+        }
+      ],
+      "notes": "",
+      "episode_id": "properzia-de-rossi-001",
+      "artist_id": "properzia-de-rossi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

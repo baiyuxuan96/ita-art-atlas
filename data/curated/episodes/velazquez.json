@@ -1,0 +1,229 @@
+{
+  "artist_id": "velazquez",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born in Seville: foreign-born, category B (two documented Italian journeys).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "seville",
+      "place_name_in_source": null,
+      "start_year": 1610,
+      "end_year": 1622,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Six-year apprenticeship with Francisco Pacheco in Seville.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diego_Velázquez",
+          "excerpt": "A contract signed on 17 September 1611, formalized a six-year apprenticeship with Pacheco, backdated to 10 December 1610"
+        }
+      ],
+      "notes": "",
+      "episode_id": "velazquez-001",
+      "artist_id": "velazquez"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1623,
+      "end_year": 1629,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Court painter to Philip IV after leaving Seville in August 1623.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diego_Velázquez",
+          "excerpt": "He returned to Seville in January 1623 and remained there until August."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Diego_Velázquez",
+          "excerpt": "He traveled to Madrid in April 1622"
+        }
+      ],
+      "notes": "",
+      "episode_id": "velazquez-002",
+      "artist_id": "velazquez"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": "Italy",
+      "start_year": 1629,
+      "end_year": 1630,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "First Italian journey (a year and a half): Joseph's Coat, Forge of Vulcan.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diego_Velázquez",
+          "excerpt": "In 1629, Velázquez was given permission to spend a year and a half in Italy."
+        }
+      ],
+      "notes": "The source says 'Italy'; Rome was the main destination (not stated in this sentence).",
+      "episode_id": "velazquez-003",
+      "artist_id": "velazquez"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1630,
+      "end_year": 1630,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Visited Naples to portray Maria Anna of Spain; probably met Ribera.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diego_Velázquez",
+          "excerpt": "In 1630, he visited Naples to paint the portrait of Maria Anna of Spain"
+        }
+      ],
+      "notes": "",
+      "episode_id": "velazquez-004",
+      "artist_id": "velazquez"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1631,
+      "end_year": 1649,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Back at court in Madrid.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diego_Velázquez",
+          "excerpt": "Velázquez returned to Madrid in January 1631."
+        }
+      ],
+      "notes": "",
+      "episode_id": "velazquez-005",
+      "artist_id": "velazquez"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1649,
+      "end_year": 1651,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Second Italian journey: in Rome in 1650 (portraits of Juan de Pareja and Innocent X).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diego_Velázquez",
+          "excerpt": "In 1650 in Rome Velázquez also painted a portrait of Juan de Pareja"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Diego_Velázquez",
+          "excerpt": "When he set out in 1649, he was accompanied by his assistant Juan de Pareja"
+        }
+      ],
+      "notes": "",
+      "episode_id": "velazquez-006",
+      "artist_id": "velazquez"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1651,
+      "end_year": 1651,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Visited Naples (Ribera) on the way home.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diego_Velázquez",
+          "excerpt": "after visiting Naples-where he saw his old friend Jose Ribera-and Venice, Velázquez returned to Spain via Barcelona in 1651"
+        }
+      ],
+      "notes": "",
+      "episode_id": "velazquez-007",
+      "artist_id": "velazquez"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1651,
+      "end_year": 1651,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Visited Venice on the way home.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diego_Velázquez",
+          "excerpt": "after visiting Naples-where he saw his old friend Jose Ribera-and Venice, Velázquez returned to Spain via Barcelona in 1651"
+        }
+      ],
+      "notes": "",
+      "episode_id": "velazquez-008",
+      "artist_id": "velazquez"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1651,
+      "end_year": 1660,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned to Spain and court; died in Madrid.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diego_Velázquez",
+          "excerpt": "Velázquez returned to Spain via Barcelona in 1651"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "velazquez-009",
+      "artist_id": "velazquez"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

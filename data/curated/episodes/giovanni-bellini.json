@@ -1,0 +1,74 @@
+{
+  "artist_id": "giovanni-bellini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Early life and training (in his father Jacopo's Venetian workshop) are not dated in the cited text.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1479,
+      "end_year": 1516,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Conservator of the paintings in the Great Council hall, Doge's Palace; died in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Bellini",
+          "excerpt": "After 1479-1480, much of Giovanni's time and energy were devoted to his duties as conservator of the paintings in the great hall of the Doge's Palace."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Bellini",
+          "excerpt": "Bellini died on 29 November 1516"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-bellini-001",
+      "artist_id": "giovanni-bellini"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1506,
+      "end_year": 1506,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "confirmed",
+      "description": "Described by the visiting Dürer as 'very old, but still the best in painting'.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Bellini",
+          "excerpt": "Albrecht Dürer, visiting Venice for a second time in 1506, describes Giovanni Bellini"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-bellini-002",
+      "artist_id": "giovanni-bellini"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "pesaro",
+      "year": null,
+      "kind": "commission",
+      "description": "Coronation of the Virgin altarpiece, Pesaro (undated in the source).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Bellini",
+          "excerpt": "the altarpiece of the Coronation of the Virgin at Pesaro"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

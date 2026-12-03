@@ -1,0 +1,249 @@
+{
+  "artist_id": "federico-zuccari",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1550,
+      "end_year": 1563,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Brought to Rome aged 11; trained with his brother Taddeo.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Zuccari",
+          "excerpt": "In 1550, when he was just 11 years old, his parents brought him to Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "federico-zuccari-001",
+      "artist_id": "federico-zuccari"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1563,
+      "end_year": 1565,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "In Venice; set designs with Palladio; visited Cividale with him (March 1565).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Zuccari",
+          "excerpt": "In 1565, Zuccaro left Venice and traveled to Florence"
+        }
+      ],
+      "notes": "",
+      "episode_id": "federico-zuccari-002",
+      "artist_id": "federico-zuccari"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1565,
+      "end_year": 1566,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Arrived before the Medici wedding of December 1565.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Zuccari",
+          "excerpt": "He arrived not long before the elaborate wedding of the Grand Duke of Tuscany Francesco I de' Medici with Joanna of Austria in December 1565."
+        }
+      ],
+      "notes": "",
+      "episode_id": "federico-zuccari-003",
+      "artist_id": "federico-zuccari"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1566,
+      "end_year": 1573,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Rome (Villa d'Este frescoes).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Zuccari",
+          "excerpt": "After returning to Rome in 1566"
+        }
+      ],
+      "notes": "",
+      "episode_id": "federico-zuccari-004",
+      "artist_id": "federico-zuccari"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1573,
+      "end_year": 1574,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "In the service of the Cardinal of Lorraine.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Zuccari",
+          "excerpt": "He arrived in Paris on 24 August 1573."
+        }
+      ],
+      "notes": "",
+      "episode_id": "federico-zuccari-005",
+      "artist_id": "federico-zuccari"
+    },
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1574,
+      "end_year": 1575,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Travelled to Antwerp.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Zuccari",
+          "excerpt": "From Paris he traveled on 14 August 1574 to Antwerp where he arrived six days later."
+        }
+      ],
+      "notes": "",
+      "episode_id": "federico-zuccari-006",
+      "artist_id": "federico-zuccari"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": "England",
+      "start_year": 1575,
+      "end_year": 1575,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "In England (portraits at the Elizabethan court).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Zuccari",
+          "excerpt": "On 16 March 1575 he left Antwerp for England, where he stayed until 8 August 1575."
+        }
+      ],
+      "notes": "The source says 'England'; mapped to London.",
+      "episode_id": "federico-zuccari-007",
+      "artist_id": "federico-zuccari"
+    },
+    {
+      "place_id": "el-escorial",
+      "place_name_in_source": null,
+      "start_year": 1586,
+      "end_year": 1588,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Decorating the Escorial for Philip II.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Zuccari",
+          "excerpt": "He worked at the palace from January 1586 to end of 1588, when he returned to Rome."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Zuccari",
+          "excerpt": "In 1585, he accepted an offer by Philip II of Spain to decorate the new Escorial"
+        }
+      ],
+      "notes": "",
+      "episode_id": "federico-zuccari-008",
+      "artist_id": "federico-zuccari"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1588,
+      "end_year": 1603,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Rome; first president of the Accademia di San Luca (1595).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Zuccari",
+          "excerpt": "when he returned to Rome"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Zuccari",
+          "excerpt": "approving the establishment in 1595 of the Accademia di San Luca, of which he was the first president"
+        }
+      ],
+      "notes": "",
+      "episode_id": "federico-zuccari-009",
+      "artist_id": "federico-zuccari"
+    },
+    {
+      "place_id": "ancona",
+      "place_name_in_source": null,
+      "start_year": 1609,
+      "end_year": 1609,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "well_documented",
+      "description": "Died in Ancona while staying with a gentleman.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Federico_Zuccari",
+          "excerpt": "he died in July or August 1609, in Ancona"
+        }
+      ],
+      "notes": "",
+      "episode_id": "federico-zuccari-010",
+      "artist_id": "federico-zuccari"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

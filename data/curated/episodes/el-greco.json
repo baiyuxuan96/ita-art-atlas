@@ -1,0 +1,138 @@
+{
+  "artist_id": "el-greco",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born on Venetian Crete (today Greece): foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "heraklion",
+      "place_name_in_source": null,
+      "start_year": 1563,
+      "end_year": 1567,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Documented as a master in Candia, presumably with his own workshop.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/El_Greco",
+          "excerpt": "In 1563, at the age of twenty-two, El Greco was described in a document as a \"master\""
+        }
+      ],
+      "notes": "Born at Fodele or Candia (Heraklion), Venetian Crete.",
+      "episode_id": "el-greco-001",
+      "artist_id": "el-greco"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1567,
+      "end_year": 1570,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "In Venice; described by Giulio Clovio as a 'disciple' of Titian.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/El_Greco",
+          "excerpt": "most scholars agree that El Greco went to Venice around 1567"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/El_Greco",
+          "excerpt": "He lived in Venice until 1570"
+        }
+      ],
+      "notes": "",
+      "episode_id": "el-greco-002",
+      "artist_id": "el-greco"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1570,
+      "end_year": 1576,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Rome, opened a workshop; joined the Guild of St Luke (1572).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/El_Greco",
+          "excerpt": "In 1570, he moved to Rome, where he opened a workshop and executed a series of works."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/El_Greco",
+          "excerpt": "on 18 September 1572, he paid his dues to the Guild of Saint Luke in Rome as a miniature painter"
+        }
+      ],
+      "notes": "'It is unknown how long he remained in Rome.'",
+      "episode_id": "el-greco-003",
+      "artist_id": "el-greco"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1575,
+      "end_year": 1576,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "inferred",
+      "description": "Possible return to Venice before leaving for Spain.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/El_Greco",
+          "excerpt": "he may have returned to Venice (c. 1575-76) before he left for Spain"
+        }
+      ],
+      "notes": "",
+      "episode_id": "el-greco-004",
+      "artist_id": "el-greco"
+    },
+    {
+      "place_id": "toledo",
+      "place_name_in_source": null,
+      "start_year": 1577,
+      "end_year": 1614,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Settled in Toledo (in the city by July 1577), where he lived and worked until his death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/El_Greco",
+          "excerpt": "He arrived in Toledo by July 1577"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/El_Greco",
+          "excerpt": "In 1577, he moved to Toledo, Spain, where he lived and worked until his death."
+        }
+      ],
+      "notes": "",
+      "episode_id": "el-greco-005",
+      "artist_id": "el-greco"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

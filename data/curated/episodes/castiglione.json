@@ -1,0 +1,84 @@
+{
+  "artist_id": "castiglione",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Known in China as Lang Shining. The furthest documented career in the dataset.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "coimbra",
+      "place_name_in_source": null,
+      "start_year": 1710,
+      "end_year": 1714,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "On the way to Lisbon, stayed several years in Coimbra decorating a chapel.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Castiglione_(Jesuit_painter)",
+          "excerpt": "In 1710, on the way to Lisbon, he passed through Coimbra where he stayed for several years to decorate the chapel"
+        }
+      ],
+      "notes": "",
+      "episode_id": "castiglione-001",
+      "artist_id": "castiglione"
+    },
+    {
+      "place_id": "macau",
+      "place_name_in_source": null,
+      "start_year": 1715,
+      "end_year": 1715,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Arrived in Macau.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Castiglione_(Jesuit_painter)",
+          "excerpt": "In August 1715, Castiglione arrived in Macau, China, and reached Beijing later in the year."
+        }
+      ],
+      "notes": "",
+      "episode_id": "castiglione-002",
+      "artist_id": "castiglione"
+    },
+    {
+      "place_id": "beijing",
+      "place_name_in_source": null,
+      "start_year": 1715,
+      "end_year": 1766,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Jesuit painter at the Qing court for half a century; died in Beijing.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Castiglione_(Jesuit_painter)",
+          "excerpt": "In August 1715, Castiglione arrived in Macau, China, and reached Beijing later in the year."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Castiglione_(Jesuit_painter)",
+          "excerpt": "Castiglione died in Beijing on 17 July 1766."
+        }
+      ],
+      "notes": "",
+      "episode_id": "castiglione-003",
+      "artist_id": "castiglione"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

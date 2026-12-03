@@ -1,0 +1,97 @@
+{
+  "artist_id": "vanvitelli",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Son of Gaspar van Wittel; born in Naples in 1700, raised in Rome. Work in the Marche and Umbria for the Apostolic Camera is undated in the cited text.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": 1729,
+      "end_year": 1729,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Decoration of the Albani Chapel.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi_Vanvitelli",
+          "excerpt": "in the 1720s, Vanvitelli went to Urbino, where he participated in the decoration of the Albani Chapel (c. 1729)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vanvitelli-001",
+      "artist_id": "vanvitelli"
+    },
+    {
+      "place_id": "caserta",
+      "place_name_in_source": null,
+      "start_year": 1751,
+      "end_year": 1773,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Summoned by Charles VII of Naples; architect of the Royal Palace of Caserta; died at Caserta.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi_Vanvitelli",
+          "excerpt": "In 1750, Charles VII, King of Naples, later Charles III of Spain, summoned Vanvitelli, and in 1751 the planning of the Royal Palace of Caserta"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi_Vanvitelli",
+          "excerpt": "Vanvitelli died at Caserta in 1773."
+        }
+      ],
+      "notes": "",
+      "episode_id": "vanvitelli-002",
+      "artist_id": "vanvitelli"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1769,
+      "end_year": 1769,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Replanning of the Palazzo Reale.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi_Vanvitelli",
+          "excerpt": "in 1769, he went to Milan for the replanning of the Palazzo Reg"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vanvitelli-003",
+      "artist_id": "vanvitelli"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "madrid",
+      "year": 1745,
+      "kind": "design",
+      "description": "Design for the grand staircase of the Royal Palace of Madrid.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi_Vanvitelli",
+          "excerpt": "He was also commissioned to produce a design for the grand staircase (1745) of the Royal Palace of Madrid"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

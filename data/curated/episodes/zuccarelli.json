@@ -1,0 +1,180 @@
+{
+  "artist_id": "zuccarelli",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Died in Florence in 1788 (Wikidata); his final Italian years are only summarised in the cited text.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1713,
+      "end_year": 1732,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Apprenticed in Rome to Giovanni Maria Morandi and Pietro Nelli.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Zuccarelli",
+          "excerpt": "Around the age of eleven or twelve, Zuccarelli began his apprenticeship in Rome"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Zuccarelli",
+          "excerpt": "Rome and Tuscany (1702-32)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "zuccarelli-001",
+      "artist_id": "zuccarelli"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1732,
+      "end_year": 1732,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Stay of several months in Bologna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Zuccarelli",
+          "excerpt": "In 1732, after a stay of several months in Bologna, Zuccarelli relocated to Venice."
+        }
+      ],
+      "notes": "",
+      "episode_id": "zuccarelli-002",
+      "artist_id": "zuccarelli"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1732,
+      "end_year": 1752,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Twenty years in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Zuccarelli",
+          "excerpt": "Twenty years in Venice (1732-52)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "zuccarelli-003",
+      "artist_id": "zuccarelli"
+    },
+    {
+      "place_id": "bergamo",
+      "place_name_in_source": null,
+      "start_year": 1748,
+      "end_year": 1751,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frequent trips to Bergamo invited by Francesco Maria Tassi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Zuccarelli",
+          "excerpt": "In the years 1748 to 1751, Zuccarelli made frequent trips to Bergamo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "zuccarelli-004",
+      "artist_id": "zuccarelli"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1752,
+      "end_year": 1762,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First English period.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Zuccarelli",
+          "excerpt": "First English period (1752-1762)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "zuccarelli-005",
+      "artist_id": "zuccarelli"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1762,
+      "end_year": 1764,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Venetian interlude; member of the Venetian Academy (1763).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Zuccarelli",
+          "excerpt": "Zuccarelli arrived in Venice in September 1762"
+        }
+      ],
+      "notes": "",
+      "episode_id": "zuccarelli-006",
+      "artist_id": "zuccarelli"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1765,
+      "end_year": 1771,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Second English period; founding member of the Royal Academy (1768).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Zuccarelli",
+          "excerpt": "Second English period (1765-1771)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Zuccarelli",
+          "excerpt": "In 1768, Zuccarelli became a founding member of the Royal Academy of Arts"
+        }
+      ],
+      "notes": "",
+      "episode_id": "zuccarelli-007",
+      "artist_id": "zuccarelli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

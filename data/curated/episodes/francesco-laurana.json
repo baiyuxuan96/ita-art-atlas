@@ -1,0 +1,157 @@
+{
+  "artist_id": "francesco-laurana",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born at Vrana in Dalmatia (then Venetian), today Croatia: foreign-born, category B.",
+  "suppress_auto": [
+    {
+      "kind": "birth",
+      "reason": "Wikidata's place is a region/country, too coarse to map as a point."
+    }
+  ],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1458,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Began his solo career on the Castel Nuovo triumphal arch for Alfonso V.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Laurana",
+          "excerpt": "he began his solo career at Naples, where he was one of the team of sculptors finishing the triumphal arch of Castel Nuovo for Alfonso V of Aragon."
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-laurana-001",
+      "artist_id": "francesco-laurana"
+    },
+    {
+      "place_id": "aix-en-provence",
+      "place_name_in_source": null,
+      "start_year": 1458,
+      "end_year": 1466,
+      "start_qualifier": "after",
+      "end_qualifier": "before",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Called to René d'Anjou's court; portrait medals.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Laurana",
+          "excerpt": "After the death of Alfonso (1458) he was called to Aix-en-Provence to the court of René d'Anjou"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-laurana-002",
+      "artist_id": "francesco-laurana"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": "Sicily",
+      "start_year": 1466,
+      "end_year": 1471,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Sicily.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Laurana",
+          "excerpt": "From 1466 to 1471 Laurana was in Sicily."
+        }
+      ],
+      "notes": "The source says only 'Sicily'; mapped to Palermo.",
+      "episode_id": "francesco-laurana-003",
+      "artist_id": "francesco-laurana"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1471,
+      "end_year": 1471,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Returned to Naples.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Laurana",
+          "excerpt": "In 1471 he traveled to Naples"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-laurana-004",
+      "artist_id": "francesco-laurana"
+    },
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": 1474,
+      "end_year": 1477,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Three years in Urbino.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Laurana",
+          "excerpt": "From 1474 to 1477 Laurana spent three years in Urbino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-laurana-005",
+      "artist_id": "francesco-laurana"
+    },
+    {
+      "place_id": "marseille",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1502,
+      "start_qualifier": null,
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "Last years in southern France; died at Marseille or Avignon.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Laurana",
+          "excerpt": "Laurana died at Marseille or Avignon, in 1502."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "Wikidata gives Avignon.",
+      "episode_id": "francesco-laurana-006",
+      "artist_id": "francesco-laurana"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

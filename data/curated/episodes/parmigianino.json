@@ -1,0 +1,180 @@
+{
+  "artist_id": "parmigianino",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "viadana",
+      "place_name_in_source": null,
+      "start_year": 1521,
+      "end_year": 1521,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Sent to Viadana for safety during the war.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Parmigianino",
+          "excerpt": "Nel 1521, quindi, gli zii decisero in via precauzionale di mandare Francesco in provincia, a Viadana"
+        }
+      ],
+      "notes": "",
+      "episode_id": "parmigianino-001",
+      "artist_id": "parmigianino"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1522,
+      "end_year": 1524,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Contract for the cathedral crossing; frescoes at Fontanellato (1523-1524).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Parmigianino",
+          "excerpt": "Già il 21 novembre 1522 i fabbricieri del duomo di Parma firmarono un contratto coi suoi zii"
+        }
+      ],
+      "notes": "",
+      "episode_id": "parmigianino-002",
+      "artist_id": "parmigianino"
+    },
+    {
+      "place_id": "fontanellato",
+      "place_name_in_source": null,
+      "start_year": 1523,
+      "end_year": 1524,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Ceiling of a room in the Rocca Sanvitale.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Parmigianino",
+          "excerpt": "nel soffitto di una stanza della Rocca Sanvitale di Fontanellato, presso Parma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "parmigianino-003",
+      "artist_id": "parmigianino"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1524,
+      "end_year": 1527,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Went to Rome seeking papal patronage; work interrupted by the Sack of 1527.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Parmigianino",
+          "excerpt": "Nell'estate del 1524, cessata un'epidemia di peste, partì per Roma"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Parmigianino",
+          "excerpt": "his career was disrupted by war, especially the Sack of Rome in 1527, three years after he moved there"
+        }
+      ],
+      "notes": "",
+      "episode_id": "parmigianino-004",
+      "artist_id": "parmigianino"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1527,
+      "end_year": 1530,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Bologna after the Sack (etchings and chiaroscuro prints).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Parmigianino",
+          "excerpt": "Giunse nel giugno 1527 in Emilia ma, invece di tornare a casa, decise di stabilirsi a Bologna"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Parmigianino",
+          "excerpt": "He made his etchings and chiaroscuro prints between 1527 and 1530, while he was in Bologna."
+        }
+      ],
+      "notes": "",
+      "episode_id": "parmigianino-005",
+      "artist_id": "parmigianino"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1530,
+      "end_year": 1539,
+      "start_qualifier": "by",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Parma.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Parmigianino",
+          "excerpt": "By 1530, Parmigianino had returned to Parma."
+        }
+      ],
+      "notes": "",
+      "episode_id": "parmigianino-006",
+      "artist_id": "parmigianino"
+    },
+    {
+      "place_id": "casalmaggiore",
+      "place_name_in_source": null,
+      "start_year": 1540,
+      "end_year": 1540,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "confirmed",
+      "description": "Died of a fever at Casalmaggiore.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Parmigianino",
+          "excerpt": "Parmigianino died of a fever in Casalmaggiore on 24 August 1540"
+        }
+      ],
+      "notes": "",
+      "episode_id": "parmigianino-007",
+      "artist_id": "parmigianino"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,134 @@
+{
+  "artist_id": "juvarra",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1701,
+      "end_year": 1704,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Formative years in the family workshop; festive designs for Philip V's coronation (1701).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Juvarra",
+          "excerpt": "designing Messina's festive settings for the coronation of Philip V of Spain and Sicily (1701)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "juvarra-001",
+      "artist_id": "juvarra"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1704,
+      "end_year": 1714,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Rome.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Juvarra",
+          "excerpt": "Juvarra moved to Rome in 1704."
+        }
+      ],
+      "notes": "",
+      "episode_id": "juvarra-002",
+      "artist_id": "juvarra"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1714,
+      "end_year": 1735,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Recruited by Victor Amadeus II of Savoy (Superga, Santa Cristina, Stupinigi).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Juvarra",
+          "excerpt": "In 1714, Juvarra began to design the architectural works for which he is best known, when he was recruited to the Duchy of Savoy"
+        }
+      ],
+      "notes": "",
+      "episode_id": "juvarra-003",
+      "artist_id": "juvarra"
+    },
+    {
+      "place_id": "lisbon",
+      "place_name_in_source": null,
+      "start_year": 1719,
+      "end_year": 1719,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Portugal planning the Royal Palace of Lisbon.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Juvarra",
+          "excerpt": "in 1719 he was in Portugal, planning the palace a"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Juvarra",
+          "excerpt": "The project of Filippo Juvarra for the Royal Palace of Lisbon was planned starting in 1719"
+        }
+      ],
+      "notes": "",
+      "episode_id": "juvarra-004",
+      "artist_id": "juvarra"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1735,
+      "end_year": 1736,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Moved to Madrid to plan the new Royal Palace; died within nine months.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Juvarra",
+          "excerpt": "By April 1735 the architect had moved to Madrid"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Juvarra",
+          "excerpt": "Juvarra however died suddenly by January 1736, less than nine months after arriving in Spain."
+        }
+      ],
+      "notes": "",
+      "episode_id": "juvarra-005",
+      "artist_id": "juvarra"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

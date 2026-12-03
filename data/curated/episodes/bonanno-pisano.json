@@ -1,0 +1,92 @@
+{
+  "artist_id": "bonanno-pisano",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1175,
+      "end_year": 1175,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "disputed",
+      "description": "Said to have contributed to the design of the Leaning Tower.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bonanno_Pisano",
+          "excerpt": "Bonanno Pisano is said to have used his sculpting skills to contribute to the design of the Leaning Tower of Pisa in 1175"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bonanno_Pisano",
+          "excerpt": "Giorgio Vasari attributed the realization of the Leaning Tower of Pisa to him in his Vite."
+        }
+      ],
+      "notes": "Attribution goes back to Vasari and a name found at the tower; not established.",
+      "episode_id": "bonanno-pisano-001",
+      "artist_id": "bonanno-pisano"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1181,
+      "end_year": 1186,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "San Ranieri bronze door, Pisa Cathedral (signed 'Bonanno civis pisanus').",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bonanno_Pisano",
+          "excerpt": "Del 1181 è la porta di San Ranieri"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bonanno_Pisano",
+          "excerpt": "From 1186 on, he constructed the San Ranieri door"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Bonanno_Pisano",
+          "excerpt": "L'opera è firmata Bonanno civis pisanus."
+        }
+      ],
+      "notes": "Date conflict: 1181 (Italian Wikipedia) vs from 1186 (English Wikipedia).",
+      "episode_id": "bonanno-pisano-002",
+      "artist_id": "bonanno-pisano"
+    },
+    {
+      "place_id": "monreale",
+      "place_name_in_source": null,
+      "start_year": 1186,
+      "end_year": 1186,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Went to Monreale in Sicily to complete the cathedral doors, then returned to Pisa.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bonanno_Pisano",
+          "excerpt": "In the 1180s, he departed for Monreale, in Sicily, where he completed the doors to the cathedral before returning to Pisa, where he died."
+        }
+      ],
+      "notes": "The source gives only 'the 1180s'; the curator placed it at c. 1186, the date commonly given for the Monreale doors (not stated in this source).",
+      "episode_id": "bonanno-pisano-003",
+      "artist_id": "bonanno-pisano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

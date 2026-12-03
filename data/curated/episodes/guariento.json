@@ -1,0 +1,84 @@
+{
+  "artist_id": "guariento",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1338,
+      "end_year": 1367,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Documented in Padua from 1338 in the service of the Carrara lords.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Guariento_di_Arpo",
+          "excerpt": "La sua presenza è documentata a Padova, nella chiesa degli Eremitani a partire dal 1338."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Guariento_di_Arpo",
+          "excerpt": "fu attivo a Padova al servizio dei signori della città, i Da Carrara, e a Venezia, dal 1338 al 1367"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guariento-001",
+      "artist_id": "guariento"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1361,
+      "end_year": 1361,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Monochrome Virtues in the apse of Santi Giovanni e Paolo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Guariento_di_Arpo",
+          "excerpt": "A Venezia nel 1361 dipinse le Virtù a monocromo nell'abside della basilica dei Santi Giovanni e Paolo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guariento-002",
+      "artist_id": "guariento"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1365,
+      "end_year": 1365,
+      "start_qualifier": "exact",
+      "end_qualifier": "at_least",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Coronation of the Virgin fresco, Great Council hall, Doge's Palace.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Guariento_di_Arpo",
+          "excerpt": "Nel 1365, sotto il dogato di Marco Corner, gli fu commissionato un grande affresco per la Sala del Maggior Consiglio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guariento-003",
+      "artist_id": "guariento"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

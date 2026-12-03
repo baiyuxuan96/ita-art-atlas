@@ -1,0 +1,134 @@
+{
+  "artist_id": "foppa",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Wikidata lists two birthplaces (Bagnolo Mella and Brescia).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1456,
+      "end_year": 1463,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Independent artist living in Pavia by 1458.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vincenzo_Foppa",
+          "excerpt": "By 1456, Vincenzo Foppa was working independently as an artist and had likely moved to Pavia, where he was living by 1458 at the latest."
+        }
+      ],
+      "notes": "",
+      "episode_id": "foppa-001",
+      "artist_id": "foppa"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1461,
+      "end_year": 1462,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Went to Genoa to escape the plague in Pavia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vincenzo_Foppa",
+          "excerpt": "Foppa had gone to Genoa in 1461 to evade the plague present in Pavia at the time"
+        }
+      ],
+      "notes": "",
+      "episode_id": "foppa-002",
+      "artist_id": "foppa"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1463,
+      "end_year": 1490,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Called to Milan by Francesco Sforza.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vincenzo_Foppa",
+          "excerpt": "In 1463, Foppa was called to Milan by Francesco Sforza to work on various projects."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Vincenzo_Foppa",
+          "excerpt": "but had returned to Milan by 1473"
+        }
+      ],
+      "notes": "",
+      "episode_id": "foppa-003",
+      "artist_id": "foppa"
+    },
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": 1472,
+      "end_year": 1472,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Returned to Brescia for an altarpiece.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vincenzo_Foppa",
+          "excerpt": "Foppa returned to Brescia to paint an altarpiece for the Church of Saint Maria Maddalena in 1472"
+        }
+      ],
+      "notes": "",
+      "episode_id": "foppa-004",
+      "artist_id": "foppa"
+    },
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": 1490,
+      "end_year": 1515,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Yearly allowance from Brescia marking his return home; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vincenzo_Foppa",
+          "excerpt": "In 1490, Foppa was granted a yearly allowance of 100 lire by Brescia"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Vincenzo_Foppa",
+          "excerpt": "he is believed to have died in 1515 or 1516 in Brescia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "foppa-005",
+      "artist_id": "foppa"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

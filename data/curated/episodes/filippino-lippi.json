@@ -1,0 +1,133 @@
+{
+  "artist_id": "filippino-lippi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "spoleto",
+      "place_name_in_source": null,
+      "start_year": 1469,
+      "end_year": 1469,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Assistant on his father's Life of the Virgin frescoes in the cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippino_Lippi",
+          "excerpt": "Filippino was aged twelve and was among the assistants to his father who completed the frescoes"
+        }
+      ],
+      "notes": "The cathedral is Spoleto's (where Filippo Lippi died).",
+      "episode_id": "filippino-lippi-001",
+      "artist_id": "filippino-lippi"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1472,
+      "end_year": 1472,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Botticelli's only assistant, living in his master's house.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippino_Lippi",
+          "excerpt": "In the 1472 records of the Painters' guild it is noted that Botticelli had only Filippino Lippi as an assistant, and that he was living in his master's house."
+        }
+      ],
+      "notes": "",
+      "episode_id": "filippino-lippi-002",
+      "artist_id": "filippino-lippi"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1483,
+      "end_year": 1484,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Completed Masaccio's Brancacci Chapel.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippino_Lippi",
+          "excerpt": "probably in 1483-84, he was called to complete Masaccio's decoration of the Brancacci Chapel"
+        }
+      ],
+      "notes": "",
+      "episode_id": "filippino-lippi-003",
+      "artist_id": "filippino-lippi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1488,
+      "end_year": 1491,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Carafa Chapel, Santa Maria sopra Minerva.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippino_Lippi",
+          "excerpt": "In 1488, now in his early thirties, Lippi went to Rome"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippino_Lippi",
+          "excerpt": "Lippi returned to Florence some time between 1491 and 1494."
+        }
+      ],
+      "notes": "",
+      "episode_id": "filippino-lippi-004",
+      "artist_id": "filippino-lippi"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1494,
+      "end_year": 1504,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Back in Florence until his death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippino_Lippi",
+          "excerpt": "Lippi returned to Florence some time between 1491 and 1494."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "filippino-lippi-005",
+      "artist_id": "filippino-lippi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

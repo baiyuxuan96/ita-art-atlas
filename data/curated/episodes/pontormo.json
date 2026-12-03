@@ -1,0 +1,110 @@
+{
+  "artist_id": "pontormo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1512,
+      "end_year": 1522,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Trained in Florence with Leonardo, Albertinelli, Piero di Cosimo and, from 1512, Andrea del Sarto; Annunziata Visitation 1514-1516.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pontormo",
+          "excerpt": "and finally, in 1512, with Andrea del"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pontormo",
+          "excerpt": "a fresco depicting the Visitation of the Virgin and St Elizabeth, with its animated but stable composition, painted from 1514 to 1516"
+        }
+      ],
+      "notes": "Earlier stays with Leonardo and others are undated.",
+      "episode_id": "pontormo-001",
+      "artist_id": "pontormo"
+    },
+    {
+      "place_id": "poggio-a-caiano",
+      "place_name_in_source": null,
+      "start_year": 1519,
+      "end_year": 1520,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes in the salon of the Medici villa.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pontormo",
+          "excerpt": "Pontormo took part in the fresco decoration of the salon of the Medici country villa at Poggio a Caiano (1519-20)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pontormo-002",
+      "artist_id": "pontormo"
+    },
+    {
+      "place_id": "galluzzo",
+      "place_name_in_source": null,
+      "start_year": 1522,
+      "end_year": 1522,
+      "start_qualifier": "exact",
+      "end_qualifier": "at_least",
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Left plague-stricken Florence for the Certosa del Galluzzo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pontormo",
+          "excerpt": "In 1522, when the plague broke out in Florence, Pontormo left for the Certosa di Galluzzo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pontormo-003",
+      "artist_id": "pontormo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1546,
+      "end_year": 1557,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Last decade on the (lost) choir frescoes of San Lorenzo; died in Florence.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pontormo",
+          "excerpt": "the unfinished frescoes for the choir of the Basilica of San Lorenzo, Florence which consumed the last decade of his life"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "Death 1556 or 1557 (Wikidata gives both).",
+      "episode_id": "pontormo-004",
+      "artist_id": "pontormo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

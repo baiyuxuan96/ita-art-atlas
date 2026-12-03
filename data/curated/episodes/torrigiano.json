@@ -1,0 +1,138 @@
+{
+  "artist_id": "torrigiano",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Studied in Lorenzo de' Medici's circle; broke Michelangelo's nose and fled Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Torrigiano",
+          "excerpt": "he was one of the group of talented youths who studied art under the patronage of Lorenzo de' Medici in Florence."
+        }
+      ],
+      "notes": "",
+      "episode_id": "torrigiano-001",
+      "artist_id": "torrigiano"
+    },
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1509,
+      "end_year": 1510,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Worked in Antwerp for Margaret of Austria.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Torrigiano",
+          "excerpt": "Fra il 1509 e il 1510 operò ad Anversa per Margherita d'Austria."
+        }
+      ],
+      "notes": "",
+      "episode_id": "torrigiano-002",
+      "artist_id": "torrigiano"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1510,
+      "end_year": 1520,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Called to England by Henry VIII: tomb of Henry VII and Elizabeth of York in Westminster Abbey (completed 1517), Margaret Beaufort's tomb (1511).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Torrigiano",
+          "excerpt": "Nel 1510 viene chiamato in Inghilterra da Enrico VIII per lavorare nell'Abbazia di Westminster"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Torrigiano",
+          "excerpt": "Nel 1516 scolpì il monumento funebre dell'archivista reale John Young"
+        }
+      ],
+      "notes": "",
+      "episode_id": "torrigiano-003",
+      "artist_id": "torrigiano"
+    },
+    {
+      "place_id": "granada",
+      "place_name_in_source": null,
+      "start_year": 1521,
+      "end_year": 1521,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Moved to Spain, first to Granada.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Torrigiano",
+          "excerpt": "Nel 1521 si sposta in Spagna, prima a Granada, poi a Siviglia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "torrigiano-004",
+      "artist_id": "torrigiano"
+    },
+    {
+      "place_id": "seville",
+      "place_name_in_source": null,
+      "start_year": 1521,
+      "end_year": 1522,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "Seville; imprisoned by the Inquisition in 1522; died in prison (1522 or 1528).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Torrigiano",
+          "excerpt": "Nel 1522 viene imprigionato e processato dall'Inquisizione spagnola"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Torrigiano",
+          "excerpt": "Sulla data della sua morte non si hanno notizie certe"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Torrigiano",
+          "excerpt": "he died in 1528 in prison"
+        }
+      ],
+      "notes": "Death 1522 (Italian Wikipedia, possible self-starvation) vs 1528 (English Wikipedia, Wikidata; a Florentine ruling of 1528 supports a 1528 death).",
+      "episode_id": "torrigiano-005",
+      "artist_id": "torrigiano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

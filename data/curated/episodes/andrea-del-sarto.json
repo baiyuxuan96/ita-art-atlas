@@ -1,0 +1,120 @@
+{
+  "artist_id": "andrea-del-sarto",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1494,
+      "end_year": 1498,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Apprenticed to a goldsmith, then to the painter Gian Barile.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Sarto",
+          "excerpt": "By 1494, Andrea was apprenticed to a goldsmith, and then to a woodcarver and painter named Gian Barile, with whom he remained until 1498."
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-del-sarto-001",
+      "artist_id": "andrea-del-sarto"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1518,
+      "end_year": 1519,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Invited by Francis I; journeyed to Paris in June 1518.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Sarto",
+          "excerpt": "This led to an invitation from François I, in 1518, and he journeyed to Paris in June of that year"
+        }
+      ],
+      "notes": "Return date not stated in the cited text.",
+      "episode_id": "andrea-del-sarto-002",
+      "artist_id": "andrea-del-sarto"
+    },
+    {
+      "place_id": "luco-di-mugello",
+      "place_name_in_source": null,
+      "start_year": 1523,
+      "end_year": 1524,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Driven from Florence by plague, stayed at Luco di Mugello.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Sarto",
+          "excerpt": "after Andrea had returned from Luco in Mugello, whence an outbreak of bubonic plague in Florence had driven him and his family"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-del-sarto-003",
+      "artist_id": "andrea-del-sarto"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1525,
+      "end_year": 1530,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Madonna del Sacco in the Annunziata cloister; died of plague in Florence in 1530.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Sarto",
+          "excerpt": "In 1525, he returned to paint in the Annunziata cloister the Madonna del Sacco"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Sarto",
+          "excerpt": "Andrea died in Florence at age 44 during an outbreak of Bubonic Plague at the end of September 1530."
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-del-sarto-004",
+      "artist_id": "andrea-del-sarto"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "paris",
+      "year": 1516,
+      "kind": "works sent",
+      "description": "A Pietà and a Madonna sent to the French court before his invitation.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_del_Sarto",
+          "excerpt": "Before the end of 1516, a Pietà of Del Sarto's composition, and afterward a Madonna, were sent to the French Court."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

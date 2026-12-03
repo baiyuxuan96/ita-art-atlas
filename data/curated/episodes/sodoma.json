@@ -1,0 +1,103 @@
+{
+  "artist_id": "sodoma",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Death 1549 (older narratives say 1554).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "monte-oliveto-maggiore",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First important works: St Benedict frescoes at Monte Oliveto Maggiore.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Il_Sodoma",
+          "excerpt": "His first important works were frescoes in the Benedictine monastery of Monte Oliveto Maggiore"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sodoma-001",
+      "artist_id": "sodoma"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1508,
+      "end_year": 1510,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Invited by Agostino Chigi; worked in the Stanza della Segnatura for Julius II.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Il_Sodoma",
+          "excerpt": "Sodoma was invited to Rome in 1508 by the celebrated Sienese merchant Agostino Chigi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sodoma-002",
+      "artist_id": "sodoma"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1510,
+      "end_year": 1510,
+      "start_qualifier": "by",
+      "end_qualifier": "at_least",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Siena before October 1510 (Palazzo Chigi façade).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Il_Sodoma",
+          "excerpt": "Before October 1510 he was in Siena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sodoma-003",
+      "artist_id": "sodoma"
+    },
+    {
+      "place_id": "lucca",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1549,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Later sought work in Pisa, Volterra and Lucca.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Il_Sodoma",
+          "excerpt": "From Lucca, he returned to Siena not long before his death on 14 February 1549 (older narratives say 1554)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "sodoma-004",
+      "artist_id": "sodoma"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

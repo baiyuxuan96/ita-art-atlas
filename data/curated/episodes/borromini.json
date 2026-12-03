@@ -1,0 +1,60 @@
+{
+  "artist_id": "borromini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born at Bissone, then a bailiwick of the Swiss Confederacy (today Ticino): classified as foreign-born (category B).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1619,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "education",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Studied architecture and practised as a stonemason in Milan.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Borromini",
+          "excerpt": "He soon went to Milan to study architecture and practice his craft."
+        }
+      ],
+      "notes": "",
+      "episode_id": "borromini-001",
+      "artist_id": "borromini"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1619,
+      "end_year": 1667,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Moved to Rome, working first for his relative Carlo Maderno; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Borromini",
+          "excerpt": "He moved to Rome in 1619 and started working for Carlo Maderno, his distant relative"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "borromini-002",
+      "artist_id": "borromini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,4558 @@
+{
+  "window": [
+    950,
+    1375
+  ],
+  "retrieved": "2026-12-03",
+  "categories": [
+    "Category:11th-century Italian painters",
+    "Category:12th-century Italian painters",
+    "Category:13th-century Italian painters",
+    "Category:14th-century Italian painters",
+    "Category:12th-century Italian sculptors",
+    "Category:13th-century Italian sculptors",
+    "Category:14th-century Italian sculptors",
+    "Category:12th-century Italian architects",
+    "Category:13th-century Italian architects",
+    "Category:14th-century Italian architects",
+    "Category:Italian manuscript illuminators",
+    "Category:Italian mosaic artists",
+    "Category:Italian women painters"
+  ],
+  "method": "Wikipedia categories -> Wikidata entity API; filtered by birth year (undated kept); ranked by sitelinks",
+  "candidates": [
+    {
+      "qid": "Q7814",
+      "label": "Giotto",
+      "enwiki": "Giotto",
+      "born": 1267,
+      "born_precision": 9,
+      "birthplace": "Vicchio",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "artist",
+        "painter",
+        "sculptor"
+      ],
+      "sitelinks": 99,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters",
+        "13th-century Italian architects",
+        "14th-century Italian architects"
+      ],
+      "already_included": true
+    },
+    {
+      "qid": "Q15792",
+      "label": "Duccio di Buoninsegna",
+      "enwiki": "Duccio",
+      "born": 1255,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 65,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": true
+    },
+    {
+      "qid": "Q15790",
+      "label": "Cimabue",
+      "enwiki": "Cimabue",
+      "born": 1240,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 61,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters",
+        "Italian mosaic artists"
+      ],
+      "already_included": true
+    },
+    {
+      "qid": "Q221043",
+      "label": "Simone Martini",
+      "enwiki": "Simone Martini",
+      "born": 1284,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 52,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": true
+    },
+    {
+      "qid": "Q211562",
+      "label": "Ambrogio Lorenzetti",
+      "enwiki": "Ambrogio Lorenzetti",
+      "born": 1290,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 49,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q315249",
+      "label": "Arnolfo di Cambio",
+      "enwiki": "Arnolfo di Cambio",
+      "born": 1242,
+      "born_precision": 8,
+      "birthplace": "Colle di Val d'Elsa",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "painter",
+        "sculptor"
+      ],
+      "sitelinks": 44,
+      "categories": [
+        "13th-century Italian sculptors",
+        "13th-century Italian architects"
+      ],
+      "already_included": true
+    },
+    {
+      "qid": "Q309635",
+      "label": "Pietro Lorenzetti",
+      "enwiki": "Pietro Lorenzetti",
+      "born": 1280,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 43,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q312393",
+      "label": "Gentile da Fabriano",
+      "enwiki": "Gentile da Fabriano",
+      "born": 1370,
+      "born_precision": 9,
+      "birthplace": "Fabriano",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 43,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": true
+    },
+    {
+      "qid": "Q311031",
+      "label": "Andrea Pisano",
+      "enwiki": "Andrea Pisano",
+      "born": 1299,
+      "born_precision": 9,
+      "birthplace": "Pontedera",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 39,
+      "categories": [
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q364413",
+      "label": "Nicola Pisano",
+      "enwiki": "Nicola Pisano",
+      "born": 1225,
+      "born_precision": 9,
+      "birthplace": "Foggia",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 38,
+      "categories": [
+        "13th-century Italian sculptors"
+      ],
+      "already_included": true
+    },
+    {
+      "qid": "Q314932",
+      "label": "Giovanni Pisano",
+      "enwiki": "Giovanni Pisano",
+      "born": 1248,
+      "born_precision": 9,
+      "birthplace": "Pisa",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "painter",
+        "sculptor"
+      ],
+      "sitelinks": 37,
+      "categories": [
+        "13th-century Italian sculptors",
+        "14th-century Italian sculptors",
+        "13th-century Italian architects",
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q315835",
+      "label": "Taddeo Gaddi",
+      "enwiki": "Taddeo Gaddi",
+      "born": 1300,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "painter"
+      ],
+      "sitelinks": 34,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q316009",
+      "label": "Pietro Cavallini",
+      "enwiki": "Pietro Cavallini",
+      "born": 1240,
+      "born_precision": 9,
+      "birthplace": "Rome",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 33,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters",
+        "Italian mosaic artists"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q366499",
+      "label": "Orcagna",
+      "enwiki": "Orcagna",
+      "born": 1308,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "painter",
+        "sculptor"
+      ],
+      "sitelinks": 33,
+      "categories": [
+        "14th-century Italian painters",
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q379567",
+      "label": "Altichiero",
+      "enwiki": "Altichiero",
+      "born": 1330,
+      "born_precision": 9,
+      "birthplace": "Zevio",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 32,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q155376",
+      "label": "Lorenzo Monaco",
+      "enwiki": "Lorenzo Monaco",
+      "born": 1370,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 30,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q366562",
+      "label": "Bernardo Daddi",
+      "enwiki": "Bernardo Daddi",
+      "born": 1290,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 27,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q220813",
+      "label": "Cennino Cennini",
+      "enwiki": "Cennino Cennini",
+      "born": 1360,
+      "born_precision": 9,
+      "birthplace": "Colle di Val d'Elsa",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 27,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q504963",
+      "label": "Lippo Memmi",
+      "enwiki": "Lippo Memmi",
+      "born": 1291,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 27,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q363296",
+      "label": "Agnolo Gaddi",
+      "enwiki": "Agnolo Gaddi",
+      "born": 1350,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 26,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q15798",
+      "label": "Guido of Siena",
+      "enwiki": "Guido of Siena",
+      "born": 1230,
+      "born_precision": 9,
+      "birthplace": "Italy",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 24,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q15796",
+      "label": "Coppo di Marcovaldo",
+      "enwiki": "Coppo di Marcovaldo",
+      "born": 1225,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 22,
+      "categories": [
+        "13th-century Italian painters",
+        "Italian mosaic artists"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q287934",
+      "label": "Spinello Aretino",
+      "enwiki": "Spinello Aretino",
+      "born": 1350,
+      "born_precision": 9,
+      "birthplace": "Arezzo",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 22,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q51170",
+      "label": "Tommaso da Modena",
+      "enwiki": "Tommaso da Modena",
+      "born": 1326,
+      "born_precision": 9,
+      "birthplace": "Modena",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 21,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q741062",
+      "label": "Paolo Veneziano",
+      "enwiki": "Paolo Veneziano",
+      "born": 1300,
+      "born_precision": 9,
+      "birthplace": "Venice",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 19,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q560114",
+      "label": "Benedetto Antelami",
+      "enwiki": "Benedetto Antelami",
+      "born": 1150,
+      "born_precision": 9,
+      "birthplace": "Val d'Intelvi",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 19,
+      "categories": [
+        "12th-century Italian sculptors",
+        "13th-century Italian sculptors",
+        "12th-century Italian architects",
+        "13th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q892084",
+      "label": "Bonanno Pisano",
+      "enwiki": "Bonanno Pisano",
+      "born": 1150,
+      "born_precision": 7,
+      "birthplace": "Pisa",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 19,
+      "categories": [
+        "12th-century Italian sculptors"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q729041",
+      "label": "Gaddo Gaddi",
+      "enwiki": "Gaddo Gaddi",
+      "born": 1239,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 18,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q892118",
+      "label": "Bonaventura Berlinghieri",
+      "enwiki": "Bonaventura Berlinghieri",
+      "born": 1210,
+      "born_precision": 9,
+      "birthplace": "Lucca",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 18,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1391765",
+      "label": "Guariento di Arpo",
+      "enwiki": "Guariento di Arpo",
+      "born": 1310,
+      "born_precision": 9,
+      "birthplace": "Piove di Sacco",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 18,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q947337",
+      "label": "Giottino",
+      "enwiki": "Giottino",
+      "born": 1324,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter",
+        "sculptor"
+      ],
+      "sitelinks": 18,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q740231",
+      "label": "Taddeo di Bartolo",
+      "enwiki": "Taddeo di Bartolo",
+      "born": 1362,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 18,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1357686",
+      "label": "Ugolino di Nerio",
+      "enwiki": "Ugolino di Nerio",
+      "born": 1280,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 18,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q514664",
+      "label": "Maso di Banco",
+      "enwiki": "Maso di Banco",
+      "born": 1250,
+      "born_precision": 7,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter",
+        "sculptor"
+      ],
+      "sitelinks": 18,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2575398",
+      "label": "Vitale da Bologna",
+      "enwiki": "Vitale da Bologna",
+      "born": 1289,
+      "born_precision": 9,
+      "birthplace": "Bologna",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 17,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q595354",
+      "label": "Giusto de' Menabuoi",
+      "enwiki": "Giusto de' Menabuoi",
+      "born": 1330,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 17,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q177415",
+      "label": "Bartolo di Fredi",
+      "enwiki": "Bartolo di Fredi",
+      "born": 1330,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 17,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q495419",
+      "label": "Andrea di Bonaiuto",
+      "enwiki": "Andrea di Bonaiuto da Firenze",
+      "born": 1343,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 17,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q527261",
+      "label": "Tino di Camaino",
+      "enwiki": "Tino di Camaino",
+      "born": 1280,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 17,
+      "categories": [
+        "14th-century Italian sculptors"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q808410",
+      "label": "Barnaba da Modena",
+      "enwiki": "Barnaba da Modena",
+      "born": 1328,
+      "born_precision": 9,
+      "birthplace": "Modena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 16,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2447325",
+      "label": "Barna da Siena",
+      "enwiki": "Barna da Siena",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 16,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q605186",
+      "label": "Lorenzo Maitani",
+      "enwiki": "Lorenzo Maitani",
+      "born": 1275,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 16,
+      "categories": [
+        "13th-century Italian sculptors",
+        "14th-century Italian sculptors",
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q15795",
+      "label": "Berlinghiero Berlinghieri",
+      "enwiki": "Berlinghiero",
+      "born": 1175,
+      "born_precision": 7,
+      "birthplace": "Milan",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 15,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2628927",
+      "label": "Giovanni da Milano",
+      "enwiki": "Giovanni da Milano",
+      "born": 1325,
+      "born_precision": 9,
+      "birthplace": "Caversaccio",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 15,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2656102",
+      "label": "Lorenzo Veneziano",
+      "enwiki": "Lorenzo Veneziano",
+      "born": 1336,
+      "born_precision": 9,
+      "birthplace": "Venice",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 15,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q582308",
+      "label": "Memmo di Filippuccio",
+      "enwiki": "Memmo di Filippuccio",
+      "born": 1250,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 15,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q659961",
+      "label": "Jacopo Torriti",
+      "enwiki": "Jacopo Torriti",
+      "born": 1250,
+      "born_precision": 7,
+      "birthplace": "Geographical region of Italy",
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 14,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian mosaic artists"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q390098",
+      "label": "Andrea di Bartolo",
+      "enwiki": "Andrea di Bartolo",
+      "born": 1360,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 14,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q975500",
+      "label": "Giunta Pisano",
+      "enwiki": "Giunta Pisano",
+      "born": 1190,
+      "born_precision": 9,
+      "birthplace": "Pisa",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 13,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q972487",
+      "label": "Buonamico Buffalmacco",
+      "enwiki": "Buonamico Buffalmacco",
+      "born": 1262,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 13,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q673516",
+      "label": "Francesco Traini",
+      "enwiki": "Francesco Traini",
+      "born": 1321,
+      "born_precision": 9,
+      "birthplace": "Pisa",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 13,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2210937",
+      "label": "Allegretto Nuzi",
+      "enwiki": "Allegretto Nuzi",
+      "born": 1315,
+      "born_precision": 9,
+      "birthplace": "Fabriano",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 13,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q640579",
+      "label": "Cosmati",
+      "enwiki": "Cosmati",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "sculptor"
+      ],
+      "sitelinks": 13,
+      "categories": [
+        "12th-century Italian sculptors",
+        "13th-century Italian sculptors",
+        "Italian mosaic artists"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1361116",
+      "label": "Paolo di Giovanni Fei",
+      "enwiki": "Paolo di Giovanni Fei",
+      "born": 1345,
+      "born_precision": 9,
+      "birthplace": "San Quirico d'Orcia",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 12,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2723390",
+      "label": "Jacopo del Casentino",
+      "enwiki": "Jacopo del Casentino",
+      "born": 1297,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 12,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2634352",
+      "label": "Jacobello del Fiore",
+      "enwiki": "Jacobello del Fiore",
+      "born": 1370,
+      "born_precision": 9,
+      "birthplace": "Venice",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 12,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2712354",
+      "label": "Giovanni del Biondo",
+      "enwiki": "Giovanni del Biondo",
+      "born": 1356,
+      "born_precision": 9,
+      "birthplace": "Pratovecchio",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 12,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2265857",
+      "label": "Matteo Giovanetti",
+      "enwiki": "Matteo Giovanetti",
+      "born": 1300,
+      "born_precision": 9,
+      "birthplace": "Viterbo",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 12,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1226528",
+      "label": "Wiligelmo",
+      "enwiki": "Wiligelmo",
+      "born": 1100,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "artist",
+        "sculptor"
+      ],
+      "sitelinks": 12,
+      "categories": [
+        "12th-century Italian sculptors"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q892601",
+      "label": "Bonino da Campione",
+      "enwiki": "Bonino da Campione",
+      "born": 1325,
+      "born_precision": 9,
+      "birthplace": null,
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 12,
+      "categories": [
+        "14th-century Italian sculptors"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1441250",
+      "label": "Francesco Talenti",
+      "enwiki": "Francesco Talenti",
+      "born": 1305,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 12,
+      "categories": [
+        "14th-century Italian sculptors",
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2518566",
+      "label": "Margaritone d'Arezzo",
+      "enwiki": "Margaritone d'Arezzo",
+      "born": 1240,
+      "born_precision": 9,
+      "birthplace": "Arezzo",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "painter"
+      ],
+      "sitelinks": 11,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q929809",
+      "label": "Segna di Bonaventura",
+      "enwiki": "Segna di Bonaventura",
+      "born": 1280,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 11,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1773802",
+      "label": "Giuliano Pesello",
+      "enwiki": "Giuliano Pesello",
+      "born": 1367,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "painter",
+        "sculptor"
+      ],
+      "sitelinks": 11,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q748491",
+      "label": "Nardo di Cione",
+      "enwiki": "Nardo di Cione",
+      "born": 1320,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "painter"
+      ],
+      "sitelinks": 11,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q495226",
+      "label": "Andrea Vanni",
+      "enwiki": "Andrea Vanni",
+      "born": 1332,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 11,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2517498",
+      "label": "Michelino Molinari da Besozzo",
+      "enwiki": "Michelino da Besozzo",
+      "born": 1370,
+      "born_precision": 9,
+      "birthplace": "Besozzo",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 11,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q724508",
+      "label": "Stefano da Verona",
+      "enwiki": "Stefano da Verona",
+      "born": 1374,
+      "born_precision": 9,
+      "birthplace": "Verona",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 11,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q371697",
+      "label": "Giovannino de’ Grassi",
+      "enwiki": "Giovannino de' Grassi",
+      "born": 1357,
+      "born_precision": 8,
+      "birthplace": "Milan",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "artist",
+        "painter",
+        "sculptor"
+      ],
+      "sitelinks": 11,
+      "categories": [
+        "14th-century Italian painters",
+        "14th-century Italian sculptors",
+        "14th-century Italian architects",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2332787",
+      "label": "Niccolò di Piero Lamberti",
+      "enwiki": "Niccolò di Piero Lamberti",
+      "born": 1370,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 11,
+      "categories": [
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2270579",
+      "label": "Marco Solari",
+      "enwiki": "Marco Solari",
+      "born": 1355,
+      "born_precision": 9,
+      "birthplace": "Carona",
+      "candidate_category": "B",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 11,
+      "categories": [
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q495164",
+      "label": "Andrea Tafi",
+      "enwiki": "Andrea Tafi (artist)",
+      "born": 1213,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 10,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q250152",
+      "label": "Dietisalvi di Speme",
+      "enwiki": "Dietisalvi di Speme",
+      "born": 1201,
+      "born_precision": 7,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 10,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2248101",
+      "label": "Filippo Rusuti",
+      "enwiki": "Filippo Rusuti",
+      "born": 1255,
+      "born_precision": 9,
+      "birthplace": "Italy",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 10,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2254738",
+      "label": "Lorenzo di Bicci",
+      "enwiki": "Lorenzo di Bicci",
+      "born": 1350,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 10,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q856749",
+      "label": "Bicci di Lorenzo",
+      "enwiki": "Bicci di Lorenzo",
+      "born": 1373,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter",
+        "sculptor"
+      ],
+      "sitelinks": 10,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1857438",
+      "label": "Luca di Tommè",
+      "enwiki": "Luca di Tommè",
+      "born": 1330,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 10,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q809491",
+      "label": "Bartolomeo Bulgarini",
+      "enwiki": "Bartolomeo Bulgarini",
+      "born": 1300,
+      "born_precision": 8,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 10,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q951005",
+      "label": "Niccolò di Segna",
+      "enwiki": "Niccolò di Segna",
+      "born": 1250,
+      "born_precision": 7,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 10,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2290603",
+      "label": "Guglielmo Agnelli",
+      "enwiki": "Guglielmo Agnelli",
+      "born": 1238,
+      "born_precision": 9,
+      "birthplace": "Pisa",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 10,
+      "categories": [
+        "13th-century Italian sculptors",
+        "14th-century Italian sculptors",
+        "13th-century Italian architects",
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q395759",
+      "label": "Agostino da Siena",
+      "enwiki": "Agostino da Siena",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 10,
+      "categories": [
+        "14th-century Italian sculptors",
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q323737",
+      "label": "Marco Berlinghieri",
+      "enwiki": "Marco Berlinghieri",
+      "born": 1300,
+      "born_precision": 7,
+      "birthplace": "Tuscany",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 9,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2258950",
+      "label": "Jacopo di Cione",
+      "enwiki": "Jacopo di Cione",
+      "born": 1325,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "painter",
+        "sculptor"
+      ],
+      "sitelinks": 9,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1627644",
+      "label": "Niccolò di Ser Sozzo Tegliaccio",
+      "enwiki": "Niccolò di Ser Sozzo",
+      "born": 1334,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 9,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q966135",
+      "label": "Lippo Vanni",
+      "enwiki": "Lippo Vanni",
+      "born": 1315,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 9,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1997386",
+      "label": "Naddo Ceccarelli",
+      "enwiki": "Naddo Ceccarelli",
+      "born": 1320,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 9,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1982374",
+      "label": "Pietro da Rimini",
+      "enwiki": "Pietro da Rimini",
+      "born": 1280,
+      "born_precision": 9,
+      "birthplace": "Rimini",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 9,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3357727",
+      "label": "Ottaviano Nelli",
+      "enwiki": "Ottaviano Nelli",
+      "born": 1375,
+      "born_precision": 9,
+      "birthplace": "Gubbio",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 9,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q4320785",
+      "label": "Niccolò di Pietro",
+      "enwiki": "Niccolò di Pietro",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 9,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1389326",
+      "label": "Giovanni di Balduccio",
+      "enwiki": "Giovanni di Balduccio",
+      "born": 1290,
+      "born_precision": 7,
+      "birthplace": "Pisa",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 9,
+      "categories": [
+        "14th-century Italian sculptors"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q763522",
+      "label": "Diotisalvi",
+      "enwiki": "Diotisalvi",
+      "born": 1200,
+      "born_precision": 7,
+      "birthplace": "Pisa",
+      "candidate_category": "A",
+      "occupations": [
+        "architect"
+      ],
+      "sitelinks": 9,
+      "categories": [
+        "12th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3608594",
+      "label": "Alberto Sotio",
+      "enwiki": "Alberto Sotio",
+      "born": 1100,
+      "born_precision": 9,
+      "birthplace": "Spoleto",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 8,
+      "categories": [
+        "12th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q4158528",
+      "label": "Deodato Orlandi",
+      "enwiki": "Deodato Orlandi",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Pisa",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 8,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3558221",
+      "label": "Vigoroso da Siena",
+      "enwiki": "Vigoroso da Siena",
+      "born": 1240,
+      "born_precision": 9,
+      "birthplace": "Italy",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 8,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2295527",
+      "label": "Nicolò Semitecolo",
+      "enwiki": "Niccolò Semitecolo",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Venice",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 8,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2260399",
+      "label": "Cenni di Francesco",
+      "enwiki": "Cenni di Francesco",
+      "born": 1369,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 8,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2893562",
+      "label": "Buscheto",
+      "enwiki": "Buscheto",
+      "born": 1100,
+      "born_precision": 7,
+      "birthplace": "Pisa",
+      "candidate_category": "A",
+      "occupations": [
+        "architect"
+      ],
+      "sitelinks": 8,
+      "categories": [
+        "12th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3826853",
+      "label": "Lanfranco",
+      "enwiki": "Lanfranco",
+      "born": 1001,
+      "born_precision": 7,
+      "birthplace": "Como",
+      "candidate_category": "A",
+      "occupations": [
+        "architect"
+      ],
+      "sitelinks": 8,
+      "categories": [
+        "12th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1117129",
+      "label": "Bartolino da Novara",
+      "enwiki": "Bartolino da Novara",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Novara",
+      "candidate_category": "A",
+      "occupations": [
+        "architect"
+      ],
+      "sitelinks": 8,
+      "categories": [
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2485838",
+      "label": "Girolamo da Cremona",
+      "enwiki": "Girolamo da Cremona",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Cremona",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 8,
+      "categories": [
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q477402",
+      "label": "Barone Berlinghieri",
+      "enwiki": "Barone Berlinghieri",
+      "born": 1228,
+      "born_precision": 9,
+      "birthplace": "Lucca",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q736476",
+      "label": "Master of Badia a Isola",
+      "enwiki": "Master of Badia a Isola",
+      "born": 1300,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1172702",
+      "label": "Master of the Bigallo Crucifixion",
+      "enwiki": "Master of the Bigallo Crucifix",
+      "born": 1150,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1077403",
+      "label": "Niccolò di Pietro Gerini",
+      "enwiki": "Niccolò di Pietro Gerini",
+      "born": 1368,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q4023906",
+      "label": "Zavattari",
+      "enwiki": "Zavattari",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [],
+      "sitelinks": 7,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2023754",
+      "label": "Francesco da Volterra",
+      "enwiki": "Francesco da Volterra",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Volterra",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q920286",
+      "label": "Jacopo di Mino del Pellicciaio",
+      "enwiki": "Jacopo di Mino del Pellicciaio",
+      "born": 1330,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2023906",
+      "label": "Cecco di Pietro",
+      "enwiki": "Cecco di Pietro",
+      "born": 1330,
+      "born_precision": 9,
+      "birthplace": "Pisa",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1093544",
+      "label": "Stefano Fiorentino",
+      "enwiki": "Stefano Fiorentino",
+      "born": 1301,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q535607",
+      "label": "Giovanni Baronzio",
+      "enwiki": "Giovanni Baronzio",
+      "born": 1301,
+      "born_precision": 7,
+      "birthplace": "Rimini",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3875919",
+      "label": "Niccolò di Buonaccorso",
+      "enwiki": "Niccolò di Buonaccorso",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2154670",
+      "label": "Anovelo da Imbonate",
+      "enwiki": "Anovelo da Imbonate",
+      "born": 1301,
+      "born_precision": 7,
+      "birthplace": "Lombardy",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3542371",
+      "label": "Turone",
+      "enwiki": "Turone da Verona",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Lombardy",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3843008",
+      "label": "Master of Offida",
+      "enwiki": "Master of Offida",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Offida",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q808208",
+      "label": "Barisano da Trani",
+      "enwiki": "Barisano da Trani",
+      "born": 1200,
+      "born_precision": 7,
+      "birthplace": "Trani",
+      "candidate_category": "A",
+      "occupations": [
+        "sculptor"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "12th-century Italian sculptors"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2901766",
+      "label": "Biduino",
+      "enwiki": "Biduino",
+      "born": 1150,
+      "born_precision": 7,
+      "birthplace": "Como",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "12th-century Italian sculptors",
+        "12th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3299654",
+      "label": "Matteo di Cione",
+      "enwiki": "Matteo di Cione",
+      "born": 1330,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "14th-century Italian sculptors"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1261142",
+      "label": "Filippo Calendario",
+      "enwiki": "Filippo Calendario",
+      "born": 1315,
+      "born_precision": 9,
+      "birthplace": "Venice",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 7,
+      "categories": [
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q377375",
+      "label": "Master of Saint Francis",
+      "enwiki": "Master of Saint Francis",
+      "born": 1250,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1610094",
+      "label": "Master of the Blue Crucifixes",
+      "enwiki": "Master of the Blue Crucifixes",
+      "born": 1240,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q4469046",
+      "label": "Ugolino di Tedice",
+      "enwiki": "Ugolino di Tedice",
+      "born": 1250,
+      "born_precision": 7,
+      "birthplace": "Pisa",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q4284300",
+      "label": "Master of Città di Castello",
+      "enwiki": "Master of Città di Castello",
+      "born": 1290,
+      "born_precision": 7,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1117749",
+      "label": "Master of the Magdalen",
+      "enwiki": "Master of the Magdalen",
+      "born": 1250,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q763820",
+      "label": "Lorenzo di Niccolò",
+      "enwiki": "Lorenzo di Niccolò",
+      "born": 1373,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1769484",
+      "label": "Niccolò da Bologna",
+      "enwiki": "Niccolò da Bologna",
+      "born": 1325,
+      "born_precision": 9,
+      "birthplace": "Bologna",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q648008",
+      "label": "Piero di Puccio",
+      "enwiki": "Piero di Puccio",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Orvieto",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1526455",
+      "label": "Giovanni Francesco Toscani",
+      "enwiki": "Giovanni di Francesco Toscani",
+      "born": 1372,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3002910",
+      "label": "Cristoforo da Bologna",
+      "enwiki": "Cristoforo da Bologna",
+      "born": 1301,
+      "born_precision": 7,
+      "birthplace": "Bologna",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1277680",
+      "label": "Master of 1310",
+      "enwiki": "Master of 1310",
+      "born": 1201,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3843011",
+      "label": "Master of San Martino alla Palma",
+      "enwiki": "Master of San Martino alla Palma",
+      "born": 1300,
+      "born_precision": 6,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3410504",
+      "label": "Puccio di Simone",
+      "enwiki": "Puccio di Simone",
+      "born": 1301,
+      "born_precision": 7,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q4492493",
+      "label": "Francesco di Vannuccio",
+      "enwiki": "Francesco di Vannuccio",
+      "born": 1356,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3767315",
+      "label": "Giovanni Gaddi",
+      "enwiki": "Giovanni Gaddi (painter)",
+      "born": 1333,
+      "born_precision": 9,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q655859",
+      "label": "Giacomo Jaquerio",
+      "enwiki": "Giacomo Jaquerio",
+      "born": 1375,
+      "born_precision": 9,
+      "birthplace": "Turin",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q809519",
+      "label": "Bartolomeo di Fruosino",
+      "enwiki": "Bartolomeo di Fruosino",
+      "born": 1366,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3157614",
+      "label": "Jacobello di Bonomo",
+      "enwiki": "Jacobello di Bonomo",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Venice",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3992874",
+      "label": "Tommaso del Mazza",
+      "enwiki": "Tommaso del Mazza",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3805968",
+      "label": "Jacopo da Verona",
+      "enwiki": "Jacopo da Verona",
+      "born": 1355,
+      "born_precision": 9,
+      "birthplace": "Verona",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3903416",
+      "label": "Pierpaolo dalle Masegne",
+      "enwiki": "Pierpaolo dalle Masegne",
+      "born": 1360,
+      "born_precision": 9,
+      "birthplace": "Venice",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian sculptors",
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3267694",
+      "label": "Lupo di Francesco",
+      "enwiki": "Lupo di Francesco",
+      "born": 1201,
+      "born_precision": 7,
+      "birthplace": "Pisa",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 6,
+      "categories": [
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q19628998",
+      "label": "Master Guglielmo",
+      "enwiki": "Mastro Guglielmo",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "12th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q16574910",
+      "label": "Maestro Espressionista di Santa Chiara",
+      "enwiki": "Expressionist Master of Santa Chiara",
+      "born": 1300,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1088919",
+      "label": "Isaac Master",
+      "enwiki": "Isaac Master (painter)",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3349149",
+      "label": "Oderisi da Gubbio",
+      "enwiki": "Oderisi da Gubbio",
+      "born": 1240,
+      "born_precision": 9,
+      "birthplace": "Gubbio",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "13th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1918385",
+      "label": "Master of Saint Cecilia",
+      "enwiki": "Master of Saint Cecilia",
+      "born": 1250,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q19966586",
+      "label": "Manfredino di Alberto",
+      "enwiki": "Manfredino di Alberto",
+      "born": 1250,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q378105",
+      "label": "Meliore di Jacopo",
+      "enwiki": "Meliore di Jacopo",
+      "born": 1201,
+      "born_precision": 7,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "13th-century Italian painters",
+        "Italian mosaic artists"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2009694",
+      "label": "Lippo di Dalmasio",
+      "enwiki": "Lippo di Dalmasio",
+      "born": 1352,
+      "born_precision": 9,
+      "birthplace": "Bologna",
+      "candidate_category": "A",
+      "occupations": [
+        "painter",
+        "visual artist"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2260160",
+      "label": "Cola Petruccioli",
+      "enwiki": "Cola Petruccioli",
+      "born": 1360,
+      "born_precision": 9,
+      "birthplace": "Orvieto",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3081143",
+      "label": "Francesco di Oberto",
+      "enwiki": "Francesco di Oberto",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Metropolitan City of Genoa",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q7606501",
+      "label": "Stefano Veneziano",
+      "enwiki": "Stefano Veneziano",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3542305",
+      "label": "Turino Vanni",
+      "enwiki": "Turino Vanni",
+      "born": 1348,
+      "born_precision": 9,
+      "birthplace": "San Giuliano Terme",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3547829",
+      "label": "Ugolino di Prete Ilario",
+      "enwiki": "Ugolino di Prete Ilario",
+      "born": 1330,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1452273",
+      "label": "Master of 1302",
+      "enwiki": "Master of 1302",
+      "born": 1201,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3107912",
+      "label": "Giuliano da Rimini",
+      "enwiki": "Giuliano da Rimini",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Rimini",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q7452639",
+      "label": "Serafino de' Serafini",
+      "enwiki": "Serafino de' Serafini",
+      "born": 1324,
+      "born_precision": 9,
+      "birthplace": "Modena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3972793",
+      "label": "Stefano da Ferrara",
+      "enwiki": "Stefano da Ferrara",
+      "born": 1349,
+      "born_precision": 9,
+      "birthplace": "Ferrara",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3119292",
+      "label": "Guglielmo da Forli",
+      "enwiki": "Guglielmo da Forli",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Forlì",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2904944",
+      "label": "Bittino da Faenza",
+      "enwiki": "Bittino da Faenza",
+      "born": 1357,
+      "born_precision": 9,
+      "birthplace": "Faenza",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1918400",
+      "label": "Master of the Straus Madonna",
+      "enwiki": "Master of the Straus Madonna",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3208271",
+      "label": "Jacopo di Michele",
+      "enwiki": "Jacopo di Michele",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Italy",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q281770",
+      "label": "Mello da Gubbio",
+      "enwiki": "Mello da Gubbio",
+      "born": 1301,
+      "born_precision": 7,
+      "birthplace": "Gubbio",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3459812",
+      "label": "Pacino di Buonaguida",
+      "enwiki": "Pacino di Buonaguida",
+      "born": 1280,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3425059",
+      "label": "Pietro Baseggio",
+      "enwiki": "Pietro Baseggio",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian sculptors",
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3107517",
+      "label": "Giovanni d'Agostino",
+      "enwiki": "Giovanni di Agostino",
+      "born": 1310,
+      "born_precision": 9,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian sculptors"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q7520449",
+      "label": "Simone da Orsenigo",
+      "enwiki": "Simone da Orsenigo",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Orsenigo",
+      "candidate_category": "A",
+      "occupations": [],
+      "sitelinks": 5,
+      "categories": [
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q30325408",
+      "label": "Lucrezia Scarfaglia",
+      "enwiki": "Lucrezia Scarfaglia",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 5,
+      "categories": [
+        "Italian women painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q606797",
+      "label": "Filippo Tesauro",
+      "enwiki": "Filippo Tesauro",
+      "born": 1260,
+      "born_precision": 9,
+      "birthplace": "Naples",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q6785299",
+      "label": "Master of the Gubbio Cross",
+      "enwiki": "Master of the Gubbio Cross",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3861119",
+      "label": "Montano d'Arezzo",
+      "enwiki": "Montano d'Arezzo",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Arezzo",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q16135327",
+      "label": "Grifo di Tancredi",
+      "enwiki": "Grifo di Tancredi",
+      "born": 1250,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q16137351",
+      "label": "Master of San Torpè",
+      "enwiki": "Master of San Torpè",
+      "born": 1250,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2857183",
+      "label": "Antonio Baboccio da Piperno",
+      "enwiki": "Antonio Bamboccio",
+      "born": 1351,
+      "born_precision": 9,
+      "birthplace": "Priverno",
+      "candidate_category": "A",
+      "occupations": [
+        "goldsmith",
+        "painter",
+        "sculptor"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters",
+        "14th-century Italian sculptors"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q925243",
+      "label": "Aghinetti",
+      "enwiki": "Aghinetti",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Italy",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3341200",
+      "label": "Nicolò da Voltri",
+      "enwiki": "Nicolò da Voltri",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Voltri",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3635348",
+      "label": "Bartolomeo da Camogli",
+      "enwiki": "Bartolomeo da Camogli",
+      "born": 1300,
+      "born_precision": 9,
+      "birthplace": "Genoa",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q6785282",
+      "label": "Master of the Cappella Medici Polyptych",
+      "enwiki": "Master of the Cappella Medici Polyptych",
+      "born": 1201,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3960740",
+      "label": "Don Silvestro dei Gherarducci",
+      "enwiki": "Silvestro dei Gherarducci",
+      "born": 1339,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q971026",
+      "label": "Andrea da Bologna",
+      "enwiki": "Andrea da Bologna",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3768475",
+      "label": "Giovanni di Bartolomeo Cristiani",
+      "enwiki": "Giovanni di Bartolomeo Cristiani",
+      "born": 1340,
+      "born_precision": 9,
+      "birthplace": "Pistoia",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q950747",
+      "label": "Ottaviano da Faenza",
+      "enwiki": "Ottaviano da Faenza",
+      "born": 1201,
+      "born_precision": 7,
+      "birthplace": "Faenza",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3360032",
+      "label": "Pace di Bartolo",
+      "enwiki": "Pace di Bartolo",
+      "born": 1250,
+      "born_precision": 7,
+      "birthplace": "Faenza",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3805978",
+      "label": "Jacopo di Paolo",
+      "enwiki": "Jacopo di Paolo",
+      "born": 1345,
+      "born_precision": 9,
+      "birthplace": "Bologna",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q16853804",
+      "label": "Pietro di Miniato",
+      "enwiki": "Pietro di Miniato",
+      "born": 1366,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3081147",
+      "label": "Francescuccio Ghissi",
+      "enwiki": "Francescuccio Ghissi",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Fabriano",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q44282165",
+      "label": "Meo di Siena",
+      "enwiki": "Meo di Siena",
+      "born": 1250,
+      "born_precision": 7,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3119489",
+      "label": "Guiduccio Palmerucci",
+      "enwiki": "Guido Palmeruccio",
+      "born": 1280,
+      "born_precision": 9,
+      "birthplace": "Gubbio",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3843006",
+      "label": "Maestro di Beffi",
+      "enwiki": "Master of the Beffi Triptych",
+      "born": 1301,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3229285",
+      "label": "Lello da Orvieto",
+      "enwiki": "Lello da Orvieto",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Orvieto",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian mosaic artists"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3242255",
+      "label": "Lippo di Benivieni",
+      "enwiki": "Lippo di Benivieni",
+      "born": 1300,
+      "born_precision": 7,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1525981",
+      "label": "Giovanni Bonsi",
+      "enwiki": "Giovanni Bonsi (painter)",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q5564035",
+      "label": "Giovanni di Cecco",
+      "enwiki": "Giovanni di Cecco",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian sculptors",
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q4002959",
+      "label": "Ugolino di Vieri",
+      "enwiki": "Ugolino di Vieri (sculptor)",
+      "born": 1301,
+      "born_precision": 7,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "sculptor"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian sculptors"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3929637",
+      "label": "Rainaldo",
+      "enwiki": "Rainaldo",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "12th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3620394",
+      "label": "Antonio di Vincenzo",
+      "enwiki": "Antonio di Vincenzo",
+      "born": 1350,
+      "born_precision": 9,
+      "birthplace": "Bologna",
+      "candidate_category": "A",
+      "occupations": [
+        "architect"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q20830652",
+      "label": "Gioacchino di Giovanni",
+      "enwiki": "Gioacchino de' Gigantibus",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Rothenburg ob der Tauber",
+      "candidate_category": "B",
+      "occupations": [
+        "illuminator"
+      ],
+      "sitelinks": 4,
+      "categories": [
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q63460780",
+      "label": "Cola Rapicano",
+      "enwiki": "Cola Rapicano",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Amantea",
+      "candidate_category": "A",
+      "occupations": [],
+      "sitelinks": 4,
+      "categories": [
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q28000171",
+      "label": "Master of the Franciscan Crucifixes",
+      "enwiki": "Master of the Franciscan Crucifixes",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3100782",
+      "label": "Gennaro di Cola",
+      "enwiki": "Gennaro di Cola",
+      "born": 1320,
+      "born_precision": 9,
+      "birthplace": "Naples",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q4777029",
+      "label": "Antonio Vite",
+      "enwiki": "Antonio Vite",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Pistoia",
+      "candidate_category": "A",
+      "occupations": [
+        "artist",
+        "painter"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q921421",
+      "label": "Master of 1328",
+      "enwiki": "Master of 1328",
+      "born": 1300,
+      "born_precision": 6,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "artist"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q1918459",
+      "label": "Master of the Washington Coronation",
+      "enwiki": "Master of the Washington Coronation",
+      "born": 1300,
+      "born_precision": 6,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q2066676",
+      "label": "Salimbeni brothers",
+      "enwiki": "Lorenzo and Jacopo Salimbeni",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q5564019",
+      "label": "Giovanni d'Asciano",
+      "enwiki": "Giovanni d'Asciano",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Asciano",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q6119961",
+      "label": "Jacopo Avanzo",
+      "enwiki": "Jacopo Avanzo",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q5186485",
+      "label": "Cristoforo Orimina",
+      "enwiki": "Cristoforo Orimina",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Naples",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q7520447",
+      "label": "Simone da Cusighe",
+      "enwiki": "Simone da Cusighe",
+      "born": 1301,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q18627228",
+      "label": "Lippo d'Andrea",
+      "enwiki": "Lippo d'Andrea",
+      "born": 1370,
+      "born_precision": 9,
+      "birthplace": "Florence",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q30073332",
+      "label": "Martino da Verona",
+      "enwiki": "Martino da Verona",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Verona",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q18217839",
+      "label": "Pecino da Nova",
+      "enwiki": "Pecino da Nova",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q23582524",
+      "label": "Cristoforo di Bindoccio",
+      "enwiki": "Cristoforo di Bindoccio",
+      "born": 1300,
+      "born_precision": 8,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q28000065",
+      "label": "Master of Fossato",
+      "enwiki": "Master of Fossato",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3298125",
+      "label": "Masuccio Primo",
+      "enwiki": "Masuccio Primo",
+      "born": 1230,
+      "born_precision": 9,
+      "birthplace": "Naples",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "13th-century Italian sculptors",
+        "14th-century Italian sculptors",
+        "13th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q5563690",
+      "label": "Giovanni Bartoli",
+      "enwiki": "Giovanni Bartoli",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "sculptor"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian sculptors"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q81328322",
+      "label": "Sozzo Rustichini",
+      "enwiki": "Sozzo Rustichini",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Siena",
+      "candidate_category": "A",
+      "occupations": [
+        "architect"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "13th-century Italian architects",
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3107540",
+      "label": "Giovanni di Lapo Ghini",
+      "enwiki": "Giovanni di Lapo Ghini",
+      "born": 1301,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "architect"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3298126",
+      "label": "Masuccio Segondo",
+      "enwiki": "Masuccio Segondo",
+      "born": 1291,
+      "born_precision": 9,
+      "birthplace": "Naples",
+      "candidate_category": "A",
+      "occupations": [
+        "architect",
+        "sculptor"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q15921929",
+      "label": "Giovanni Capula",
+      "enwiki": "Giovanni Capula",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "architect"
+      ],
+      "sitelinks": 3,
+      "categories": [
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q18508514",
+      "label": "Master of Isabella di Chiaromonte",
+      "enwiki": "Master of Isabella di Chiaromonte",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [],
+      "sitelinks": 3,
+      "categories": [
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q6785328",
+      "label": "Master of the Treasury",
+      "enwiki": "Master of the Treasury",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q7819091",
+      "label": "Tommaso degli Stefani",
+      "enwiki": "Tommaso degli Stefani",
+      "born": 1231,
+      "born_precision": 9,
+      "birthplace": "Naples",
+      "candidate_category": "A",
+      "occupations": [
+        "artist"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q23581024",
+      "label": "Giovanni d'Apparecchiato",
+      "enwiki": "Giovanni d'Apparecchiato",
+      "born": null,
+      "born_precision": null,
+      "birthplace": "Lucca",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "13th-century Italian painters",
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q26763936",
+      "label": "Tommaso de Stefani",
+      "enwiki": "Tommaso de Stefani",
+      "born": 1250,
+      "born_precision": 9,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q44918305",
+      "label": "Gelasio di Niccolò",
+      "enwiki": "Gelasio di Nicoló",
+      "born": 1250,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "13th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3107113",
+      "label": "Giovanni Bonini",
+      "enwiki": "Giovanni Bonini",
+      "born": 1350,
+      "born_precision": 7,
+      "birthplace": "Assisi",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q15406899",
+      "label": "Giovanni da Santo Stefano da Ponte",
+      "enwiki": "Giovanni da Santo Stefano da Ponte",
+      "born": 1306,
+      "born_precision": 9,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q6000608",
+      "label": "Illustratore",
+      "enwiki": "Illustratore",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q6785325",
+      "label": "Master of the Sterbini Diptych",
+      "enwiki": "Master of the Sterbini Diptych",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q18217180",
+      "label": "Giovanni di Ottonello",
+      "enwiki": "Giovanni di Ottonello",
+      "born": 1301,
+      "born_precision": 7,
+      "birthplace": "Bologna",
+      "candidate_category": "A",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q19518277",
+      "label": "Paolo Lazzarino",
+      "enwiki": "Paolo Lazzarino",
+      "born": 1301,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q23585543",
+      "label": "Andrino Edesia",
+      "enwiki": "Andrino Edesia",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q23615749",
+      "label": "Francesco Lola",
+      "enwiki": "Francesco Lola",
+      "born": 1301,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q23619712",
+      "label": "Meo di Piero",
+      "enwiki": "Meo di Piero",
+      "born": 1300,
+      "born_precision": 8,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q26763937",
+      "label": "Stefanone",
+      "enwiki": "Stefanone",
+      "born": 1325,
+      "born_precision": 9,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q27899256",
+      "label": "Cola di Pietro",
+      "enwiki": "Cola di Pietro",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q3843015",
+      "label": "Master of Varlungo",
+      "enwiki": "Master of Varlungo",
+      "born": 1201,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q4008964",
+      "label": "Pietro Vassalletto",
+      "enwiki": "Pietro Vassalletto",
+      "born": 1154,
+      "born_precision": 9,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "sculptor"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "12th-century Italian sculptors"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q6785278",
+      "label": "Master of the Antiphonal Q of San Giorgio Maggiore",
+      "enwiki": "Master of the Antiphonal Q of San Giorgio Maggiore",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q16154321",
+      "label": "Art by Women in Florence",
+      "enwiki": "Art by Women in Florence",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "Italian women painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q120483945",
+      "label": "Shola Carletti",
+      "enwiki": "Shola Carletti",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter",
+        "sculptor"
+      ],
+      "sitelinks": 2,
+      "categories": [
+        "Italian women painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q16853776",
+      "label": "Master of the Assisi Choirbooks",
+      "enwiki": "Master of the Assisi Choirbooks",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "13th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q7029147",
+      "label": "Nicola di Pietro",
+      "enwiki": "Nicola di Pietro",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q7024563",
+      "label": "Niccolo Lamberti",
+      "enwiki": "Niccolò Lamberti",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q7192981",
+      "label": "Pietro Giovanni Leonori",
+      "enwiki": "Pietro Giovanni Leonori",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q6497788",
+      "label": "Laudadio Rambaldo",
+      "enwiki": "Laudadio Rambaldo",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q5518312",
+      "label": "Galeazzo Rivelli",
+      "enwiki": "Galeazzo Rivelli",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q7191930",
+      "label": "Piero da Rimini",
+      "enwiki": "Piero da Rimini",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q4893862",
+      "label": "Bernardino Vitulini",
+      "enwiki": "Bernardino Vitulini",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q6785207",
+      "label": "Master of Latin 757",
+      "enwiki": "Master of Latin 757",
+      "born": 1101,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian painters",
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q6785318",
+      "label": "Master of the Perkins Saint Paul",
+      "enwiki": "Master of the Perkins Saint Paul",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q16853805",
+      "label": "Mino di Graziano",
+      "enwiki": "Mino di Graziano",
+      "born": 1289,
+      "born_precision": 9,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q23586325",
+      "label": "Sebeto da Verona",
+      "enwiki": "Sebeto da Verona",
+      "born": 1301,
+      "born_precision": 7,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q23618578",
+      "label": "Paxino da Nova",
+      "enwiki": "Paxino da Nova",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q22247236",
+      "label": "Master of the Sienese Straus Madonna",
+      "enwiki": "Master of the Sienese Straus Madonna",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian painters"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q25051163",
+      "label": "Melchiorre da Montalbano",
+      "enwiki": "Melchiorre da Montalbano",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "sculptor"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "13th-century Italian sculptors",
+        "13th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q4895730",
+      "label": "Bertolino Bragerio",
+      "enwiki": "Bertolino Bragerio",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "architect"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "13th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q5564037",
+      "label": "Giovanni di Stefano",
+      "enwiki": "Giovanni di Stefano (architect)",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "architect"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "14th-century Italian architects"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q108801806",
+      "label": "Bartolomeo d'Antonio Varnucci",
+      "enwiki": "Bartolomeo d'Antonio Varnucci",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [
+        "painter"
+      ],
+      "sitelinks": 1,
+      "categories": [
+        "Italian manuscript illuminators"
+      ],
+      "already_included": false
+    },
+    {
+      "qid": "Q60794340",
+      "label": "Luigi Moglia",
+      "enwiki": "Luigi Moglia",
+      "born": null,
+      "born_precision": null,
+      "birthplace": null,
+      "candidate_category": "?",
+      "occupations": [],
+      "sitelinks": 1,
+      "categories": [
+        "Italian mosaic artists"
+      ],
+      "already_included": false
+    }
+  ]
+}

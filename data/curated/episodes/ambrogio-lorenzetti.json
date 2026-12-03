@@ -1,0 +1,138 @@
+{
+  "artist_id": "ambrogio-lorenzetti",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1321,
+      "end_year": 1321,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Documented in Florence up to 1321.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "excerpt": "His presence in Florence was documented up until 1321"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ambrogio-lorenzetti-001",
+      "artist_id": "ambrogio-lorenzetti"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1324,
+      "end_year": 1324,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Sold land to buy a house in Siena.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "excerpt": "nel 1324 il Lorenzetti vende una piccola proprietà fondiaria per acquistare una casa a Siena"
+        }
+      ],
+      "notes": "A property purchase implies, but does not prove, presence in Siena.",
+      "episode_id": "ambrogio-lorenzetti-002",
+      "artist_id": "ambrogio-lorenzetti"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1328,
+      "end_year": 1332,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Enrolled in the Florentine Arte dei Medici e Speziali; San Procolo triptych dated 1332.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "excerpt": "entro il 1328-1330 l'artista è iscritto all'Arte dei Medici e Speziali"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "excerpt": "testimonianze che vedrebbero Ambrogio a Firenze e dintorni almeno fino al 1332"
+        }
+      ],
+      "notes": "1320-1332 is described as the least documented period, divided between Florence and Siena.",
+      "episode_id": "ambrogio-lorenzetti-003",
+      "artist_id": "ambrogio-lorenzetti"
+    },
+    {
+      "place_id": "chiusdino",
+      "place_name_in_source": "Eremo di Montesiepi (San Galgano)",
+      "start_year": 1334,
+      "end_year": 1336,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes in the chapel of the Montesiepi hermitage near San Galgano.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "excerpt": "affreschi che sono databili al 1334-1336, come risulta da un documento che attesta il pittore a San"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ambrogio-lorenzetti-004",
+      "artist_id": "ambrogio-lorenzetti"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1337,
+      "end_year": 1348,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Settled permanently in Siena; Allegory of Good and Bad Government (1338-1339); will of 9 June 1348.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "excerpt": "Nel 1337 l'artista risulta già in pianta stabile a Siena"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "excerpt": "painted by Lorenzetti between February 1338 and May 1339"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Ambrogio_Lorenzetti",
+          "excerpt": "un testamento, scritto dall'artista il 9 giugno 1348"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ambrogio-lorenzetti-005",
+      "artist_id": "ambrogio-lorenzetti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

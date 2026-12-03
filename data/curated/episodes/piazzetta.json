@@ -1,0 +1,84 @@
+{
+  "artist_id": "piazzetta",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1697,
+      "end_year": 1703,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Studied with Antonio Molinari.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Piazzetta",
+          "excerpt": "Starting in 1697 he studied with the painter Antonio Molinari."
+        }
+      ],
+      "notes": "",
+      "episode_id": "piazzetta-001",
+      "artist_id": "piazzetta"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1703,
+      "end_year": 1705,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Living in Bologna; by his own account studied under Giuseppe Maria Crespi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Piazzetta",
+          "excerpt": "he studied under Giuseppe Maria Crespi while living in Bologna in 1703-05"
+        }
+      ],
+      "notes": "No record by Crespi of formal tutelage.",
+      "episode_id": "piazzetta-002",
+      "artist_id": "piazzetta"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1710,
+      "end_year": 1754,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Venice around 1710; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Piazzetta",
+          "excerpt": "Around 1710, he returned to Venice."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Piazzetta",
+          "excerpt": "He died in Venice on April 28, 1754."
+        }
+      ],
+      "notes": "",
+      "episode_id": "piazzetta-003",
+      "artist_id": "piazzetta"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

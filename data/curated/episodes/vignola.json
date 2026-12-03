@@ -1,0 +1,57 @@
+{
+  "artist_id": "vignola",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "His long Roman career (Villa Giulia, Gesù) and death in Rome in 1573 are not dated as residence in the cited text.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "fontainebleau",
+      "place_name_in_source": null,
+      "start_year": 1541,
+      "end_year": 1543,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Called by Francis I to Fontainebleau.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giacomo_Barozzi_da_Vignola",
+          "excerpt": "Then François I called him to Fontainebleau, where he spent the years 1541-1543."
+        }
+      ],
+      "notes": "",
+      "episode_id": "vignola-001",
+      "artist_id": "vignola"
+    },
+    {
+      "place_id": "piacenza",
+      "place_name_in_source": null,
+      "start_year": 1558,
+      "end_year": 1558,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Revising the designs of Palazzo Farnese.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giacomo_Barozzi_da_Vignola",
+          "excerpt": "In 1558, he was in Piacenza to revise the designs of Palazzo Farnese"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vignola-002",
+      "artist_id": "vignola"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

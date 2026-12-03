@@ -1,0 +1,12 @@
+{
+  "episodes": 832,
+  "sources_checked": 1153,
+  "errors": [],
+  "warnings": [
+    "gazetteer macau: modern_country China not in Wikidata [\"People's Republic of China\"]",
+    "gazetteer beijing: modern_country China not in Wikidata [\"People's Republic of China\"]",
+    "giovanni-di-balduccio-001: ends 1365 after Wikidata death 1349",
+    "giovanni-pisano-007: ends 1317 after Wikidata death 1315",
+    "sofonisba-anguissola-010: ends 1629 after Wikidata death 1625"
+  ]
+}

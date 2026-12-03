@@ -1,0 +1,82 @@
+{
+  "artist_id": "pietro-lorenzetti",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Very few documents survive; birth (c. 1280-1285) and death (probably 1348, after which nothing is recorded from 1347) are approximate. Work at Assisi is known from attributions only and is not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1329,
+      "end_year": 1329,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Went to Siena and painted the Carmine altarpiece.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "excerpt": "Lorenzetti si recò successivamente a Siena, dove nel 1329 dipinse la grande Pala del Carmine"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-lorenzetti-001",
+      "artist_id": "pietro-lorenzetti"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1335,
+      "end_year": 1335,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Painted (lost) façade frescoes of Santa Maria della Scala with Ambrogio.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "excerpt": "Sempre a Siena, insieme al fratello Ambrogio, eseguì nel 1335 gli affreschi ormai perduti della facciata dell'ospedale di Santa Maria della Scala."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-lorenzetti-002",
+      "artist_id": "pietro-lorenzetti"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "arezzo",
+      "year": 1320,
+      "kind": "commission",
+      "description": "Tarlati polyptych for the Pieve, Arezzo.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "excerpt": "was commissioned in 1320 by Bishop Guido Tarlati for the Santa Maria della Pieve in Arezzo"
+        }
+      ]
+    },
+    {
+      "place_id": "siena",
+      "year": 1342,
+      "kind": "commission",
+      "description": "Birth of the Virgin for Siena Cathedral (last documented work).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+          "excerpt": "Birth of the Virgin, commissioned for Siena Cathedral"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

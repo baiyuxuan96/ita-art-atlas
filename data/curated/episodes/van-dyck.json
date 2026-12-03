@@ -1,0 +1,203 @@
+{
+  "artist_id": "van-dyck",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1599,
+      "end_year": 1620,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Born and trained in Antwerp; among Rubens's 'discipelen' by 1620.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck",
+          "excerpt": "Anthony van Dyck was born in Antwerp on 22 March 1599"
+        }
+      ],
+      "notes": "",
+      "episode_id": "van-dyck-001",
+      "artist_id": "van-dyck"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1620,
+      "end_year": 1621,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "First stay in England, working for James I.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck",
+          "excerpt": "In 1620, at the instigation of George Villiers, Marquess of Buckingham, van Dyck went to England for the first time"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck",
+          "excerpt": "Van Dyck worked in London for some months in 1621"
+        }
+      ],
+      "notes": "The article gives both 1620 and 1621.",
+      "episode_id": "van-dyck-002",
+      "artist_id": "van-dyck"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1621,
+      "end_year": 1627,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Italian years, mostly in Genoa (portraits of the Genoese aristocracy).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck",
+          "excerpt": "before travelling to Italy, where he stayed until 1627, mostly in Genoa."
+        }
+      ],
+      "notes": "",
+      "episode_id": "van-dyck-003",
+      "artist_id": "van-dyck"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "In Rome, according to Bellori, among the Northern artists' colony.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck",
+          "excerpt": "annoying the rather bohemian colony of Northern artists in Rome, as Giovan Pietro Bellori recounts"
+        }
+      ],
+      "notes": "",
+      "episode_id": "van-dyck-004",
+      "artist_id": "van-dyck"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1624,
+      "end_year": 1624,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "Visited Sofonisba Anguissola in Palermo.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola",
+          "excerpt": "On 12 July 1629, Anguissola was visited in Palermo by the young Flemish painter Anthony van Dyck"
+        }
+      ],
+      "notes": "The cited revision dates the visit 1629, which conflicts with van Dyck's documented return to Antwerp in 1627; placed at 1624 (commonly given date) pending a corroborating source.",
+      "episode_id": "van-dyck-005",
+      "artist_id": "van-dyck"
+    },
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1627,
+      "end_year": 1632,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Back in Antwerp; court painter to Archduchess Isabella from 1630.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck",
+          "excerpt": "In 1627, van Dyke went back to Antwerp where he remained for five years"
+        }
+      ],
+      "notes": "",
+      "episode_id": "van-dyck-006",
+      "artist_id": "van-dyck"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1632,
+      "end_year": 1641,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Principal court painter to Charles I; died at Blackfriars.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck",
+          "excerpt": "At the request of Charles I he returned in 1632 to London as the main court painter."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck",
+          "excerpt": "He died at his home in Blackfriars on 9 December 1641"
+        }
+      ],
+      "notes": "",
+      "episode_id": "van-dyck-007",
+      "artist_id": "van-dyck"
+    },
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1634,
+      "end_year": 1634,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Spent most of 1634 in Antwerp.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck",
+          "excerpt": "He had spent most of 1634 in Antwerp"
+        }
+      ],
+      "notes": "",
+      "episode_id": "van-dyck-008",
+      "artist_id": "van-dyck"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,166 @@
+{
+  "artist_id": "pinturicchio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1481,
+      "end_year": 1481,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Assumption fresco on the Sistine Chapel altar wall (destroyed 1535).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinturicchio",
+          "excerpt": "Pinturicchio's fresco, Assumption of Mary, executed in 1481 on the altar wall of the Sistine Chapel"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pinturicchio-001",
+      "artist_id": "pinturicchio"
+    },
+    {
+      "place_id": "orvieto",
+      "place_name_in_source": null,
+      "start_year": 1492,
+      "end_year": 1492,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Summoned to Orvieto Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinturicchio",
+          "excerpt": "In 1492, Pinturicchio was summoned to Orvieto Cathedral."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pinturicchio-002",
+      "artist_id": "pinturicchio"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1492,
+      "end_year": 1494,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Borgia Apartments in the Vatican, worked until about 1494.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinturicchio",
+          "excerpt": "He worked in these rooms until around 1494"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pinturicchio-003",
+      "artist_id": "pinturicchio"
+    },
+    {
+      "place_id": "orvieto",
+      "place_name_in_source": null,
+      "start_year": 1496,
+      "end_year": 1496,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Painted two Latin Doctors in the Duomo choir.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinturicchio",
+          "excerpt": "During a visit to Orvieto in 1496, Pinturicchio painted in the choir of the Duomo two more figures of the Latin Doctors."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pinturicchio-004",
+      "artist_id": "pinturicchio"
+    },
+    {
+      "place_id": "spoleto",
+      "place_name_in_source": null,
+      "start_year": 1497,
+      "end_year": 1497,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Eroli Chapel frescoes, Spoleto Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinturicchio",
+          "excerpt": "Eroli Chapel (1497), frescoes, Cathedral of Spoleto, Spoleto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pinturicchio-005",
+      "artist_id": "pinturicchio"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1502,
+      "end_year": 1508,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Piccolomini Library frescoes, Siena Cathedral; died in Siena 1513.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinturicchio",
+          "excerpt": "Piccolomini Library (1502-1507), frescoes, Cathedral of Siena, Siena"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinturicchio",
+          "excerpt": "Coronation of Pius II (c. 1503-1508), fresco, Cathedral of Siena, Siena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pinturicchio-006",
+      "artist_id": "pinturicchio"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "perugia",
+      "year": 1496,
+      "kind": "commission",
+      "description": "Santa Maria dei Fossi altarpiece (1496-1498).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinturicchio",
+          "excerpt": "Maria de' Fossi at Perugia, painted in 1496-1498"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

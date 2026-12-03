@@ -1,0 +1,37 @@
+{
+  "artist_id": "palma-vecchio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1510,
+      "end_year": 1528,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First recorded in Venice in 1510; died there 1528.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Palma_Vecchio",
+          "excerpt": "He is first recorded in Venice in 1510, but had probably already been there for some time."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "palma-vecchio-001",
+      "artist_id": "palma-vecchio"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

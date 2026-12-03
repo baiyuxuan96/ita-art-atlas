@@ -1,0 +1,107 @@
+{
+  "artist_id": "cosimo-tura",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1451,
+      "end_year": 1452,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "First documents: decorative work for the Este court.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cosimo_Tura",
+          "excerpt": "The first historical documents concerning him are dated to the years 1451-1452"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cosimo-tura-001",
+      "artist_id": "cosimo-tura"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1452,
+      "end_year": 1456,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Possible journey to Venice during a gap in the Ferrarese documents.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cosimo_Tura",
+          "excerpt": "no other documents attest to Tura's presence in Ferrara, which has led to the suggestion that he may have undertaken a journey, perhaps spending time in Venice or in Padua."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cosimo-tura-002",
+      "artist_id": "cosimo-tura"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1452,
+      "end_year": 1456,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Possible journey to Padua during the same gap.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cosimo_Tura",
+          "excerpt": "no other documents attest to Tura's presence in Ferrara, which has led to the suggestion that he may have undertaken a journey, perhaps spending time in Venice or in Padua."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cosimo-tura-003",
+      "artist_id": "cosimo-tura"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1456,
+      "end_year": 1486,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Court painter on the salary rolls, residing in the Castle; court portraitist under Ercole I until 1486.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cosimo_Tura",
+          "excerpt": "In 1456, Tura returned to Ferrara, where he became a painter in the full sense, appearing on the court salary rolls, even with residence in the Castle."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cosimo_Tura",
+          "excerpt": "Tura was appointed court portraitist, a role he devoted himself to until 1486"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cosimo-tura-004",
+      "artist_id": "cosimo-tura"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

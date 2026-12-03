@@ -1,0 +1,107 @@
+{
+  "artist_id": "guido-reni",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1601,
+      "end_year": 1604,
+      "start_qualifier": "by",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Rome to work with Annibale Carracci's team (Farnese Palace).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guido_Reni",
+          "excerpt": "By late 1601, Reni and Albani had moved to Rome"
+        }
+      ],
+      "notes": "End of first Roman stay not dated in the source ('returning briefly to Bologna').",
+      "episode_id": "guido-reni-001",
+      "artist_id": "guido-reni"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1607,
+      "end_year": 1614,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "One of the premier painters in Rome under Paul V.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guido_Reni",
+          "excerpt": "between 1607 and 1614, he became on"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guido-reni-002",
+      "artist_id": "guido-reni"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1614,
+      "end_year": 1642,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Prolific studio in Bologna until his death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guido_Reni",
+          "excerpt": "Returning to Bologna more or less permanently after 1614, Reni established a successful and prolific studio there."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Guido_Reni",
+          "excerpt": "Reni died in Bologna in 1642."
+        }
+      ],
+      "notes": "",
+      "episode_id": "guido-reni-003",
+      "artist_id": "guido-reni"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1618,
+      "end_year": 1618,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Brief trip for a commission in Naples Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guido_Reni",
+          "excerpt": "Leaving Bologna briefly in 1618, Reni travelled to Naples"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guido-reni-004",
+      "artist_id": "guido-reni"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

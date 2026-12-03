@@ -1,0 +1,313 @@
+{
+  "artist_id": "lotto",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "One of the best-documented itinerant careers of the period, thanks to his own account book (1538-1556).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "treviso",
+      "place_name_in_source": null,
+      "start_year": 1503,
+      "end_year": 1506,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked in Treviso.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Lotto",
+          "excerpt": "he worked in Treviso (1503-1506)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lotto-001",
+      "artist_id": "lotto"
+    },
+    {
+      "place_id": "recanati",
+      "place_name_in_source": null,
+      "start_year": 1506,
+      "end_year": 1508,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Recanati Polyptych for San Domenico.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Lotto",
+          "excerpt": "Recanati (1506-1508) and Rome (1508-1510)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lotto-002",
+      "artist_id": "lotto"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1508,
+      "end_year": 1510,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Rome, working in the Vatican (later replaced by Raphael).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Lotto",
+          "excerpt": "in Rome (1508-1510)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lotto-003",
+      "artist_id": "lotto"
+    },
+    {
+      "place_id": "jesi",
+      "place_name_in_source": null,
+      "start_year": 1511,
+      "end_year": 1513,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in the Marche: Entombment for Jesi, altarpieces for Recanati.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Lotto",
+          "excerpt": "In 1511 he was at work for the confraternity of the Buon Gesù in Jesi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lotto-004",
+      "artist_id": "lotto"
+    },
+    {
+      "place_id": "bergamo",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1525,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Bergamo period.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Lotto",
+          "excerpt": "in Bergamo (1513-1525)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lotto-005",
+      "artist_id": "lotto"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1525,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Venice, first at the monastery of Santi Giovanni e Paolo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Lotto",
+          "excerpt": "Venice (1525-1532) In Venice, Lotto first resided at the Dominican monastery of Santi Giovanni e Paolo"
+        }
+      ],
+      "notes": "The opening summary gives 1525-1549 for Venice; the detailed section shows several departures.",
+      "episode_id": "lotto-006",
+      "artist_id": "lotto"
+    },
+    {
+      "place_id": "treviso",
+      "place_name_in_source": null,
+      "start_year": 1532,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Went to Treviso.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Lotto",
+          "excerpt": "In 1532 he went to Treviso."
+        }
+      ],
+      "notes": "",
+      "episode_id": "lotto-007",
+      "artist_id": "lotto"
+    },
+    {
+      "place_id": "ancona",
+      "place_name_in_source": "the Marche",
+      "start_year": 1533,
+      "end_year": 1540,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "About seven years in the Marche (Ancona, Macerata and Jesi).",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Lotto",
+          "excerpt": "Next he spent about seven years in the Marche (Ancona, Macerata and Jesi), before returning to Venice in 1540."
+        }
+      ],
+      "notes": "The source names three towns; mapped to Ancona.",
+      "episode_id": "lotto-008",
+      "artist_id": "lotto"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1540,
+      "end_year": 1542,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Lotto",
+          "excerpt": "before returning to Venice in 1540."
+        }
+      ],
+      "notes": "",
+      "episode_id": "lotto-009",
+      "artist_id": "lotto"
+    },
+    {
+      "place_id": "treviso",
+      "place_name_in_source": null,
+      "start_year": 1542,
+      "end_year": 1545,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved again to Treviso.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Lotto",
+          "excerpt": "He moved again to Treviso in 1542 and back to Venice in 1545."
+        }
+      ],
+      "notes": "",
+      "episode_id": "lotto-010",
+      "artist_id": "lotto"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1545,
+      "end_year": 1549,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Lotto",
+          "excerpt": "He moved again to Treviso in 1542 and back to Venice in 1545."
+        }
+      ],
+      "notes": "",
+      "episode_id": "lotto-011",
+      "artist_id": "lotto"
+    },
+    {
+      "place_id": "ancona",
+      "place_name_in_source": null,
+      "start_year": 1549,
+      "end_year": 1549,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Went back to Ancona.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Lotto",
+          "excerpt": "Finally he went back to Ancona in 1549."
+        }
+      ],
+      "notes": "",
+      "episode_id": "lotto-012",
+      "artist_id": "lotto"
+    },
+    {
+      "place_id": "loreto",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1556,
+      "start_qualifier": null,
+      "end_qualifier": "circa",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Ended his life as a lay brother at the Santa Casa, Loreto.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lorenzo_Lotto",
+          "excerpt": "and finally, as a Franciscan lay brother, in Lo"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "Arrival at Loreto is not dated in the cited text.",
+      "episode_id": "lotto-013",
+      "artist_id": "lotto"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

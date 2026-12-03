@@ -1,0 +1,65 @@
+{
+  "artist_id": "marcantonio-raimondi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "After 1527 his whereabouts are unknown ('It is unclear where he stayed after his departure from Rome until his death in 1534'); no location is assumed.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1505,
+      "start_qualifier": null,
+      "end_qualifier": "by",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Trained with the goldsmith-painter Francesco Francia; first dated engraving 1505.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marcantonio_Raimondi",
+          "excerpt": "He trained in the workshop of the leading goldsmith and painter in Bologna, Francesco Francia."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marcantonio_Raimondi",
+          "excerpt": "His first dated engraving, Pyramus and Thisbe, comes from 1505"
+        }
+      ],
+      "notes": "",
+      "episode_id": "marcantonio-raimondi-001",
+      "artist_id": "marcantonio-raimondi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1510,
+      "end_year": 1527,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Raphael's circle in Rome, engraving his designs; ransomed and ruined in the Sack of 1527.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marcantonio_Raimondi",
+          "excerpt": "Around 1510, Marcantonio travelled to Rome and entered the circle of artists surrounding Raphael."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marcantonio_Raimondi",
+          "excerpt": "During the Sack of Rome, in 1527, he was forced to pay a heavy ransom by the Spaniards and fled in poverty."
+        }
+      ],
+      "notes": "",
+      "episode_id": "marcantonio-raimondi-002",
+      "artist_id": "marcantonio-raimondi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

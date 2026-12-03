@@ -1,0 +1,272 @@
+{
+  "artist_id": "sebastiano-ricci",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1671,
+      "end_year": 1681,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Apprenticed to Federico Cervelli.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci",
+          "excerpt": "In 1671, he was apprenticed to Federico Cervelli of Venice."
+        }
+      ],
+      "notes": "",
+      "episode_id": "sebastiano-ricci-001",
+      "artist_id": "sebastiano-ricci"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1686,
+      "end_year": 1686,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Working for Duke Ranuccio II Farnese.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci",
+          "excerpt": "In 1686, the Duke Ranuccio II Farnese of Parma commissioned a Pietà"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sebastiano-ricci-002",
+      "artist_id": "sebastiano-ricci"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1688,
+      "end_year": 1688,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Fled from Bologna to Turin.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci",
+          "excerpt": "Apparently in 1688, Ricci abandoned his wife and daughter, and fled from Bologna to Turin"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sebastiano-ricci-003",
+      "artist_id": "sebastiano-ricci"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1692,
+      "end_year": 1694,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Copying Raphael's Coronation of Charlemagne in the Vatican for Louis XIV.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci",
+          "excerpt": "In 1692, he was commissioned to copy the Coronation of Charlemagne by Raphael in Vatican City"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci",
+          "excerpt": "forced Ricci to abandon Rome for Milan"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sebastiano-ricci-004",
+      "artist_id": "sebastiano-ricci"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1695,
+      "end_year": 1695,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes in the Ossuary Chapel.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci",
+          "excerpt": "forced Ricci to abandon Rome for Milan, where by November 1695 he completed frescoes"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sebastiano-ricci-005",
+      "artist_id": "sebastiano-ricci"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1698,
+      "end_year": 1708,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to the Venetian Republic for a decade.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci",
+          "excerpt": "In 1698, he returned to the Venetian republic for a decade."
+        }
+      ],
+      "notes": "",
+      "episode_id": "sebastiano-ricci-006",
+      "artist_id": "sebastiano-ricci"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1706,
+      "end_year": 1707,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes in Palazzo Marucelli and Palazzo Pitti.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci",
+          "excerpt": "In the summer of 1706, he traveled to Florence"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sebastiano-ricci-007",
+      "artist_id": "sebastiano-ricci"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1716,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In London (Lord Burlington's commission) with his nephew Marco.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci",
+          "excerpt": "He ultimately accepted foreign patronage in London"
+        }
+      ],
+      "notes": "Start of the London stay is not dated in the cited text.",
+      "episode_id": "sebastiano-ricci-008",
+      "artist_id": "sebastiano-ricci"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1716,
+      "end_year": 1718,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Paris: met Watteau; applied to the Académie royale.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci",
+          "excerpt": "By the end of 1716, with his nephew, he left England for Paris"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sebastiano-ricci-009",
+      "artist_id": "sebastiano-ricci"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1718,
+      "end_year": 1734,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned a wealthy man; died in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci",
+          "excerpt": "He returned to Venice in 1718 a wealthy man"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci",
+          "excerpt": "He died in Venice on 15 May 1734."
+        }
+      ],
+      "notes": "",
+      "episode_id": "sebastiano-ricci-010",
+      "artist_id": "sebastiano-ricci"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1724,
+      "end_year": 1729,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked intensely for the House of Savoy.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ricci",
+          "excerpt": "From 1724 to 1729, Ricci worked intensely for the Royal House of Savoy in Turin."
+        }
+      ],
+      "notes": "",
+      "episode_id": "sebastiano-ricci-011",
+      "artist_id": "sebastiano-ricci"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

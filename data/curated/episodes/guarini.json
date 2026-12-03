@@ -1,0 +1,203 @@
+{
+  "artist_id": "guarini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "'Guarini's movements are unknown' between 1656 and 1660 - no location is assumed.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1639,
+      "end_year": 1648,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Theatine novice at San Silvestro al Quirinale, studying Borromini's architecture.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guarino_Guarini",
+          "excerpt": "At the age of 15 he became a novice and was sent at the monastery of San Silvestro al Quirinale in Rome (1639-48)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guarini-001",
+      "artist_id": "guarini"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1648,
+      "end_year": 1656,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Modena as a priest; lecturer in philosophy at the Theatine College.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guarino_Guarini",
+          "excerpt": "In 1648 he returned to Modena as an ordained priest"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guarini-002",
+      "artist_id": "guarini"
+    },
+    {
+      "place_id": "guastalla",
+      "place_name_in_source": null,
+      "start_year": 1656,
+      "end_year": 1656,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Short sojourn in Guastalla (after Parma).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guarino_Guarini",
+          "excerpt": "After short sojourns in Parma and Guastalla (1656), Guarini's movements are unknown until his arrival in Messina in 1660."
+        }
+      ],
+      "notes": "",
+      "episode_id": "guarini-003",
+      "artist_id": "guarini"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1660,
+      "end_year": 1662,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Messina.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guarino_Guarini",
+          "excerpt": "until his arrival in Messina in 1660"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Guarino_Guarini",
+          "excerpt": "In June 1662, Guarini received word that his mother was gravely ill and swiftly departed from Sicily to Modena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guarini-004",
+      "artist_id": "guarini"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1662,
+      "end_year": 1662,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "With his dying mother in Modena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guarino_Guarini",
+          "excerpt": "swiftly departed from Sicily to Modena to stay with her at the end of her life"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guarini-005",
+      "artist_id": "guarini"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1662,
+      "end_year": 1666,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Paris to design Sainte-Anne-la-Royale for his Order.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guarino_Guarini",
+          "excerpt": "In November 1662 Guarini travelled to Paris at the invitation of his Order"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guarini-006",
+      "artist_id": "guarini"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1666,
+      "end_year": 1683,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Ducal architect in Turin (San Lorenzo, Holy Shroud chapel, Palazzo Carignano).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guarino_Guarini",
+          "excerpt": "When Guarini arrived in Turin towards the end of 1666"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Guarino_Guarini",
+          "excerpt": "Work was begun on Guarini's scheme in 1668, when he was appointed the architect."
+        }
+      ],
+      "notes": "",
+      "episode_id": "guarini-007",
+      "artist_id": "guarini"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1683,
+      "end_year": 1683,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "confirmed",
+      "description": "Died in Milan.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guarino_Guarini",
+          "excerpt": "Guarini died in Milan on 6 March 1683."
+        }
+      ],
+      "notes": "",
+      "episode_id": "guarini-008",
+      "artist_id": "guarini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

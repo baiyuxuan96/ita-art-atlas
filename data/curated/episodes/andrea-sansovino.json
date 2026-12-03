@@ -1,0 +1,128 @@
+{
+  "artist_id": "andrea-sansovino",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "lisbon",
+      "place_name_in_source": "Portugal",
+      "start_year": 1493,
+      "end_year": 1500,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked in Portugal for the king.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Sansovino",
+          "excerpt": "From 1493 to 1500 Andrea worked in Portugal for the king"
+        }
+      ],
+      "notes": "The source says 'Portugal'; mapped to Lisbon (the court). Surviving sculpture is at Coimbra.",
+      "episode_id": "andrea-sansovino-001",
+      "artist_id": "andrea-sansovino"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1505,
+      "end_year": 1505,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Baptism of Christ statues over the Baptistery east door.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Sansovino",
+          "excerpt": "John Baptizing Christ statues over the east door of the Battistero di San Giovanni in Florence (1505)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-sansovino-002",
+      "artist_id": "andrea-sansovino"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1504,
+      "end_year": 1513,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Invited to Rome by Julius II (tombs of Cardinals Ascanio Sforza and Basso della Rovere).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Sansovino",
+          "excerpt": "In 1504 Sansovino was invited to Rome by Pope Julius II"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-sansovino-003",
+      "artist_id": "andrea-sansovino"
+    },
+    {
+      "place_id": "loreto",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1528,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Encased the Santa Casa at Loreto in marble.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Sansovino",
+          "excerpt": "From 1513 to 1528 he was at Loreto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-sansovino-004",
+      "artist_id": "andrea-sansovino"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "coimbra",
+      "year": 1500,
+      "kind": "work in place",
+      "description": "Sculpture surviving in the monastic church of Coimbra.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Sansovino",
+          "excerpt": "some pieces of sculpture by him still exist in the monastic church of Coimbra"
+        }
+      ]
+    },
+    {
+      "place_id": "genoa",
+      "year": null,
+      "kind": "work in place",
+      "description": "Madonna and Baptist in Genoa Cathedral.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Sansovino",
+          "excerpt": "His first known works after his return to Rome are a Madonna and a Baptist in Genoa Cathedral."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

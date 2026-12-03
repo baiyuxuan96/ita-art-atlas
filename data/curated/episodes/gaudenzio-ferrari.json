@@ -1,0 +1,141 @@
+{
+  "artist_id": "gaudenzio-ferrari",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "varallo",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1513,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Passion cycle on the screen of Santa Maria delle Grazie, Varallo.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gaudenzio_Ferrari",
+          "excerpt": "In 1513 Gaudenzio painted a cycle of frescoes showing scenes from the Passion on the dividing wall of Santa Maria delle Grazie, Varallo."
+        }
+      ],
+      "notes": "",
+      "episode_id": "gaudenzio-ferrari-001",
+      "artist_id": "gaudenzio-ferrari"
+    },
+    {
+      "place_id": "varallo",
+      "place_name_in_source": null,
+      "start_year": 1524,
+      "end_year": 1524,
+      "start_qualifier": "by",
+      "end_qualifier": "by",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Back at work in the Sacro Monte chapels.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gaudenzio_Ferrari",
+          "excerpt": "He returned to work in the chapels of the Sacro Monte di Varallo by 1524."
+        }
+      ],
+      "notes": "",
+      "episode_id": "gaudenzio-ferrari-002",
+      "artist_id": "gaudenzio-ferrari"
+    },
+    {
+      "place_id": "vercelli",
+      "place_name_in_source": null,
+      "start_year": 1529,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Altar and fresco cycles in San Cristoforo, Vercelli.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gaudenzio_Ferrari",
+          "excerpt": "Between 1529 and 1532 he painted an altar, the Virgin of the Oranges, and frescoed scenes from the Life of Mary Magdalene"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gaudenzio_Ferrari",
+          "excerpt": "in the church of San Cristoforo, Vercelli."
+        }
+      ],
+      "notes": "",
+      "episode_id": "gaudenzio-ferrari-003",
+      "artist_id": "gaudenzio-ferrari"
+    },
+    {
+      "place_id": "saronno",
+      "place_name_in_source": null,
+      "start_year": 1534,
+      "end_year": 1536,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Angel Musicians in the dome of the Saronno sanctuary.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gaudenzio_Ferrari",
+          "excerpt": "Angel Musicians (1534-6) for the dome of the sanctuary of Santa Maria delle Grazie at Saronno"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gaudenzio-ferrari-004",
+      "artist_id": "gaudenzio-ferrari"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1539,
+      "end_year": 1546,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Lived in Milan with a workshop until his death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gaudenzio_Ferrari",
+          "excerpt": "Gaudenzio lived from 1539 until his death and where he opened a workshop"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gaudenzio-ferrari-005",
+      "artist_id": "gaudenzio-ferrari"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": [
+    {
+      "place_id": null,
+      "reason": "A journey to 'Central Italy' c. 1505 is inferred from style only, with no destination: not mapped.",
+      "sources": [
+        {
+          "excerpt": "possibly as a result of a journey to Central Italy in c. 1505",
+          "url": "https://en.wikipedia.org/wiki/Gaudenzio_Ferrari"
+        }
+      ]
+    }
+  ]
+}

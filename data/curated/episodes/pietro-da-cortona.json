@@ -1,0 +1,114 @@
+{
+  "artist_id": "pietro-da-cortona",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1612,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "education",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Trained under Andrea Commodi in Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_da_Cortona",
+          "excerpt": "He trained in painting in Florence under Andrea Commodi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-da-cortona-001",
+      "artist_id": "pietro-da-cortona"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1612,
+      "end_year": 1637,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Rome c. 1612/13: Santa Bibiana (1624-1626), Barberini ceiling (from 1633); director of the Accademia di San Luca 1634-1638.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_da_Cortona",
+          "excerpt": "soon he departed for Rome at around 1612/3"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_da_Cortona",
+          "excerpt": "Cortona was a prominent member of the Accademia di San Luca and served as its director from 1634 to 1638."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-da-cortona-002",
+      "artist_id": "pietro-da-cortona"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1637,
+      "end_year": 1647,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Frescoes in the Palazzo Pitti, begun when passing through Florence in 1637.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_da_Cortona",
+          "excerpt": "when he was passing through Florence in 1637, that he should be a"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_da_Cortona",
+          "excerpt": "Pietro left Florence in 1647 to return to Rome"
+        }
+      ],
+      "notes": "The Pitti work was interrupted; continuous residence 1637-1647 is not documented.",
+      "episode_id": "pietro-da-cortona-003",
+      "artist_id": "pietro-da-cortona"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1647,
+      "end_year": 1669,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned to Rome, where he died.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_da_Cortona",
+          "excerpt": "Pietro left Florence in 1647 to return to Rome"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-da-cortona-004",
+      "artist_id": "pietro-da-cortona"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

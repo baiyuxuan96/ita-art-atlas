@@ -1,0 +1,139 @@
+{
+  "artist_id": "lippo-memmi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "san-gimignano",
+      "place_name_in_source": null,
+      "start_year": 1317,
+      "end_year": 1317,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Signed and dated Maestà fresco in the council hall of the Palazzo Pubblico.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Lippo_Memmi",
+          "excerpt": "La prima opera datata (1317) e firmata di Lippo è la Maestà di San Gimignano: si tratta di un grande affresco"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lippo-memmi-001",
+      "artist_id": "lippo-memmi"
+    },
+    {
+      "place_id": "orvieto",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Worked at Orvieto Cathedral (Madonna dei Raccomandati).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lippo_Memmi",
+          "excerpt": "He was one of the artists who worked at Orvieto Cathedral"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lippo-memmi-002",
+      "artist_id": "lippo-memmi"
+    },
+    {
+      "place_id": "avignon",
+      "place_name_in_source": null,
+      "start_year": 1335,
+      "end_year": 1350,
+      "start_qualifier": "after",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Followed Simone Martini to the papal court at Avignon.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lippo_Memmi",
+          "excerpt": "Later he followed Martini to the Papal court in Avignon, where he worked until the mid-14th century."
+        }
+      ],
+      "notes": "Start inferred from Simone Martini's move (1334/1335); end 'mid-14th century'.",
+      "episode_id": "lippo-memmi-003",
+      "artist_id": "lippo-memmi"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1350,
+      "end_year": 1356,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to Siena and worked there until his death.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lippo_Memmi",
+          "excerpt": "After his return to Siena, Memmi continued to work until his death in 1356."
+        }
+      ],
+      "notes": "",
+      "episode_id": "lippo-memmi-004",
+      "artist_id": "lippo-memmi"
+    },
+    {
+      "place_id": "san-gimignano",
+      "place_name_in_source": null,
+      "start_year": 1335,
+      "end_year": 1345,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "New Testament fresco cycle in the Collegiata, recently re-attributed to Lippo Memmi.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Lippo_Memmi",
+          "excerpt": "Solo di recente il ciclo è stato cronologicamente arretrato al periodo compreso tra il 1335 e il 1345 e attribuito alla collaborazione tra Lippo Memmi"
+        }
+      ],
+      "notes": "Presence rests on a recent attribution; overlaps the Avignon episode.",
+      "episode_id": "lippo-memmi-005",
+      "artist_id": "lippo-memmi"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "siena",
+      "year": 1333,
+      "kind": "signed work",
+      "description": "Annunciation signed with Simone Martini (now Uffizi).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lippo_Memmi",
+          "excerpt": "The 1333 Annunciation at the Uffizi in Florence is signed by both Lippo and Simone."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

@@ -1,0 +1,152 @@
+{
+  "artist_id": "nicola-pisano",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [
+    {
+      "kind": "death",
+      "reason": "Wikidata's place of death is the region 'Tuscany', too coarse to map as a point."
+    }
+  ],
+  "episodes": [
+    {
+      "place_id": "prato",
+      "place_name_in_source": null,
+      "start_year": 1245,
+      "end_year": 1245,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Moved to Tuscany to work at the Prato Castle.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicola_Pisano",
+          "excerpt": "Around 1245 he moved to Tuscany to work at the Prato Castle."
+        }
+      ],
+      "notes": "",
+      "episode_id": "nicola-pisano-001",
+      "artist_id": "nicola-pisano"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1250,
+      "end_year": 1264,
+      "start_qualifier": "by",
+      "end_qualifier": "at_least",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Pisa (son Giovanni born there); baptistery pulpit 1255-1260 and dome works to 1264.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicola_Pisano",
+          "excerpt": "He moved to Pisa between 1245 and 1250, where his son Giovanni Pisano was born."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicola_Pisano",
+          "excerpt": "Between 1260 and 1264 he finished the work of the architect Diotisalvi on the dome of the baptistery."
+        }
+      ],
+      "notes": "",
+      "episode_id": "nicola-pisano-002",
+      "artist_id": "nicola-pisano"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1264,
+      "end_year": 1264,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "inferred",
+      "description": "Asked to work on the Shrine of Saint Dominic.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicola_Pisano",
+          "excerpt": "During 1264 he was asked to work on the Shrine of Saint Dominic in the Basilica of San Domenico in Bologna."
+        }
+      ],
+      "notes": "The source records the request, not explicitly his presence.",
+      "episode_id": "nicola-pisano-003",
+      "artist_id": "nicola-pisano"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1265,
+      "end_year": 1268,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Carving the Siena Cathedral pulpit with Giovanni Pisano and Arnolfo di Cambio.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicola_Pisano",
+          "excerpt": "This pulpit, made of Carrara marble, was sculpted between the end of 1265 and November 1268"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicola_Pisano",
+          "excerpt": "In 1265 he was already at work on the pulpit for the Siena Cathedral."
+        }
+      ],
+      "notes": "",
+      "episode_id": "nicola-pisano-004",
+      "artist_id": "nicola-pisano"
+    },
+    {
+      "place_id": "perugia",
+      "place_name_in_source": null,
+      "start_year": 1277,
+      "end_year": 1278,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "inferred",
+      "description": "Relief panels of the Fontana Maggiore.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicola_Pisano",
+          "excerpt": "His last major commission was the relief panels on the Fontana Maggiore (\"Great Fountain\") at Perugia (1277-1278)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "nicola-pisano-005",
+      "artist_id": "nicola-pisano"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "pistoia",
+      "year": 1273,
+      "kind": "commission",
+      "description": "Altar of San Jacopo commissioned for Pistoia Cathedral.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicola_Pisano",
+          "excerpt": "In July 1273 Nicola Pisano was commissioned by the Operai di San Jacopo of Pistoia"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

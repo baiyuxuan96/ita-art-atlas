@@ -1,0 +1,126 @@
+{
+  "artist_id": "michelozzo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1420,
+      "end_year": 1425,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Studied under Lorenzo Ghiberti.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelozzo",
+          "excerpt": "Beginning in 1420, Michelozzo studied under Lorenzo Ghiberti."
+        }
+      ],
+      "notes": "",
+      "episode_id": "michelozzo-001",
+      "artist_id": "michelozzo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1425,
+      "end_year": 1433,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Shared a workshop with Donatello.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Michelozzo",
+          "excerpt": "Nel 1425 iniziò un sodalizio artistico con Donatello condividendo con lui una bottega (1425-1433)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "michelozzo-002",
+      "artist_id": "michelozzo"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1433,
+      "end_year": 1434,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Accompanied Cosimo de' Medici into exile in Venice.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Michelozzo",
+          "excerpt": "Michelozzo accompagnò Cosimo il Vecchio nel suo esilio a Venezia nel 1433"
+        }
+      ],
+      "notes": "End follows Cosimo's return in 1434 (not stated in this source).",
+      "episode_id": "michelozzo-003",
+      "artist_id": "michelozzo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1444,
+      "end_year": 1464,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Built the Medici palace in Via Larga.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Michelozzo",
+          "excerpt": "Tra il 1444 e il 1464 realizzò la residenza medicea in via Larga"
+        }
+      ],
+      "notes": "",
+      "episode_id": "michelozzo-004",
+      "artist_id": "michelozzo"
+    },
+    {
+      "place_id": "ston",
+      "place_name_in_source": "Stagno",
+      "start_year": 1461,
+      "end_year": 1464,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Fortifications of Ston (Stagno) in the Republic of Ragusa.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Michelozzo",
+          "excerpt": "Dal 1461 al 1464 Michelozzo si occupò della costruzione delle fortificazioni di Stagno"
+        }
+      ],
+      "notes": "Overlaps the Florentine palace project.",
+      "episode_id": "michelozzo-005",
+      "artist_id": "michelozzo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

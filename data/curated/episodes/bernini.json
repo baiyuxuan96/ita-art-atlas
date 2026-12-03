@@ -1,0 +1,65 @@
+{
+  "artist_id": "bernini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1606,
+      "end_year": 1680,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Moved from Naples to Rome with his father; lived there for the rest of his life.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gian_Lorenzo_Bernini",
+          "excerpt": "In 1606 his father received a papal commission (to contribute a marble relief to the Cappella Paolina of Santa Maria Maggiore) and so moved from Naples to Rome"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gian_Lorenzo_Bernini",
+          "excerpt": "During his lifetime, Bernini lived in various residences throughout the city"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernini-001",
+      "artist_id": "bernini"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1665,
+      "end_year": 1665,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Invited to Paris to design for Louis XIV (Louvre east façade).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gian_Lorenzo_Bernini",
+          "excerpt": "When Bernini was invited to Paris in 1665 to prepare works for Louis XIV"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gian_Lorenzo_Bernini",
+          "excerpt": "At the end of April 1665, and still considered the most important artist in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernini-002",
+      "artist_id": "bernini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

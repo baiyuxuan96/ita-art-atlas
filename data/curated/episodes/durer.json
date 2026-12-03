@@ -1,0 +1,203 @@
+{
+  "artist_id": "durer",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "colmar",
+      "place_name_in_source": null,
+      "start_year": 1492,
+      "end_year": 1492,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Journeyman years: reached Colmar after Schongauer's death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Albrecht_Dürer",
+          "excerpt": "who died shortly before Dürer's arrival at Colmar in 1492"
+        }
+      ],
+      "notes": "",
+      "episode_id": "durer-001",
+      "artist_id": "durer"
+    },
+    {
+      "place_id": "strasbourg",
+      "place_name_in_source": null,
+      "start_year": 1493,
+      "end_year": 1493,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Journeyman years: Strasbourg.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Albrecht_Dürer",
+          "excerpt": "In 1493 Dürer went to Strasbourg"
+        }
+      ],
+      "notes": "",
+      "episode_id": "durer-002",
+      "artist_id": "durer"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1494,
+      "end_year": 1495,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "First journey to Italy, to Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Albrecht_Dürer",
+          "excerpt": "In Italy, he went to Venice to study its more advanced artistic world."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Albrecht_Dürer",
+          "excerpt": "Within three months of his marriage, Dürer left for Italy, alone"
+        }
+      ],
+      "notes": "Whether this first journey reached Venice is debated in Dürer scholarship; the source states it.",
+      "episode_id": "durer-003",
+      "artist_id": "durer"
+    },
+    {
+      "place_id": "nuremberg",
+      "place_name_in_source": null,
+      "start_year": 1495,
+      "end_year": 1505,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Opened his own workshop in Nuremberg.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Albrecht_Dürer",
+          "excerpt": "On his return to Nuremberg in 1495, Dürer opened his own workshop"
+        }
+      ],
+      "notes": "",
+      "episode_id": "durer-004",
+      "artist_id": "durer"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1506,
+      "end_year": 1507,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Second Italian journey: stay in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Albrecht_Dürer",
+          "excerpt": "In early 1506, he returned to Venice and stayed there until the spring of 1507."
+        }
+      ],
+      "notes": "",
+      "episode_id": "durer-005",
+      "artist_id": "durer"
+    },
+    {
+      "place_id": "nuremberg",
+      "place_name_in_source": null,
+      "start_year": 1507,
+      "end_year": 1520,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Back in Nuremberg; house bought in 1509.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Albrecht_Dürer",
+          "excerpt": "Dürer returned to Nuremberg by mid-1507, remaining in Germany until 1520."
+        }
+      ],
+      "notes": "",
+      "episode_id": "durer-006",
+      "artist_id": "durer"
+    },
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1520,
+      "end_year": 1521,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Journey to the Netherlands, mainly Antwerp.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Albrecht_Dürer",
+          "excerpt": "Dürer journeyed with his wife and her maid via the Rhine to Cologne and then to Antwerp"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Albrecht_Dürer",
+          "excerpt": "Having secured his pension, Dürer returned home in July 1521"
+        }
+      ],
+      "notes": "",
+      "episode_id": "durer-007",
+      "artist_id": "durer"
+    },
+    {
+      "place_id": "nuremberg",
+      "place_name_in_source": null,
+      "start_year": 1521,
+      "end_year": 1528,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Final years in Nuremberg.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Albrecht_Dürer",
+          "excerpt": "Final years, Nuremberg (1521-1528)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "durer-008",
+      "artist_id": "durer"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

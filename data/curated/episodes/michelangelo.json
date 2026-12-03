@@ -1,0 +1,303 @@
+{
+  "artist_id": "michelangelo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "settignano",
+      "place_name_in_source": null,
+      "start_year": 1481,
+      "end_year": 1481,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Lived with a stonecutter's family at Settignano.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "Michelangelo lived with a nanny and her husband, a stonecutter, in the town of Settignano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "michelangelo-001",
+      "artist_id": "michelangelo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1488,
+      "end_year": 1492,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Apprenticed to Ghirlandaio, then in the Medici circle.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "In 1488, at the age of 13, Michelangelo was apprenticed to Ghirlandaio."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "As a young boy, Michelangelo was sent to the city of Florence to study grammar"
+        }
+      ],
+      "notes": "",
+      "episode_id": "michelangelo-002",
+      "artist_id": "michelangelo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1492,
+      "end_year": 1494,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Florence; again at the Medici court in January 1494.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "Michelangelo again entered the court of the Medici"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "Bologna, Florence, and Rome, 1492-1499"
+        }
+      ],
+      "notes": "",
+      "episode_id": "michelangelo-003",
+      "artist_id": "michelangelo"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1494,
+      "end_year": 1494,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Left Florence during the upheaval, first to Venice.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "Michelangelo left the city before the end of the political upheaval, moving to Venice and then to Bologna."
+        }
+      ],
+      "notes": "Year inferred from context (the expulsion of the Medici, 1494).",
+      "episode_id": "michelangelo-004",
+      "artist_id": "michelangelo"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1494,
+      "end_year": 1495,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Carved figures for the Shrine of St Dominic.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "In Bologna, he was commissioned to carve several of the last small figures for the completion of the Shrine of St."
+        }
+      ],
+      "notes": "",
+      "episode_id": "michelangelo-005",
+      "artist_id": "michelangelo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1496,
+      "end_year": 1499,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "First Roman period (Bacchus, Pietà).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "Michelangelo arrived in Rome on 25 June 1496 at the age of 21."
+        }
+      ],
+      "notes": "",
+      "episode_id": "michelangelo-006",
+      "artist_id": "michelangelo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1499,
+      "end_year": 1505,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Back in Florence (David).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "Michelangelo returned to Florence in 1499."
+        }
+      ],
+      "notes": "",
+      "episode_id": "michelangelo-007",
+      "artist_id": "michelangelo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1505,
+      "end_year": 1506,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Invited by Julius II to design his tomb.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "In 1505 Michelangelo was invited back to Rome by the newly elected Pope Julius II"
+        }
+      ],
+      "notes": "",
+      "episode_id": "michelangelo-008",
+      "artist_id": "michelangelo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1506,
+      "end_year": 1506,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Left Rome secretly for Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "On 17 April 1506, Michelangelo left Rome in secret for Florence"
+        }
+      ],
+      "notes": "",
+      "episode_id": "michelangelo-009",
+      "artist_id": "michelangelo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1508,
+      "end_year": 1512,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Painting the Sistine Chapel ceiling.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "The Sistine Chapel ceiling was painted between 1508 and 1512."
+        }
+      ],
+      "notes": "",
+      "episode_id": "michelangelo-010",
+      "artist_id": "michelangelo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1534,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Florence under the Medici popes (San Lorenzo projects); fortifications during the siege 1528-1529.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "Florence under Medici popes, 1513 - early 1534"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "Michelangelo went to the aid of his beloved Florence by working on the city's fortifications from 1528 to 1529."
+        }
+      ],
+      "notes": "Start year is a period heading; work on the Julius tomb continued in Rome 1513-1516.",
+      "episode_id": "michelangelo-011",
+      "artist_id": "michelangelo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1534,
+      "end_year": 1564,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Settled in Rome, where he died.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "He left Florence for Rome in 1534."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Michelangelo",
+          "excerpt": "Michelangelo died in Rome on 18 February 1564, at the age of 88."
+        }
+      ],
+      "notes": "",
+      "episode_id": "michelangelo-012",
+      "artist_id": "michelangelo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

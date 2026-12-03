@@ -1,0 +1,42 @@
+{
+  "artist_id": "morandi-manzolini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1714,
+      "end_year": 1774,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Anatomical wax modeller; Lecturer in Anatomy at the Institute of Bologna from 1755; died in Bologna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anna_Morandi_Manzolini",
+          "excerpt": "Morandi was born on 21 January 1714 in Bologna, Italy."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Anna_Morandi_Manzolini",
+          "excerpt": "Morandi was appointed Lecturer in Anatomy in her own name by the Institute of Bologna."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Anna_Morandi_Manzolini",
+          "excerpt": "Morandi died in the city on 9 July 1774, at the age of 60."
+        }
+      ],
+      "notes": "",
+      "episode_id": "morandi-manzolini-001",
+      "artist_id": "morandi-manzolini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,184 @@
+{
+  "artist_id": "giovanni-pisano",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1265,
+      "end_year": 1268,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Trained in his father's workshop; worked with Nicola on the Siena pulpit.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Pisano",
+          "excerpt": "He received his training in his father's workshop and in 1265-1268 he worked with him on the pulpit in Siena Cathedral."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-pisano-001",
+      "artist_id": "giovanni-pisano"
+    },
+    {
+      "place_id": "perugia",
+      "place_name_in_source": null,
+      "start_year": 1277,
+      "end_year": 1278,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "inferred",
+      "description": "Fontana Maggiore with his father.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Pisano",
+          "excerpt": "Their next major work was the Fontana Maggiore in Perugia, completed in 1278."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-pisano-002",
+      "artist_id": "giovanni-pisano"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1277,
+      "end_year": 1284,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Statues for the upper gables of the Pisa Baptistery.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Pisano",
+          "excerpt": "sculpting the statues in the two rows of traceried gables at the exterior (1277-1284)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-pisano-003",
+      "artist_id": "giovanni-pisano"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1284,
+      "end_year": 1296,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "Capomaestro of Siena Cathedral (façade).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Pisano",
+          "excerpt": "In qualità di capomastro del cantiere della cattedrale, vi lavorò dal 1284, anno di posa della prima pietra, al 1296"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Pisano",
+          "excerpt": "Between 1287 and 1296 he was appointed chief architect (capomaestro) of Siena Cathedral."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Pisano",
+          "excerpt": "in 1284 when Giovanni took up residence in Siena"
+        }
+      ],
+      "notes": "Start of the appointment: 1284 (Italian Wikipedia) vs 1287 (English Wikipedia).",
+      "episode_id": "giovanni-pisano-004",
+      "artist_id": "giovanni-pisano"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1296,
+      "end_year": 1310,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Capomaestro of Pisa Cathedral; new pulpit 1302-1310.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Pisano",
+          "excerpt": "In 1296 he returned to Pisa to become capomaestro of the Cathedral there."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Pisano",
+          "excerpt": "impegno che si protrasse dal 1302 al 1310 con interruzioni"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-pisano-005",
+      "artist_id": "giovanni-pisano"
+    },
+    {
+      "place_id": "pistoia",
+      "place_name_in_source": null,
+      "start_year": 1297,
+      "end_year": 1301,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Pulpit of Sant'Andrea, Pistoia.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Pisano",
+          "excerpt": "In 1301 he completed his work on the Pulpit of Sant' Andrea in Pistoia which he had already started in 1297."
+        }
+      ],
+      "notes": "Overlaps the Pisa appointment.",
+      "episode_id": "giovanni-pisano-006",
+      "artist_id": "giovanni-pisano"
+    },
+    {
+      "place_id": "prato",
+      "place_name_in_source": null,
+      "start_year": 1317,
+      "end_year": 1317,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "Last works for Prato Cathedral (crucifix, Madonna della Cintola).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Pisano",
+          "excerpt": "Le sue ultime opere saranno realizzate nel 1317 nella cattedrale di Santo Stefano a Prato"
+        }
+      ],
+      "notes": "Conflicts with the death date c. 1315 given by English Wikipedia (Wikidata: 1315 or 1318).",
+      "episode_id": "giovanni-pisano-007",
+      "artist_id": "giovanni-pisano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

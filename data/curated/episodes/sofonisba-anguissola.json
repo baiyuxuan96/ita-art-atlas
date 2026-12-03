@@ -1,0 +1,249 @@
+{
+  "artist_id": "sofonisba-anguissola",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "cremona",
+      "place_name_in_source": null,
+      "start_year": 1546,
+      "end_year": 1550,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Trained with Bernardino Campi, then Bernardino Gatti.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola",
+          "excerpt": "When, in 1550, Campi moved to Milan, Anguissola continued her studies with painter Bernardino Gatti"
+        }
+      ],
+      "notes": "Start of training not dated in the source.",
+      "episode_id": "sofonisba-anguissola-001",
+      "artist_id": "sofonisba-anguissola"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1554,
+      "end_year": 1554,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Travelled to Rome, sketching scenes and people.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola",
+          "excerpt": "In 1554, at age twenty-two, Anguissola travelled to Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sofonisba-anguissola-002",
+      "artist_id": "sofonisba-anguissola"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1558,
+      "end_year": 1558,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Milan, portrayed the Duke of Alba.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola",
+          "excerpt": "In 1558, already established as a painter, Anguissola went to Milan"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sofonisba-anguissola-003",
+      "artist_id": "sofonisba-anguissola"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1559,
+      "end_year": 1573,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Lady-in-waiting and painter at the Spanish court of Philip II.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola",
+          "excerpt": "In the winter of 1559-1560, she arrived in Madrid to serve as a lady-in-waiting to the new queen"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sofonisba-anguissola-004",
+      "artist_id": "sofonisba-anguissola"
+    },
+    {
+      "place_id": "paterno",
+      "place_name_in_source": null,
+      "start_year": 1573,
+      "end_year": 1579,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "Believed to have lived in Paternò (Sicily) with her first husband.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola",
+          "excerpt": "are believed to have lived in Paternò (near Catania) from 1573 to 1579, though some recent scholarship has sug"
+        }
+      ],
+      "notes": "Recent scholarship questions this residence (see source).",
+      "episode_id": "sofonisba-anguissola-005",
+      "artist_id": "sofonisba-anguissola"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1584,
+      "end_year": 1584,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Married Orazio Lomellini in Pisa.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola",
+          "excerpt": "they married in Pisa on 24 December 1584"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sofonisba-anguissola-006",
+      "artist_id": "sofonisba-anguissola"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1584,
+      "end_year": 1620,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Lived in Genoa.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola",
+          "excerpt": "they married in Pisa on 24 December 1584 and lived in Genoa until 1620."
+        }
+      ],
+      "notes": "",
+      "episode_id": "sofonisba-anguissola-007",
+      "artist_id": "sofonisba-anguissola"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1620,
+      "end_year": 1625,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "Final years in Palermo; visited by Anthony van Dyck.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola",
+          "excerpt": "On 12 July 1629, Anguissola was visited in Palermo by the young Flemish painter Anthony van Dyck"
+        },
+        {
+          "wikidata_property": "P570"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "Death year conflict: Wikidata gives 16 November 1625, while this article revision gives 1629 (and dates van Dyck's visit to 1629, after van Dyck had left Italy in 1627 per his own article). End year follows Wikidata; flagged for review.",
+      "episode_id": "sofonisba-anguissola-008",
+      "artist_id": "sofonisba-anguissola"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1625,
+      "end_year": 1625,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "Died in Palermo (Wikidata: 16 November 1625).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "wikidata_property": "P570"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "Alternative death year given by the article: see the 1629 record.",
+      "episode_id": "sofonisba-anguissola-009",
+      "artist_id": "sofonisba-anguissola"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1629,
+      "end_year": 1629,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "Died in Palermo (article revision: 1629).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola",
+          "excerpt": "In 1629, she died in Palermo, likely in her mid-to-late nineties."
+        }
+      ],
+      "notes": "Conflicts with Wikidata (1625); both retained.",
+      "episode_id": "sofonisba-anguissola-010",
+      "artist_id": "sofonisba-anguissola"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

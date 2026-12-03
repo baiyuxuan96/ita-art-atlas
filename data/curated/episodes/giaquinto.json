@@ -1,0 +1,152 @@
+{
+  "artist_id": "giaquinto",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1719,
+      "end_year": 1723,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Trained in the Neapolitan workshop of Francesco Solimena.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Corrado_Giaquinto",
+          "excerpt": "he trained from 1719 to 1723 in the prolific Neapolitan"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giaquinto-001",
+      "artist_id": "giaquinto"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1723,
+      "end_year": 1753,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Rome, in Sebastiano Conca's studio and then independently (with Turin interludes).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Corrado_Giaquinto",
+          "excerpt": "Giaquinto followed a peripatetic career, with long sojourns in Naples, Rome (between 1723 and 1753), Turin (1733 and 1735-39), and Madrid (1753-1761)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giaquinto-002",
+      "artist_id": "giaquinto"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1733,
+      "end_year": 1733,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Invited by Juvarra to Turin.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Corrado_Giaquinto",
+          "excerpt": "Giaquinto followed a peripatetic career, with long sojourns in Naples, Rome (between 1723 and 1753), Turin (1733 and 1735-39), and Madrid (1753-1761)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giaquinto-003",
+      "artist_id": "giaquinto"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1735,
+      "end_year": 1739,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Second Turin sojourn.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Corrado_Giaquinto",
+          "excerpt": "Turin (1733 and 1735-39)"
+        }
+      ],
+      "notes": "The same article also has him back in Rome in 1738.",
+      "episode_id": "giaquinto-004",
+      "artist_id": "giaquinto"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1753,
+      "end_year": 1761,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Court painter in Madrid.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Corrado_Giaquinto",
+          "excerpt": "Madrid (1753-1761)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giaquinto-005",
+      "artist_id": "giaquinto"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1762,
+      "end_year": 1766,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Naples (sacristy of San Luigi di Palazzo); died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Corrado_Giaquinto",
+          "excerpt": "He returned to Naples in 1762 to decorate the sacristy in San Luigi di Palazzo"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giaquinto-006",
+      "artist_id": "giaquinto"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

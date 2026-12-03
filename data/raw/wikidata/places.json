@@ -1,0 +1,2454 @@
+{
+  "places": {
+    "Q1068131": {
+      "qid": "Q1068131",
+      "label": "San Moisè",
+      "lat": 45.43308,
+      "lon": 12.33595,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1070894": {
+      "qid": "Q1070894",
+      "label": "Fontignano",
+      "lat": 43.02436,
+      "lon": 12.1919,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1122731": {
+      "qid": "Q1122731",
+      "label": "Clos Lucé",
+      "lat": 47.41024,
+      "lon": 0.99204,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1273": {
+      "qid": "Q1273",
+      "label": "Tuscany",
+      "lat": 43.45,
+      "lon": 11.2,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q12892": {
+      "qid": "Q12892",
+      "label": "Antwerp",
+      "lat": 51.22111,
+      "lon": 4.39972,
+      "country": [
+        "Belgium"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13145": {
+      "qid": "Q13145",
+      "label": "Fabriano",
+      "lat": 43.33856,
+      "lon": 12.90852,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13375": {
+      "qid": "Q13375",
+      "label": "Pisa",
+      "lat": 43.71667,
+      "lon": 10.4,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13378": {
+      "qid": "Q13378",
+      "label": "Arezzo",
+      "lat": 43.46306,
+      "lon": 11.87806,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13464": {
+      "qid": "Q13464",
+      "label": "Foggia",
+      "lat": 41.45845,
+      "lon": 15.55188,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13666": {
+      "qid": "Q13666",
+      "label": "Messina",
+      "lat": 38.19361,
+      "lon": 15.55417,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1394400": {
+      "qid": "Q1394400",
+      "label": "Porto Ercole",
+      "lat": 42.39389,
+      "lon": 11.20361,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q154184": {
+      "qid": "Q154184",
+      "label": "Anchiano",
+      "lat": 43.79917,
+      "lon": 10.93813,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q182872": {
+      "qid": "Q182872",
+      "label": "Fontainebleau",
+      "lat": 48.40889,
+      "lon": 2.70167,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q18498195": {
+      "qid": "Q18498195",
+      "label": "Isola Mantegna",
+      "lat": 45.57044,
+      "lon": 11.73245,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1891": {
+      "qid": "Q1891",
+      "label": "Bologna",
+      "lat": 44.49389,
+      "lon": 11.34278,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q20409": {
+      "qid": "Q20409",
+      "label": "Città della Pieve",
+      "lat": 42.95215,
+      "lon": 12.00253,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q2044": {
+      "qid": "Q2044",
+      "label": "Florence",
+      "lat": 43.77139,
+      "lon": 11.25417,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q2090": {
+      "qid": "Q2090",
+      "label": "Nuremberg",
+      "lat": 49.45389,
+      "lon": 11.0775,
+      "country": [
+        "Germany"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q209770": {
+      "qid": "Q209770",
+      "label": "Les Andelys",
+      "lat": 49.24556,
+      "lon": 1.41167,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q220": {
+      "qid": "Q220",
+      "label": "Rome",
+      "lat": 41.89306,
+      "lon": 12.48278,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q2634": {
+      "qid": "Q2634",
+      "label": "Naples",
+      "lat": 40.83583,
+      "lon": 14.24861,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q2656": {
+      "qid": "Q2656",
+      "label": "Palermo",
+      "lat": 38.11566,
+      "lon": 13.36126,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q270": {
+      "qid": "Q270",
+      "label": "Warsaw",
+      "lat": 52.23,
+      "lon": 21.01111,
+      "country": [
+        "Poland"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q2751": {
+      "qid": "Q2751",
+      "label": "Siena",
+      "lat": 43.31833,
+      "lon": 11.33139,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q2759": {
+      "qid": "Q2759",
+      "label": "Urbino",
+      "lat": 43.72524,
+      "lon": 12.6372,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q2807": {
+      "qid": "Q2807",
+      "label": "Madrid",
+      "lat": 40.41694,
+      "lon": -3.70333,
+      "country": [
+        "Spain"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q29369": {
+      "qid": "Q29369",
+      "label": "Possagno",
+      "lat": 45.85,
+      "lon": 11.88333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q3167": {
+      "qid": "Q3167",
+      "label": "Siegen",
+      "lat": 50.87556,
+      "lon": 8.01667,
+      "country": [
+        "Germany"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q41065": {
+      "qid": "Q41065",
+      "label": "Pieve di Cadore",
+      "lat": 46.42871,
+      "lon": 12.3753,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q490": {
+      "qid": "Q490",
+      "label": "Milan",
+      "lat": 45.46694,
+      "lon": 9.19,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q52069": {
+      "qid": "Q52069",
+      "label": "Caprese Michelangelo",
+      "lat": 43.64083,
+      "lon": 11.98583,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q52097": {
+      "qid": "Q52097",
+      "label": "San Giovanni Valdarno",
+      "lat": 43.56444,
+      "lon": 11.53278,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q52098": {
+      "qid": "Q52098",
+      "label": "Sansepolcro",
+      "lat": 43.57556,
+      "lon": 12.14389,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q6231": {
+      "qid": "Q6231",
+      "label": "Cremona",
+      "lat": 45.13333,
+      "lon": 10.02472,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q6247": {
+      "qid": "Q6247",
+      "label": "Mantua",
+      "lat": 45.15639,
+      "lon": 10.79111,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q6397": {
+      "qid": "Q6397",
+      "label": "Avignon",
+      "lat": 43.94861,
+      "lon": 4.80833,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q641": {
+      "qid": "Q641",
+      "label": "Venice",
+      "lat": 45.43972,
+      "lon": 12.33194,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q69007": {
+      "qid": "Q69007",
+      "label": "Chur",
+      "lat": 46.85212,
+      "lon": 9.52965,
+      "country": [
+        "Switzerland"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q69269": {
+      "qid": "Q69269",
+      "label": "Bissone",
+      "lat": 45.95,
+      "lon": 8.96667,
+      "country": [
+        "Switzerland"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q82880": {
+      "qid": "Q82880",
+      "label": "Vicchio",
+      "lat": 43.93333,
+      "lon": 11.46667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q84": {
+      "qid": "Q84",
+      "label": "London",
+      "lat": 51.50722,
+      "lon": -0.1275,
+      "country": [
+        "United Kingdom"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q880829": {
+      "qid": "Q880829",
+      "label": "Blackfriars",
+      "lat": 51.5125,
+      "lon": -0.10417,
+      "country": [
+        "United Kingdom"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q91192": {
+      "qid": "Q91192",
+      "label": "Colle di Val d'Elsa",
+      "lat": 43.4225,
+      "lon": 11.12667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q124110": {
+      "qid": "Q124110",
+      "label": "Loreto",
+      "lat": 43.4403,
+      "lon": 13.60743,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13362": {
+      "qid": "Q13362",
+      "label": "Ferrara",
+      "lat": 44.83917,
+      "lon": 11.6175,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13369": {
+      "qid": "Q13369",
+      "label": "Rimini",
+      "lat": 44.05944,
+      "lon": 12.56833,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13373": {
+      "qid": "Q13373",
+      "label": "Lucca",
+      "lat": 43.85,
+      "lon": 10.51667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13377": {
+      "qid": "Q13377",
+      "label": "Prato",
+      "lat": 43.88081,
+      "lon": 11.09656,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13670": {
+      "qid": "Q13670",
+      "label": "Syracuse",
+      "lat": 37.06917,
+      "lon": 15.2875,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1449": {
+      "qid": "Q1449",
+      "label": "Genoa",
+      "lat": 44.40722,
+      "lon": 8.93389,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q16869": {
+      "qid": "Q16869",
+      "label": "Constantinople",
+      "lat": 41.01224,
+      "lon": 28.97602,
+      "country": [
+        "Turkey"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1726": {
+      "qid": "Q1726",
+      "label": "Munich",
+      "lat": 48.1375,
+      "lon": 11.575,
+      "country": [
+        "Germany"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1731": {
+      "qid": "Q1731",
+      "label": "Dresden",
+      "lat": 51.04933,
+      "lon": 13.73814,
+      "country": [
+        "Germany"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1741": {
+      "qid": "Q1741",
+      "label": "Vienna",
+      "lat": 48.20833,
+      "lon": 16.3725,
+      "country": [
+        "Austria"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q20103": {
+      "qid": "Q20103",
+      "label": "Assisi",
+      "lat": 43.07081,
+      "lon": 12.615,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q205116": {
+      "qid": "Q205116",
+      "label": "Amboise",
+      "lat": 47.41139,
+      "lon": 0.9825,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q226221": {
+      "qid": "Q226221",
+      "label": "Lido di Venezia",
+      "lat": 45.38333,
+      "lon": 12.35,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q233": {
+      "qid": "Q233",
+      "label": "Malta",
+      "lat": 35.9,
+      "lon": 14.4,
+      "country": [
+        "Malta"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q23800": {
+      "qid": "Q23800",
+      "label": "Valletta",
+      "lat": 35.89778,
+      "lon": 14.5125,
+      "country": [
+        "Malta"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q240": {
+      "qid": "Q240",
+      "label": "Brussels-Capital Region",
+      "lat": 50.84667,
+      "lon": 4.3525,
+      "country": [
+        "Belgium"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q2683": {
+      "qid": "Q2683",
+      "label": "Parma",
+      "lat": 44.80147,
+      "lon": 10.328,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q2749": {
+      "qid": "Q2749",
+      "label": "Augsburg",
+      "lat": 48.36889,
+      "lon": 10.89778,
+      "country": [
+        "Germany"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q28471": {
+      "qid": "Q28471",
+      "label": "Royal Monastery of San Lorenzo de El Escorial",
+      "lat": 40.58917,
+      "lon": -4.14778,
+      "country": [
+        "Spain"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q2999": {
+      "qid": "Q2999",
+      "label": "Würzburg",
+      "lat": 49.79444,
+      "lon": 9.92944,
+      "country": [
+        "Germany"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q3437": {
+      "qid": "Q3437",
+      "label": "Perugia",
+      "lat": 43.11192,
+      "lon": 12.38855,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q365": {
+      "qid": "Q365",
+      "label": "Cologne",
+      "lat": 50.94222,
+      "lon": 6.95778,
+      "country": [
+        "Germany"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q36600": {
+      "qid": "Q36600",
+      "label": "The Hague",
+      "lat": 52.08,
+      "lon": 4.31,
+      "country": [
+        "Netherlands"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q456": {
+      "qid": "Q456",
+      "label": "Lyon",
+      "lat": 45.7675,
+      "lon": 4.835,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q47094": {
+      "qid": "Q47094",
+      "label": "Bassano del Grappa",
+      "lat": 45.76667,
+      "lon": 11.73417,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q495": {
+      "qid": "Q495",
+      "label": "Turin",
+      "lat": 45.07917,
+      "lon": 7.67611,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q52080": {
+      "qid": "Q52080",
+      "label": "Cortona",
+      "lat": 43.27556,
+      "lon": 11.98806,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q541": {
+      "qid": "Q541",
+      "label": "Orvieto",
+      "lat": 42.7182,
+      "lon": 12.10827,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q5475": {
+      "qid": "Q5475",
+      "label": "Treviso",
+      "lat": 45.66583,
+      "lon": 12.24556,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q5836": {
+      "qid": "Q5836",
+      "label": "Toledo",
+      "lat": 39.86667,
+      "lon": -4.03333,
+      "country": [
+        "Spain"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q617": {
+      "qid": "Q617",
+      "label": "Padua",
+      "lat": 45.40778,
+      "lon": 11.87333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q6221": {
+      "qid": "Q6221",
+      "label": "Brescia",
+      "lat": 45.53889,
+      "lon": 10.22028,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q82670": {
+      "qid": "Q82670",
+      "label": "Fiesole",
+      "lat": 43.8,
+      "lon": 11.3,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q8356": {
+      "qid": "Q8356",
+      "label": "Valladolid",
+      "lat": 41.65198,
+      "lon": -4.72856,
+      "country": [
+        "Spain"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q90": {
+      "qid": "Q90",
+      "label": "Paris",
+      "lat": 48.85667,
+      "lon": 2.35222,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q100145": {
+      "qid": "Q100145",
+      "label": "Caravaggio",
+      "lat": 45.49778,
+      "lon": 9.64306,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1308": {
+      "qid": "Q1308",
+      "label": "Como",
+      "lat": 45.81025,
+      "lon": 9.08614,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q130994": {
+      "qid": "Q130994",
+      "label": "Colmar",
+      "lat": 48.08111,
+      "lon": 7.355,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13376": {
+      "qid": "Q13376",
+      "label": "Pistoia",
+      "lat": 43.93333,
+      "lon": 10.91667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1367559": {
+      "qid": "Q1367559",
+      "label": "Staggia Senese",
+      "lat": 43.42194,
+      "lon": 11.1825,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1761": {
+      "qid": "Q1761",
+      "label": "Dublin",
+      "lat": 53.34972,
+      "lon": -6.26028,
+      "country": [
+        "Ireland"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q20436": {
+      "qid": "Q20436",
+      "label": "Foligno",
+      "lat": 42.95576,
+      "lon": 12.70328,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q279": {
+      "qid": "Q279",
+      "label": "Modena",
+      "lat": 44.64582,
+      "lon": 10.92572,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q40094": {
+      "qid": "Q40094",
+      "label": "Morbegno",
+      "lat": 46.13333,
+      "lon": 9.56667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q42612": {
+      "qid": "Q42612",
+      "label": "Vaprio d'Adda",
+      "lat": 45.57665,
+      "lon": 9.52967,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q478741": {
+      "qid": "Q478741",
+      "label": "Paternò",
+      "lat": 37.56667,
+      "lon": 14.9,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q6259": {
+      "qid": "Q6259",
+      "label": "Pavia",
+      "lat": 45.18528,
+      "lon": 9.155,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q6602": {
+      "qid": "Q6602",
+      "label": "Strasbourg",
+      "lat": 48.57333,
+      "lon": 7.75222,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q82751": {
+      "qid": "Q82751",
+      "label": "Lastra a Signa",
+      "lat": 43.76667,
+      "lon": 11.1,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q942605": {
+      "qid": "Q942605",
+      "label": "Settignano",
+      "lat": 43.78289,
+      "lon": 11.32203,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q103219": {
+      "qid": "Q103219",
+      "label": "Pontedera",
+      "lat": 43.6625,
+      "lon": 10.63278,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13395": {
+      "qid": "Q13395",
+      "label": "Viterbo",
+      "lat": 42.41861,
+      "lon": 12.10417,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q2028": {
+      "qid": "Q2028",
+      "label": "Verona",
+      "lat": 45.43861,
+      "lon": 10.99278,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q3155864": {
+      "qid": "Q3155864",
+      "label": "Geographical region of Italy",
+      "lat": 43,
+      "lon": 12,
+      "country": [],
+      "retrieved": "2026-12-03"
+    },
+    "Q34317": {
+      "qid": "Q34317",
+      "label": "Piove di Sacco",
+      "lat": 45.29769,
+      "lon": 12.03681,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q4007450": {
+      "qid": "Q4007450",
+      "label": "Val d'Intelvi",
+      "lat": 45.9633,
+      "lon": 9.0764,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q48462": {
+      "qid": "Q48462",
+      "label": "Zevio",
+      "lat": 45.37278,
+      "lon": 11.13028,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q100080": {
+      "qid": "Q100080",
+      "label": "Nonantola",
+      "lat": 44.67767,
+      "lon": 11.04301,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q100811": {
+      "qid": "Q100811",
+      "label": "Fidenza",
+      "lat": 44.86636,
+      "lon": 10.06111,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q160628": {
+      "qid": "Q160628",
+      "label": "Sarzana",
+      "lat": 44.11361,
+      "lon": 9.95996,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q207448": {
+      "qid": "Q207448",
+      "label": "Monreale",
+      "lat": 38.08167,
+      "lon": 13.28889,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q266698": {
+      "qid": "Q266698",
+      "label": "Karlštejn Castle",
+      "lat": 49.93955,
+      "lon": 14.18793,
+      "country": [
+        "Czech Republic"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q2790": {
+      "qid": "Q2790",
+      "label": "Udine",
+      "lat": 46.06667,
+      "lon": 13.23333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q2820755": {
+      "qid": "Q2820755",
+      "label": "Viboldone Abbey",
+      "lat": 45.38607,
+      "lon": 9.27778,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q514366": {
+      "qid": "Q514366",
+      "label": "Abbazia di Pomposa",
+      "lat": 44.83188,
+      "lon": 12.17567,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q6537": {
+      "qid": "Q6537",
+      "label": "Vicenza",
+      "lat": 45.55,
+      "lon": 11.55,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q82822": {
+      "qid": "Q82822",
+      "label": "San Casciano in Val di Pesa",
+      "lat": 43.65694,
+      "lon": 11.18583,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q91176": {
+      "qid": "Q91176",
+      "label": "Chiusdino",
+      "lat": 43.15461,
+      "lon": 11.08425,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q91413": {
+      "qid": "Q91413",
+      "label": "San Gimignano",
+      "lat": 43.46772,
+      "lon": 11.04322,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q103462": {
+      "qid": "Q103462",
+      "label": "Bagnolo Mella",
+      "lat": 45.43,
+      "lon": 10.1854,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13367": {
+      "qid": "Q13367",
+      "label": "Forlì",
+      "lat": 44.22278,
+      "lon": 12.04139,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q20571": {
+      "qid": "Q20571",
+      "label": "Spoleto",
+      "lat": 42.73441,
+      "lon": 12.73846,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q3370": {
+      "qid": "Q3370",
+      "label": "Zadar",
+      "lat": 44.11417,
+      "lon": 15.2275,
+      "country": [
+        "Croatia"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q3549": {
+      "qid": "Q3549",
+      "label": "Šibenik",
+      "lat": 43.73389,
+      "lon": 15.89556,
+      "country": [
+        "Croatia"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q52096": {
+      "qid": "Q52096",
+      "label": "Pratovecchio",
+      "lat": 43.78778,
+      "lon": 11.72444,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q528042": {
+      "qid": "Q528042",
+      "label": "Dalmatia",
+      "lat": 43.81276,
+      "lon": 16.21876,
+      "country": [
+        "Croatia"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q649": {
+      "qid": "Q649",
+      "label": "Moscow",
+      "lat": 55.75056,
+      "lon": 37.6175,
+      "country": [
+        "Russia"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q82833": {
+      "qid": "Q82833",
+      "label": "San Godenzo",
+      "lat": 43.91667,
+      "lon": 11.61667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1247143": {
+      "qid": "Q1247143",
+      "label": "Territorial Abbey of Monte Oliveto Maggiore",
+      "lat": 43.17528,
+      "lon": 11.54417,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13134": {
+      "qid": "Q13134",
+      "label": "Pesaro",
+      "lat": 43.91015,
+      "lon": 12.9133,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1722": {
+      "qid": "Q1722",
+      "label": "Dubrovnik",
+      "lat": 42.64028,
+      "lon": 18.10833,
+      "country": [
+        "Croatia"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q193478": {
+      "qid": "Q193478",
+      "label": "Buda",
+      "lat": 47.46667,
+      "lon": 19.05,
+      "country": [
+        "Hungary"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q20478": {
+      "qid": "Q20478",
+      "label": "Montefalco",
+      "lat": 42.89376,
+      "lon": 12.65238,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q23482": {
+      "qid": "Q23482",
+      "label": "Marseille",
+      "lat": 43.29667,
+      "lon": 5.37639,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q3415": {
+      "qid": "Q3415",
+      "label": "Ancona",
+      "lat": 43.61667,
+      "lon": 13.51667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q428227": {
+      "qid": "Q428227",
+      "label": "Ston Municipality",
+      "lat": 42.83333,
+      "lon": 17.7,
+      "country": [
+        "Croatia"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q47465": {
+      "qid": "Q47465",
+      "label": "Aix-en-Provence",
+      "lat": 43.52778,
+      "lon": 5.44556,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q82789": {
+      "qid": "Q82789",
+      "label": "Pelago",
+      "lat": 43.77389,
+      "lon": 11.50472,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q100065": {
+      "qid": "Q100065",
+      "label": "Mirandola",
+      "lat": 44.88727,
+      "lon": 11.06603,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q101580": {
+      "qid": "Q101580",
+      "label": "Serina",
+      "lat": 45.86667,
+      "lon": 9.73333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1091505": {
+      "qid": "Q1091505",
+      "label": "Runo",
+      "lat": 46.02374,
+      "lon": 8.78442,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q111176": {
+      "qid": "Q111176",
+      "label": "Correggio",
+      "lat": 44.77167,
+      "lon": 10.78056,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q138648": {
+      "qid": "Q138648",
+      "label": "Maubeuge",
+      "lat": 50.27694,
+      "lon": 3.9725,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q190623": {
+      "qid": "Q190623",
+      "label": "Fermignano",
+      "lat": 43.67662,
+      "lon": 12.64504,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q25215": {
+      "qid": "Q25215",
+      "label": "Valduggia",
+      "lat": 45.73333,
+      "lon": 8.33333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q29352": {
+      "qid": "Q29352",
+      "label": "Castelfranco Veneto",
+      "lat": 45.66667,
+      "lon": 11.93333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q40844": {
+      "qid": "Q40844",
+      "label": "Breda",
+      "lat": 51.58889,
+      "lon": 4.77583,
+      "country": [
+        "Netherlands"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q47224": {
+      "qid": "Q47224",
+      "label": "Conegliano",
+      "lat": 45.88722,
+      "lon": 12.29694,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q52086": {
+      "qid": "Q52086",
+      "label": "Monte San Savino",
+      "lat": 43.33028,
+      "lon": 11.73083,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q5990": {
+      "qid": "Q5990",
+      "label": "Vercelli",
+      "lat": 45.32615,
+      "lon": 8.42341,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q6606": {
+      "qid": "Q6606",
+      "label": "Pordenone",
+      "lat": 45.9626,
+      "lon": 12.6563,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q7024": {
+      "qid": "Q7024",
+      "label": "Lugano",
+      "lat": 46.01028,
+      "lon": 8.9625,
+      "country": [
+        "Switzerland"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q8717": {
+      "qid": "Q8717",
+      "label": "Seville",
+      "lat": 37.38861,
+      "lon": -5.995,
+      "country": [
+        "Spain"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q94960": {
+      "qid": "Q94960",
+      "label": "Molinella",
+      "lat": 44.61667,
+      "lon": 11.66667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q10053": {
+      "qid": "Q10053",
+      "label": "Wijk bij Duurstede",
+      "lat": 51.9761,
+      "lon": 5.3369,
+      "country": [
+        "Netherlands"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1015": {
+      "qid": "Q1015",
+      "label": "Koper",
+      "lat": 45.54754,
+      "lon": 13.73066,
+      "country": [
+        "Slovenia"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13144": {
+      "qid": "Q13144",
+      "label": "Jesi",
+      "lat": 43.52378,
+      "lon": 13.2462,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13329": {
+      "qid": "Q13329",
+      "label": "Piacenza",
+      "lat": 45.05,
+      "lon": 9.7,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q25216": {
+      "qid": "Q25216",
+      "label": "Varallo Sesia",
+      "lat": 45.81383,
+      "lon": 8.25814,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q3376": {
+      "qid": "Q3376",
+      "label": "Trento",
+      "lat": 46.06667,
+      "lon": 11.11667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q40862": {
+      "qid": "Q40862",
+      "label": "Saronno",
+      "lat": 45.6255,
+      "lon": 9.037,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q411598": {
+      "qid": "Q411598",
+      "label": "Middelburg",
+      "lat": null,
+      "lon": null,
+      "country": [],
+      "retrieved": "2026-12-03"
+    },
+    "Q45412": {
+      "qid": "Q45412",
+      "label": "Coimbra",
+      "lat": 40.21111,
+      "lon": -8.42889,
+      "country": [
+        "Portugal"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q597": {
+      "qid": "Q597",
+      "label": "Lisbon",
+      "lat": 38.70804,
+      "lon": -9.13902,
+      "country": [
+        "Portugal"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q628": {
+      "qid": "Q628",
+      "label": "Bergamo",
+      "lat": 45.695,
+      "lon": 9.67,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q82619": {
+      "qid": "Q82619",
+      "label": "Borgo San Lorenzo",
+      "lat": 43.95548,
+      "lon": 11.38561,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q83362": {
+      "qid": "Q83362",
+      "label": "Recanati",
+      "lat": 43.39855,
+      "lon": 13.55253,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q8810": {
+      "qid": "Q8810",
+      "label": "Granada",
+      "lat": 37.175,
+      "lon": -3.6,
+      "country": [
+        "Spain"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q52101": {
+      "qid": "Q52101",
+      "label": "Middelburg",
+      "lat": 51.49972,
+      "lon": 3.61361,
+      "country": [
+        "Netherlands"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q3957896": {
+      "qid": "Q3957896",
+      "label": "Serina",
+      "lat": null,
+      "lon": null,
+      "country": [],
+      "retrieved": "2026-12-03"
+    },
+    "Q41052": {
+      "qid": "Q41052",
+      "label": "Dumenza",
+      "lat": 46.01667,
+      "lon": 8.78333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q100111": {
+      "qid": "Q100111",
+      "label": "Vignola",
+      "lat": 44.48083,
+      "lon": 11.00222,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q12994": {
+      "qid": "Q12994",
+      "label": "Bruges",
+      "lat": 51.20889,
+      "lon": 3.22417,
+      "country": [
+        "Belgium"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13364": {
+      "qid": "Q13364",
+      "label": "Ravenna",
+      "lat": 44.41611,
+      "lon": 12.20167,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q160544": {
+      "qid": "Q160544",
+      "label": "Heraklion",
+      "lat": 35.34028,
+      "lon": 25.13444,
+      "country": [
+        "Greece"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q193826": {
+      "qid": "Q193826",
+      "label": "Douai",
+      "lat": 50.37083,
+      "lon": 3.07917,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q239": {
+      "qid": "Q239",
+      "label": "Brussels",
+      "lat": 50.84667,
+      "lon": 4.35167,
+      "country": [
+        "Belgium"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q267005": {
+      "qid": "Q267005",
+      "label": "Moneglia",
+      "lat": 44.23862,
+      "lon": 9.49028,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q3908310": {
+      "qid": "Q3908310",
+      "label": "Pontorme",
+      "lat": 43.71667,
+      "lon": 10.95,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q3925955": {
+      "qid": "Q3925955",
+      "label": "Puria",
+      "lat": 46.0324,
+      "lon": 9.05694,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q42139": {
+      "qid": "Q42139",
+      "label": "Casalmaggiore",
+      "lat": 44.98583,
+      "lon": 10.41472,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q47420": {
+      "qid": "Q47420",
+      "label": "Maser",
+      "lat": 45.81667,
+      "lon": 11.98333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q493800": {
+      "qid": "Q493800",
+      "label": "Sant'Angelo in Vado",
+      "lat": 43.66472,
+      "lon": 12.413,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q53489": {
+      "qid": "Q53489",
+      "label": "Albino",
+      "lat": 45.76056,
+      "lon": 9.79694,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q985624": {
+      "qid": "Q985624",
+      "label": "Grižane-Belgrad",
+      "lat": 45.20278,
+      "lon": 14.71806,
+      "country": [
+        "Croatia"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q100814": {
+      "qid": "Q100814",
+      "label": "Fontanellato",
+      "lat": 44.88242,
+      "lon": 10.17306,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1056344": {
+      "qid": "Q1056344",
+      "label": "Florence Charterhouse",
+      "lat": 43.73141,
+      "lon": 11.22146,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q162022": {
+      "qid": "Q162022",
+      "label": "Mechelen",
+      "lat": 51.02806,
+      "lon": 4.48028,
+      "country": [
+        "Belgium"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q20387": {
+      "qid": "Q20387",
+      "label": "Poggio a Caiano",
+      "lat": 43.81553,
+      "lon": 11.044,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q487875": {
+      "qid": "Q487875",
+      "label": "maser",
+      "lat": null,
+      "lon": null,
+      "country": [],
+      "retrieved": "2026-12-03"
+    },
+    "Q7924446": {
+      "qid": "Q7924446",
+      "label": "Viadana",
+      "lat": null,
+      "lon": null,
+      "country": [],
+      "retrieved": "2026-12-03"
+    },
+    "Q8471": {
+      "qid": "Q8471",
+      "label": "Reggio Calabria",
+      "lat": 38.11444,
+      "lon": 15.65,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q42336": {
+      "qid": "Q42336",
+      "label": "Viadana",
+      "lat": 44.92667,
+      "lon": 10.52,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q111901161": {
+      "qid": "Q111901161",
+      "label": "Brussels",
+      "lat": 50.84668,
+      "lon": 4.3525,
+      "country": [
+        "Belgium"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q123632": {
+      "qid": "Q123632",
+      "label": "Camerano",
+      "lat": 43.52774,
+      "lon": 13.55257,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1794": {
+      "qid": "Q1794",
+      "label": "Frankfurt",
+      "lat": 50.11056,
+      "lon": 8.68222,
+      "country": [
+        "Francia",
+        "East Francia",
+        "Holy Roman Empire",
+        "Grand Duchy of Frankfurt",
+        "Free City of Frankfurt",
+        "German Confederation",
+        "Kingdom of Prussia",
+        "German Reich",
+        "Weimar Republic",
+        "Nazi Germany",
+        "allied-occupied Germany",
+        "Germany",
+        "Germany"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q205859": {
+      "qid": "Q205859",
+      "label": "Chamagne",
+      "lat": 48.40833,
+      "lon": 6.28,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q265298": {
+      "qid": "Q265298",
+      "label": "Campo Ligure",
+      "lat": 44.53809,
+      "lon": 8.69779,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q53730": {
+      "qid": "Q53730",
+      "label": "Taverna",
+      "lat": 39.01667,
+      "lon": 16.58333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q6624": {
+      "qid": "Q6624",
+      "label": "Ascoli Piceno",
+      "lat": 42.85472,
+      "lon": 13.57528,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q6761": {
+      "qid": "Q6761",
+      "label": "Livorno",
+      "lat": 43.55,
+      "lon": 10.31667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q738013": {
+      "qid": "Q738013",
+      "label": "Xàtiva",
+      "lat": 38.98873,
+      "lon": -0.51915,
+      "country": [
+        "Spain"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q803": {
+      "qid": "Q803",
+      "label": "Utrecht",
+      "lat": 52.09083,
+      "lon": 5.12167,
+      "country": [
+        "Netherlands"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q914255": {
+      "qid": "Q914255",
+      "label": "Trastevere",
+      "lat": 41.88722,
+      "lon": 12.46556,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q95094": {
+      "qid": "Q95094",
+      "label": "Cento",
+      "lat": 44.73333,
+      "lon": 11.28333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q968063": {
+      "qid": "Q968063",
+      "label": "Génova",
+      "lat": 4.20668,
+      "lon": -75.79061,
+      "country": [
+        "Colombia"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q103305": {
+      "qid": "Q103305",
+      "label": "Volterra",
+      "lat": 43.4,
+      "lon": 10.86667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q111205": {
+      "qid": "Q111205",
+      "label": "Guastalla",
+      "lat": 44.92139,
+      "lon": 10.65417,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q13142": {
+      "qid": "Q13142",
+      "label": "Fano",
+      "lat": 43.8425,
+      "lon": 13.01361,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q20188": {
+      "qid": "Q20188",
+      "label": "Mondovì",
+      "lat": 44.38333,
+      "lon": 7.81667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q40898": {
+      "qid": "Q40898",
+      "label": "Nancy",
+      "lat": 48.69278,
+      "lon": 6.18361,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q64": {
+      "qid": "Q64",
+      "label": "Berlin",
+      "lat": 52.51667,
+      "lon": 13.38333,
+      "country": [
+        "Germany"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q101522": {
+      "qid": "Q101522",
+      "label": "Rota d'Imagna",
+      "lat": 45.83333,
+      "lon": 9.51667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q156974": {
+      "qid": "Q156974",
+      "label": "Ústí nad Labem",
+      "lat": 50.65917,
+      "lon": 14.04167,
+      "country": [
+        "Czech Republic"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1906": {
+      "qid": "Q1906",
+      "label": "Caserta",
+      "lat": 41.06667,
+      "lon": 14.33333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q19300": {
+      "qid": "Q19300",
+      "label": "Molfetta",
+      "lat": 41.2,
+      "lon": 16.6,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q214929": {
+      "qid": "Q214929",
+      "label": "Pitigliano",
+      "lat": 42.63444,
+      "lon": 11.66833,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q36433": {
+      "qid": "Q36433",
+      "label": "Porto",
+      "lat": 41.15,
+      "lon": -8.61083,
+      "country": [
+        "Portugal"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q52423": {
+      "qid": "Q52423",
+      "label": "Cannaregio",
+      "lat": 45.446,
+      "lon": 12.327,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q530296": {
+      "qid": "Q530296",
+      "label": "Lanarkshire",
+      "lat": 55.58333,
+      "lon": -3.83333,
+      "country": [
+        "United Kingdom"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q55113": {
+      "qid": "Q55113",
+      "label": "Serino",
+      "lat": 40.85,
+      "lon": 14.875,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q6244": {
+      "qid": "Q6244",
+      "label": "Lodi",
+      "lat": 45.31667,
+      "lon": 9.5,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q6558": {
+      "qid": "Q6558",
+      "label": "Belluno",
+      "lat": 46.14083,
+      "lon": 12.21556,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q656": {
+      "qid": "Q656",
+      "label": "Saint Petersburg",
+      "lat": 59.95,
+      "lon": 30.31667,
+      "country": [
+        "Russia"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q956": {
+      "qid": "Q956",
+      "label": "Beijing",
+      "lat": 39.90403,
+      "lon": 116.40753,
+      "country": [
+        "People's Republic of China"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q992": {
+      "qid": "Q992",
+      "label": "Amersfoort",
+      "lat": 52.15,
+      "lon": 5.38,
+      "country": [
+        "Netherlands"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q14773": {
+      "qid": "Q14773",
+      "label": "Macau",
+      "lat": 22.19,
+      "lon": 113.53806,
+      "country": [
+        "People's Republic of China"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q154372": {
+      "qid": "Q154372",
+      "label": "Monte Cassino",
+      "lat": 41.49,
+      "lon": 13.81389,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q1718": {
+      "qid": "Q1718",
+      "label": "Düsseldorf",
+      "lat": 51.22556,
+      "lon": 6.77667,
+      "country": [
+        "Germany"
+      ],
+      "retrieved": "2026-12-03"
+    },
+    "Q52437": {
+      "qid": "Q52437",
+      "label": "Murano",
+      "lat": 45.4575,
+      "lon": 12.35361,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-03"
+    }
+  },
+  "enwiki_to_qid": {
+    "Florence": "Q2044",
+    "Rome": "Q220",
+    "Venice": "Q641",
+    "Milan": "Q490",
+    "Naples": "Q2634",
+    "Siena": "Q2751",
+    "Pisa": "Q13375",
+    "Bologna": "Q1891",
+    "Mantua": "Q6247",
+    "Urbino": "Q2759",
+    "Padua": "Q617",
+    "Ferrara": "Q13362",
+    "Genoa": "Q1449",
+    "Assisi": "Q20103",
+    "Perugia": "Q3437",
+    "Arezzo": "Q13378",
+    "Cortona": "Q52080",
+    "Prato": "Q13377",
+    "Lucca": "Q13373",
+    "Orvieto": "Q541",
+    "Cremona": "Q6231",
+    "Parma": "Q2683",
+    "Messina": "Q13666",
+    "Palermo": "Q2656",
+    "Malta": "Q233",
+    "Valletta": "Q23800",
+    "Syracuse, Sicily": "Q13670",
+    "Porto Ercole": "Q1394400",
+    "Sansepolcro": "Q52098",
+    "Rimini": "Q13369",
+    "Turin": "Q495",
+    "Vicchio": "Q82880",
+    "Possagno": "Q29369",
+    "Pieve di Cadore": "Q41065",
+    "Bassano del Grappa": "Q47094",
+    "Würzburg": "Q2999",
+    "Madrid": "Q2807",
+    "Paris": "Q90",
+    "Fontainebleau": "Q182872",
+    "Amboise": "Q205116",
+    "Avignon": "Q6397",
+    "London": "Q84",
+    "Antwerp": "Q12892",
+    "Nuremberg": "Q2090",
+    "Dresden": "Q1731",
+    "Warsaw": "Q270",
+    "Vienna": "Q1741",
+    "Munich": "Q1726",
+    "Chur": "Q69007",
+    "Bissone": "Q69269",
+    "Siegen": "Q3167",
+    "Cologne": "Q365",
+    "Les Andelys": "Q209770",
+    "Valladolid": "Q8356",
+    "Toledo, Spain": "Q5836",
+    "El Escorial": "Q28471",
+    "Brussels": "Q240",
+    "The Hague": "Q36600",
+    "Lido di Venezia": "Q226221",
+    "Augsburg": "Q2749",
+    "Constantinople": "Q16869",
+    "Lyon": "Q456",
+    "Treviso": "Q5475",
+    "Loreto, Marche": "Q124110",
+    "Fabriano": "Q13145",
+    "Brescia": "Q6221",
+    "Fiesole": "Q82670",
+    "Foggia": "Q13464",
+    "Colle di Val d'Elsa": "Q91192",
+    "San Giovanni Valdarno": "Q52097",
+    "Isola Mantegna": "Q18498195",
+    "Anchiano": "Q154184",
+    "Caprese Michelangelo": "Q52069",
+    "Città della Pieve": "Q20409",
+    "Fontignano": "Q1070894",
+    "Blackfriars, London": "Q880829",
+    "Caravaggio, Lombardy": "Q100145",
+    "Colmar": "Q130994",
+    "Como": "Q1308",
+    "Dublin": "Q1761",
+    "Foligno": "Q20436",
+    "Lastra a Signa": "Q82751",
+    "Modena": "Q279",
+    "Morbegno": "Q40094",
+    "Paternò": "Q478741",
+    "Pavia": "Q6259",
+    "Pistoia": "Q13376",
+    "Settignano": "Q942605",
+    "Staggia": "Q1367559",
+    "Strasbourg": "Q6602",
+    "Vaprio d'Adda": "Q42612",
+    "Chiusdino": "Q91176",
+    "San Gimignano": "Q91413",
+    "Verona": "Q2028",
+    "Zevio": "Q48462",
+    "Vicenza": "Q6537",
+    "Piove di Sacco": "Q34317",
+    "Udine": "Q2790",
+    "Pomposa Abbey": "Q514366",
+    "Viboldone Abbey": "Q2820755",
+    "Viterbo": "Q13395",
+    "Karlštejn Castle": "Q266698",
+    "Sarzana": "Q160628",
+    "San Casciano in Val di Pesa": "Q82822",
+    "Fidenza": "Q100811",
+    "Nonantola": "Q100080",
+    "Monreale": "Q207448",
+    "Pontedera": "Q103219",
+    "Pratovecchio": "Q52096",
+    "San Godenzo": "Q82833",
+    "Pelago": "Q82789",
+    "Zadar": "Q3370",
+    "Šibenik": "Q3549",
+    "Ancona": "Q3415",
+    "Dubrovnik": "Q1722",
+    "Ston": "Q428227",
+    "Aix-en-Provence": "Q47465",
+    "Marseille": "Q23482",
+    "Moscow": "Q649",
+    "Buda": "Q193478",
+    "Montefalco": "Q20478",
+    "Spoleto": "Q20571",
+    "Forlì": "Q13367",
+    "Bagnolo Mella": "Q103462",
+    "Monte Oliveto Maggiore": "Q1247143",
+    "Pesaro": "Q13134",
+    "Castelfranco Veneto": "Q29352",
+    "Koper": "Q1015",
+    "Conegliano": "Q47224",
+    "Recanati": "Q83362",
+    "Jesi": "Q13144",
+    "Bergamo": "Q628",
+    "Piacenza": "Q13329",
+    "Varallo Sesia": "Q25216",
+    "Vercelli": "Q5990",
+    "Saronno": "Q40862",
+    "Lugano": "Q7024",
+    "Correggio, Emilia-Romagna": "Q111176",
+    "Trento": "Q3376",
+    "Lisbon": "Q597",
+    "Coimbra": "Q45412",
+    "Granada": "Q8810",
+    "Seville": "Q8717",
+    "Middelburg": "Q411598",
+    "Wijk bij Duurstede": "Q10053",
+    "Borgo San Lorenzo": "Q82619",
+    "Middelburg, Zeeland": "Q52101",
+    "Breda": "Q40844",
+    "Fermignano": "Q190623",
+    "Maubeuge": "Q138648",
+    "Mirandola": "Q100065",
+    "Molinella": "Q94960",
+    "Monte San Savino": "Q52086",
+    "Pordenone": "Q6606",
+    "Dumenza": "Q41052",
+    "Serina": "Q3957896",
+    "Valduggia": "Q25215",
+    "Casalmaggiore": "Q42139",
+    "Viadana": "Q7924446",
+    "Fontanellato": "Q100814",
+    "Poggio a Caiano": "Q20387",
+    "Florence Charterhouse": "Q1056344",
+    "Heraklion": "Q160544",
+    "Mechelen": "Q162022",
+    "Reggio Calabria": "Q8471",
+    "Douai": "Q193826",
+    "Bruges": "Q12994",
+    "Maser": "Q487875",
+    "Moneglia": "Q267005",
+    "Vignola": "Q100111",
+    "Albino, Lombardy": "Q53489",
+    "Ravenna": "Q13364",
+    "Sant'Angelo in Vado": "Q493800",
+    "Viadana, Lombardy": "Q42336",
+    "Cento": "Q95094",
+    "Chamagne": "Q205859",
+    "Nancy, France": "Q40898",
+    "Xàtiva": "Q738013",
+    "Frankfurt": "Q1794",
+    "Utrecht": "Q803",
+    "Berlin": "Q64",
+    "Fano": "Q13142",
+    "Volterra": "Q103305",
+    "Guastalla": "Q111205",
+    "Mondovì": "Q20188",
+    "Taverna, Calabria": "Q53730",
+    "Camerano": "Q123632",
+    "Ascoli Piceno": "Q6624",
+    "Campo Ligure": "Q265298",
+    "Livorno": "Q6761",
+    "Murano": "Q52437",
+    "Belluno": "Q6558",
+    "Serino": "Q55113",
+    "Düsseldorf": "Q1718",
+    "Monte Cassino": "Q154372",
+    "Pitigliano": "Q214929",
+    "Macau": "Q14773",
+    "Beijing": "Q956",
+    "Rota d'Imagna": "Q101522",
+    "Saint Petersburg": "Q656",
+    "Caserta": "Q1906",
+    "Molfetta": "Q19300",
+    "Porto": "Q36433",
+    "Lodi, Lombardy": "Q6244",
+    "Ústí nad Labem": "Q156974",
+    "Amersfoort": "Q992"
+  }
+}

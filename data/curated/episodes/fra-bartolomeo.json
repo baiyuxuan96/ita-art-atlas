@@ -1,0 +1,80 @@
+{
+  "artist_id": "fra-bartolomeo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Dominican lay brother from 1500 (San Marco, Florence); died in Florence in 1517.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1483,
+      "end_year": 1500,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Apprenticed in Cosimo Rosselli's workshop.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Bartolomeo",
+          "excerpt": "Starting from 1483 or 1484, by recommendation of Benedetto da Maiano, he apprenticed in the workshop of Cosimo Rosselli."
+        }
+      ],
+      "notes": "",
+      "episode_id": "fra-bartolomeo-001",
+      "artist_id": "fra-bartolomeo"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1508,
+      "end_year": 1508,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Moved to Venice to paint for the Dominicans of Murano.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Bartolomeo",
+          "excerpt": "At the beginning of 1508, Bartolomeo moved to Venice"
+        }
+      ],
+      "notes": "",
+      "episode_id": "fra-bartolomeo-002",
+      "artist_id": "fra-bartolomeo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1513,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Went to Rome (Peter and Paul).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Bartolomeo",
+          "excerpt": "In 1513, he went to Rome, where he painted a Peter and Paul"
+        }
+      ],
+      "notes": "",
+      "episode_id": "fra-bartolomeo-003",
+      "artist_id": "fra-bartolomeo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

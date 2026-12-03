@@ -1,0 +1,84 @@
+{
+  "artist_id": "lanfranco",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1602,
+      "end_year": 1609,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Joined Annibale Carracci's Roman workshop (Farnese Gallery).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Lanfranco",
+          "excerpt": "When Agostino died in 1602, both young artists moved to Annibale's large and prominent Roman workshop"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lanfranco-001",
+      "artist_id": "lanfranco"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": "Duchy of Parma and Piacenza",
+      "start_year": 1609,
+      "end_year": 1611,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to his native duchy for two years.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Lanfranco",
+          "excerpt": "Lanfranco returned to his native Duchy of Parma and Piacenza for two year"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lanfranco-002",
+      "artist_id": "lanfranco"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1612,
+      "end_year": 1647,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Rome by 1612; Principe of the Accademia di San Luca (1631); died in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Lanfranco",
+          "excerpt": "After his return to Rome by 1612"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Lanfranco",
+          "excerpt": "He died in Rome in 1647"
+        }
+      ],
+      "notes": "His Neapolitan years (1630s-1646, the Gesù Nuovo and Cappella del Tesoro) are not covered in the cited text.",
+      "episode_id": "lanfranco-003",
+      "artist_id": "lanfranco"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

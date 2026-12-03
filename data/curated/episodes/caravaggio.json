@@ -1,0 +1,256 @@
+{
+  "artist_id": "caravaggio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "caravaggio-town",
+      "place_name_in_source": null,
+      "start_year": 1576,
+      "end_year": 1584,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Family moved to Caravaggio to escape the plague in Milan.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caravaggio",
+          "excerpt": "In 1576 the family moved to Caravaggio to escape a plague that ravaged Milan"
+        }
+      ],
+      "notes": "",
+      "episode_id": "caravaggio-001",
+      "artist_id": "caravaggio"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1584,
+      "end_year": 1588,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Four-year apprenticeship to Simone Peterzano.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caravaggio",
+          "excerpt": "He began his apprenticeship in Milan in 1584"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Caravaggio",
+          "excerpt": "the same year he began his four-year apprenticeship to the Milanese painter Simone Peterzano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "caravaggio-002",
+      "artist_id": "caravaggio"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1592,
+      "end_year": 1606,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Roman career until his flight after killing Ranuccio Tomassoni.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caravaggio",
+          "excerpt": "in 1592, Caravaggio left Milan for Rome in flight after \"certain quarrels\""
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Caravaggio",
+          "excerpt": "On 29 May 1606, Caravaggio killed a young man, possibly unintentionally, resulting in him fleeing Rome"
+        }
+      ],
+      "notes": "Arrival date is debated: the article heading gives 1592/95.",
+      "episode_id": "caravaggio-003",
+      "artist_id": "caravaggio"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1606,
+      "end_year": 1607,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Fled to Naples under a death sentence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caravaggio",
+          "excerpt": "Caravaggio fled first to the estates of the Colonna family south of Rome and then on to Naples"
+        }
+      ],
+      "notes": "",
+      "episode_id": "caravaggio-004",
+      "artist_id": "caravaggio"
+    },
+    {
+      "place_id": "valletta",
+      "place_name_in_source": "Malta",
+      "start_year": 1607,
+      "end_year": 1608,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Malta; arrested and imprisoned in August 1608, then escaped.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caravaggio",
+          "excerpt": "He travelled to Malta and on to Sicily in 1607"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Caravaggio",
+          "excerpt": "by late August 1608, he was arrested and imprisoned"
+        }
+      ],
+      "notes": "The source says 'Malta'; mapped to Valletta.",
+      "episode_id": "caravaggio-005",
+      "artist_id": "caravaggio"
+    },
+    {
+      "place_id": "syracuse",
+      "place_name_in_source": null,
+      "start_year": 1608,
+      "end_year": 1608,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Syracuse with Mario Minniti.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caravaggio",
+          "excerpt": "Caravaggio made his way to Sicily where he met his old friend Mario Minniti, who was now married and living in Syracuse."
+        }
+      ],
+      "notes": "",
+      "episode_id": "caravaggio-006",
+      "artist_id": "caravaggio"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1608,
+      "end_year": 1609,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Tour from Syracuse to Messina.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caravaggio",
+          "excerpt": "Together they set off on what amounted to a triumphal tour from Syracuse to Messina"
+        }
+      ],
+      "notes": "",
+      "episode_id": "caravaggio-007",
+      "artist_id": "caravaggio"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1609,
+      "end_year": 1609,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "Possibly continued to Palermo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caravaggio",
+          "excerpt": "and, maybe, on to the island capital, Palermo."
+        }
+      ],
+      "notes": "",
+      "episode_id": "caravaggio-008",
+      "artist_id": "caravaggio"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1609,
+      "end_year": 1610,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned to Naples; attacked and disfigured.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caravaggio",
+          "excerpt": "Caravaggio returned to Naples in the late summer of 1609."
+        }
+      ],
+      "notes": "",
+      "episode_id": "caravaggio-009",
+      "artist_id": "caravaggio"
+    },
+    {
+      "place_id": "porto-ercole",
+      "place_name_in_source": null,
+      "start_year": 1610,
+      "end_year": 1610,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "well_documented",
+      "description": "Died at Porto Ercole on the way from Naples towards Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caravaggio",
+          "excerpt": "died in Port' Ercole - betaking himself hither from Naples"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "Circumstances of death are uncertain.",
+      "episode_id": "caravaggio-010",
+      "artist_id": "caravaggio"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

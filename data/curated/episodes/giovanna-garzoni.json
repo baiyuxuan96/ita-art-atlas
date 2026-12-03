@@ -1,0 +1,179 @@
+{
+  "artist_id": "giovanna-garzoni",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "One of the most mobile careers in the dataset: Ascoli Piceno, Florence, Venice, Naples, Rome, Turin, Paris.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1618,
+      "end_year": 1620,
+      "start_qualifier": "between",
+      "end_qualifier": "between",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Visited the Medici court.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanna_Garzoni",
+          "excerpt": "Garzoni visited the Medici court in Florence sometime between 1618 and 1620"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanna-garzoni-001",
+      "artist_id": "giovanna-garzoni"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1620,
+      "end_year": 1630,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Venice (St Andrew for the Incurabili).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanna_Garzoni",
+          "excerpt": "Four years later in 1620 Garzoni arrived in Venice"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanna_Garzoni",
+          "excerpt": "Garzoni and her brother Mattio left Venice in 1630 for Naples"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanna-garzoni-002",
+      "artist_id": "giovanna-garzoni"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1630,
+      "end_year": 1631,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked for the Spanish viceroy, the Duke of Alcalá.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanna_Garzoni",
+          "excerpt": "Garzoni and her brother Mattio left Venice in 1630 for Naples where she worked for the Spanish viceroy, the Duke of Alcalá."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanna-garzoni-003",
+      "artist_id": "giovanna-garzoni"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1631,
+      "end_year": 1632,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Returned to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanna_Garzoni",
+          "excerpt": "Garzoni remained in Naples for a year before returning to Rome in 1631."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanna-garzoni-004",
+      "artist_id": "giovanna-garzoni"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1632,
+      "end_year": 1637,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Lived in Turin (Savoy court).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanna_Garzoni",
+          "excerpt": "Garzoni reached Turin in 1632 and lived there until 1637."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanna-garzoni-005",
+      "artist_id": "giovanna-garzoni"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1640,
+      "end_year": 1642,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Paris.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanna_Garzoni",
+          "excerpt": "A few years later in 1640, Garzoni arrived in Paris and stayed there until 1642 when she went to Rome."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanna-garzoni-006",
+      "artist_id": "giovanna-garzoni"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1642,
+      "end_year": 1670,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Rome, travelling to Florence for Medici clients until 1651; died in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanna_Garzoni",
+          "excerpt": "Garzoni traveled back and forth from Rome to Florence until 1651"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanna-garzoni-007",
+      "artist_id": "giovanna-garzoni"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

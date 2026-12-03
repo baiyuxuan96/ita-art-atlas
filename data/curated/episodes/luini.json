@@ -1,0 +1,149 @@
+{
+  "artist_id": "luini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Wikidata gives Milan and Lugano as places of death.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1500,
+      "end_year": 1500,
+      "start_qualifier": "exact",
+      "end_qualifier": "at_least",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Milan with his father.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardino_Luini",
+          "excerpt": "In 1500 he moved to Milan with his father."
+        }
+      ],
+      "notes": "",
+      "episode_id": "luini-001",
+      "artist_id": "luini"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1509,
+      "end_year": 1521,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to Milan; frescoes in and around Milan in the 1510s.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardino_Luini",
+          "excerpt": "Luini returned to Milan in 1509"
+        }
+      ],
+      "notes": "End bounded by the Rome journey of 1521.",
+      "episode_id": "luini-002",
+      "artist_id": "luini"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1521,
+      "end_year": 1521,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Travelled to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardino_Luini",
+          "excerpt": "In 1521, he travelled to Rome, where he was influenced by Raphael's style."
+        }
+      ],
+      "notes": "",
+      "episode_id": "luini-003",
+      "artist_id": "luini"
+    },
+    {
+      "place_id": "saronno",
+      "place_name_in_source": null,
+      "start_year": 1525,
+      "end_year": 1525,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Fresco cycle in the sanctuary of Santa Maria dei Miracoli.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardino_Luini",
+          "excerpt": "Around 1525, he completed a series of frescoes on the life of the Virgin and Christ for the sanctuary of Santa Maria dei Miracoli in Saronno"
+        }
+      ],
+      "notes": "",
+      "episode_id": "luini-004",
+      "artist_id": "luini"
+    },
+    {
+      "place_id": "lugano",
+      "place_name_in_source": null,
+      "start_year": 1529,
+      "end_year": 1529,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Passion and Crucifixion fresco, Santa Maria degli Angeli.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardino_Luini",
+          "excerpt": "In 1529, Luini completed one of his masterworks, the grand Passion and Crucifixion fresco at Santa Maria degli Angeli in Lugano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "luini-005",
+      "artist_id": "luini"
+    },
+    {
+      "place_id": "saronno",
+      "place_name_in_source": null,
+      "start_year": 1531,
+      "end_year": 1531,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Returned to complete further frescoes.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardino_Luini",
+          "excerpt": "In 1531 he returned to the Saronno sanctuary to complete other frescoes."
+        }
+      ],
+      "notes": "",
+      "episode_id": "luini-006",
+      "artist_id": "luini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

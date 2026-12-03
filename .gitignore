@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.claude/settings.local.json
+# full dataset snapshots: git history now preserves every previous build
+data/changelog/atlas-before-*.json

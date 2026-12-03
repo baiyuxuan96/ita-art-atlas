@@ -1,0 +1,41 @@
+{
+  "artist_id": "diana-scultori",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Trained in Mantua (her birthplace); the cited text does not date her Mantuan years.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1575,
+      "end_year": 1612,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Moved to Rome with her husband Francesco da Volterra; papal privilege to publish her engravings (5 June 1575); died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diana_Scultori",
+          "excerpt": "On 5 June 1575, she received a Papal Privilege to make and market her own work."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Diana_Scultori",
+          "excerpt": "The pair moved to Rome by 1575."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "diana-scultori-001",
+      "artist_id": "diana-scultori"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,222 @@
+{
+  "artist_id": "perugino",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1472,
+      "start_qualifier": null,
+      "end_qualifier": "by",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Trained in Florence, according to Vasari in Verrocchio's workshop; a master by 1472.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Perugino",
+          "excerpt": "In 1472, he must have completed his apprenticeship since he was enrolled as a master in the Confraternity of St Luke."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Perugino",
+          "excerpt": "Perugino returned from Florence to Perugia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "perugino-001",
+      "artist_id": "perugino"
+    },
+    {
+      "place_id": "perugia",
+      "place_name_in_source": null,
+      "start_year": 1476,
+      "end_year": 1476,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Returned from Florence to Perugia; Adoration of the Magi for Santa Maria dei Servi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Perugino",
+          "excerpt": "Perugino returned from Florence to Perugia, where his Florentine training showed in the Adoration of the Magi for the church of Santa Maria dei Servi of Perugia (c. 1476)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "perugino-002",
+      "artist_id": "perugino"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1480,
+      "end_year": 1480,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Called to Rome by Sixtus IV for the Sistine Chapel frescoes.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Perugino",
+          "excerpt": "In about 1480, he was called to Rome by Sixtus IV"
+        }
+      ],
+      "notes": "",
+      "episode_id": "perugino-003",
+      "artist_id": "perugino"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1486,
+      "end_year": 1499,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Maintained a studio in Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Perugino",
+          "excerpt": "Between 1486 and 1499, Perugino mainly worked between Florence and Perugia, maintaining studios in each city."
+        }
+      ],
+      "notes": "",
+      "episode_id": "perugino-004",
+      "artist_id": "perugino"
+    },
+    {
+      "place_id": "perugia",
+      "place_name_in_source": null,
+      "start_year": 1486,
+      "end_year": 1499,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Maintained a studio in Perugia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Perugino",
+          "excerpt": "Between 1486 and 1499, Perugino mainly worked between Florence and Perugia, maintaining studios in each city."
+        }
+      ],
+      "notes": "",
+      "episode_id": "perugino-005",
+      "artist_id": "perugino"
+    },
+    {
+      "place_id": "perugia",
+      "place_name_in_source": null,
+      "start_year": 1501,
+      "end_year": 1501,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "unknown",
+      "confidence": "confirmed",
+      "description": "Made one of the priors of Perugia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Perugino",
+          "excerpt": "Perugino was made one of the priors of Perugia in 1501."
+        }
+      ],
+      "notes": "",
+      "episode_id": "perugino-006",
+      "artist_id": "perugino"
+    },
+    {
+      "place_id": "perugia",
+      "place_name_in_source": null,
+      "start_year": 1506,
+      "end_year": 1506,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Finally abandoned Florence for Perugia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Perugino",
+          "excerpt": "toward 1506 he once more and finally, abandoned Florence, going to Perugia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "perugino-007",
+      "artist_id": "perugino"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1507,
+      "end_year": 1508,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Went on to Rome 'in a year or two'.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Perugino",
+          "excerpt": "going to Perugia, and thence in a year or two to Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "perugino-008",
+      "artist_id": "perugino"
+    },
+    {
+      "place_id": "fontignano",
+      "place_name_in_source": null,
+      "start_year": 1523,
+      "end_year": 1523,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "At Fontignano when he died of the plague.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Perugino",
+          "excerpt": "He was still at Fontignano in 1523 when he died of the plague."
+        }
+      ],
+      "notes": "",
+      "episode_id": "perugino-009",
+      "artist_id": "perugino"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

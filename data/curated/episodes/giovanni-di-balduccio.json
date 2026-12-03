@@ -1,0 +1,63 @@
+{
+  "artist_id": "giovanni-di-balduccio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1334,
+      "end_year": 1365,
+      "start_qualifier": "circa",
+      "end_qualifier": "at_least",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Lombardy at the invitation of Azzone Visconti; signed works in Milan (1339, 1347); active there at least until 1365.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_di_Balduccio",
+          "excerpt": "c'è il trasferimento dell'artista in Lombardia, su invito di Azzone Visconti, intorno al 1334"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_di_Balduccio",
+          "excerpt": "rimase operativo in Lombardia almeno fino al 1365"
+        }
+      ],
+      "notes": "Wikidata gives death in 1349 or 1360; the Italian article argues he was active until at least 1365.",
+      "episode_id": "giovanni-di-balduccio-001",
+      "artist_id": "giovanni-di-balduccio"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "sarzana",
+      "year": 1327,
+      "kind": "signed work",
+      "description": "Signed sculpture at Sarzana.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_di_Balduccio",
+          "excerpt": "Ha lasciato la sua firma nelle sculture di Sarzana (1327)"
+        }
+      ]
+    },
+    {
+      "place_id": "san-casciano",
+      "year": 1330,
+      "kind": "signed work",
+      "description": "Signed sculpture at San Casciano in Val di Pesa (1330-1331).",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_di_Balduccio",
+          "excerpt": "San Casciano in Val di Pesa (1330-31)"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

@@ -1,0 +1,152 @@
+{
+  "artist_id": "rosalba-carriera",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1700,
+      "end_year": 1720,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Venetian career: portraits for diplomats and Grand Tourists.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rosalba_Carriera",
+          "excerpt": "Prominent foreign visitors to Venice, such as diplomats and young sons of the nobility on their Grand Tour, sought out her work."
+        }
+      ],
+      "notes": "Start of independent career not dated in the source.",
+      "episode_id": "rosalba-carriera-001",
+      "artist_id": "rosalba-carriera"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1720,
+      "end_year": 1721,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Worked in Paris, where her work was in great demand.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rosalba_Carriera",
+          "excerpt": "Between 1720 and 1721, Carriera worked in Paris"
+        }
+      ],
+      "notes": "",
+      "episode_id": "rosalba-carriera-002",
+      "artist_id": "rosalba-carriera"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1721,
+      "end_year": 1757,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to her home on the Grand Canal.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rosalba_Carriera",
+          "excerpt": "she returned to her home on the Grand Canal in Venice in 1721."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "rosalba-carriera-003",
+      "artist_id": "rosalba-carriera"
+    },
+    {
+      "place_id": "vienna",
+      "place_name_in_source": null,
+      "start_year": 1730,
+      "end_year": 1730,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Journey to the imperial court at Vienna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rosalba_Carriera",
+          "excerpt": "In 1730, Carriera made a long journey to the royal court in Vienna, Austria."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rosalba-carriera-004",
+      "artist_id": "rosalba-carriera"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Visited the court of Modena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rosalba_Carriera",
+          "excerpt": "Carriera, with her sister Giovanna in tow, visited Modena, Parma, and Vienna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "rosalba-carriera-005",
+      "artist_id": "rosalba-carriera"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Visited the court of Parma.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rosalba_Carriera",
+          "excerpt": "Carriera, with her sister Giovanna in tow, visited Modena, Parma, and Vienna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "rosalba-carriera-006",
+      "artist_id": "rosalba-carriera"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

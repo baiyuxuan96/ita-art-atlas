@@ -1,0 +1,141 @@
+{
+  "artist_id": "mattia-preti",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1630,
+      "end_year": 1653,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Lived in Rome with his brother Gregorio (at San Biagio a Montecitorio by 1636; near Piazza di Spagna 1646-1651).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mattia_Preti",
+          "excerpt": "In 1630, Mattia Preti moved to Rome, where he lived with his older brother Gregorio"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mattia_Preti",
+          "excerpt": "remained based in Rome until 1653"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mattia-preti-001",
+      "artist_id": "mattia-preti"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1644,
+      "end_year": 1646,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "inferred",
+      "description": "May have spent time in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mattia_Preti",
+          "excerpt": "Between 1644 and 1646, Preti may have spent time in Venice"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mattia-preti-002",
+      "artist_id": "mattia-preti"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1651,
+      "end_year": 1652,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Summoned to the court of Francesco I d'Este.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mattia_Preti",
+          "excerpt": "On 4 October 1651, Mattia Preti was summoned to the court of Modena by Francesco I d'Este"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mattia-preti-003",
+      "artist_id": "mattia-preti"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1653,
+      "end_year": 1660,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Naples period: plague ex-voto frescoes on the city gates (1656).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mattia_Preti",
+          "excerpt": "Preti's major works from this period include a series of large fresco ex-votos depicting the Virgin or saints delivering people from the plague, which were painted on seven city gates"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mattia_Preti",
+          "excerpt": "The plague that struck Naples in 1656 decimated the local population"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mattia-preti-004",
+      "artist_id": "mattia-preti"
+    },
+    {
+      "place_id": "valletta",
+      "place_name_in_source": null,
+      "start_year": 1661,
+      "end_year": 1699,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Knight of the Order of St John (1660); Malta 1661-1699, decorating St John's Co-Cathedral; died in Valletta.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mattia_Preti",
+          "excerpt": "Malta, 1661-1699"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mattia_Preti",
+          "excerpt": "John (Knights of Malta) in 1660."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mattia-preti-005",
+      "artist_id": "mattia-preti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

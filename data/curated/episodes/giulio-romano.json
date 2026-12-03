@@ -1,0 +1,61 @@
+{
+  "artist_id": "giulio-romano",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1499,
+      "end_year": 1524,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Born in Rome and began his career there as Raphael's assistant.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giulio_Romano",
+          "excerpt": "Giulio Pippi was born in Rome, and he began his career there as a young assistant to the leading painter and architect Raphael."
+        }
+      ],
+      "notes": "Continuous residence from birth to 1524 is inferred.",
+      "episode_id": "giulio-romano-001",
+      "artist_id": "giulio-romano"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1524,
+      "end_year": 1546,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Moved to Mantua (Gonzaga court), where he remained for the rest of his life.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giulio_Romano",
+          "excerpt": "In late 1524, Giulio agreed to move to Mantua, where he remained for the rest of his life."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giulio_Romano",
+          "excerpt": "He died in Mantua in 1546."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giulio-romano-002",
+      "artist_id": "giulio-romano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

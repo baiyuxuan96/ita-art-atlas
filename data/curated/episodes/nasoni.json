@@ -1,0 +1,87 @@
+{
+  "artist_id": "nasoni",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1713,
+      "end_year": 1720,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Educated in Siena by Giuseppe Nicolò Nasini.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolau_Nasoni",
+          "excerpt": "he received his education in Siena from Giuseppe Nicolo Nasini (1657-1736) from 1713 and 1720."
+        }
+      ],
+      "notes": "",
+      "episode_id": "nasoni-001",
+      "artist_id": "nasoni"
+    },
+    {
+      "place_id": "valletta",
+      "place_name_in_source": "Malta",
+      "start_year": null,
+      "end_year": 1723,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "In Malta, where he met Roque de Távora.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolau_Nasoni",
+          "excerpt": "whose brother Roque de Távora, he had met in Malta"
+        }
+      ],
+      "notes": "",
+      "episode_id": "nasoni-002",
+      "artist_id": "nasoni"
+    },
+    {
+      "place_id": "porto",
+      "place_name_in_source": null,
+      "start_year": 1725,
+      "end_year": 1773,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Porto at the invitation of the cathedral dean (cathedral frescoes 1725; Clérigos church and tower); died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolau_Nasoni",
+          "excerpt": "Nasoni moved to Porto in 1723 (or 1725)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolau_Nasoni",
+          "excerpt": "His first recorded works in Porto were frescoes on the walls of the cathedral in 1725"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "Arrival 1723 or 1725.",
+      "episode_id": "nasoni-003",
+      "artist_id": "nasoni"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

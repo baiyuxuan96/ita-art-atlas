@@ -1,0 +1,83 @@
+{
+  "artist_id": "algardi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Commissions from Ferdinando I Gonzaga of Mantua by his twenties do not by themselves establish a stay in Mantua.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1625,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Apprenticed in Agostino Carracci's studio; early statues in Bologna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alessandro_Algardi",
+          "excerpt": "Algardi was born in Bologna, where at a young age, he was apprenticed in the studio of Agostino Carracci."
+        }
+      ],
+      "notes": "",
+      "episode_id": "algardi-001",
+      "artist_id": "algardi"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1625,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Short residence in Venice before Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alessandro_Algardi",
+          "excerpt": "After a short residence in Venice, he went to Rome in 1625"
+        }
+      ],
+      "notes": "",
+      "episode_id": "algardi-002",
+      "artist_id": "algardi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1625,
+      "end_year": 1654,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Went to Rome with an introduction to Cardinal Ludovico Ludovisi; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alessandro_Algardi",
+          "excerpt": "he went to Rome in 1625 with an introduction from the Duke of Mantua"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "algardi-003",
+      "artist_id": "algardi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

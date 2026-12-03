@@ -1,0 +1,160 @@
+{
+  "artist_id": "stradanus",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born in Bruges: foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1537,
+      "end_year": 1550,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Trained with Pieter Aertsen; master in the Antwerp guild (1545).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stradanus",
+          "excerpt": "He later moved to Antwerp, where he studied from 1537 to 1540 in the workshop of Pieter Aertsen"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Stradanus",
+          "excerpt": "In 1545 he was registered under the name Hans vander Straten as a master painter in the Antwerp guild of Saint Luke."
+        }
+      ],
+      "notes": "",
+      "episode_id": "stradanus-001",
+      "artist_id": "stradanus"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1550,
+      "end_year": 1576,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In the service of the Medici Grand Dukes (Michelangelo's tomb design).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stradanus",
+          "excerpt": "He followed the advice and reached Florence in 1550, where he entered in the service of the Medici Grand Dukes."
+        }
+      ],
+      "notes": "",
+      "episode_id": "stradanus-002",
+      "artist_id": "stradanus"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1550,
+      "end_year": 1553,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Spent time in Rome on commissions.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stradanus",
+          "excerpt": "During the period from 1550 to 1553, he spent time in Rome to work on commissions."
+        }
+      ],
+      "notes": "",
+      "episode_id": "stradanus-003",
+      "artist_id": "stradanus"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1576,
+      "end_year": 1580,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Employed by the viceroy John of Austria.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stradanus",
+          "excerpt": "In 1576 he moved to Naples, where he was employed by the newly appointed vice`roy of Naples John of Austria."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Stradanus",
+          "excerpt": "resided in Naples from 1576 until about 1580"
+        }
+      ],
+      "notes": "",
+      "episode_id": "stradanus-004",
+      "artist_id": "stradanus"
+    },
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1578,
+      "end_year": 1578,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Visited Antwerp, possibly with John of Austria; met the publisher Philips Galle.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stradanus",
+          "excerpt": "He visited around 1578 Antwerp"
+        }
+      ],
+      "notes": "",
+      "episode_id": "stradanus-005",
+      "artist_id": "stradanus"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1583,
+      "end_year": 1605,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Florence by 1583; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stradanus",
+          "excerpt": "By 1583 Stradanus had returned to Florence."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "stradanus-006",
+      "artist_id": "stradanus"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

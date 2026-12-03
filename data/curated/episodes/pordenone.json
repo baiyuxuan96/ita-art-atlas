@@ -1,0 +1,139 @@
+{
+  "artist_id": "pordenone",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1514,
+      "end_year": 1515,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Rome, in contact with the work of Raphael and Michelangelo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Il_Pordenone",
+          "excerpt": "Nel 1514-1515 fu a Roma, a contatto con l'opera di Raffaello e Michelangelo."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pordenone-001",
+      "artist_id": "pordenone"
+    },
+    {
+      "place_id": "cremona",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Passion fresco cycle in Cremona Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Il_Pordenone",
+          "excerpt": "part of one at Cremona Cathedral, where his Passion scenes have a violence hardly repeated until Goya"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pordenone-002",
+      "artist_id": "pordenone"
+    },
+    {
+      "place_id": "piacenza",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "At one time settled in Piacenza.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Il_Pordenone",
+          "excerpt": "at one time he settled in Piacenza"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pordenone-003",
+      "artist_id": "pordenone"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1532,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Worked on Andrea Doria's Villa del Principe.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Il_Pordenone",
+          "excerpt": "Nel 1532 fu a Genova per lavorare alla Villa del Principe di Andrea Doria."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pordenone-004",
+      "artist_id": "pordenone"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1538,
+      "end_year": 1539,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Invited to the court of Ercole II; died there (suspicion of poisoning).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Il_Pordenone",
+          "excerpt": "He was invited by Duke Ercole II of Ferrara to court; here soon afterwards, in 1539, he died"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pordenone-005",
+      "artist_id": "pordenone"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "venice",
+      "year": 1528,
+      "kind": "competition",
+      "description": "Lost the competition for the St Peter Martyr altarpiece to Titian.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Il_Pordenone",
+          "excerpt": "dove nel 1528 perse contro Tiziano il concorso"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

@@ -1,0 +1,88 @@
+{
+  "artist_id": "caterina-vigri",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1426,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Raised at the Este court as lady-in-waiting to Parisina Malatesta.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Catherine_of_Bologna",
+          "excerpt": "She was raised at Niccolo III's court as a lady-in-waiting to his wife Parisina Malatesta"
+        }
+      ],
+      "notes": "",
+      "episode_id": "caterina-vigri-001",
+      "artist_id": "caterina-vigri"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1426,
+      "end_year": 1456,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Religious community in Ferrara; at Corpus Domini 1431-1456 as Mistress of Novices (illuminated breviary).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Catherine_of_Bologna",
+          "excerpt": "Catherine lived at Corpus Domini, Ferrara most of her life from 1431 to 1456, serving as Mistress of Novices."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Catherine_of_Bologna",
+          "excerpt": "In 1426, after Niccolo III's execution of Parisina d'Este for infidelity, Catherine left court and joined a lay community of beguines"
+        }
+      ],
+      "notes": "",
+      "episode_id": "caterina-vigri-002",
+      "artist_id": "caterina-vigri"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1456,
+      "end_year": 1463,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Abbess of the new Corpus Domini convent in Bologna until her death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Catherine_of_Bologna",
+          "excerpt": "She left Ferrara in July 1456 with 12 sisters to start the new community and remained abbess there until her death on 9 March 1463."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Catherine_of_Bologna",
+          "excerpt": "which was to be established under the name of Corpus Domini in Bologna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "caterina-vigri-003",
+      "artist_id": "caterina-vigri"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

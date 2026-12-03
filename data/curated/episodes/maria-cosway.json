@@ -1,0 +1,130 @@
+{
+  "artist_id": "maria-cosway",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Later founded a school at Lodi, where she died in 1838 (Lodi years not dated in the cited text).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1760,
+      "end_year": 1779,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Born and raised in Florence.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Maria_Cosway",
+          "excerpt": "Childhood in Italy She was born in 1760 in Florence"
+        }
+      ],
+      "notes": "",
+      "episode_id": "maria-cosway-001",
+      "artist_id": "maria-cosway"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1779,
+      "end_year": 1803,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in London; salon at Schomberg House (from 1784).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Maria_Cosway",
+          "excerpt": "they settled in London in 1779."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Maria_Cosway",
+          "excerpt": "In 1784, the Cosways moved into Schomberg House, Pall Mall"
+        }
+      ],
+      "notes": "",
+      "episode_id": "maria-cosway-002",
+      "artist_id": "maria-cosway"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1786,
+      "end_year": 1786,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "In Paris, where she met Thomas Jefferson (August 1786).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Maria_Cosway",
+          "excerpt": "At the Grain Market (Halles aux Bleds), in Paris, August 1786, John Trumbull introduced the Cosways to Jefferson"
+        }
+      ],
+      "notes": "",
+      "episode_id": "maria-cosway-003",
+      "artist_id": "maria-cosway"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1801,
+      "end_year": 1803,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Copying Old Masters in the Louvre for etchings.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Maria_Cosway",
+          "excerpt": "While living in Paris between 1801 and 1803"
+        }
+      ],
+      "notes": "",
+      "episode_id": "maria-cosway-004",
+      "artist_id": "maria-cosway"
+    },
+    {
+      "place_id": "lyon",
+      "place_name_in_source": null,
+      "start_year": 1803,
+      "end_year": 1809,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Directed a girls' school she founded in Lyon.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Maria_Cosway",
+          "excerpt": "Cosway founded a girls' school in Lyon, which she directed from 1803 to 1809."
+        }
+      ],
+      "notes": "",
+      "episode_id": "maria-cosway-005",
+      "artist_id": "maria-cosway"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,161 @@
+{
+  "artist_id": "poussin",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1612,
+      "end_year": 1624,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Studied under minor masters in Paris.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin",
+          "excerpt": "Around 1612 he traveled to Paris, where he studied under minor masters"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin",
+          "excerpt": "Poussin remained in Paris to finish his earlier commissions, then arrived to Rome in the spring of 1624."
+        }
+      ],
+      "notes": "",
+      "episode_id": "poussin-001",
+      "artist_id": "poussin"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1617,
+      "end_year": 1618,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Failed attempt to reach Rome, getting only as far as Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin",
+          "excerpt": "He first tried to travel to Rome in 1617 or 1618, but made it only as far as Florence"
+        }
+      ],
+      "notes": "",
+      "episode_id": "poussin-002",
+      "artist_id": "poussin"
+    },
+    {
+      "place_id": "lyon",
+      "place_name_in_source": null,
+      "start_year": 1622,
+      "end_year": 1622,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Second failed attempt, as far as Lyon.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin",
+          "excerpt": "In 1622 made another attempt to go to Rome, but went only as far as Lyon before returning."
+        }
+      ],
+      "notes": "",
+      "episode_id": "poussin-003",
+      "artist_id": "poussin"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1624,
+      "end_year": 1640,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "First residence in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin",
+          "excerpt": "First residence in Rome (1624-1640) Poussin was thirty when he arrived in Rome in 1624."
+        }
+      ],
+      "notes": "",
+      "episode_id": "poussin-004",
+      "artist_id": "poussin"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1640,
+      "end_year": 1642,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "First Painter to the King.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin",
+          "excerpt": "He was persuaded to return to France in 1640 to be First Painter to the King"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin",
+          "excerpt": "In the autumn of 1642, when the King and court were out of Paris in Languedoc, he found a pretext to leave Paris"
+        }
+      ],
+      "notes": "",
+      "episode_id": "poussin-005",
+      "artist_id": "poussin"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1642,
+      "end_year": 1665,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Settled permanently in Rome, where he died.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin",
+          "excerpt": "When he returned to Rome in 1642, he found the art world was in transition."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin",
+          "excerpt": "he died in Rome on 19 November 1665"
+        }
+      ],
+      "notes": "",
+      "episode_id": "poussin-006",
+      "artist_id": "poussin"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,199 @@
+{
+  "artist_id": "fra-angelico",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "cortona",
+      "place_name_in_source": null,
+      "start_year": 1408,
+      "end_year": 1418,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Painted frescoes at the Dominican friary of Cortona as an assistant.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Angelico",
+          "excerpt": "From 1408 to 1418, Angelico painted frescoes, many of which have now been lost, at the Dominican friary of Cortona"
+        }
+      ],
+      "notes": "",
+      "episode_id": "fra-angelico-001",
+      "artist_id": "fra-angelico"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1418,
+      "end_year": 1418,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Paid for work at Santo Stefano del Ponte, Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Angelico",
+          "excerpt": "Payments made to Guido di Pietro in January and February 1418 for work at the church of Santo Stefano del Ponte in Florence"
+        }
+      ],
+      "notes": "",
+      "episode_id": "fra-angelico-002",
+      "artist_id": "fra-angelico"
+    },
+    {
+      "place_id": "fiesole",
+      "place_name_in_source": null,
+      "start_year": 1418,
+      "end_year": 1436,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "At the friary of San Domenico, Fiesole.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Angelico",
+          "excerpt": "By 1418, he had returned to Fiesole"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Angelico",
+          "excerpt": "By 1423, Angelico had joined the convent of San Domenico in Fiesole."
+        }
+      ],
+      "notes": "",
+      "episode_id": "fra-angelico-003",
+      "artist_id": "fra-angelico"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1436,
+      "end_year": 1445,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Moved with fellow friars to the new convent of San Marco.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Angelico",
+          "excerpt": "In 1436, Angelico was one of a number of friars from Fiesole who moved to the newly built convent of San Marco in Florence."
+        }
+      ],
+      "notes": "",
+      "episode_id": "fra-angelico-004",
+      "artist_id": "fra-angelico"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1445,
+      "end_year": 1449,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Summoned by Pope Eugene IV to fresco a chapel at St Peter's.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Angelico",
+          "excerpt": "In 1445, Pope Eugene IV summoned Angelico to Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "fra-angelico-005",
+      "artist_id": "fra-angelico"
+    },
+    {
+      "place_id": "orvieto",
+      "place_name_in_source": null,
+      "start_year": 1447,
+      "end_year": 1447,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Works for Orvieto Cathedral with Benozzo Gozzoli.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Angelico",
+          "excerpt": "In 1447, Angelico and his pupil, Benozzo Gozzoli, travelled to Orvieto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "fra-angelico-006",
+      "artist_id": "fra-angelico"
+    },
+    {
+      "place_id": "fiesole",
+      "place_name_in_source": null,
+      "start_year": 1449,
+      "end_year": 1452,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Prior of the Fiesole convent.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Angelico",
+          "excerpt": "From 1449 until 1452, Angelico returned to the convent in Fiesole, where he became Prior."
+        }
+      ],
+      "notes": "",
+      "episode_id": "fra-angelico-007",
+      "artist_id": "fra-angelico"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1455,
+      "end_year": 1455,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Died while staying at a Dominican convent in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Angelico",
+          "excerpt": "Fra Angelico died in 1455 while staying at a Dominican convent in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "fra-angelico-008",
+      "artist_id": "fra-angelico"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

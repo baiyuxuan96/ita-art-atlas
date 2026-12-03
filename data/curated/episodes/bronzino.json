@@ -1,0 +1,84 @@
+{
+  "artist_id": "bronzino",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "The Italian article describes him as having lived all his life in Florence, apart from the Pesaro and Rome stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pesaro",
+      "place_name_in_source": null,
+      "start_year": 1531,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked for the Della Rovere at the Villa Imperiale.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bronzino",
+          "excerpt": "nel 1531 si trasferì a Pesaro dove lavorò per la famiglia Della Rovere"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bronzino-001",
+      "artist_id": "bronzino"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1539,
+      "end_year": 1572,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Court painter to Cosimo I de' Medici from the late 1530s; lived his whole life in Florence.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bronzino",
+          "excerpt": "Vissuto tutta la sua vita a Firenze e impegnato sin dalla fine degli anni 1530 alla corte di Cosimo I de' Medici"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Bronzino",
+          "excerpt": "Venne nominato riformatore dell'Accademia delle arti del disegno nel 1563"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bronzino-002",
+      "artist_id": "bronzino"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1548,
+      "end_year": 1548,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Went to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bronzino",
+          "excerpt": "Nel 1548 si recò a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bronzino-003",
+      "artist_id": "bronzino"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

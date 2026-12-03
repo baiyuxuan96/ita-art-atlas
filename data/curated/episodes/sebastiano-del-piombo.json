@@ -1,0 +1,107 @@
+{
+  "artist_id": "sebastiano-del-piombo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1511,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Venetian career before leaving for Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_del_Piombo",
+          "excerpt": "Venice, where he made significant contributions before he left for Rome in 1511"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sebastiano-del-piombo-001",
+      "artist_id": "sebastiano-del-piombo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1511,
+      "end_year": 1547,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Rome for the rest of his life; ally of Michelangelo; Keeper of the Papal Seal from 1531.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_del_Piombo",
+          "excerpt": "before he left for Rome in 1511, and that of Rome, where he stayed for the rest of his life"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_del_Piombo",
+          "excerpt": "Vasari records that he died after a short illness on 14 June 1547, at the age of 62."
+        }
+      ],
+      "notes": "Absences: possibly away during the plague of 1522; Orvieto 1527; Venice 1528-1529.",
+      "episode_id": "sebastiano-del-piombo-002",
+      "artist_id": "sebastiano-del-piombo"
+    },
+    {
+      "place_id": "orvieto",
+      "place_name_in_source": null,
+      "start_year": 1527,
+      "end_year": 1527,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Followed Clement VII through the Sack of Rome and the retreat to Orvieto.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_del_Piombo",
+          "excerpt": "he seems to have remained with the pope all through the horrors of the Sack of Rome and his nervous retreat to Orvieto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sebastiano-del-piombo-003",
+      "artist_id": "sebastiano-del-piombo"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1528,
+      "end_year": 1529,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Spent time in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_del_Piombo",
+          "excerpt": "he seems to have spent time in Venice in 1528 and perhaps 1529"
+        }
+      ],
+      "notes": "1529 uncertain.",
+      "episode_id": "sebastiano-del-piombo-004",
+      "artist_id": "sebastiano-del-piombo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

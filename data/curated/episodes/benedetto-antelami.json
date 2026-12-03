@@ -1,0 +1,80 @@
+{
+  "artist_id": "benedetto-antelami",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "'Antelami' refers to the Intelvi valley (Como) from which the magistri Antelami came; Wikidata records Val d'Intelvi as birthplace.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1178,
+      "end_year": 1178,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Deposition relief for Parma Cathedral, his first documented work.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Benedetto_Antelami",
+          "excerpt": "La prima opera documentata di Benedetto è l'altorilievo con la Deposizione dalla croce, datata 1178"
+        }
+      ],
+      "notes": "",
+      "episode_id": "benedetto-antelami-001",
+      "artist_id": "benedetto-antelami"
+    },
+    {
+      "place_id": "fidenza",
+      "place_name_in_source": "Borgo San Donnino",
+      "start_year": 1178,
+      "end_year": 1196,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Sculpture at Borgo San Donnino (Fidenza) Cathedral, placed in the undocumented years.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Benedetto_Antelami",
+          "excerpt": "Tra il 1178 e il 1196 (negli anni non documentati che intercorrono tra i lavori per il duomo e quelli per il battistero di Parma) viene collocato l'intervento a Borgo San Donnino (Fidenza)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "benedetto-antelami-002",
+      "artist_id": "benedetto-antelami"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1196,
+      "end_year": 1216,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Architect and sculptor of the Parma Baptistery.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Benedetto_Antelami",
+          "excerpt": "Tra il 1196 e il 1216, anno in cui l'edificio risulta officiato ma non terminato, Benedetto lavorò al battistero di Parma in qualità di architetto e scultore."
+        }
+      ],
+      "notes": "",
+      "episode_id": "benedetto-antelami-003",
+      "artist_id": "benedetto-antelami"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

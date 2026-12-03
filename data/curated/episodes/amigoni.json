@@ -1,0 +1,129 @@
+{
+  "artist_id": "amigoni",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born in Naples (1682), despite older claims of a Venetian birth in 1675.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "munich",
+      "place_name_in_source": "Bavaria",
+      "start_year": 1717,
+      "end_year": 1726,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Working in Bavaria (Nymphenburg 1719, Schleissheim 1725-1729, Ottobeuren).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Amigoni",
+          "excerpt": "Starting in 1717, he is documented as working in Bavaria in the Castle of Nymphenburg (1719)"
+        }
+      ],
+      "notes": "Mapped to Munich (Nymphenburg and Schleissheim are at Munich).",
+      "episode_id": "amigoni-001",
+      "artist_id": "amigoni"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1726,
+      "end_year": 1730,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Amigoni",
+          "excerpt": "He returned to Venice in 1726."
+        }
+      ],
+      "notes": "",
+      "episode_id": "amigoni-002",
+      "artist_id": "amigoni"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1730,
+      "end_year": 1739,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked in England (Moor Park, Wolterton Hall, Powis House and Covent Garden theatre in London).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Amigoni",
+          "excerpt": "From 1730 to 1739, he worked in England, including at Moor Park, Wolterton Hall, and in London at Powis House and the Theatre Royal, Covent Garden."
+        }
+      ],
+      "notes": "",
+      "episode_id": "amigoni-003",
+      "artist_id": "amigoni"
+    },
+    {
+      "place_id": "montecassino",
+      "place_name_in_source": null,
+      "start_year": 1739,
+      "end_year": 1739,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Returned to Italy, surely to Montecassino.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Amigoni",
+          "excerpt": "In 1739, he returned to Italy, perhaps to Naples and surely to Montecassino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "amigoni-004",
+      "artist_id": "amigoni"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1747,
+      "end_year": 1752,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Left Italy for Madrid, encouraged by Farinelli; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Amigoni",
+          "excerpt": "In 1747, he left Italy for Madrid, encouraged by Farinelli"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "amigoni-005",
+      "artist_id": "amigoni"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,80 @@
+{
+  "artist_id": "wiligelmo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Birth and death are known only to the century; no birth or death place is recorded.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "nonantola",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1100,
+      "start_qualifier": null,
+      "end_qualifier": "by",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Possible activity of Wiligelmo and his workshop at Nonantola before 1100.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Wiligelmo",
+          "excerpt": "L'attività di Wiligelmo e della sua bottega a Nonantola potrebbe essere collocata entro il 1100"
+        }
+      ],
+      "notes": "",
+      "episode_id": "wiligelmo-001",
+      "artist_id": "wiligelmo"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1099,
+      "end_year": 1110,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Sculptor at Modena Cathedral under the architect Lanfranco (façade reliefs c. 1110).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wiligelmo",
+          "excerpt": "Wiligelmo must have worked at Modena Cathedral from c. 1099 to c. 1110."
+        }
+      ],
+      "notes": "",
+      "episode_id": "wiligelmo-002",
+      "artist_id": "wiligelmo"
+    },
+    {
+      "place_id": "cremona",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1117,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Prophets of the old Cremona Cathedral portal, attributed to his hand.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wiligelmo",
+          "excerpt": "the four large prophets from the jambs of the portal of the old cathedral at Cremona, dating from before the earthquake of 1117"
+        }
+      ],
+      "notes": "",
+      "episode_id": "wiligelmo-003",
+      "artist_id": "wiligelmo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

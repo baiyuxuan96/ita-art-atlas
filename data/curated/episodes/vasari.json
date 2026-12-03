@@ -1,0 +1,107 @@
+{
+  "artist_id": "vasari",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1529,
+      "end_year": 1529,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Visited Rome to study Raphael and the Roman High Renaissance.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari",
+          "excerpt": "In 1529, he visited Rome where he studied the works of Raphael"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vasari-001",
+      "artist_id": "vasari"
+    },
+    {
+      "place_id": "arezzo",
+      "place_name_in_source": null,
+      "start_year": 1547,
+      "end_year": 1547,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Built and decorated a house in Arezzo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari",
+          "excerpt": "Vasari built a fine house in Arezzo in 1547"
+        }
+      ],
+      "notes": "Building a house does not by itself establish continuous residence.",
+      "episode_id": "vasari-002",
+      "artist_id": "vasari"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1547,
+      "end_year": 1547,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Completed the frescoes of the Sala dei Cento Giorni, Palazzo della Cancelleria.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari",
+          "excerpt": "In 1547, he completed the hall of the chancery in Palazzo della Cancelleria in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vasari-003",
+      "artist_id": "vasari"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1555,
+      "end_year": 1574,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Working for Cosimo I in the Palazzo Vecchio; co-founded the Accademia del Disegno (1563); died in Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari",
+          "excerpt": "the Sala di Cosimo I in the Palazzo Vecchio in Florence, where he and his assistants worked from 1555"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari",
+          "excerpt": "He died on 27 June 1574 in Florence, Grand Duchy of Tuscany, aged 62."
+        }
+      ],
+      "notes": "",
+      "episode_id": "vasari-004",
+      "artist_id": "vasari"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

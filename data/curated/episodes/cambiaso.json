@@ -1,0 +1,60 @@
+{
+  "artist_id": "cambiaso",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "His Genoese career is the core of his work but is dated mainly through works in the cited text.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1565,
+      "end_year": 1565,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoes for the Villa Imperiale at Genoa-Terralba.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Cambiaso",
+          "excerpt": "frescoes for the Villa Imperiale at Genoa-Turalba (also called the Palazzo Imperiali Terralba) with a Rape of the Sabines (c. 1565)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cambiaso-001",
+      "artist_id": "cambiaso"
+    },
+    {
+      "place_id": "el-escorial",
+      "place_name_in_source": null,
+      "start_year": 1583,
+      "end_year": 1585,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Invited by Philip II to complete the Escorial frescoes; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luca_Cambiaso",
+          "excerpt": "In 1583, Cambiaso accepted an invitation from Philip II to complete for the Escorial a series of frescoes begun by Castello"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cambiaso-002",
+      "artist_id": "cambiaso"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

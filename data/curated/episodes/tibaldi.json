@@ -1,0 +1,160 @@
+{
+  "artist_id": "tibaldi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1547,
+      "end_year": 1549,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Studied under Perino del Vaga; led large fresco projects after his death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pellegrino_Tibaldi",
+          "excerpt": "In 1547, he went to Rome to study under Perin del Vaga."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pellegrino_Tibaldi",
+          "excerpt": "Tibaldi became the leader in the large-scale fresco painting of the chambers and doorways (1547-1549)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tibaldi-001",
+      "artist_id": "tibaldi"
+    },
+    {
+      "place_id": "loreto",
+      "place_name_in_source": null,
+      "start_year": 1554,
+      "end_year": 1554,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Decorating a chapel in the Santa Casa basilica.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pellegrino_Tibaldi",
+          "excerpt": "In 1554 Tibaldi was in Loreto at the command of Cardinal Otto Truchsess von Waldburg"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tibaldi-002",
+      "artist_id": "tibaldi"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1555,
+      "end_year": 1558,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Summoned back to Bologna by Cardinal Giovanni Poggi.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pellegrino_Tibaldi",
+          "excerpt": "Probably early in 1555 he was summoned back to Bologna by Cardinal Giovanni Poggi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tibaldi-003",
+      "artist_id": "tibaldi"
+    },
+    {
+      "place_id": "ancona",
+      "place_name_in_source": null,
+      "start_year": 1558,
+      "end_year": 1561,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Lived in Ancona.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pellegrino_Tibaldi",
+          "excerpt": "Tibaldi lived in Ancona between 1558 and 1561."
+        }
+      ],
+      "notes": "",
+      "episode_id": "tibaldi-004",
+      "artist_id": "tibaldi"
+    },
+    {
+      "place_id": "el-escorial",
+      "place_name_in_source": null,
+      "start_year": 1586,
+      "end_year": 1592,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Main court painter to Philip II, replacing Zuccari (library frescoes).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pellegrino_Tibaldi",
+          "excerpt": "In 1586 he went to Spain, where he followed and replaced Federico Zuccari as main court painter."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pellegrino_Tibaldi",
+          "excerpt": "After six years, he returned to Italy"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tibaldi-005",
+      "artist_id": "tibaldi"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1592,
+      "end_year": 1596,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "Architect of Milan Cathedral until his death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pellegrino_Tibaldi",
+          "excerpt": "was appointed architect of the Duomo of Milan until his death in Milan in 1592"
+        },
+        {
+          "wikidata_property": "P570"
+        }
+      ],
+      "notes": "The article gives death in 1592; Wikidata gives 1596.",
+      "episode_id": "tibaldi-006",
+      "artist_id": "tibaldi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

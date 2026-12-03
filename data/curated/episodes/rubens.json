@@ -1,0 +1,307 @@
+{
+  "artist_id": "rubens",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "cologne",
+      "place_name_in_source": null,
+      "start_year": 1577,
+      "end_year": 1589,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Childhood in Cologne, where the family lived in exile.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "Peter Paul who, although likely born in Siegen, was reportedly baptised in Cologne"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "Marie was exiled from France in 1630 by her son, Louis XIII, and died in 1642 in the same house in Cologne where Rubens had lived as a child."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rubens-001",
+      "artist_id": "rubens"
+    },
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1590,
+      "end_year": 1600,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Family returned to Antwerp; apprenticeships with Verhaecht, van Noort and van Veen; guild master 1598.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "In 1590 the widowed Maria Pypelinckx returned with the rest of the family"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "Rubens completed his apprenticeship with van Veen in 1598, the year he entered the Guild of St."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rubens-002",
+      "artist_id": "rubens"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1600,
+      "end_year": 1600,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "First stop in Italy.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "They stopped first in Venice, where he saw paintings by Titian, Veronese, and Tintoretto."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rubens-003",
+      "artist_id": "rubens"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1600,
+      "end_year": 1608,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In the service of Duke Vincenzo I Gonzaga.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "It is possible that he was hired by the Duke during his stay in Venice"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "He returned to Italy in 1604, where he remained for the next four years, first in Mantua and then in Genoa."
+        }
+      ],
+      "notes": "Court base; interrupted by stays in Rome and Spain and work in Genoa.",
+      "episode_id": "rubens-004",
+      "artist_id": "rubens"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1601,
+      "end_year": 1601,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Travelled to Rome via Florence with the Duke's support.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "Rubens travelled to Rome by way of Florence in 1601."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rubens-005",
+      "artist_id": "rubens"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1601,
+      "end_year": 1601,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Passed through Florence on the way to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "Rubens travelled to Rome by way of Florence in 1601."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rubens-006",
+      "artist_id": "rubens"
+    },
+    {
+      "place_id": "valladolid",
+      "place_name_in_source": "Spain",
+      "start_year": 1603,
+      "end_year": 1603,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "inferred",
+      "description": "Diplomatic mission to Spain for the Gonzaga.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "Rubens travelled to Spain on a diplomatic mission in 1603"
+        }
+      ],
+      "notes": "The source names only 'Spain'. Curator inference: the Spanish court then resided at Valladolid (not stated in the source).",
+      "episode_id": "rubens-007",
+      "artist_id": "rubens"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1604,
+      "end_year": 1606,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Working in Genoa after returning from Spain.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "first in Mantua and then in Genoa."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rubens-008",
+      "artist_id": "rubens"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1606,
+      "end_year": 1608,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Mostly in Rome (Chiesa Nuova high altar).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "From 1606 to 1608, he was mostly in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "rubens-009",
+      "artist_id": "rubens"
+    },
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1609,
+      "end_year": 1640,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Back in Antwerp; court painter to the Archdukes; house and studio from 1610; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "Upon hearing of his mother's illness in 1608, Rubens planned his departure from Italy for Antwerp"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "In 1610, Rubens moved into a new house and studio that he designed."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "Last decade (1630-1640) Rubens's last decade was spent in and around Antwerp."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rubens-010",
+      "artist_id": "rubens"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1628,
+      "end_year": 1629,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Eight months in Madrid (diplomatic mission).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "Rubens was in Madrid for eight months in 1628 to 1629."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rubens-011",
+      "artist_id": "rubens"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1629,
+      "end_year": 1630,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Diplomatic stay in London.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens",
+          "excerpt": "he soon travelled on to London where he remained until April 1630."
+        }
+      ],
+      "notes": "",
+      "episode_id": "rubens-012",
+      "artist_id": "rubens"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

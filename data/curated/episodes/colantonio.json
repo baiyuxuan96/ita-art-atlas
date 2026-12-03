@@ -1,0 +1,34 @@
+{
+  "artist_id": "colantonio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Biography rests largely on Pietro Summonte's letter of 1524.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1440,
+      "end_year": 1460,
+      "start_qualifier": "circa",
+      "end_qualifier": "at_least",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Active in Naples; teacher of Antonello da Messina (c. 1445-1455).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Niccolò_Antonio_Colantonio",
+          "excerpt": "Colantonio was active in Naples between about 1440 and 1460 or later."
+        }
+      ],
+      "notes": "",
+      "episode_id": "colantonio-001",
+      "artist_id": "colantonio"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

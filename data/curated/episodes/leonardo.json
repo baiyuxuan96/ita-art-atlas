@@ -1,0 +1,333 @@
+{
+  "artist_id": "leonardo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "anchiano",
+      "place_name_in_source": "Vinci",
+      "start_year": 1457,
+      "end_year": 1457,
+      "start_qualifier": "by",
+      "end_qualifier": "at_least",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Lived in his grandfather's household at Vinci.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "Tax records indicate that by at least 1457 he lived in the household of his paternal grandfather, Antonio da Vinci"
+        }
+      ],
+      "notes": "Gazetteer point is Anchiano, the hamlet of Vinci given by Wikidata as his birthplace.",
+      "episode_id": "leonardo-001",
+      "artist_id": "leonardo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1465,
+      "end_year": 1472,
+      "start_qualifier": "circa",
+      "end_qualifier": "by",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Family moved to Florence; training in Verrocchio's workshop.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "In the mid-1460s, Leonardo's family moved to Florence"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "By 1472, at the age of 20, Leonardo qualified as a master in the Guild of Saint Luke"
+        }
+      ],
+      "notes": "",
+      "episode_id": "leonardo-002",
+      "artist_id": "leonardo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1472,
+      "end_year": 1482,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First Florentine period as an independent master.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "First Florentine period (1472 - c. 1482)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "leonardo-003",
+      "artist_id": "leonardo"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1482,
+      "end_year": 1499,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Worked in Milan for Ludovico Sforza.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "Leonardo worked in Milan from 1482 until 1499."
+        }
+      ],
+      "notes": "",
+      "episode_id": "leonardo-004",
+      "artist_id": "leonardo"
+    },
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1490,
+      "end_year": 1490,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Consultant for the building of Pavia cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "In 1490 he was called as a consultant, together with Francesco di Giorgio Martini, for the building site of the cathedral of Pavia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "leonardo-005",
+      "artist_id": "leonardo"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1499,
+      "end_year": 1500,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Fled Milan for Venice; employed as a military engineer.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "When he fled from Milan to Venice in 1499, he found employment as an engineer"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "When Ludovico Sforza was overthrown by France in 1500, Leonardo fled Milan for Venice"
+        }
+      ],
+      "notes": "The article dates the flight both to 1499 and to 1500.",
+      "episode_id": "leonardo-006",
+      "artist_id": "leonardo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1500,
+      "end_year": 1500,
+      "start_qualifier": "exact",
+      "end_qualifier": "at_least",
+      "event_type": "long_term_residence",
+      "duration_type": "unknown",
+      "confidence": "confirmed",
+      "description": "Returned to Florence, guest of the Servites at Santissima Annunziata.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "On his return to Florence in 1500, he and his household were guests of the Servite monks"
+        }
+      ],
+      "notes": "Followed by service with Cesare Borgia (places not recorded here).",
+      "episode_id": "leonardo-007",
+      "artist_id": "leonardo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1503,
+      "end_year": 1506,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Back in Florence after leaving Borgia's service; rejoined the guild.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "Leonardo had left Borgia's service and returned to Florence by early 1503"
+        }
+      ],
+      "notes": "",
+      "episode_id": "leonardo-008",
+      "artist_id": "leonardo"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1506,
+      "end_year": 1513,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Summoned to Milan by the French governor Charles II d'Amboise.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "In 1506, Leonardo was summoned to Milan by Charles II d'Amboise"
+        }
+      ],
+      "notes": "",
+      "episode_id": "leonardo-009",
+      "artist_id": "leonardo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1507,
+      "end_year": 1507,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "In Florence settling a dispute over his father's estate.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "In 1507, Leonardo was in Florence sorting out a dispute with his brothers"
+        }
+      ],
+      "notes": "",
+      "episode_id": "leonardo-010",
+      "artist_id": "leonardo"
+    },
+    {
+      "place_id": "vaprio-d-adda",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1513,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Several months at the Melzi villa at Vaprio d'Adda.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "spending several months in 1513 at the Medici's Vaprio d'Adda villa"
+        }
+      ],
+      "notes": "The source text says 'the Medici's' villa.",
+      "episode_id": "leonardo-011",
+      "artist_id": "leonardo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1516,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Living in the Belvedere of the Apostolic Palace under Leo X.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "From September 1513 to 1516, Leonardo spent much of his time living in the Belvedere Courtyard in the Apostolic Palace"
+        }
+      ],
+      "notes": "",
+      "episode_id": "leonardo-012",
+      "artist_id": "leonardo"
+    },
+    {
+      "place_id": "amboise",
+      "place_name_in_source": "Clos Lucé",
+      "start_year": 1516,
+      "end_year": 1519,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Last three years in France at the invitation of Francis I; died at Clos Lucé.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "Upon the invitation of Francis I, he spent his last three years in France, where he died in 1519."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+          "excerpt": "Leonardo died at Clos Lucé on 2 May 1519"
+        }
+      ],
+      "notes": "",
+      "episode_id": "leonardo-013",
+      "artist_id": "leonardo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": [
+    {
+      "place_id": null,
+      "reason": "1485 journey to Hungary: single uncorroborated statement; held for review against specialist literature.",
+      "sources": [
+        {
+          "excerpt": "In the spring of 1485, Leonardo travelled to Hungary",
+          "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+        }
+      ]
+    }
+  ]
+}

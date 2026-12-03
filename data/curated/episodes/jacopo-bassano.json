@@ -1,0 +1,60 @@
+{
+  "artist_id": "jacopo-bassano",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1530,
+      "end_year": 1539,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Spent much of the 1530s painting in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Bassano",
+          "excerpt": "he spent much of the 1530s painting in Venice"
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-bassano-001",
+      "artist_id": "jacopo-bassano"
+    },
+    {
+      "place_id": "bassano-del-grappa",
+      "place_name_in_source": null,
+      "start_year": 1539,
+      "end_year": 1592,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned to Bassano after his father's death and settled permanently.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Bassano",
+          "excerpt": "After his father's death in 1539 he returned to Bassano del Grappa and permanently set up residence there"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-bassano-002",
+      "artist_id": "jacopo-bassano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

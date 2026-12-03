@@ -1,0 +1,42 @@
+{
+  "artist_id": "tintoretto",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1518,
+      "end_year": 1594,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Born in Venice and worked there throughout his life; buried at the Madonna dell'Orto.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tintoretto",
+          "excerpt": "Tintoretto was born in Venice in 1518."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tintoretto",
+          "excerpt": "He died on 31 May 1594."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tintoretto",
+          "excerpt": "He was buried in the church of the Madonna dell'Orto"
+        }
+      ],
+      "notes": "Wikidata gives 1519 as birth year. Continuous residence is the scholarly consensus but not itemised in the cited text.",
+      "episode_id": "tintoretto-001",
+      "artist_id": "tintoretto"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

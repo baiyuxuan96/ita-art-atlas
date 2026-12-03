@@ -1,0 +1,153 @@
+{
+  "artist_id": "bellotto",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Birth date is uncertain (1721 or 1722).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1742,
+      "end_year": 1742,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Painted vedute of Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Bellotto",
+          "excerpt": "In 1742 he moved to Rome, where he produced vedute of that city."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bellotto-001",
+      "artist_id": "bellotto"
+    },
+    {
+      "place_id": "dresden",
+      "place_name_in_source": null,
+      "start_year": 1747,
+      "end_year": 1758,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Court painter to Augustus III in Dresden.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Bellotto",
+          "excerpt": "From 1747 to 1758 he moved to Dresden, following an invitation from King Augustus III of Poland."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bellotto-002",
+      "artist_id": "bellotto"
+    },
+    {
+      "place_id": "vienna",
+      "place_name_in_source": null,
+      "start_year": 1758,
+      "end_year": 1761,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painted Vienna at the invitation of Maria Theresa.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Bellotto",
+          "excerpt": "in 1758 he accepted an invitation from Empress Maria Theresa to come to Vienna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bellotto-003",
+      "artist_id": "bellotto"
+    },
+    {
+      "place_id": "munich",
+      "place_name_in_source": null,
+      "start_year": 1761,
+      "end_year": 1761,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Almost a year in Munich.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Bellotto",
+          "excerpt": "In 1761 Bellotto left Vienna for Munich, where he spent almost a year."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bellotto-004",
+      "artist_id": "bellotto"
+    },
+    {
+      "place_id": "dresden",
+      "place_name_in_source": null,
+      "start_year": 1761,
+      "end_year": 1764,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to Dresden; left after the death of Augustus III.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Bellotto",
+          "excerpt": "At the end of 1761, Bellotto returned to Dresden."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bellotto-005",
+      "artist_id": "bellotto"
+    },
+    {
+      "place_id": "warsaw",
+      "place_name_in_source": null,
+      "start_year": 1768,
+      "end_year": 1780,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Court painter to King Stanisław August Poniatowski; died in Warsaw.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Bellotto",
+          "excerpt": "accepted an invitation in 1764 from Poland's newly elected King Stanisław August Poniatowski to become his court painter in Warsaw from 1768"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Bellotto",
+          "excerpt": "Bernardo Bellotto died in Warsaw in 1780"
+        }
+      ],
+      "notes": "Invitation 1764; appointment from 1768. Whereabouts 1764-1768 not specified here.",
+      "episode_id": "bellotto-006",
+      "artist_id": "bellotto"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

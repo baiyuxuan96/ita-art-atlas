@@ -1,0 +1,165 @@
+{
+  "artist_id": "arnolfo-di-cambio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "The article notes uncertainty over whether the Colle di Val d'Elsa-born Arnolfo and the Florence cathedral architect are the same person.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1265,
+      "end_year": 1268,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "inferred",
+      "description": "Chief assistant to Nicola Pisano on the Siena Cathedral pulpit.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnolfo_di_Cambio",
+          "excerpt": "He was Nicola Pisano's chief assistant on the marble Siena Cathedral Pulpit for the Duomo in Siena Cathedral (1265-1268)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "arnolfo-di-cambio-001",
+      "artist_id": "arnolfo-di-cambio"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1266,
+      "end_year": 1267,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "disputed",
+      "description": "Worked in Rome for Charles I of Anjou.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnolfo_di_Cambio",
+          "excerpt": "In 1266-1267 he worked in Rome for King Charles I of Anjou"
+        }
+      ],
+      "notes": "Overlaps the Siena pulpit dates, and the same article dates the Charles I statue c. 1277; the chronology is inconsistent.",
+      "episode_id": "arnolfo-di-cambio-002",
+      "artist_id": "arnolfo-di-cambio"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1277,
+      "end_year": 1277,
+      "start_qualifier": "by",
+      "end_qualifier": "by",
+      "event_type": "workshop",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Probably had a workshop in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnolfo_di_Cambio",
+          "excerpt": "He probably had a workshop in Rome by 1277."
+        }
+      ],
+      "notes": "",
+      "episode_id": "arnolfo-di-cambio-003",
+      "artist_id": "arnolfo-di-cambio"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1294,
+      "end_year": 1295,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Worked in Florence, mainly as an architect.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnolfo_di_Cambio",
+          "excerpt": "In 1294-1295 he worked in Florence, mainly as an architect."
+        }
+      ],
+      "notes": "",
+      "episode_id": "arnolfo-di-cambio-004",
+      "artist_id": "arnolfo-di-cambio"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1300,
+      "end_year": 1300,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Capomaestro of Florence Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnolfo_di_Cambio",
+          "excerpt": "He is documented as being capomaestro or Head of Works for Florence Cathedral in 1300"
+        }
+      ],
+      "notes": "",
+      "episode_id": "arnolfo-di-cambio-005",
+      "artist_id": "arnolfo-di-cambio"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1300,
+      "end_year": 1310,
+      "start_qualifier": "between",
+      "end_qualifier": "between",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "approximate",
+      "description": "Died between 1300 and 1310.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnolfo_di_Cambio",
+          "excerpt": "Arnolfo di Cambio (c. 1240 - 1300/1310)"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "Wikidata gives only century precision for the death date.",
+      "episode_id": "arnolfo-di-cambio-006",
+      "artist_id": "arnolfo-di-cambio"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "orvieto",
+      "year": 1282,
+      "kind": "signed work",
+      "description": "Tomb of Cardinal Guillaume de Braye, San Domenico, Orvieto.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnolfo_di_Cambio",
+          "excerpt": "He signed the wall tomb of Cardinal Guillaume de Braye (d. 1282) in the church of San Domenico in Orvieto"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

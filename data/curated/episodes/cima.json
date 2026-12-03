@@ -1,0 +1,83 @@
+{
+  "artist_id": "cima",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "vicenza",
+      "place_name_in_source": null,
+      "start_year": 1488,
+      "end_year": 1488,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "At work in Vicenza (probably a pupil of Bartolomeo Montagna).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Cima_da_Conegliano",
+          "excerpt": "In 1488 the young painter was at work at Vicenza"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cima-001",
+      "artist_id": "cima"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1492,
+      "end_year": 1516,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Established himself in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Cima_da_Conegliano",
+          "excerpt": "in 1492 he established himself at Venice, but by the summer of 1516 he had returned to his native place."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cima-002",
+      "artist_id": "cima"
+    },
+    {
+      "place_id": "conegliano",
+      "place_name_in_source": null,
+      "start_year": 1516,
+      "end_year": 1517,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to Conegliano, where he died.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Cima_da_Conegliano",
+          "excerpt": "by the summer of 1516 he had returned to his native place."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cima-003",
+      "artist_id": "cima"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

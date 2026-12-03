@@ -1,0 +1,84 @@
+{
+  "artist_id": "maratta",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1636,
+      "end_year": 1713,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Moved to Rome aged eleven; leading painter under Alexander VII; Director of Antiquities (1702); died in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Maratta",
+          "excerpt": "He moved to Rome in 1636 in the company of family friend Don Corintio Benicampi"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Maratta",
+          "excerpt": "He died in 1713 in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "maratta-001",
+      "artist_id": "maratta"
+    },
+    {
+      "place_id": "camerano",
+      "place_name_in_source": null,
+      "start_year": 1646,
+      "end_year": 1648,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Journey to Camerano and Ancona in the Marche.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Maratta",
+          "excerpt": "It was probably around 1646 to 1648 that Maratta undertook a journey to Camerano and Ancona in the Marche"
+        }
+      ],
+      "notes": "",
+      "episode_id": "maratta-002",
+      "artist_id": "maratta"
+    },
+    {
+      "place_id": "loreto",
+      "place_name_in_source": null,
+      "start_year": 1672,
+      "end_year": 1672,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Travelled to Loreto to restore works by Annibale Carracci, Barocci and Lotto.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Maratta",
+          "excerpt": "In 1672 Maratta travelled to Loreto to restore works"
+        }
+      ],
+      "notes": "",
+      "episode_id": "maratta-003",
+      "artist_id": "maratta"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

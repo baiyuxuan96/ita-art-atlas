@@ -1,0 +1,61 @@
+{
+  "artist_id": "plautilla-bricci",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1630,
+      "end_year": 1692,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Roman painter and the only female architect of her day; moved in 1677 to a house given by Elpidio Benedetti.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Plautilla_Bricci",
+          "excerpt": "Plautilla Bricci (Italian pronunciation: [plauˈtilla ˈbrittʃi]; or Plautilla Brizio; 1616-1705) was a 17th-century Roman architect, painter, and sculptor"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Plautilla_Bricci",
+          "excerpt": "Her earliest painting is a miraculous Virgin and Child made in the early 1630s, which was given to the Church of Santa Maria in Monte Santo, Rome."
+        }
+      ],
+      "notes": "",
+      "episode_id": "plautilla-bricci-001",
+      "artist_id": "plautilla-bricci"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1692,
+      "end_year": 1705,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Moved to the monastery of Santa Margherita in Trastevere, where she died.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Plautilla_Bricci",
+          "excerpt": "When her brother died in 1692, she moved to the monastery of Santa Margherita in Trastevere where she died in 1705."
+        }
+      ],
+      "notes": "",
+      "episode_id": "plautilla-bricci-002",
+      "artist_id": "plautilla-bricci"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

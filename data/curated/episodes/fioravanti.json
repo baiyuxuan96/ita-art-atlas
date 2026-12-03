@@ -1,0 +1,110 @@
+{
+  "artist_id": "fioravanti",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1458,
+      "end_year": 1467,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Worked for Cosimo de' Medici.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aristotele_Fioravanti",
+          "excerpt": "Between 1458 and 1467, he worked in Florence for Cosimo de' Medici the Elder and in Milan"
+        }
+      ],
+      "notes": "",
+      "episode_id": "fioravanti-001",
+      "artist_id": "fioravanti"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1458,
+      "end_year": 1467,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Worked in Milan.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aristotele_Fioravanti",
+          "excerpt": "Between 1458 and 1467, he worked in Florence for Cosimo de' Medici the Elder and in Milan"
+        }
+      ],
+      "notes": "Shares a date range with Florence; the split between the two cities is not documented here.",
+      "episode_id": "fioravanti-002",
+      "artist_id": "fioravanti"
+    },
+    {
+      "place_id": "buda",
+      "place_name_in_source": "Hungary",
+      "start_year": 1467,
+      "end_year": 1467,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "inferred",
+      "description": "Worked for King Matthias Corvinus in Hungary.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aristotele_Fioravanti",
+          "excerpt": "In 1467, he worked for King Matthias Corvinus in Hungary."
+        }
+      ],
+      "notes": "The source says 'Hungary'; mapped to the royal seat at Buda.",
+      "episode_id": "fioravanti-003",
+      "artist_id": "fioravanti"
+    },
+    {
+      "place_id": "moscow",
+      "place_name_in_source": null,
+      "start_year": 1475,
+      "end_year": 1486,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Invited by Ivan III; built the Dormition Cathedral (1475-1479); died around 1486.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aristotele_Fioravanti",
+          "excerpt": "In 1475, at the invitation of Ivan III, he went to Moscow where he built the Dormition Cathedral from 1475 to 1479"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Aristotele_Fioravanti",
+          "excerpt": "He died around 1486."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "fioravanti-004",
+      "artist_id": "fioravanti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

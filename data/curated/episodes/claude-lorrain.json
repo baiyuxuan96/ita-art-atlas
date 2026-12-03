@@ -1,0 +1,84 @@
+{
+  "artist_id": "claude-lorrain",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born at Chamagne in the Duchy of Lorraine: foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1622,
+      "end_year": 1625,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "long_term",
+      "confidence": "inferred",
+      "description": "Apprenticed to Agostino Tassi (c. 1622/23-1625), after Goffredo Wals (c. 1620-1622).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+          "excerpt": "most modern scholars agree that he was apprenticed to Wals around 1620-1622, and to Tassi from circa 1622/23 to 1625"
+        }
+      ],
+      "notes": "The source does not say where either apprenticeship took place; Rome is a tentative placement for the Tassi years only.",
+      "episode_id": "claude-lorrain-001",
+      "artist_id": "claude-lorrain"
+    },
+    {
+      "place_id": "nancy",
+      "place_name_in_source": "Lorraine",
+      "start_year": 1625,
+      "end_year": 1627,
+      "start_qualifier": "exact",
+      "end_qualifier": "between",
+      "event_type": "education",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Voyage back to Lorraine to train with Claude Deruet (per Baldinucci).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+          "excerpt": "in 1625 Claude undertook a voyage back to Lorraine to train with Claude Deruet"
+        }
+      ],
+      "notes": "Source says 'Lorraine'; Deruet worked in Nancy.",
+      "episode_id": "claude-lorrain-002",
+      "artist_id": "claude-lorrain"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1627,
+      "end_year": 1682,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Settled near the Spanish Steps (Via Margutta, then Via Paolina from 1650) for the rest of his life.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+          "excerpt": "He returned to Rome and settled in a house in the Via Margutta, near the Spanish Steps and Trinità dei Monti, remaining in that neighbourhood for the rest of his life."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+          "excerpt": "In 1650, Claude moved to a neighboring house in Via Paolina (today Via del Babuino), where he lived until his death."
+        }
+      ],
+      "notes": "",
+      "episode_id": "claude-lorrain-003",
+      "artist_id": "claude-lorrain"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

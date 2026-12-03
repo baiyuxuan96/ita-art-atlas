@@ -1,0 +1,110 @@
+{
+  "artist_id": "domenico-tiepolo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "wurzburg",
+      "place_name_in_source": null,
+      "start_year": 1751,
+      "end_year": 1753,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Assisted his father on the Würzburg Residenz stairwell fresco.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Domenico_Tiepolo",
+          "excerpt": "He assisted his father in Würzburg 1751-3"
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenico-tiepolo-001",
+      "artist_id": "domenico-tiepolo"
+    },
+    {
+      "place_id": "vicenza",
+      "place_name_in_source": null,
+      "start_year": 1757,
+      "end_year": 1757,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes at the Villa Valmarana ai Nani.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Domenico_Tiepolo",
+          "excerpt": "in Vicenza at the Villa Valmarana ai Nani in 1757"
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenico-tiepolo-002",
+      "artist_id": "domenico-tiepolo"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1762,
+      "end_year": 1770,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "With his father at the Royal Palace of Madrid.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Domenico_Tiepolo",
+          "excerpt": "and at the Royal Palace of Madrid for Charles III of Spain from 17"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Domenico_Tiepolo",
+          "excerpt": "after the death of his father in 1770, at which time he returned to Venice"
+        }
+      ],
+      "notes": "Start year is truncated in the source sentence; 1762 follows Giambattista Tiepolo's own Madrid episode.",
+      "episode_id": "domenico-tiepolo-003",
+      "artist_id": "domenico-tiepolo"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1770,
+      "end_year": 1804,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Venice after his father's death; also worked in Genoa and Padua; died in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Domenico_Tiepolo",
+          "excerpt": "after the death of his father in 1770, at which time he returned to Venice, and worked there as well as in Genoa and Padua."
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenico-tiepolo-004",
+      "artist_id": "domenico-tiepolo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,107 @@
+{
+  "artist_id": "antonello-da-messina",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1450,
+      "end_year": 1450,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "education",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Pupil of Niccolò Colantonio in Naples (according to a 1524 letter).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonello_da_Messina",
+          "excerpt": "in about 1450 Antonello was a pupil of the painter Niccolò Colantonio in Naples"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonello-da-messina-001",
+      "artist_id": "antonello-da-messina"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1456,
+      "end_year": 1456,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "disputed",
+      "description": "An 'Antonello di Sicilia' recorded in Milan in contact with Petrus Christus.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonello_da_Messina",
+          "excerpt": "Recent evidence indicates that an \"Antonello di Sicilia\" (di Sicilia meaning 'from Sicily') was in contact with Van Eyck's most accomplished follower, Petrus Christus, in Milan in early 1456"
+        }
+      ],
+      "notes": "Identification of this 'Antonello di Sicilia' with Antonello da Messina is not certain.",
+      "episode_id": "antonello-da-messina-002",
+      "artist_id": "antonello-da-messina"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1475,
+      "end_year": 1476,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Stay in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonello_da_Messina",
+          "excerpt": "Antonello went to Venice in 1475 and remained there until the fall of 1476."
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonello-da-messina-003",
+      "artist_id": "antonello-da-messina"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1476,
+      "end_year": 1479,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Sicily; died at Messina.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonello_da_Messina",
+          "excerpt": "Antonello had returned to Sicily by September 1476."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonello_da_Messina",
+          "excerpt": "He died at Messina in 1479."
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonello-da-messina-004",
+      "artist_id": "antonello-da-messina"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

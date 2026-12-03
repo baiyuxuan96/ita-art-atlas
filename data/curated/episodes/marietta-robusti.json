@@ -1,0 +1,38 @@
+{
+  "artist_id": "marietta-robusti",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1560,
+      "end_year": 1590,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Lived all her life in Venice, working in her father Tintoretto's workshop; buried at the Madonna dell'Orto.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marietta_Robusti",
+          "excerpt": "She lived in Venice all her life."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marietta_Robusti",
+          "excerpt": "She died during childbirth and was buried in Santa Maria del'Orto in Venice in 1590."
+        }
+      ],
+      "notes": "Birth 1555 (Borghini) or 1560 (Ridolfi). Emperor Maximilian II and Philip II invited her to their courts; her father refused - so these are NOT episodes.",
+      "episode_id": "marietta-robusti-001",
+      "artist_id": "marietta-robusti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

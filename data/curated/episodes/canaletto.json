@@ -1,0 +1,118 @@
+{
+  "artist_id": "canaletto",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1718,
+      "end_year": 1719,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Travelled to Rome (theatre-set work, study of vedute).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Canaletto",
+          "excerpt": "Canaletto travelled to Rome."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Canaletto",
+          "excerpt": "After returning from Rome in 1719, he began painting in his topographical style."
+        }
+      ],
+      "notes": "",
+      "episode_id": "canaletto-001",
+      "artist_id": "canaletto"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1719,
+      "end_year": 1746,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Venetian view-painting career for Grand Tour patrons.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Canaletto",
+          "excerpt": "After returning from Rome in 1719, he began painting in his topographical style."
+        }
+      ],
+      "notes": "",
+      "episode_id": "canaletto-002",
+      "artist_id": "canaletto"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1746,
+      "end_year": 1755,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked in England, mainly London (Beak Street, Soho, 1749-1752).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Canaletto",
+          "excerpt": "In the period from 1746 to 1756, he worked in England"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Canaletto",
+          "excerpt": "between 1749 and 1752 Canaletto lived at number 41 Beak Street in London's Soho district"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Canaletto",
+          "excerpt": "He remained in England until 1755"
+        }
+      ],
+      "notes": "End date given as both 1755 and 1756 in the same article.",
+      "episode_id": "canaletto-003",
+      "artist_id": "canaletto"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1756,
+      "end_year": 1768,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Venice; elected to the Venetian Academy (1763).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Canaletto",
+          "excerpt": "After his return to Venice, Canaletto was elected to the Venetian Academy in 1763"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "canaletto-004",
+      "artist_id": "canaletto"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

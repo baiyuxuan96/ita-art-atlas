@@ -1,0 +1,130 @@
+{
+  "artist_id": "vouet",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born in Paris: foreign-born, category B. Also visited Bologna and Naples (undated). An early trip to England at 14 is undated in exact terms.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "constantinople",
+      "place_name_in_source": null,
+      "start_year": 1611,
+      "end_year": 1612,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "With the French ambassador Baron de Sancy to the Ottoman court.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simon_Vouet",
+          "excerpt": "in 1611 was part of the entourage of the Baron de Sancy, French ambassador to the Ottoman Empire"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vouet-001",
+      "artist_id": "vouet"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1612,
+      "end_year": 1613,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Went from Constantinople to Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simon_Vouet",
+          "excerpt": "From Constantinople he went to Venice in 1612 and was in Rome by 1614."
+        }
+      ],
+      "notes": "",
+      "episode_id": "vouet-002",
+      "artist_id": "vouet"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1614,
+      "end_year": 1627,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Mostly in Rome; president of the Accademia di San Luca (1624).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simon_Vouet",
+          "excerpt": "He remained in Italy until 1627, mostly in Rome"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Simon_Vouet",
+          "excerpt": "led to his election as president of the Accademia di San Luca in 1624"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vouet-003",
+      "artist_id": "vouet"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1620,
+      "end_year": 1622,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked for the Doria princes.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simon_Vouet",
+          "excerpt": "Genoa (where, from 1620 to 1622, he worked for the Doria princes)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vouet-004",
+      "artist_id": "vouet"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1627,
+      "end_year": 1649,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Summoned by Louis XIII; returned to Paris, where he died.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simon_Vouet",
+          "excerpt": "When Vouet returned to Paris in 1627"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vouet-005",
+      "artist_id": "vouet"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,118 @@
+{
+  "artist_id": "raphael",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1502,
+      "end_year": 1502,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Assisted Pinturicchio in Siena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raphael",
+          "excerpt": "In 1502 he went to Siena at the invitation of another pupil of Perugino, Pinturicchio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "raphael-001",
+      "artist_id": "raphael"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1504,
+      "end_year": 1508,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Spent a good deal of time in Florence, possibly never as a continuous resident.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raphael",
+          "excerpt": "spent a good deal of time in Florence, perhaps from about 1504"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Raphael",
+          "excerpt": "Although there is traditional reference to a \"Florentine period\" of about 1504-08, he was possibly never a continuous resident there."
+        }
+      ],
+      "notes": "",
+      "episode_id": "raphael-002",
+      "artist_id": "raphael"
+    },
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": 1504,
+      "end_year": 1504,
+      "start_qualifier": "exact",
+      "end_qualifier": "after",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "No longer based in Urbino but frequently visiting.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raphael",
+          "excerpt": "Castiglione moved to Urbino in 1504, when Raphael was no longer based there but frequently visited"
+        }
+      ],
+      "notes": "",
+      "episode_id": "raphael-003",
+      "artist_id": "raphael"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1508,
+      "end_year": 1520,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Moved to Rome for Julius II (Vatican Stanze) and resided there until his death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raphael",
+          "excerpt": "In 1508, Raphael moved to Rome, where he resided for the rest of his life."
+        }
+      ],
+      "notes": "",
+      "episode_id": "raphael-004",
+      "artist_id": "raphael"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": [
+    {
+      "place_id": "perugia",
+      "reason": "Training with Perugino is 'probably' and the workshop location is not stated.",
+      "sources": [
+        {
+          "excerpt": "He probably trained in the workshop of Pietro Perugino",
+          "url": "https://en.wikipedia.org/wiki/Raphael"
+        }
+      ]
+    }
+  ]
+}

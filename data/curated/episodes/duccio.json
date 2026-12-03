@@ -1,0 +1,143 @@
+{
+  "artist_id": "duccio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1268,
+      "end_year": 1318,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Born and died in Siena; mostly active in Siena and its region.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duccio",
+          "excerpt": "It is known that he was born and died in the city of Siena, and was also mostly active in the surrounding region of Tuscany."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Duccio",
+          "excerpt": "Although Duccio was active from 1268 to about 1311"
+        }
+      ],
+      "notes": "Sienese records leave multi-year gaps; absences may not be documented.",
+      "episode_id": "duccio-001",
+      "artist_id": "duccio"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Speculated journey to Paris during gaps in the Sienese records.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duccio",
+          "excerpt": "scholars speculate he may have traveled to Paris, Assisi and Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "duccio-002",
+      "artist_id": "duccio"
+    },
+    {
+      "place_id": "assisi",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Speculated visit to Assisi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duccio",
+          "excerpt": "scholars speculate he may have traveled to Paris, Assisi and Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "duccio-003",
+      "artist_id": "duccio"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Speculated visit to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duccio",
+          "excerpt": "scholars speculate he may have traveled to Paris, Assisi and Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "duccio-004",
+      "artist_id": "duccio"
+    },
+    {
+      "place_id": "constantinople",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Hypothesised training with a Byzantine master in Constantinople.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duccio",
+          "excerpt": "others think that maybe he had actually traveled to Constantinople himself"
+        }
+      ],
+      "notes": "",
+      "episode_id": "duccio-005",
+      "artist_id": "duccio"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "florence",
+      "year": 1285,
+      "kind": "commission",
+      "description": "Rucellai Madonna commissioned for Santa Maria Novella, Florence.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duccio",
+          "excerpt": "commissioned in April 1285 by the Compagnia del Laudesi di Maria Vergine for a chapel in Santa Maria Novella"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

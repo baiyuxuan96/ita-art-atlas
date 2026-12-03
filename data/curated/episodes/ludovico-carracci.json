@@ -1,0 +1,42 @@
+{
+  "artist_id": "ludovico-carracci",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Apprenticed to Prospero Fontana in Bologna and travelled to Florence, Parma and Venice before returning home (undated in the cited text).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1582,
+      "end_year": 1619,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Remained in Bologna leading the Carracci academy; died there.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ludovico_Carracci",
+          "excerpt": "While Ludovico remained in Bologna"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ludovico_Carracci",
+          "excerpt": "He died in Bologna in 1619."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Annibale_Carracci",
+          "excerpt": "In 1582, the Annibale, Agostino, and Ludovico opened a painters' studio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ludovico-carracci-001",
+      "artist_id": "ludovico-carracci"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

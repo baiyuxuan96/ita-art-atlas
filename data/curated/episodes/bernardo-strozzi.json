@@ -1,0 +1,84 @@
+{
+  "artist_id": "bernardo-strozzi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1598,
+      "end_year": 1630,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Trained in Genoa (with Pietro Sorri, in Genoa 1596-1598); Capuchin friar; left the monastery c. 1608 but remained a Genoese painter.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Strozzi",
+          "excerpt": "He subsequently joined the workshop of Pietro Sorri, an innovative Sienese painter residing in Genoa from 1596 to 1598."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardo-strozzi-001",
+      "artist_id": "bernardo-strozzi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1625,
+      "end_year": 1625,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Believed to have resided in Rome from April to July 1625, summoned by his order.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Strozzi",
+          "excerpt": "It is believed that from the end of April until the end of July 1625 he resided in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardo-strozzi-002",
+      "artist_id": "bernardo-strozzi"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1632,
+      "end_year": 1644,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Re-emerged in Venice, where he was allowed to work and live; died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Strozzi",
+          "excerpt": "By 1632-1633 the artist had reemerged in Venice where he had been allowed to work and live."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Strozzi",
+          "excerpt": "The artist died in Venice in 1644."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardo-strozzi-003",
+      "artist_id": "bernardo-strozzi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

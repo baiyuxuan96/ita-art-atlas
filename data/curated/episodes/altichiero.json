@@ -1,0 +1,103 @@
+{
+  "artist_id": "altichiero",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1364,
+      "end_year": 1364,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoes (lost) in Cansignorio della Scala's great hall.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Altichiero",
+          "excerpt": "Nel 1364 affrescò nella Sala Grande di Cansignorio della Scala, a Verona"
+        }
+      ],
+      "notes": "Dated by the source although the first document naming him is of 1369.",
+      "episode_id": "altichiero-001",
+      "artist_id": "altichiero"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1369,
+      "end_year": 1369,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "confirmed",
+      "description": "First document: contract with the friars of Sant'Anastasia.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Altichiero",
+          "excerpt": "Il primo documento a parlare di Altichiero è del 2 marzo 1369"
+        }
+      ],
+      "notes": "",
+      "episode_id": "altichiero-002",
+      "artist_id": "altichiero"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1376,
+      "end_year": 1379,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Frescoes of the San Giacomo chapel, Basilica of Sant'Antonio.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Altichiero",
+          "excerpt": "Affreschi della cappella di San Giacomo, nella basilica del Santo a Padova, raffiguranti le Storie di San Giacomo e la Crocifissione (1376-1379)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "altichiero-003",
+      "artist_id": "altichiero"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1384,
+      "end_year": 1384,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Completed the frescoes of the Oratory of San Giorgio.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Altichiero",
+          "excerpt": "Nel 1384 Altichiero concluse un'altra grande opera, gli affreschi sulle pareti dell'oratorio di San Giorgio, sempre a Padova."
+        }
+      ],
+      "notes": "",
+      "episode_id": "altichiero-004",
+      "artist_id": "altichiero"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

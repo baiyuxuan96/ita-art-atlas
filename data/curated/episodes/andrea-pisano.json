@@ -1,0 +1,80 @@
+{
+  "artist_id": "andrea-pisano",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Vasari places his birth c. 1270; documents point to c. 1290.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "education",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Probably trained in the goldsmiths' and sculptors' workshops of Pisa.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_Pisano",
+          "excerpt": "si formò probabilmente nelle botteghe di orafi e scultori della Pisa del tempo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-pisano-001",
+      "artist_id": "andrea-pisano"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1330,
+      "end_year": 1336,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Bronze south doors of the Florence Baptistery.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_Pisano",
+          "excerpt": "La prima commissione importante fu la porta bronzea per il Battistero di Firenze (1330-1336)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-pisano-002",
+      "artist_id": "andrea-pisano"
+    },
+    {
+      "place_id": "orvieto",
+      "place_name_in_source": null,
+      "start_year": 1347,
+      "end_year": 1348,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Capomaestro of Orvieto Cathedral, where he died.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_Pisano",
+          "excerpt": "Nel 1347 Andrea venne nominato capomastro del Duomo di Orvieto, anche se non sappiamo esattamente se lasciò Pisa per stabilirsi definitivamente nella città umbra."
+        }
+      ],
+      "notes": "Whether he settled in Orvieto is not known; died there 1348 or 1349.",
+      "episode_id": "andrea-pisano-003",
+      "artist_id": "andrea-pisano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

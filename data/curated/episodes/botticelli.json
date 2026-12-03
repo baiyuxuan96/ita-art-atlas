@@ -1,0 +1,103 @@
+{
+  "artist_id": "botticelli",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1445,
+      "end_year": 1510,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Lived all his life in the same Florentine neighbourhood.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sandro_Botticelli",
+          "excerpt": "Botticelli lived all his life in the same neighbourhood of Florence"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sandro_Botticelli",
+          "excerpt": "In 1464, his father bought a house in the nearby Via Nuova (now called Via del Porcellana) in which Sandro lived from 1470 (if not earlier) until his death in 1510."
+        }
+      ],
+      "notes": "",
+      "episode_id": "botticelli-001",
+      "artist_id": "botticelli"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1474,
+      "end_year": 1474,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Months spent painting in Pisa (Camposanto project).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sandro_Botticelli",
+          "excerpt": "his only significant times elsewhere were the months he spent painting in Pisa in 1474"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sandro_Botticelli",
+          "excerpt": "At the start of 1474 Botticelli was asked by the authorities in Pisa to join the work frescoing the Camposanto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "botticelli-002",
+      "artist_id": "botticelli"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1481,
+      "end_year": 1482,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Summoned by Sixtus IV to fresco the Sistine Chapel walls.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sandro_Botticelli",
+          "excerpt": "In 1481, Pope Sixtus IV summoned Botticelli and other prominent Florentine and Umbrian artists to fresco the walls of the newly completed Sistine Chapel."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sandro_Botticelli",
+          "excerpt": "In 1482 he returned to Florence, and apart from his lost frescos for the Medici villa at Spedaletto a year or so later, no further trips away from home are recorded."
+        }
+      ],
+      "notes": "",
+      "episode_id": "botticelli-003",
+      "artist_id": "botticelli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": [
+    {
+      "place_id": "prato",
+      "reason": "Apprenticeship with Filippo Lippi (c. 1461/62-1467): the article does not state where the workshop was.",
+      "sources": [
+        {
+          "excerpt": "From around 1461 or 1462 Botticelli was apprenticed to Fra Filippo Lippi",
+          "url": "https://en.wikipedia.org/wiki/Sandro_Botticelli"
+        }
+      ]
+    }
+  ]
+}

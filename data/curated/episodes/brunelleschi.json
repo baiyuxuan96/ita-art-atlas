@@ -1,0 +1,130 @@
+{
+  "artist_id": "brunelleschi",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1402,
+      "end_year": 1404,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "Study trip to Rome's ancient ruins, probably with Donatello.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi",
+          "excerpt": "In this period (1402-1404), Brunelleschi visited Rome, almost certainly accompanied by his younger friend, the sculptor Donatello, to study its ancient ruins."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi",
+          "excerpt": "His first definitively documented stay in Rome was in 1432."
+        }
+      ],
+      "notes": "The same article states that his first definitively documented stay in Rome was in 1432; the early trip rests on biographical tradition.",
+      "episode_id": "brunelleschi-001",
+      "artist_id": "brunelleschi"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1419,
+      "end_year": 1436,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Building the dome of Florence Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi",
+          "excerpt": "Dome of the Florence Cathedral (1419-1436)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "brunelleschi-002",
+      "artist_id": "brunelleschi"
+    },
+    {
+      "place_id": "lastra-a-signa",
+      "place_name_in_source": null,
+      "start_year": 1424,
+      "end_year": 1424,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Fortification works at Lastra a Signa.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi",
+          "excerpt": "In 1424, he worked in Lastra a Signa, a village protecting the route to Pisa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "brunelleschi-003",
+      "artist_id": "brunelleschi"
+    },
+    {
+      "place_id": "staggia",
+      "place_name_in_source": null,
+      "start_year": 1431,
+      "end_year": 1431,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Works on the walls of Staggia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi",
+          "excerpt": "in 1431, in the south of Italy at the walls of the village of Staggia"
+        }
+      ],
+      "notes": "The source's 'south of Italy' is imprecise: Staggia is in Tuscany (near Siena).",
+      "episode_id": "brunelleschi-004",
+      "artist_id": "brunelleschi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1432,
+      "end_year": 1432,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "First definitively documented stay in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Brunelleschi",
+          "excerpt": "His first definitively documented stay in Rome was in 1432."
+        }
+      ],
+      "notes": "",
+      "episode_id": "brunelleschi-005",
+      "artist_id": "brunelleschi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

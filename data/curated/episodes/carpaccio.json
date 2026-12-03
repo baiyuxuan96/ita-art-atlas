@@ -1,0 +1,61 @@
+{
+  "artist_id": "carpaccio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "His main Venetian cycles (St Ursula, Scuola di San Giorgio degli Schiavoni) imply long residence in Venice, but the cited text does not date it.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1486,
+      "end_year": 1486,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Still living with his father in the parish of Arcangelo Raffaele.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vittore_Carpaccio",
+          "excerpt": "Carpaccio continued to live with his father through 1486"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Vittore_Carpaccio",
+          "excerpt": "the son of Pietro Scarpaza, a Venetian furrier in the parish of Arcangelo Raffaele"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carpaccio-001",
+      "artist_id": "carpaccio"
+    },
+    {
+      "place_id": "koper",
+      "place_name_in_source": "Capo d'Istria",
+      "start_year": null,
+      "end_year": 1526,
+      "start_qualifier": null,
+      "end_qualifier": "between",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Final years in Capodistria (Koper), where he died.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vittore_Carpaccio",
+          "excerpt": "He spent his final years in Capo d'Istria, where he died between 1525 and 1526."
+        }
+      ],
+      "notes": "Start of the Koper years is not given, so the episode is not placed on the year map.",
+      "episode_id": "carpaccio-002",
+      "artist_id": "carpaccio"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

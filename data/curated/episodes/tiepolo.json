@@ -1,0 +1,161 @@
+{
+  "artist_id": "tiepolo",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1696,
+      "end_year": 1717,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Born in Venice; trained with Gregorio Lazzarini until joining the painters' guild.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Tiepolo",
+          "excerpt": "He probably left Lazzarini's studio in 1717, the year he was received into the Fraglia or guild of painters."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Tiepolo",
+          "excerpt": "Born in Venice, he was the youngest of six children"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tiepolo-001",
+      "artist_id": "tiepolo"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1717,
+      "end_year": 1750,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Venetian career (Scuola Grande dei Carmini 1740-1747, Scalzi ceiling 1743-1744).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Tiepolo",
+          "excerpt": "for the Scuola Grande dei Carmini (1740-1747), in Cannaregio"
+        }
+      ],
+      "notes": "Residence inferred from a continuous series of Venetian commissions; absences for work elsewhere are not all recorded.",
+      "episode_id": "tiepolo-002",
+      "artist_id": "tiepolo"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1740,
+      "end_year": 1740,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "inferred",
+      "description": "Ceiling fresco in Palazzo Clerici, Milan.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Tiepolo",
+          "excerpt": "Palazzo Clerici, Milan (1740)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tiepolo-003",
+      "artist_id": "tiepolo"
+    },
+    {
+      "place_id": "wurzburg",
+      "place_name_in_source": null,
+      "start_year": 1750,
+      "end_year": 1753,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Frescoes in the Würzburg Residenz for Prince-Bishop Greiffenclau.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Tiepolo",
+          "excerpt": "he traveled to Würzburg where he arrived in November 1750"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Tiepolo",
+          "excerpt": "He remained there for three years during which he executed ceiling paintings in the New Residenz palace"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tiepolo-004",
+      "artist_id": "tiepolo"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1753,
+      "end_year": 1761,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Venice and the Veneto.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Tiepolo",
+          "excerpt": "Tiepolo returned to Venice in 1753."
+        }
+      ],
+      "notes": "",
+      "episode_id": "tiepolo-005",
+      "artist_id": "tiepolo"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1761,
+      "end_year": 1770,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Commissioned by Charles III for the Royal Palace throne room; died in Madrid.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Tiepolo",
+          "excerpt": "In 1761, King Charles III of Spain commissioned Tiepolo to create a ceiling fresco to decorate the throne room of the Royal Palace of Madrid."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Tiepolo",
+          "excerpt": "Tiepolo died in Madrid on 27 March 1770."
+        }
+      ],
+      "notes": "The cited text does not give his arrival date in Madrid.",
+      "episode_id": "tiepolo-006",
+      "artist_id": "tiepolo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,149 @@
+{
+  "artist_id": "correggio",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1503,
+      "end_year": 1505,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Apprenticed to Francesco Bianchi Ferrari.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_da_Correggio",
+          "excerpt": "In 1503-1505, he was apprenticed to Francesco Bianchi Ferrara in Modena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "correggio-001",
+      "artist_id": "correggio"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1506,
+      "end_year": 1506,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Trip to Mantua.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_da_Correggio",
+          "excerpt": "After a trip to Mantua in 1506, he returned to Correggio, where he stayed until 1510."
+        }
+      ],
+      "notes": "",
+      "episode_id": "correggio-002",
+      "artist_id": "correggio"
+    },
+    {
+      "place_id": "correggio-town",
+      "place_name_in_source": null,
+      "start_year": 1506,
+      "end_year": 1510,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Correggio.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_da_Correggio",
+          "excerpt": "he returned to Correggio, where he stayed until 1510."
+        }
+      ],
+      "notes": "",
+      "episode_id": "correggio-003",
+      "artist_id": "correggio"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1514,
+      "end_year": 1514,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Probably finished three tondos for Sant'Andrea.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_da_Correggio",
+          "excerpt": "In 1514, he probably finished three tondos for the entrance of the church of Sant'Andrea in Mantua"
+        }
+      ],
+      "notes": "",
+      "episode_id": "correggio-004",
+      "artist_id": "correggio"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1516,
+      "end_year": 1530,
+      "start_qualifier": "by",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Parma for most of his career (Camera di San Paolo, cathedral and San Giovanni domes).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_da_Correggio",
+          "excerpt": "By 1516, Correggio was in Parma, where he spent most of the remainder of his career."
+        }
+      ],
+      "notes": "End not dated; he returned to his home town 'in later years'.",
+      "episode_id": "correggio-005",
+      "artist_id": "correggio"
+    },
+    {
+      "place_id": "correggio-town",
+      "place_name_in_source": null,
+      "start_year": 1530,
+      "end_year": 1534,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to his home town, where he died suddenly.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_da_Correggio",
+          "excerpt": "Returning to his home town in later years, Correggio died there suddenly on 5 March 1534."
+        }
+      ],
+      "notes": "",
+      "episode_id": "correggio-006",
+      "artist_id": "correggio"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

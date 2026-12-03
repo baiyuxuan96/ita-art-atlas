@@ -1,0 +1,74 @@
+{
+  "artist_id": "gentile-bellini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1466,
+      "end_year": 1507,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Venetian career: Scuola Grande di San Marco (from 1466); official portraitist of the doges (1474).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Gentile_Bellini",
+          "excerpt": "Dal 1466 proseguì la decorazione della Scuola Grande di San Marco"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Gentile_Bellini",
+          "excerpt": "Nel 1474 è nominato ritrattista ufficiale dei dogi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gentile-bellini-001",
+      "artist_id": "gentile-bellini"
+    },
+    {
+      "place_id": "constantinople",
+      "place_name_in_source": null,
+      "start_year": 1479,
+      "end_year": 1480,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Sent by the Venetian government to the court of Mehmed II.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gentile_Bellini",
+          "excerpt": "In 1479, he was sent to Constantinople by the Venetian government when the Ottoman Sultan Mehmed II requested an artist; he returned the next year."
+        }
+      ],
+      "notes": "",
+      "episode_id": "gentile-bellini-002",
+      "artist_id": "gentile-bellini"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "padua",
+      "year": 1460,
+      "kind": "commission",
+      "description": "Altarpiece for the Gattamelata chapel, Basilica del Santo (with Jacopo and Giovanni).",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Gentile_Bellini",
+          "excerpt": "Nel 1460 col padre e col fratello Giovanni, Gentile dipinse la pala per la cappella del Gattamelata"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

@@ -1,0 +1,126 @@
+{
+  "artist_id": "honthorst",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born in Utrecht: foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": "Italy",
+      "start_year": 1616,
+      "end_year": 1620,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Italy (Rome), first recorded in 1616; known as 'Gherardo delle Notti'.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gerard_van_Honthorst",
+          "excerpt": "Honthorst went to Italy, where he is first recorded in 1616."
+        }
+      ],
+      "notes": "Source says 'Italy'; his Italian patrons were Roman.",
+      "episode_id": "honthorst-001",
+      "artist_id": "honthorst"
+    },
+    {
+      "place_id": "utrecht",
+      "place_name_in_source": null,
+      "start_year": 1620,
+      "end_year": 1628,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Utrecht; president of the Guild of St Luke (1623).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gerard_van_Honthorst",
+          "excerpt": "Honthorst returned to Utrecht in 1620"
+        }
+      ],
+      "notes": "",
+      "episode_id": "honthorst-002",
+      "artist_id": "honthorst"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": "England",
+      "start_year": 1628,
+      "end_year": 1628,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Invited to England by Charles I.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gerard_van_Honthorst",
+          "excerpt": "who invited him to England in 1628"
+        }
+      ],
+      "notes": "",
+      "episode_id": "honthorst-003",
+      "artist_id": "honthorst"
+    },
+    {
+      "place_id": "berlin",
+      "place_name_in_source": null,
+      "start_year": 1646,
+      "end_year": 1646,
+      "start_qualifier": "exact",
+      "end_qualifier": "at_least",
+      "event_type": "appointment",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Court painter to Louise-Henriette of Brandenburg.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gerard_van_Honthorst",
+          "excerpt": "In 1646 he went to Berlin, where he became court painter to Louise-Henriette"
+        }
+      ],
+      "notes": "",
+      "episode_id": "honthorst-004",
+      "artist_id": "honthorst"
+    },
+    {
+      "place_id": "utrecht",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "Returned to Utrecht (dated 1664 in the article, after his recorded death in 1656).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gerard_van_Honthorst",
+          "excerpt": "He returned to Utrecht in 1664."
+        }
+      ],
+      "notes": "Internal contradiction: the article dates his return to 1664, but he died in 1656 (Wikidata, and the same article's 'before 1656'). Kept as disputed; not mappable as a range.",
+      "episode_id": "honthorst-005",
+      "artist_id": "honthorst"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

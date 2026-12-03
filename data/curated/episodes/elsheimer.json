@@ -1,0 +1,87 @@
+{
+  "artist_id": "elsheimer",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born in Frankfurt: foreign-born, category B.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "munich",
+      "place_name_in_source": null,
+      "start_year": 1598,
+      "end_year": 1598,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Documented in Munich on the way to Italy.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adam_Elsheimer",
+          "excerpt": "he travelled to Italy via Munich, where he was documented in 1598."
+        }
+      ],
+      "notes": "",
+      "episode_id": "elsheimer-001",
+      "artist_id": "elsheimer"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1598,
+      "end_year": 1600,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Undocumented stay in Venice, probably assisting Rottenhammer.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adam_Elsheimer",
+          "excerpt": "His stay in Venice is undocumented, but the influence on his style is clear."
+        }
+      ],
+      "notes": "",
+      "episode_id": "elsheimer-002",
+      "artist_id": "elsheimer"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1600,
+      "end_year": 1610,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Arrived in Rome early 1600; Accademia di San Luca (1606); died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adam_Elsheimer",
+          "excerpt": "In early 1600, Elsheimer arrived in Rome"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Adam_Elsheimer",
+          "excerpt": "He was admitted to the Accademia di San Luca, the Roman painters' Guild, in 1606"
+        },
+        {
+          "wikidata_property": "P20"
+        }
+      ],
+      "notes": "",
+      "episode_id": "elsheimer-003",
+      "artist_id": "elsheimer"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

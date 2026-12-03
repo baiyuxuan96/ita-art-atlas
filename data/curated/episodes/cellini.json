@@ -1,0 +1,276 @@
+{
+  "artist_id": "cellini",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Many Cellini episodes are known only from his autobiography and are undated in the cited article; they are listed but not placed on the year map.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Banished from Florence for six months; worked for a goldsmith in Siena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "He was banished for six months and lived in Siena, where he worked for a goldsmith named Fracastoro"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cellini-001",
+      "artist_id": "cellini"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "education",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Improved as musician and goldsmith in Bologna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "From Siena he moved to Bologna, where he became a more accomplished cornett and flute player"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cellini-002",
+      "artist_id": "cellini"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1519,
+      "end_year": 1519,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Rome aged nineteen.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "he moved to Rome, at the age of nineteen."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cellini-003",
+      "artist_id": "cellini"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1527,
+      "end_year": 1527,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Rome during the imperial attack (Sack of Rome), by his own account.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "In the attack on Rome by the imperial forces of Charles V"
+        }
+      ],
+      "notes": "Detail relies on Cellini's autobiography.",
+      "episode_id": "cellini-004",
+      "artist_id": "cellini"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "At the court of the Duke of Mantua.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "From Florence, he went to the court of the duke of Mantua, and then back to Florence."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cellini-005",
+      "artist_id": "cellini"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Fled to Naples after wounding a notary.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "Cellini fled to Naples to shelter from the consequences of an affray"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cellini-006",
+      "artist_id": "cellini"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1539,
+      "end_year": 1539,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Imprisoned (on an apparently false embezzlement charge).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "While imprisoned in 1539"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cellini-007",
+      "artist_id": "cellini"
+    },
+    {
+      "place_id": "fontainebleau",
+      "place_name_in_source": null,
+      "start_year": 1540,
+      "end_year": 1545,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked at the court of Francis I at Fontainebleau and Paris.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "Cellini then worked at the court of Francis I at Fontainebleau and Paris."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "Upon his return from France to his hometown Florence in 1545"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cellini-008",
+      "artist_id": "cellini"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1540,
+      "end_year": 1545,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked at the court of Francis I at Fontainebleau and Paris.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "Cellini then worked at the court of Francis I at Fontainebleau and Paris."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "having an illegitimate daughter in 1544 with one of them while living in France"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cellini-009",
+      "artist_id": "cellini"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1545,
+      "end_year": 1571,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Returned to Florence (Perseus for Cosimo I); died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "Upon his return from France to his hometown Florence in 1545"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "He died in Florence on 13 February 1571"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cellini-010",
+      "artist_id": "cellini"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1548,
+      "end_year": 1548,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Fled temporarily to Venice after an accusation.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Benvenuto_Cellini",
+          "excerpt": "he temporarily fled to seek shelter in Venice"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cellini-011",
+      "artist_id": "cellini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

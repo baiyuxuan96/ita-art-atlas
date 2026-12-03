@@ -1,0 +1,126 @@
+{
+  "artist_id": "gossaert",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "Born at Maubeuge (Hainaut, today France): foreign-born, category B. His Italian stay was short but made him a pioneer of 'Romanism'.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "antwerp",
+      "place_name_in_source": null,
+      "start_year": 1503,
+      "end_year": 1508,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Registered in the Antwerp Guild of St Luke.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jan_Gossaert",
+          "excerpt": "He is registered in the Antwerp Guild of Saint Luke in 1503."
+        }
+      ],
+      "notes": "",
+      "episode_id": "gossaert-001",
+      "artist_id": "gossaert"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1509,
+      "end_year": 1509,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Embassy of Philip of Burgundy to Julius II: arrived 14 January 1509, back at The Hague by 28 June.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jan_Gossaert",
+          "excerpt": "Philip's party, very likely including Gossaert, left the Netherlands in October 1508, arrived in Rome on 14 January 1509, and was back at The Hague by 28 June 1509."
+        }
+      ],
+      "notes": "His presence in the party is 'very likely', not documented.",
+      "episode_id": "gossaert-002",
+      "artist_id": "gossaert"
+    },
+    {
+      "place_id": "middelburg",
+      "place_name_in_source": null,
+      "start_year": 1509,
+      "end_year": 1517,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "confirmed",
+      "description": "Registered resident of Middelburg.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jan_Gossaert",
+          "excerpt": "In 1509-17 Gossaert was registered as a resident of Middelburg."
+        }
+      ],
+      "notes": "",
+      "episode_id": "gossaert-003",
+      "artist_id": "gossaert"
+    },
+    {
+      "place_id": "wijk-bij-duurstede",
+      "place_name_in_source": null,
+      "start_year": 1517,
+      "end_year": 1524,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "With Philip of Burgundy, Bishop of Utrecht, at Duurstede Castle.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jan_Gossaert",
+          "excerpt": "settled at Duurstede Castle, in 1517, he was accompanied by Gossaert"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gossaert-004",
+      "artist_id": "gossaert"
+    },
+    {
+      "place_id": "middelburg",
+      "place_name_in_source": null,
+      "start_year": 1524,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Court painter to Adolf of Burgundy.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jan_Gossaert",
+          "excerpt": "From 1524 onwards he returned to Middelburg as court painter to Adolf of Burgundy"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gossaert-005",
+      "artist_id": "gossaert"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

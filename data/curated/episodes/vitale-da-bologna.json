@@ -1,0 +1,111 @@
+{
+  "artist_id": "vitale-da-bologna",
+  "curated": "2026-12-03",
+  "last_modified": "2026-12-03",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1330,
+      "end_year": 1359,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Active mainly in Bologna: first attested 1330, still recorded in 1359.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Vitale_da_Bologna",
+          "excerpt": "La sua prima attestazione come pittore è del 1330"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Vitale_da_Bologna",
+          "excerpt": "Attivo soprattutto a Bologna"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Vitale_da_Bologna",
+          "excerpt": "nel 1359 è ancora citato in un atto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vitale-da-bologna-001",
+      "artist_id": "vitale-da-bologna"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1339,
+      "end_year": 1340,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "inferred",
+      "description": "Stories of St Maurelius, from Santo Stefano in Ferrara (fresco).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Vitale_da_Bologna",
+          "excerpt": "Storie di San Maurelio (1339-1340), Ferrara"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vitale-da-bologna-002",
+      "artist_id": "vitale-da-bologna"
+    },
+    {
+      "place_id": "udine",
+      "place_name_in_source": null,
+      "start_year": 1348,
+      "end_year": 1349,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "confirmed",
+      "description": "Attested in Udine.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Vitale_da_Bologna",
+          "excerpt": "lavorò anche a Udine, dove è attestato tra il 1348 e il 1349"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vitale-da-bologna-003",
+      "artist_id": "vitale-da-bologna"
+    },
+    {
+      "place_id": "pomposa",
+      "place_name_in_source": null,
+      "start_year": 1351,
+      "end_year": 1351,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Worked at Pomposa Abbey.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Vitale_da_Bologna",
+          "excerpt": "e a Pomposa nel 1351"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vitale-da-bologna-004",
+      "artist_id": "vitale-da-bologna"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}
