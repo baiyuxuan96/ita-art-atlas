@@ -1,0 +1,405 @@
+{
+  "artist_id": "ferramolino",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Killed at the siege of Mahdia (Tunisia) on 18 August 1550; the Mahdia death point comes from Wikidata. His proposals for Termini (1546) are designs, not a documented stay.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1529,
+      "end_year": 1529,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Oversaw the construction of artillery at the Venetian Arsenal.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Ferramolino",
+          "excerpt": "In 1529 he oversaw the construction of artillery at the Venetian Arsenal."
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferramolino-001",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "koroni",
+      "place_name_in_source": null,
+      "start_year": 1533,
+      "end_year": 1533,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Hired by Charles V and sent to Coron (Koroni), conquered by Andrea Doria; worked on its defences.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Ferramolino",
+          "excerpt": "The following year he was hired by Holy Roman Emperor Charles V and sent to Coron"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "è sicura una sua presenza nella località"
+        }
+      ],
+      "notes": "Treccani (after Maggiorotti) says he may already have taken part in the capture in 1532; his presence is certain.",
+      "episode_id": "ferramolino-002",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1533,
+      "end_year": 1533,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Kept in Messina by the viceroy on his return from Coron (letter of 13 November 1533) to inspect the fortifications of Syracuse, Milazzo and Augusta.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "il Gonzaga dichiarava di trattenere in quella stessa città il F., di ritorno da Corone"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferramolino-003",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "augusta",
+      "place_name_in_source": null,
+      "start_year": 1534,
+      "end_year": 1535,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Restored the castle of Augusta.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "Tra il 1534 e il 1535 il F. fu impegnato nel ripristino dei castello di Augusta"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferramolino-004",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "trapani",
+      "place_name_in_source": null,
+      "start_year": 1534,
+      "end_year": 1535,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Works on the Torre Colombaria and the fortress at San Salvatore on the port of Trapani.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "alla torre Colombaria e alla fortezza innalzata nel monastero di S. Salvatore, ambedue situate sul porto di Trapani"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferramolino-005",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "milazzo",
+      "place_name_in_source": null,
+      "start_year": 1534,
+      "end_year": 1535,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Went to Milazzo and worked on its walls.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "infine si recò a Milazzo, posta in posizione strategica rispetto a un eventuale attacco al porto di Messina, e intervenne sulle sue mura."
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferramolino-006",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "tunis",
+      "place_name_in_source": null,
+      "start_year": 1535,
+      "end_year": 1540,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Present at the conquest of Tunis (1535); designed the improvements to La Goletta, a works site he left to others in 1540 after frequent absences.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Ferramolino",
+          "excerpt": "Ferramolino was also present at the conquest of Tunis in 1535."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "Il 16 giugno l'armata reale, di cui faceva parte anche il F., giunse davanti alle rovine di Cartagine"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "tanto che nel 1540 abbandonò definitivamente in mani diverse il proseguimento dei lavori alla Goletta"
+        }
+      ],
+      "notes": "La Goletta (La Goulette), the fortress at the mouth of the port, is mapped at Tunis.",
+      "episode_id": "ferramolino-007",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1536,
+      "end_year": 1546,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Sent by Charles V to review the fortifications of Messina and Sicily (1536); fortification works began 1537; Messina was probably his residence, since most of his letters come from there.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "A Messina, dove verosimilmente risiedeva dato che da qui proviene la maggior parte della sua corrispondenza"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Ferramolino",
+          "excerpt": "In 1536, Charles V sent him to review the fortifications of Messina and the rest of Sicily."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Ferramolino",
+          "excerpt": "Forte Gonzaga (1540), uno dei pochi resti delle opere progettate da Ferramolino a Messina, città dove aveva stabilito la residenza."
+        }
+      ],
+      "notes": "End year: Ferrante Gonzaga left Sicily in April 1546; the sources give no end date for the Messina residence.",
+      "episode_id": "ferramolino-008",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1536,
+      "end_year": 1536,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Went to Palermo, where his orders for the city's bastions are dated 20 October 1536.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1536 il F. si recò a Palermo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferramolino-009",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "herceg-novi",
+      "place_name_in_source": null,
+      "start_year": 1538,
+      "end_year": 1538,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Called to Dalmatia to design a new fort at Castelnuovo (Herceg Novi); a short stay.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1538 fu chiamato in Dalmazia a progettare, dopo la caduta della dominazione turca, un nuovo forte più vicino all'acqua"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferramolino-010",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "dubrovnik",
+      "place_name_in_source": null,
+      "start_year": 1538,
+      "end_year": 1538,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Called to Ragusa (Dubrovnik) to work on its fortifications (Revelin fortress, new bastions).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Ferramolino",
+          "excerpt": "In 1538, Ferramolino went to the Republic of Ragusa (modern Dubrovnik, Croatia) and designed the Revelin Fortress."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "quasi subito venne chiamato nella vicina Ragusa (Dubrovnik)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferramolino-011",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "annaba",
+      "place_name_in_source": null,
+      "start_year": 1539,
+      "end_year": 1539,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Inspected the fortifications of Bona (Annaba) in Algeria.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1539 il F. si recò ad ispezionare Bona in Algeria"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferramolino-012",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "birgu",
+      "place_name_in_source": null,
+      "start_year": 1540,
+      "end_year": 1540,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Sent to Malta by the Order of St John; raised Fort St Angelo and deepened its ditch at Birgu.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Ferramolino",
+          "excerpt": "In 1540, he was sent to Malta, which was ruled by the Order of Saint John."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "Qui intervenne in Castel Sant'Angelo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferramolino-013",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "catania",
+      "place_name_in_source": null,
+      "start_year": 1540,
+      "end_year": 1549,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "In the 1540s worked mainly on the fortifications of Catania and Syracuse.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "In Sicilia si occupò soprattutto delle fortificazioni di Catania e di Siracusa."
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferramolino-014",
+      "artist_id": "ferramolino"
+    },
+    {
+      "place_id": "syracuse",
+      "place_name_in_source": null,
+      "start_year": 1540,
+      "end_year": 1549,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "In the 1540s worked mainly on the fortifications of Catania and Syracuse (slowed by the 1542 earthquake).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "In Sicilia si occupò soprattutto delle fortificazioni di Catania e di Siracusa."
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferramolino-015",
+      "artist_id": "ferramolino"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": [
+    {
+      "place_id": "mantua",
+      "reason": "Service for Federico Gonzaga in Mantua is only a hypothesis ('a Mantova od altrove'), undated.",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-ferramolino_(Dizionario-Biografico)/",
+          "excerpt": "possa essere stato agli ordini o alle dipendenze di Federico Gonzaga a Mantova od altrove"
+        }
+      ]
+    },
+    {
+      "place_id": null,
+      "reason": "Hungary (1532) and journeys to Spain in the 1540s name only a country or region.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Ferramolino",
+          "excerpt": "In 1532, he fought for Ferdinand of Habsburg against the Ottomans in the Little War in Hungary."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "artist_id": "giovanni-da-milano",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Italian Wikipedia gives his birthplace as Caversaccio (near Como); the 1346 document calls him 'de Commo'.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1346,
+      "end_year": 1366,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Florence by 17 October 1346, listed among foreign painters; enrolled in the Arte dei Medici e Speziali (1363) and granted Florentine citizenship (1366).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_da_Milano",
+          "excerpt": "the earliest documentation shows Giovanni in Florence on October 17, 1346"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-da-milano_(Dizionario-Biografico)/",
+          "excerpt": "A Firenze dovette rimanere per gran parte della sua vita: qui si iscrisse all'arte dei medici e speziali nel 1363 e giunse ad assumerne la cittadinanza nel 1366."
+        }
+      ],
+      "notes": "Italian Wikipedia dates the guild enrolment 1362-63.",
+      "episode_id": "giovanni-da-milano-001",
+      "artist_id": "giovanni-da-milano"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1369,
+      "end_year": 1369,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Called to Rome by Pope Urban V to paint in the Vatican with Giottino and the Gaddi brothers.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-da-milano_(Dizionario-Biografico)/",
+          "excerpt": "ove fu chiamato nel 1369 da papa Urbano V a dipingere in Vaticano"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_da_Milano",
+          "excerpt": "The latest extent documentation of Giovanni's career comes in 1369, when he is known to be working in Rome for Pope Urban V"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-da-milano-002",
+      "artist_id": "giovanni-da-milano"
+    },
+    {
+      "place_id": "montecassino",
+      "place_name_in_source": null,
+      "start_year": 1375,
+      "end_year": 1375,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "disputed",
+      "description": "A painter 'Giovanni de Comes' recorded at the rebuilding of Montecassino in 1375 may be him.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-da-milano_(Dizionario-Biografico)/",
+          "excerpt": "resta incerto il riferimento a lui di una notizia documentaria relativa a lavori di ricostruzione dell'abbazia di Montecassino nel 1375"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-da-milano-003",
+      "artist_id": "giovanni-da-milano"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "prato",
+      "year": 1354,
+      "kind": "artwork",
+      "description": "Signed polyptych for the Spedale della Misericordia, Prato.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_da_Milano",
+          "excerpt": "A Prato eseguì per lo Spedale della Misericordia il grandioso polittico firmato nel 1354."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

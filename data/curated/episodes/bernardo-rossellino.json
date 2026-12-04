@@ -1,0 +1,232 @@
+{
+  "artist_id": "bernardo-rossellino",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1420,
+      "end_year": 1420,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Apprenticed to a sculptor in Florence by 1420 (put to a stone-cutter's workshop aged seven, according to a document of 1457).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Rossellino",
+          "excerpt": "By 1420, Bernardo was certainly down in Florence and apprenticed to one of that city's better-known sculptors"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/gamberelli-bernardo-detto-bernardo-rossellino_(Dizionario-Biografico)/",
+          "excerpt": "Secondo un documento del 1457, all'età di sette anni il G. fu messo a bottega"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardo-rossellino-001",
+      "artist_id": "bernardo-rossellino"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1433,
+      "end_year": 1433,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "Payments to a 'magister Bernardus architectus' for work in the Vatican palace (June-November 1433) suggest a stay in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/gamberelli-bernardo-detto-bernardo-rossellino_(Dizionario-Biografico)/",
+          "excerpt": "è stato ipotizzato un soggiorno a Roma del G. fra giugno e novembre del 1433"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardo-rossellino-002",
+      "artist_id": "bernardo-rossellino"
+    },
+    {
+      "place_id": "arezzo",
+      "place_name_in_source": null,
+      "start_year": 1433,
+      "end_year": 1434,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Completed the façade of the Misericordia in Arezzo (commissioned April 1433; final payment July 1434).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Rossellino",
+          "excerpt": "In 1433, Bernardo is recorded as being in Arezzo, employed by the Fraternita di Santa Maria della Misericordia to complete the facade"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/gamberelli-bernardo-detto-bernardo-rossellino_(Dizionario-Biografico)/",
+          "excerpt": "Al 23 luglio 1434 risale il pagamento conclusivo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardo-rossellino-003",
+      "artist_id": "bernardo-rossellino"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1435,
+      "end_year": 1451,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Rented a workshop in Florence (November 1435); Aranci cloister of the Badia; bought a house near Santa Croce in 1439.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Rossellino",
+          "excerpt": "Bernardo Rossellino was back in Florence in 1436 to establish his own workshop"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Bernardo_Rossellino",
+          "excerpt": "nel 1439 acquistò una casa in Santa Croce, stabilendosi a Firenze"
+        }
+      ],
+      "notes": "Treccani dates the workshop rental to 1 November 1435.",
+      "episode_id": "bernardo-rossellino-004",
+      "artist_id": "bernardo-rossellino"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1451,
+      "end_year": 1455,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Salaried 'ingegnere di palazzo' to Pope Nicholas V (paid to December 1453); the Roman stay probably lasted to 1455.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Rossellino",
+          "excerpt": "Bernardo's career took an important turn when he traveled to Rome in 1451"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/gamberelli-bernardo-detto-bernardo-rossellino_(Dizionario-Biografico)/",
+          "excerpt": "soggiorno romano, che probabilmente si prolungò almeno fino al 1455"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardo-rossellino-005",
+      "artist_id": "bernardo-rossellino"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1452,
+      "end_year": 1452,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Signed in person a new contract of 27 January 1452 (Bruni tomb tabernacle), so returned briefly to Florence after leaving for Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/gamberelli-bernardo-detto-bernardo-rossellino_(Dizionario-Biografico)/",
+          "excerpt": "il contratto fu siglato personalmente dal G., che quindi, dopo la partenza per Roma, fece ritorno a Firenze per un breve peri"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardo-rossellino-006",
+      "artist_id": "bernardo-rossellino"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1457,
+      "end_year": 1464,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Certainly back in Florence by February 1457 (probably late 1455); capomaestro of the cathedral 1461; died there in September 1464.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/gamberelli-bernardo-detto-bernardo-rossellino_(Dizionario-Biografico)/",
+          "excerpt": "Le prime notizie che attestano con certezza la presenza del G. a Firenze sono del febbraio 1457."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Rossellino",
+          "excerpt": "Bernardo died in Florence on 23 September 1464."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardo-rossellino-007",
+      "artist_id": "bernardo-rossellino"
+    },
+    {
+      "place_id": "pienza",
+      "place_name_in_source": null,
+      "start_year": 1459,
+      "end_year": 1464,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Rebuilt Corsignano as Pienza for Pius II: Piccolomini palace, cathedral and piazza.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardo_Rossellino",
+          "excerpt": "the extraordinary project he undertook for Pope Pius II at Pienza between 1459 and 1464"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/gamberelli-bernardo-detto-bernardo-rossellino_(Dizionario-Biografico)/",
+          "excerpt": "mentre era impegnato a Pienza"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardo-rossellino-008",
+      "artist_id": "bernardo-rossellino"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "siena",
+      "year": 1446,
+      "kind": "commission",
+      "description": "Portal of the Sala del Concistoro, Palazzo Pubblico, Siena.",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/gamberelli-bernardo-detto-bernardo-rossellino_(Dizionario-Biografico)/",
+          "excerpt": "La prima commissione di grande prestigio, risalente al 1446, fu il portale della sala del Concistoro nel palazzo pubblico di Siena."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

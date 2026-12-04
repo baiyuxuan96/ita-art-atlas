@@ -6511,6 +6511,618 @@
           "name": "Spanish Monarchy (Crown of Castile)"
         }
       ]
+    },
+    {
+      "place_id": "augusta",
+      "name": "Augusta",
+      "enwiki": "Augusta, Sicily",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "trapani",
+      "name": "Trapani",
+      "enwiki": "Trapani",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "milazzo",
+      "name": "Milazzo",
+      "enwiki": "Milazzo",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "catania",
+      "name": "Catania",
+      "enwiki": "Catania",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "ragusa-sicily",
+      "name": "Ragusa (Sicily)",
+      "enwiki": "Ragusa, Sicily",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "piana-degli-albanesi",
+      "name": "Piana degli Albanesi",
+      "enwiki": "Piana degli Albanesi",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1488,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "tunis",
+      "name": "Tunis",
+      "enwiki": "Tunis",
+      "aliases": [
+        "La Goletta",
+        "Tunisi"
+      ],
+      "modern_country": "Tunisia",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1228,
+          "name": "Zirid / Almohad Ifriqiya"
+        },
+        {
+          "start": 1229,
+          "end": 1573,
+          "name": "Hafsid Sultanate (Spanish protectorate 1535-1574)"
+        },
+        {
+          "start": 1574,
+          "end": 1799,
+          "name": "Ottoman Tunisia"
+        }
+      ]
+    },
+    {
+      "place_id": "koroni",
+      "name": "Koroni",
+      "enwiki": "Koroni",
+      "aliases": [
+        "Coron",
+        "Corone"
+      ],
+      "modern_country": "Greece",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1205,
+          "name": "Byzantine Empire"
+        },
+        {
+          "start": 1206,
+          "end": 1500,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1501,
+          "end": 1531,
+          "name": "Ottoman Empire"
+        },
+        {
+          "start": 1532,
+          "end": 1533,
+          "name": "Spanish Habsburg occupation"
+        },
+        {
+          "start": 1534,
+          "end": 1684,
+          "name": "Ottoman Empire"
+        },
+        {
+          "start": 1685,
+          "end": 1714,
+          "name": "Republic of Venice (Kingdom of the Morea)"
+        },
+        {
+          "start": 1715,
+          "end": 1799,
+          "name": "Ottoman Empire"
+        }
+      ]
+    },
+    {
+      "place_id": "herceg-novi",
+      "name": "Herceg Novi",
+      "enwiki": "Herceg Novi",
+      "aliases": [
+        "Castelnuovo"
+      ],
+      "modern_country": "Montenegro",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1381,
+          "name": "Serbian / Zetan lands"
+        },
+        {
+          "start": 1382,
+          "end": 1481,
+          "name": "Kingdom of Bosnia / Duchy of Saint Sava"
+        },
+        {
+          "start": 1482,
+          "end": 1537,
+          "name": "Ottoman Empire"
+        },
+        {
+          "start": 1538,
+          "end": 1539,
+          "name": "Spanish Habsburg (Holy League)"
+        },
+        {
+          "start": 1540,
+          "end": 1686,
+          "name": "Ottoman Empire"
+        },
+        {
+          "start": 1687,
+          "end": 1796,
+          "name": "Republic of Venice (Venetian Albania)"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg)"
+        }
+      ]
+    },
+    {
+      "place_id": "annaba",
+      "name": "Annaba",
+      "enwiki": "Annaba",
+      "aliases": [
+        "Bona",
+        "Bône"
+      ],
+      "modern_country": "Algeria",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1228,
+          "name": "Zirid / Hammadid / Almohad Ifriqiya"
+        },
+        {
+          "start": 1229,
+          "end": 1534,
+          "name": "Hafsid Sultanate"
+        },
+        {
+          "start": 1535,
+          "end": 1540,
+          "name": "Spanish Habsburg garrison"
+        },
+        {
+          "start": 1541,
+          "end": 1799,
+          "name": "Ottoman Regency of Algiers"
+        }
+      ]
+    },
+    {
+      "place_id": "birgu",
+      "name": "Birgu",
+      "enwiki": "Birgu",
+      "aliases": [
+        "Vittoriosa"
+      ],
+      "modern_country": "Malta",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1529,
+          "name": "County of Malta (Kingdom of Sicily)"
+        },
+        {
+          "start": 1530,
+          "end": 1797,
+          "name": "Hospitaller Malta (Order of St John)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Malta"
+        }
+      ]
+    },
+    {
+      "place_id": "pienza",
+      "name": "Pienza",
+      "enwiki": "Pienza",
+      "aliases": [
+        "Corsignano"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1124,
+          "name": "March of Tuscany (Holy Roman Empire)"
+        },
+        {
+          "start": 1125,
+          "end": 1554,
+          "name": "Republic of Siena"
+        },
+        {
+          "start": 1555,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "feltre",
+      "name": "Feltre",
+      "enwiki": "Feltre",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1403,
+          "name": "Bishopric / Lordship of Belluno"
+        },
+        {
+          "start": 1404,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "asti",
+      "name": "Asti",
+      "enwiki": "Asti",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1341,
+          "name": "Commune of Asti"
+        },
+        {
+          "start": 1342,
+          "end": 1386,
+          "name": "Lordship of Asti (Visconti)"
+        },
+        {
+          "start": 1387,
+          "end": 1530,
+          "name": "County of Asti (Orléans / French crown)"
+        },
+        {
+          "start": 1531,
+          "end": 1712,
+          "name": "Duchy of Savoy"
+        },
+        {
+          "start": 1713,
+          "end": 1797,
+          "name": "Kingdom of Sardinia (Savoyard)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Piedmont"
+        }
+      ]
+    },
+    {
+      "place_id": "prague",
+      "name": "Prague",
+      "enwiki": "Prague",
+      "aliases": [
+        "Praga"
+      ],
+      "modern_country": "Czech Republic",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1197,
+          "name": "Duchy of Bohemia"
+        },
+        {
+          "start": 1198,
+          "end": 1799,
+          "name": "Kingdom of Bohemia (Holy Roman Empire)"
+        }
+      ]
+    },
+    {
+      "place_id": "novara",
+      "name": "Novara",
+      "enwiki": "Novara",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1331,
+          "name": "Commune of Novara"
+        },
+        {
+          "start": 1332,
+          "end": 1534,
+          "name": "Lordship / Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1737,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1738,
+          "end": 1797,
+          "name": "Kingdom of Sardinia (Savoyard)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Piedmont"
+        }
+      ]
+    },
+    {
+      "place_id": "taranto",
+      "name": "Taranto",
+      "enwiki": "Taranto",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1070,
+          "name": "Byzantine Catepanate of Italy"
+        },
+        {
+          "start": 1071,
+          "end": 1129,
+          "name": "Norman Duchy of Apulia"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "carrara",
+      "name": "Carrara",
+      "enwiki": "Carrara",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1472,
+          "name": "Lordships of Lunigiana"
+        },
+        {
+          "start": 1473,
+          "end": 1795,
+          "name": "Marquisate (from 1664 Principality) of Massa and Carrara"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cispadane / Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "montevarchi",
+      "name": "Montevarchi",
+      "enwiki": "Montevarchi",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1272,
+          "name": "Tuscan commune / Guidi counts"
+        },
+        {
+          "start": 1273,
+          "end": 1531,
+          "name": "Republic of Florence"
+        },
+        {
+          "start": 1532,
+          "end": 1568,
+          "name": "Duchy of Florence"
+        },
+        {
+          "start": 1569,
+          "end": 1799,
+          "name": "Grand Duchy of Tuscany"
+        }
+      ]
+    },
+    {
+      "place_id": "imola",
+      "name": "Imola",
+      "enwiki": "Imola",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1499,
+          "name": "Commune / Lordships of Imola (nominally Papal)"
+        },
+        {
+          "start": 1500,
+          "end": 1796,
+          "name": "Papal States"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "mazzarino",
+      "name": "Mazzarino",
+      "enwiki": "Mazzarino",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ],
+      "qid": "Q477575"
     }
   ]
 }

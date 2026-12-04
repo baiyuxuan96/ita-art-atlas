@@ -2844,6 +2844,254 @@
       ],
       "period": "medieval",
       "batch": "promotion-3-regions"
+    },
+    {
+      "artist_id": "ferramolino",
+      "enwiki": "Antonio Ferramolino",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "high_renaissance",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "giunta-pisano",
+      "enwiki": "Giunta Pisano",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "coppo-di-marcovaldo",
+      "enwiki": "Coppo di Marcovaldo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "giovanni-da-milano",
+      "enwiki": "Giovanni da Milano",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "liberale-da-verona",
+      "enwiki": "Liberale da Verona",
+      "category": "A",
+      "disciplines": [
+        "engraver",
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "tullio-lombardo",
+      "enwiki": "Tullio Lombardo",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bernardo-rossellino",
+      "enwiki": "Bernardo Rossellino",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "giovanni-santi",
+      "enwiki": "Giovanni Santi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cesare-da-sesto",
+      "enwiki": "Cesare da Sesto",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "morto-da-feltre",
+      "enwiki": "Morto da Feltre",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cesariano",
+      "enwiki": "Cesare Cesariano",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "engraver",
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "perino-del-vaga",
+      "enwiki": "Perino del Vaga",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "scamozzi",
+      "enwiki": "Vincenzo Scamozzi",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "late_renaissance",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "filippo-paladini",
+      "enwiki": "Filippo Paladino",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "leandro-bassano",
+      "enwiki": "Leandro Bassano",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "pietro-novelli",
+      "enwiki": "Pietro Novelli",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "tanzio-da-varallo",
+      "enwiki": "Tanzio da Varallo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "paolo-de-matteis",
+      "enwiki": "Paolo de Matteis",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "francesco-mochi",
+      "enwiki": "Francesco Mochi",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "baroque",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "ferretti",
+      "enwiki": "Giovanni Domenico Ferretti",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "benedetto-alfieri",
+      "enwiki": "Benedetto Alfieri",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "diziani",
+      "enwiki": "Gaspare Diziani",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "pilot-text-extraction",
+      "tier": "extracted"
     }
   ]
 }

@@ -1,0 +1,173 @@
+{
+  "artist_id": "perino-del-vaga",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1518,
+      "end_year": 1523,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Joined Raphael's workshop (1518), working on the Vatican Logge; his first Roman stay was cut short by the plague of 1522-23.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Perin_del_Vaga",
+          "excerpt": "nel 1518 entra nella bottega di Raffaello"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/buonaccorsi-pietro-detto-perin-del-vaga_(Dizionario-Biografico)/",
+          "excerpt": "L'attività del B., già assai intensa in questo primo soggiorno romano, venne bruscamente interrotta dalla pestilenza"
+        }
+      ],
+      "notes": "",
+      "episode_id": "perino-del-vaga-001",
+      "artist_id": "perino-del-vaga"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1523,
+      "end_year": 1523,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Took refuge in Florence from the Roman plague; met Rosso Fiorentino.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Perin_del_Vaga",
+          "excerpt": "Per un'epidemia di peste scoppiata a Roma, si trasferisce a Firenze nel 1523"
+        }
+      ],
+      "notes": "",
+      "episode_id": "perino-del-vaga-002",
+      "artist_id": "perino-del-vaga"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1523,
+      "end_year": 1527,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Back in Rome (end of 1523 per Treccani, 1525 per Italian Wikipedia): Pucci chapel, Sala dei Pontefici with Giovanni da Udine.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/buonaccorsi-pietro-detto-perin-del-vaga_(Dizionario-Biografico)/",
+          "excerpt": "al suo ritorno a Roma, avvenuto sullo scorcio del 1523"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Perin_del_Vaga",
+          "excerpt": "Rientrato a Roma nel 1525"
+        }
+      ],
+      "notes": "Return date: late 1523 (Treccani) or 1525 (Italian Wikipedia).",
+      "episode_id": "perino-del-vaga-003",
+      "artist_id": "perino-del-vaga"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1528,
+      "end_year": 1537,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Entered Andrea Doria's service in Genoa and decorated the Villa del Principe (invitation 1527 per English Wikipedia, 1528 per Italian Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Perin_del_Vaga",
+          "excerpt": "Nel 1528 un Nicola Veneziano, per conto di Andrea Doria"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Perino_del_Vaga",
+          "excerpt": "In 1527, Andrea Doria invited Perino to Genoa to decorate the newly rebuilt Villa del Principe."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/buonaccorsi-pietro-detto-perin-del-vaga_(Dizionario-Biografico)/",
+          "excerpt": "già nel 1536 tornava a Genova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "perino-del-vaga-004",
+      "artist_id": "perino-del-vaga"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1534,
+      "end_year": 1538,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Left Genoa for Pisa in spring 1534 meaning to settle there (Vasari, via Treccani); bought a house for his wife; back in Genoa by July 1536 (Italian Wikipedia dates the move to Pisa 1537).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/buonaccorsi-pietro-detto-perin-del-vaga_(Dizionario-Biografico)/",
+          "excerpt": "Nella primavera del 1534 il B. partiva infatti da Genova per Pisa deciso a prendervi stabile dimora"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Perin_del_Vaga",
+          "excerpt": "Intanto compra casa a Pisa per trasferirvi la moglie da Roma e stabilirvisi egli stesso una volta terminate le commissioni genovesi: così avviene nel 1537"
+        }
+      ],
+      "notes": "Move to Pisa: spring 1534 (Treccani, after Vasari) or 1537 (Italian Wikipedia); Treccani documents him in Genoa again in July 1536.",
+      "episode_id": "perino-del-vaga-005",
+      "artist_id": "perino-del-vaga"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1538,
+      "end_year": 1547,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Left Genoa for good for Rome (1538; 1539 per Italian Wikipedia); papal painter to Paul III (Sala Paolina in Castel Sant'Angelo, 1545-47); died in Rome on 19 October 1547.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/buonaccorsi-pietro-detto-perin-del-vaga_(Dizionario-Biografico)/",
+          "excerpt": "Abbandonerà poi definitivamente Genova per Roma nel 1538"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Perin_del_Vaga",
+          "excerpt": "nel 1539 si trasferisce definitivamente a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "perino-del-vaga-006",
+      "artist_id": "perino-del-vaga"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

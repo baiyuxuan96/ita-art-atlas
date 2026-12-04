@@ -1,0 +1,226 @@
+{
+  "artist_id": "morto-da-feltre",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Treccani identifies Morto da Feltre as Lorenzo Luzzo, born probably in Feltre c. 1485. Death: Venice 1526 (Treccani) or Zara 1519 (Vasari); both kept.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1492,
+      "end_year": 1494,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "Vasari has him in Rome with Pinturicchio on the Borgia apartments (finished 1494); Treccani doubts the painter Vasari describes is the same man.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Morto_da_Feltre",
+          "excerpt": "In seguito e ancora giovanissimo si recò a Roma, dove collaborò con il Pinturicchio nella decorazione dell'appartamento di papa Alessandro VI"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morto-da-feltre-001",
+      "artist_id": "morto-da-feltre"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1503,
+      "end_year": 1503,
+      "start_qualifier": "after",
+      "end_qualifier": "after",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "After Alexander VI's death (1503), moved to Florence and frescoed for Agnolo Doni (Vasari's account).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Morto_da_Feltre",
+          "excerpt": "dopo la morte di Alessandro VI, si spostò a Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morto-da-feltre-002",
+      "artist_id": "morto-da-feltre"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1505,
+      "end_year": 1510,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to Venice around 1505 and assisted Giorgione on the Fondaco dei Tedeschi until about 1510.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Morto_da_Feltre",
+          "excerpt": "Returning to Venice towards 1505, he assisted Giorgione in painting the Fondaco dei Tedeschi, and seems to have remained with him till 1510."
+        }
+      ],
+      "notes": "",
+      "episode_id": "morto-da-feltre-003",
+      "artist_id": "morto-da-feltre"
+    },
+    {
+      "place_id": "zadar",
+      "place_name_in_source": null,
+      "start_year": 1511,
+      "end_year": 1511,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Married in Zara (Zadar), where his father was a surgeon; documents show he lived in both the Veneto and Dalmatia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/lorenzo-luzzo_(Dizionario-Biografico)/",
+          "excerpt": "A Zara, nel 1511 il L. risulta sposato con Lisabetta de Linguacijs"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morto-da-feltre-004",
+      "artist_id": "morto-da-feltre"
+    },
+    {
+      "place_id": "feltre",
+      "place_name_in_source": null,
+      "start_year": 1515,
+      "end_year": 1522,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Back in his native Feltre (perhaps from 1515); grotesque decorations (1520) and works there finished in 1522.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Morto_da_Feltre",
+          "excerpt": "It may have been in 1515 that Morto returned to his native Feltre"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/lorenzo-luzzo_(Dizionario-Biografico)/",
+          "excerpt": "dopo aver ultimato alcuni lavori a Feltre nel 1522"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morto-da-feltre-005",
+      "artist_id": "morto-da-feltre"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1516,
+      "end_year": 1521,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "Probable absences from Feltre in 1516-17 and 1520-21 have suggested a journey to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/lorenzo-luzzo_(Dizionario-Biografico)/",
+          "excerpt": "Probabili soggiorni fuori città negli anni 1516-17 e 1520-21 hanno fatto pensare a un possibile viaggio a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morto-da-feltre-006",
+      "artist_id": "morto-da-feltre"
+    },
+    {
+      "place_id": "zadar",
+      "place_name_in_source": null,
+      "start_year": 1519,
+      "end_year": 1519,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "Vasari says he died fighting for Venice at Zara in 1519; questioned, since he was still painting in 1522.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Morto_da_Feltre",
+          "excerpt": "he is said to have died at Zara in Dalmatia, in 1519."
+        }
+      ],
+      "notes": "",
+      "episode_id": "morto-da-feltre-007",
+      "artist_id": "morto-da-feltre"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1522,
+      "end_year": 1526,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Probably moved to Venice after 1522; died in a house at Rialto on 14 December 1526.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/lorenzo-luzzo_(Dizionario-Biografico)/",
+          "excerpt": "Il L. probabilmente si trasferì a Venezia dopo aver ultimato alcuni lavori a Feltre nel 1522"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/lorenzo-luzzo_(Dizionario-Biografico)/",
+          "excerpt": "Ammalatosi, morì in una casa di Rialto il 14 dic. 1526"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morto-da-feltre-008",
+      "artist_id": "morto-da-feltre"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1526,
+      "end_year": 1526,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "well_documented",
+      "description": "Died in a house at Rialto, Venice, on 14 December 1526.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/lorenzo-luzzo_(Dizionario-Biografico)/",
+          "excerpt": "Ammalatosi, morì in una casa di Rialto il 14 dic. 1526"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morto-da-feltre-009",
+      "artist_id": "morto-da-feltre"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

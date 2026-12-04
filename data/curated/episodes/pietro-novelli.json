@@ -1,0 +1,184 @@
+{
+  "artist_id": "pietro-novelli",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "English Wikipedia says he 'returned to Sicily in 1637', which conflicts with the Palermo documents of 1633-1636 cited by Treccani.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1618,
+      "end_year": 1618,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Palermo and apprenticed with Vito Carrera (English Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Novelli",
+          "excerpt": "In 1618, he moved to Palermo and apprenticed with Vito Carrera"
+        }
+      ],
+      "notes": "Treccani: nothing is known of his training before 1622.",
+      "episode_id": "pietro-novelli-001",
+      "artist_id": "pietro-novelli"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1622,
+      "end_year": 1625,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "Visit to Rome between 1622 and 1625 (Italian Wikipedia); Treccani notes he is documented in Palermo in those years.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Novelli",
+          "excerpt": "Visitò Roma tra il 1622 e il 1625"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-novelli-002",
+      "artist_id": "pietro-novelli"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1622,
+      "end_year": 1647,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painter in Palermo from 1622 (workshop documented 1625); architect to the Senate (1636) and engineer of the kingdom (1643); died of a wound received in the 1647 revolt.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pietro-novelli_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Palermo il 27 agosto 1647 a causa di una ferita infertagli durante la rivolta antispagnola"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/pietro-novelli_(Dizionario-Biografico)/",
+          "excerpt": "Il 20 settembre 1636 ottenne la carica di ingegnere e architetto del senato di Palermo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-novelli-003",
+      "artist_id": "pietro-novelli"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1631,
+      "end_year": 1632,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Journey to Rome and Naples, placed by most scholars in 1631-1632 (c. 1630/31-33 in English Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pietro-novelli_(Dizionario-Biografico)/",
+          "excerpt": "un viaggio che i biografi, a partire da Agostino Gallo, hanno voluto collocare tra 1631 e 1632 con destinazione Roma e Napoli"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Novelli",
+          "excerpt": "Also important for Novelli's artistic development was the time he spent in Rome and Naples c. 1630/31–3."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-novelli-004",
+      "artist_id": "pietro-novelli"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1631,
+      "end_year": 1632,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Same journey: in Naples he saw Ribera's work (Italian Wikipedia dates the Naples trip 1630).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pietro-novelli_(Dizionario-Biografico)/",
+          "excerpt": "un viaggio che i biografi, a partire da Agostino Gallo, hanno voluto collocare tra 1631 e 1632 con destinazione Roma e Napoli"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Novelli",
+          "excerpt": "Nel corso di un viaggio a Napoli nel 1630"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-novelli-005",
+      "artist_id": "pietro-novelli"
+    },
+    {
+      "place_id": "piana-degli-albanesi",
+      "place_name_in_source": null,
+      "start_year": 1641,
+      "end_year": 1644,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes of the presbytery of the cathedral of Piana degli Albanesi (begun October 1641, completed 1644).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pietro-novelli_(Dizionario-Biografico)/",
+          "excerpt": "gli affreschi del presbiterio nella cattedrale di Piana degli Albanesi, avviati nell'ottobre 1641"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-novelli-006",
+      "artist_id": "pietro-novelli"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1643,
+      "end_year": 1643,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "inferred",
+      "description": "As engineer of the kingdom he travelled in the Messina area; contract of 6 October 1643 for frescoes in Messina Cathedral (probably never begun).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pietro-novelli_(Dizionario-Biografico)/",
+          "excerpt": "L'incarico di architetto del regno impose spostamenti nel Messinese"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-novelli-007",
+      "artist_id": "pietro-novelli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

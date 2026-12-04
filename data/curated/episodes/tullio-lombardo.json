@@ -1,0 +1,160 @@
+{
+  "artist_id": "tullio-lombardo",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1470,
+      "end_year": 1471,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Trained in his father Pietro's workshop; first attributed work, a tondo in San Giobbe, Venice, where Pietro was working on Doge Cristoforo Moro's tomb (Moro died 1471).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Tullio_Lombardo",
+          "excerpt": "Tullio fece i primi passi in campo artistico alla bottega del padre e la sua prima opera attribuita un tondo con San Marco nella cappella presbiteriale della chiesa di San Giobbe a Venezia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tullio-lombardo-001",
+      "artist_id": "tullio-lombardo"
+    },
+    {
+      "place_id": "treviso",
+      "place_name_in_source": null,
+      "start_year": 1485,
+      "end_year": 1490,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked on Bishop Zanetto's chapel in Treviso Cathedral; came to Treviso on 6 May 1488 to ratify the contract for rebuilding it after the 1486 collapse.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tullio-lombardo_(Dizionario-Biografico)/",
+          "excerpt": "il L. giunse a Treviso il 6 maggio 1488 per ratificare per sé e per suo fratello Antonio l'accordo"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Tullio_Lombardo",
+          "excerpt": "Tra il 1485 e il 1490 inoltre Tullio lavorò alla cappella del vescovo Zanetto da Udine nel Duomo di Treviso"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tullio-lombardo-002",
+      "artist_id": "tullio-lombardo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1490,
+      "end_year": 1493,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "A journey to Rome, recorded by Cesariano (1521), is placed in the early 1490s by modern scholars.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tullio-lombardo_(Dizionario-Biografico)/",
+          "excerpt": "il viaggio a Roma del L., testimoniato da Cesariano (1521), potesse essere avvenuto agli inizi dell'ultimo decennio del secolo."
+        }
+      ],
+      "notes": "",
+      "episode_id": "tullio-lombardo-003",
+      "artist_id": "tullio-lombardo"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1500,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Leading sculptor-architect in Venice after 1500 (Santo Sepolcro, Palazzo Ducale chimneypieces 1505, San Salvador altar 1513, Zen chapel by 1515); died in Venice on 17 November 1532.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tullio-lombardo_(Dizionario-Biografico)/",
+          "excerpt": "il L. fosse, nel corso del primo decennio, coinvolto in molti dei progetti maggiori della città lagunare"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/tullio-lombardo_(Dizionario-Biografico)/",
+          "excerpt": "Il L. morì a Venezia il 17 nov. 1532"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tullio-lombardo-004",
+      "artist_id": "tullio-lombardo"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "padua",
+      "year": 1500,
+      "kind": "commission",
+      "description": "Reliefs for the Chapel of St Anthony (Arca del Santo), Padua; model approved July 1500.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Tullio_Lombardo",
+          "excerpt": "nel luglio del 1500 veniva infatti approvato dai massari dell'Arca della basilica del Santo un modello per la cappella"
+        }
+      ]
+    },
+    {
+      "place_id": "belluno",
+      "year": 1517,
+      "kind": "commission",
+      "description": "New cathedral of Belluno, begun 1517; the model was sent to the patrons in May 1518.",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tullio-lombardo_(Dizionario-Biografico)/",
+          "excerpt": "Il L. lavorò velocemente, tanto che il modello fu spedito ai committenti già nel maggio del 1518."
+        }
+      ]
+    },
+    {
+      "place_id": "ravenna",
+      "year": 1525,
+      "kind": "artwork",
+      "description": "Effigy of Guidarello Guidarelli for San Francesco, Ravenna.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Tullio_Lombardo",
+          "excerpt": "verso il 1525,la figura distesa di Guidarello Guidarelli"
+        }
+      ]
+    },
+    {
+      "place_id": "mantua",
+      "year": 1527,
+      "kind": "commission",
+      "description": "Six Doric columns of Istrian stone to be sent to Mantua.",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tullio-lombardo_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1527 il L. si impegnò con Mantova a fornire sei colonne, complete di basi e capitelli dorici in pietra d'Istria"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

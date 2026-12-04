@@ -150,7 +150,8 @@
       </div>
       <h3>Research tier</h3>
       <div className="chips">
-        <button className=${"chip" + (f.tiers.includes("reviewed") ? " on" : "")} onClick=${() => toggle("tiers", "reviewed")} title="Hand-curated: every location quoted from a source and reviewed">Reviewed (${ix.artists.filter((a) => a.tier !== "automatic").length})</button>
+        <button className=${"chip" + (f.tiers.includes("reviewed") ? " on" : "")} onClick=${() => toggle("tiers", "reviewed")} title="Hand-curated: every location quoted from a source and reviewed">Reviewed (${ix.artists.filter((a) => a.tier === "reviewed").length})</button>
+        <button className=${"chip" + (f.tiers.includes("extracted") ? " on" : "")} onClick=${() => toggle("tiers", "extracted")} title="Episodes extracted from Wikipedia (English and Italian) and the Treccani Dizionario Biografico; every quote is checked word for word against the source, but the readings are not individually reviewed">Text-extracted · unreviewed (${ix.artists.filter((a) => a.tier === "extracted").length})</button>
         <button className=${"chip" + (f.tiers.includes("automatic") ? " on" : "")} onClick=${() => toggle("tiers", "automatic")} title="Built automatically from Wikidata birth, death and work-location statements; not reviewed">Automatic · unreviewed (${ix.artists.filter((a) => a.tier === "automatic").length})</button>
       </div>
       <h3>Historical period (artist)</h3>
@@ -598,7 +599,7 @@
           <div className="li"><span className="dot" style=${{ border: "2px dashed var(--ink-2)" }}></span>Disputed or inferred presence</div>
           <div className="li"><span className="dot" style=${{ background: "var(--ink-2)", opacity: 0.28, outline: "1px solid var(--ink-3)" }}></span>Presumed: last documented location carried forward</div>
           <div className="t">Research tier</div>
-          <div className="li"><span className="dot" style=${{ background: "var(--ink-2)" }}></span>Reviewed (hand-curated, quoted sources)</div>
+          <div className="li"><span className="dot" style=${{ background: "var(--ink-2)" }}></span>Reviewed or text-extracted (quoted sources)</div>
           <div className="li"><span className="dot" style=${{ background: "var(--ink-2)", width: 7, height: 7, margin: "0 1.5px" }}></span>Automatic (Wikidata, unreviewed)</div>`}
         ${hasTraj && html`<div className="t">Trajectory</div>
           <div className="li"><svg width="30" height="8"><line x1="0" y1="4" x2="30" y2="4" stroke="var(--accent)" stroke-width="2.2" stroke-dasharray="7 6"/></svg>Chronological transition (route unknown)</div>
@@ -695,6 +696,7 @@
       <div style=${{ margin: "6px 0" }}>
         <span className=${"tag " + (a.category === "A" ? "a" : a.category === "B" ? "b" : "")}>${M.CATEGORY_LABELS[a.category]}</span>
         ${a.tier === "automatic" && html`<span className="tag">automatic · unreviewed</span>`}
+        ${a.tier === "extracted" && html`<span className="tag">text-extracted · unreviewed</span>`}
         ${a.disciplines.map((d) => html`<span key=${d} className="tag">${d}</span>`)}
         <span className="tag">${(ix.meta.periods.find((p) => p.id === a.period) || {}).label}</span>
       </div>
@@ -705,7 +707,8 @@
       </dl>
       ${a.tier === "automatic" ? html`<div className="caveat" style=${{ clear: "both" }}><b>Automatic tier — unreviewed.</b> This artist was added automatically from Wikidata (birth, death and "work location" statements, with the references Wikidata gives). Nothing here has been checked by a curator: dates may be imprecise, and a recorded work location can reflect a commission rather than presence.${a.has_dated_activity ? "" : " Only birth and death are known, so no presumed positions are drawn between them."}</div>
         <p className="small">${a.description || ""}${a.bio_source ? html` <a className="muted" href=${a.bio_source} target="_blank" rel="noopener">Wikipedia</a>` : ""}</p>`
-      : html`<p className="small" style=${{ clear: "both" }}>${a.bio} <a className="muted" href=${a.bio_source} target="_blank" rel="noopener">Wikipedia (CC BY-SA)</a></p>`}
+      : html`${a.tier === "extracted" && html`<div className="caveat" style=${{ clear: "both" }}><b>Text-extracted — unreviewed.</b> These episodes were extracted from the English and Italian Wikipedia articles and the Treccani <i>Dizionario Biografico degli Italiani</i>. Every quotation below is checked word for word against its source, but the reading of each passage (presence, dates, place) has not been individually reviewed.</div>`}
+        <p className="small" style=${{ clear: "both" }}>${a.bio} <a className="muted" href=${a.bio_source} target="_blank" rel="noopener">Wikipedia (CC BY-SA)</a></p>`}
       ${a.curator_notes && html`<div className="caveat">${a.curator_notes}</div>`}
       <div className="now"><b>In ${year}:</b> ${now.length ? now.map((e, i) => html`<span key=${e.episode_id}>${i ? "; " : " "}<a href="#" onClick=${(ev) => { ev.preventDefault(); openPlace(e.place_id); }}>${ix.places[e.place_id].name}</a> <span className="muted small">(${M.EVENT_LABELS[e.event_type].toLowerCase()}, ${M.CONF_LABELS[e.confidence].toLowerCase()})</span></span>`)
         : pos && pos.presumed ? html` <a href="#" onClick=${(ev) => { ev.preventDefault(); openPlace(pos.items[0].place_id); }}>${ix.places[pos.items[0].place_id].name}</a>${" "}<span className="muted small">(presumed: no documented location this year; last documented ${M.fmtRange(pos.last)} at ${ix.places[pos.last.place_id].name}${pos.anchor !== pos.last ? ", a temporary stay, so presumed back at the last residence" : ""}${pos.next ? `; next documented ${M.fmtRange(pos.next)} at ${ix.places[pos.next.place_id].name}` : ""})${filters.carryForward ? "" : " — not shown on the map because carry-forward is off"}</span>`
@@ -884,7 +887,7 @@
       <div className="cards">
         <div className="card"><b>${q.artists}</b><span>artists (${q.by_category.A || 0} A · ${q.by_category.B || 0} B · ${q.women} women)</span></div>
         <div className="card"><b>${q.episodes}</b><span>geographical episodes</span></div>
-        ${q.by_tier && html`<div className="card"><b>${q.by_tier.reviewed || 0} + ${q.by_tier.automatic || 0}</b><span>reviewed + automatic (unreviewed) artists</span></div>`}
+        ${q.by_tier && html`<div className="card"><b>${q.by_tier.reviewed || 0} + ${q.by_tier.extracted || 0} + ${q.by_tier.automatic || 0}</b><span>reviewed + text-extracted + automatic artists</span></div>`}
         <div className="card"><b>${q.curated_episodes}</b><span>curated with a verbatim source excerpt</span></div>
         <div className="card"><b>${q.wikidata_episodes}</b><span>birth/death episodes from Wikidata statements</span></div>
         <div className="card"><b>${q.undated_episodes}</b><span>undated episodes (listed, not mapped)</span></div>
@@ -907,7 +910,7 @@
       <ul>
         <li><b>Category A</b>: artists born in territories that are now part of Italy, whatever their later nationality. <b>Category B</b>: foreign-born artists with substantial documented activity in Italy (e.g. Rubens, van Dyck, Poussin, Dürer; Borromini and Kauffman, born in what is now Switzerland).</li>
         <li>The pilot (44 artists) was chosen to test the method across six periods and seven disciplines. Phase 4 batches are chosen from systematic candidate lists (Wikipedia period categories resolved through Wikidata), ranked by available documentation and selected to widen regional, disciplinary and chronological coverage. Selection is still partial, and several canonical names are yet to be added.</li><li>Where English Wikipedia is thin, Italian Wikipedia (which cites archival documents) is used and quoted in Italian.</li>
-        <li><b>Two research tiers.</b> <i>Reviewed</i> artists are hand-curated: every location is quoted from a cited source and judged for physical presence. <i>Automatic</i> artists are every other candidate from the systematic category scans who has a visual-arts occupation in Wikidata and a link to Italy (born there, or a recorded Italian work location; artists with no recorded birthplace are kept only if listed in an Italian category). Their episodes come only from Wikidata statements — place and date of birth and death, and "work location" (P937) with its start/end qualifiers and references — and are not reviewed. Places that are countries or regions are never mapped, and artists known only by birth and death get no presumed positions. Curated batches progressively promote automatic artists to the reviewed tier.</li>
+        <li><b>Three research tiers.</b> <i>Reviewed</i> artists are hand-curated: every location is quoted from a cited source and judged for physical presence. <i>Text-extracted</i> artists (a pilot of 22, December 2026) were known only by birth and death in Wikidata; their episodes were extracted from the English and Italian Wikipedia articles and the Treccani <i>Dizionario Biografico degli Italiani</i> under the same rules (quotes, associations kept apart from presence, contradictions kept). Every quotation is machine-checked against the source text, but the readings are not individually reviewed. Treccani is quoted only in short excerpts with a link to the entry. <i>Automatic</i> artists are every other candidate from the systematic category scans who has a visual-arts occupation in Wikidata and a link to Italy (born there, or a recorded Italian work location; artists with no recorded birthplace are kept only if listed in an Italian category). Their episodes come only from Wikidata statements — place and date of birth and death, and "work location" (P937) with its start/end qualifiers and references — and are not reviewed. Places that are countries or regions are never mapped, and artists known only by birth and death get no presumed positions. Curated batches progressively promote automatic artists to the reviewed tier.</li>
       </ul>
       <h4 style=${{ margin: "8px 0 4px" }}>Identifying geographical episodes</h4>
       <ul>

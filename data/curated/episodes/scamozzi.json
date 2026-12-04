@@ -1,0 +1,253 @@
+{
+  "artist_id": "scamozzi",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Many villa and palace commissions in the Venetian mainland (Padua, Castelfranco, San Donà, Monselice) and the theatre at Sabbioneta (1588-90) are designs without a documented stay, so they are not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1572,
+      "end_year": 1572,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Settled in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Vincenzo_Scamozzi",
+          "excerpt": "Nel 1572 si stabilì a Venezia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "scamozzi-001",
+      "artist_id": "scamozzi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1578,
+      "end_year": 1580,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "First stay in Rome, studying and surveying the ancient monuments.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Vincenzo_Scamozzi",
+          "excerpt": "Nel 1578-1580 soggiornò per la prima volta a Roma"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/vincenzo-scamozzi_(Dizionario-Biografico)/",
+          "excerpt": "La conoscenza dei monumenti romani si basava sui viaggi compiuti a Roma da Scamozzi nel 1578-80, 1585 e 1598."
+        }
+      ],
+      "notes": "English Wikipedia: 1579-1580.",
+      "episode_id": "scamozzi-002",
+      "artist_id": "scamozzi"
+    },
+    {
+      "place_id": "vicenza",
+      "place_name_in_source": null,
+      "start_year": 1580,
+      "end_year": 1581,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Back in Vicenza, working with his father and completing Palladio's unfinished buildings after 1580.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Vincenzo_Scamozzi",
+          "excerpt": "Tornato a Vicenza, in collaborazione col padre realizzò palazzi e ville nella città e nel territorio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "scamozzi-003",
+      "artist_id": "scamozzi"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1581,
+      "end_year": 1616,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Venice, invited to design the Procuratie Nuove (won 1582); there until his death in 1616.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vincenzo_Scamozzi",
+          "excerpt": "Scamozzi moved to Venice in 1581, where he had been invited to design the Procuratie Nuove on the Piazza San Marco itself."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Vincenzo_Scamozzi",
+          "excerpt": "Stabilitosi nuovamente a Venezia, Scamozzi nel 1582 ottenne a seguito di concorso l'incarico per le Procuratie Nuove"
+        }
+      ],
+      "notes": "",
+      "episode_id": "scamozzi-004",
+      "artist_id": "scamozzi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1585,
+      "end_year": 1585,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Second journey to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/vincenzo-scamozzi_(Dizionario-Biografico)/",
+          "excerpt": "La conoscenza dei monumenti romani si basava sui viaggi compiuti a Roma da Scamozzi nel 1578-80, 1585 e 1598."
+        }
+      ],
+      "notes": "",
+      "episode_id": "scamozzi-005",
+      "artist_id": "scamozzi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1598,
+      "end_year": 1598,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Third journey to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/vincenzo-scamozzi_(Dizionario-Biografico)/",
+          "excerpt": "nel 1598 a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "scamozzi-006",
+      "artist_id": "scamozzi"
+    },
+    {
+      "place_id": "prague",
+      "place_name_in_source": null,
+      "start_year": 1599,
+      "end_year": 1599,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Journey to Prague, Germany, Switzerland and France (1599-1600).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Vincenzo_Scamozzi",
+          "excerpt": "Nel 1599 interruppe l'attività tra Venezia e Vicenza per intraprendere viaggi che lo portarono a Praga"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/vincenzo-scamozzi_(Dizionario-Biografico)/",
+          "excerpt": "nel 1599-1600 a Praga, in Germania, in Francia e in Svizzera"
+        }
+      ],
+      "notes": "",
+      "episode_id": "scamozzi-007",
+      "artist_id": "scamozzi"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1600,
+      "end_year": 1600,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Paris; his travel notebook records the return journey from Paris to Venice (14 March - 11 May 1600).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Vincenzo_Scamozzi",
+          "excerpt": "del ritorno da Parigi rimane il Taccuino di viaggio da Parigi a Venezia (14 marzo - 11 maggio 1600)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "scamozzi-008",
+      "artist_id": "scamozzi"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1600,
+      "end_year": 1600,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Visit to Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/vincenzo-scamozzi_(Dizionario-Biografico)/",
+          "excerpt": "nel 1600 e 1602 a Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "scamozzi-009",
+      "artist_id": "scamozzi"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1602,
+      "end_year": 1602,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Second visit to Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/vincenzo-scamozzi_(Dizionario-Biografico)/",
+          "excerpt": "nel 1600 e 1602 a Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "scamozzi-010",
+      "artist_id": "scamozzi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

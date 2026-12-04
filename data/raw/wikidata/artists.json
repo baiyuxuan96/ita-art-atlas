@@ -22272,6 +22272,1302 @@
       "itwiki": "Barnaba da Modena",
       "source_url": "https://www.wikidata.org/wiki/Q808410",
       "retrieved": "2026-12-03"
+    },
+    "ferramolino": {
+      "qid": "Q3619568",
+      "label": "Antonio Ferramolino",
+      "description": "Italian architect and engineer",
+      "aliases": [
+        "Hernan Molin",
+        "Sferrandino da Bergamo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1494-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1550-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q628"
+      ],
+      "death_places": [
+        "Q466054"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": null,
+      "dbi": "antonio-ferramolino",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Antonio Ferramolino",
+      "itwiki": "Antonio Ferramolino",
+      "source_url": "https://www.wikidata.org/wiki/Q3619568",
+      "retrieved": "2026-12-04"
+    },
+    "giunta-pisano": {
+      "qid": "Q975500",
+      "label": "Giunta Pisano",
+      "description": "Italian painter",
+      "aliases": [
+        "Giunta Capitini",
+        "Giunta di Capitino",
+        "Pisano Giunta"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1190-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1180-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1260-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1250-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13375"
+      ],
+      "death_places": [
+        "Q13375"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Giunta pisano (scuola), s. francesco e storie della sua vita, 1260-70 ca..JPG",
+      "ulan": "500010959",
+      "dbi": "giunta-di-capitino-detto-giunta-pisano",
+      "treccani": null,
+      "rkd": "32028",
+      "enwiki": "Giunta Pisano",
+      "itwiki": "Giunta Pisano",
+      "source_url": "https://www.wikidata.org/wiki/Q975500",
+      "retrieved": "2026-12-04"
+    },
+    "coppo-di-marcovaldo": {
+      "qid": "Q15796",
+      "label": "Coppo di Marcovaldo",
+      "description": "Florentine painter (1225-1276)",
+      "aliases": [
+        "Coppo di Marcovaldo da Pistoia",
+        "Salerno di Coppo",
+        "Salerno di Coppo Pistoia",
+        "Salerno di Coppo di Marcovaldo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1225-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1276-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2751"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500115281",
+      "dbi": "coppo-di-marcovaldo",
+      "treccani": "coppo-di-marcovaldo",
+      "rkd": "18251",
+      "enwiki": "Coppo di Marcovaldo",
+      "itwiki": "Coppo di Marcovaldo",
+      "source_url": "https://www.wikidata.org/wiki/Q15796",
+      "retrieved": "2026-12-04"
+    },
+    "giovanni-da-milano": {
+      "qid": "Q2628927",
+      "label": "Giovanni da Milano",
+      "description": "painter from Lombardy, active between 1346 and 1369. (1325–1370)",
+      "aliases": [
+        "Giovanni Da Milano",
+        "Giovanni da Como",
+        "Giovanni di Jacopo di Guido da Kaverzaio",
+        "Johannes Jacobi de Commo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1325-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1370-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13100630"
+      ],
+      "death_places": [],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500012251",
+      "dbi": "giovanni-da-milano",
+      "treccani": "giovanni-da-milano",
+      "rkd": "31863",
+      "enwiki": "Giovanni da Milano",
+      "itwiki": "Giovanni da Milano",
+      "source_url": "https://www.wikidata.org/wiki/Q2628927",
+      "retrieved": "2026-12-04"
+    },
+    "liberale-da-verona": {
+      "qid": "Q1374872",
+      "label": "Liberale da Verona",
+      "description": "Italian painter (1441-1529)",
+      "aliases": [
+        "Antonio di Jacopo Liberale da Verona",
+        "Di Jacopo Dalla Biave",
+        "L. Veronese",
+        "Liberale",
+        "Liberale Bonfanti da Verona",
+        "Liberale Da Verona",
+        "Liberale Veronese",
+        "Liberale di Jacopo dall Biava",
+        "Liberale di Jacopo dalla Biava",
+        "Liberale di Jacopo dalla Biave",
+        "gen. Liberale di Jacopo Liberale da Verona"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1445-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1527-08-12T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2028"
+      ],
+      "death_places": [
+        "Q2028"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "121 le vite, liberale veronese.jpg",
+      "ulan": "500006509",
+      "dbi": "liberale-di-iacopo-da-verona",
+      "treccani": null,
+      "rkd": "49887",
+      "enwiki": "Liberale da Verona",
+      "itwiki": "Liberale da Verona",
+      "source_url": "https://www.wikidata.org/wiki/Q1374872",
+      "retrieved": "2026-12-04"
+    },
+    "tullio-lombardo": {
+      "qid": "Q1350301",
+      "label": "Tullio Lombardo",
+      "description": "Italian sculptor (1455-1532)",
+      "aliases": [
+        "Tulio Lombardo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1455-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1532-11-17T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q641"
+      ],
+      "death_places": [
+        "Q641"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500004395",
+      "dbi": "tullio-lombardo",
+      "treccani": null,
+      "rkd": "129706",
+      "enwiki": "Tullio Lombardo",
+      "itwiki": "Tullio Lombardo",
+      "source_url": "https://www.wikidata.org/wiki/Q1350301",
+      "retrieved": "2026-12-04"
+    },
+    "bernardo-rossellino": {
+      "qid": "Q325930",
+      "label": "Bernardo Rossellino",
+      "description": "Italian architect and sculptor (1409–1464)",
+      "aliases": [
+        "Bernardo Gambarelli",
+        "Bernardo Gamberelli",
+        "Bernardo di Matteo del Borra Gamberelli",
+        "Bernardo, detto Bernardo Rossellino Gamberelli"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1409-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1464-09-23T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q942605"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500025681",
+      "dbi": "gamberelli-bernardo-detto-bernardo-rossellino",
+      "treccani": "bernardo-rossellino",
+      "rkd": "130283",
+      "enwiki": "Bernardo Rossellino",
+      "itwiki": "Bernardo Rossellino",
+      "source_url": "https://www.wikidata.org/wiki/Q325930",
+      "retrieved": "2026-12-04"
+    },
+    "giovanni-santi": {
+      "qid": "Q860949",
+      "label": "Giovanni Santi",
+      "description": "Italian painter",
+      "aliases": [
+        "Giovanni Sanzio"
+      ],
+      "birth_dates": [],
+      "death_dates": [
+        {
+          "value": "+1494-08-01T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q190584"
+      ],
+      "death_places": [
+        "Q2759"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Giovanni Santi.jpg",
+      "ulan": "500007294",
+      "dbi": "giovanni-santi",
+      "treccani": "giovanni-santi",
+      "rkd": "69712",
+      "enwiki": "Giovanni Santi",
+      "itwiki": "Giovanni Santi",
+      "source_url": "https://www.wikidata.org/wiki/Q860949",
+      "retrieved": "2026-12-04"
+    },
+    "cesare-da-sesto": {
+      "qid": "Q1056977",
+      "label": "Cesare da Sesto",
+      "description": "Italian painter (1477-1523)",
+      "aliases": [
+        "C. da Cesto",
+        "C. da Sesto",
+        "C. di Sisto",
+        "Cesar Sesto",
+        "Cesar da Sesto",
+        "Cesare Da Sesto",
+        "Cesare Sesto",
+        "Cesare da Saeto",
+        "Cesare da Sestri",
+        "Cesare de Sesta",
+        "Cesaro Sesto",
+        "Cesere da Sesto",
+        "Cäsare Da Sesto",
+        "César da Sesto",
+        "Da Sesto",
+        "G. Cesare da Sesto",
+        "O. da Sesto",
+        "cesare de sesto",
+        "da Sesto Cesare",
+        "élève de Léonard de Vinci Cesar Da Sixto"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1477-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1523-07-27T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q40699"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [
+        "Q183"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Cesare-da-Sesto.jpg",
+      "ulan": "500009037",
+      "dbi": "cesare-da-sesto",
+      "treccani": "cesare-da-sesto",
+      "rkd": "16177",
+      "enwiki": "Cesare da Sesto",
+      "itwiki": "Cesare da Sesto",
+      "source_url": "https://www.wikidata.org/wiki/Q1056977",
+      "retrieved": "2026-12-04"
+    },
+    "morto-da-feltre": {
+      "qid": "Q2307438",
+      "label": "Morto da Feltre",
+      "description": "Italian painter (1480-1527)",
+      "aliases": [
+        "Fletro de Morto",
+        "Lorenzo Luzzo",
+        "Lorenzo Luzzo da Feltre",
+        "Lorenzo di Bartolommeo Luzzi",
+        "Morta da Feltro",
+        "Morto",
+        "Morto Da Feltre",
+        "Morto da Feltri",
+        "Morto da Feltro",
+        "Pietro Luzzo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1480-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1527-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1465"
+      ],
+      "death_places": [
+        "Q3370"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Le Vite - Morto da Feltre.jpg",
+      "ulan": "500020790",
+      "dbi": "lorenzo-luzzo",
+      "treccani": null,
+      "rkd": "57902",
+      "enwiki": "Morto da Feltre",
+      "itwiki": "Morto da Feltre",
+      "source_url": "https://www.wikidata.org/wiki/Q2307438",
+      "retrieved": "2026-12-04"
+    },
+    "cesariano": {
+      "qid": "Q935752",
+      "label": "Cesare Cesariano",
+      "description": "Italian artist (1475-1543)",
+      "aliases": [
+        "Caesare Caesariano",
+        "Cesare Ciserano",
+        "Cesare Di Lorenzo Cesariano"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1475-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1543-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q490"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500016613",
+      "dbi": "cesare-cesariano",
+      "treccani": null,
+      "rkd": "16185",
+      "enwiki": "Cesare Cesariano",
+      "itwiki": "Cesare Cesariano",
+      "source_url": "https://www.wikidata.org/wiki/Q935752",
+      "retrieved": "2026-12-04"
+    },
+    "perino-del-vaga": {
+      "qid": "Q918778",
+      "label": "Perino del Vaga",
+      "description": "Italian painter (1501–1547)",
+      "aliases": [
+        "Bonacorsi dit Pernodei Vaga",
+        "D. Vaga",
+        "D. del Vaga",
+        "Del Vaga",
+        "Del Vago",
+        "Delvaga",
+        "Delvague",
+        "Falturini",
+        "P del Vaga",
+        "P. Del Vaga",
+        "P. de Vaga",
+        "P. del Vago",
+        "P. del Vargo",
+        "Pereno del Vago",
+        "Perin dal Vago",
+        "Perin del Vada",
+        "Perin del Vaga",
+        "Perin del Vage",
+        "Perin del Vago",
+        "Perin del Vague",
+        "Perind del Vago",
+        "Perini del Vaga",
+        "Perino Bonaccorsi",
+        "Perino Bonacorsi",
+        "Perino Buonacorsi",
+        "Perino Del Vaga",
+        "Perino Delvaga",
+        "Perino d. Vaga",
+        "Perino del Vaga",
+        "Perino del Vaga Buonaccorsi",
+        "Perino del Vaga Eigentlich P. Buonaccorsi",
+        "Perino del Vago",
+        "Perino del Vuga",
+        "Perino il Vaga",
+        "Perrin Del Vague",
+        "Perrin Delvague",
+        "Perrin de la Vagne",
+        "Perrin del Vaga",
+        "Perrin del Vagne",
+        "Perrin del Vago",
+        "Perrin del vago",
+        "Perrino del Vado",
+        "Perrino del Vago",
+        "Petrino del Vagha",
+        "Pierenio de Vaga",
+        "Piereno del Vaga",
+        "Pierin del Vaga",
+        "Pierin del Vago",
+        "Pierini del Vago",
+        "Pierino",
+        "Pierino Bonaccorsi",
+        "Pierino Bonnaccorsi",
+        "Pierino Buonaccorsi gen. Perino del Vaga",
+        "Pierino Del Vaga",
+        "Pierino de'Vago",
+        "Pierino del Vaga",
+        "Pierino del Vaga scuolaro di Raffaele",
+        "Pierino del Vago",
+        "Pierino dl Vaga",
+        "Piero Buonaccorsi",
+        "Piero del Vago",
+        "Pierre Buonacorsi",
+        "Pietro Bonaccorsi detto Pierin Del Vaga",
+        "Pietro Buonaccorsi",
+        "Pietro Buonaccorsi Perino del Vaga",
+        "Pietro Buonacorsi",
+        "Pietro Buonacorsi, detto Pierino del Vaga",
+        "Pietro Del Vago",
+        "Pietro del Valgo",
+        "Pirin del Vago",
+        "Périn Delvague",
+        "Périn d'Elvague",
+        "Périn del-Vague",
+        "Vaga",
+        "Vago",
+        "del Vaga Perino",
+        "dit Perin del Vaga Pierre Bonacorsi",
+        "dit Perin del Vague Pierre Bonacorsi",
+        "dit, Perrin del Vaga Pietro Bonacorsi",
+        "perino",
+        "perino buonacorsi",
+        "piero della vaga"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1501-07-03T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1547-10-29T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [
+        "Q148540"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Casa vasari FI, salone, ritratti a, perin del vaga.JPG",
+      "ulan": "500000030",
+      "dbi": "buonaccorsi-pietro-detto-perin-del-vaga",
+      "treccani": "perin-del-vaga",
+      "rkd": "62695",
+      "enwiki": "Perino del Vaga",
+      "itwiki": "Perin del Vaga",
+      "source_url": "https://www.wikidata.org/wiki/Q918778",
+      "retrieved": "2026-12-04"
+    },
+    "scamozzi": {
+      "qid": "Q309733",
+      "label": "Vincenzo Scamozzi",
+      "description": "16th century Italian architect (1548–1616)",
+      "aliases": [
+        "Vinsent Schamozzy"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1548-09-02T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1616-08-07T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q6537"
+      ],
+      "death_places": [
+        "Q641"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Scamozzi portrait by Veronese.jpg",
+      "ulan": "500014946",
+      "dbi": "vincenzo-scamozzi",
+      "treccani": "vincenzo-scamozzi",
+      "rkd": "69989",
+      "enwiki": "Vincenzo Scamozzi",
+      "itwiki": "Vincenzo Scamozzi",
+      "source_url": "https://www.wikidata.org/wiki/Q309733",
+      "retrieved": "2026-12-04"
+    },
+    "filippo-paladini": {
+      "qid": "Q1413956",
+      "label": "Filippo Paladini",
+      "description": "Italian painter (c.1544-1614)",
+      "aliases": [
+        "Filippo Di Benedetto Paladini",
+        "Filippo Paladino",
+        "Filippo Palladino",
+        "Filippo di Benedetto Paladini",
+        "Filippo di Benedetto Paladino",
+        "Filippo di Benedetto Palladini",
+        "Filippo di Benedetto Palladino",
+        "Paladini"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1544-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1544-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1614-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q82817"
+      ],
+      "death_places": [
+        "Q477575"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Autoportrait de Filippo Paladini (1544-1614).jpg",
+      "ulan": "500160984",
+      "dbi": "filippo-paladini",
+      "treccani": "filippo-paladino",
+      "rkd": "130043",
+      "enwiki": "Filippo Paladino",
+      "itwiki": "Filippo Paladini",
+      "source_url": "https://www.wikidata.org/wiki/Q1413956",
+      "retrieved": "2026-12-04"
+    },
+    "leandro-bassano": {
+      "qid": "Q1349666",
+      "label": "Leandro Bassano",
+      "description": "Italian painter (1557-1622)",
+      "aliases": [
+        "Bassano Leandro",
+        "Cavalier Leandro Bassano",
+        "Cavalier Leandro figlio del Bassano vecchio",
+        "Chev. Alxe. Bassano",
+        "Chev. Leandro Bassano",
+        "Francesco Leandro da Ponte Bassano",
+        "L. Bassan",
+        "L. Bassano",
+        "L. Basson",
+        "Lea. Bassano",
+        "Lean. Bassan",
+        "Lean. Bassano",
+        "Leand. Bassano",
+        "Leander A. Ponte Bass.ni Eques",
+        "Leander Bassano",
+        "Leandre Bassan",
+        "Leandro Basan",
+        "Leandro Basano",
+        "Leandro Bassan",
+        "Leandro Bassani",
+        "Leandro Bassano cavalier",
+        "Leandro Bassano da Ponte",
+        "Leandro Bazan",
+        "Leandro Da Ponte",
+        "Leandro Da Ponte Bassano",
+        "Leandro Da Ponte, Genannt Bassano",
+        "Leandro Passani",
+        "Leandro Passano",
+        "Leandro da Ponte",
+        "Leandro da Ponte Bassano",
+        "Leandro da Ponte Genannt Bassano",
+        "Leandro da Ponte da Bassano",
+        "Leandro da ponte Bassano",
+        "Leandro dal Ponte",
+        "Lenardo Bassan",
+        "Leoaender Basant",
+        "Leonardo Bassan",
+        "Leonardo Bassani",
+        "Leonardo Bassano",
+        "Leonardo Da Ponte Bassano",
+        "Leonerder Basant",
+        "Leonhardo da Ponte Bassano",
+        "Lonardo Bassano",
+        "Léandre Bassan"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1557-06-10T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1622-04-15T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q47094"
+      ],
+      "death_places": [
+        "Q641"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "San Geremia (Venice) - San Agustino in gloria e santi (san geremia etiquette jaune).jpg",
+      "ulan": "500015945",
+      "dbi": "dal-ponte-leandro-detto-bassano",
+      "treccani": null,
+      "rkd": "4904",
+      "enwiki": "Leandro Bassano",
+      "itwiki": "Leandro Bassano",
+      "source_url": "https://www.wikidata.org/wiki/Q1349666",
+      "retrieved": "2026-12-04"
+    },
+    "pietro-novelli": {
+      "qid": "Q1394894",
+      "label": "Pietro Novelli",
+      "description": "Italian painter (1603-1647)",
+      "aliases": [
+        "Giovan Pietro",
+        "Il Monrealese",
+        "Monreal",
+        "Monreales",
+        "Monrealese",
+        "Monrealese Novelli",
+        "Morcalese",
+        "Morclese",
+        "Morealese",
+        "Morealese Novelli",
+        "Morealése",
+        "Morreale",
+        "Moréälese",
+        "Novelli",
+        "P. Novelli",
+        "Pietro Giovanni Novelli",
+        "Pietro Hovelli detto il Horleandese",
+        "Pietro Novelli Palermitano",
+        "Pietro Novelli detto Monrealese",
+        "detto Monrealese Pietro Novelli",
+        "gen. monrealese novelli pietro",
+        "il Monrealese",
+        "il Monrealese Novelli",
+        "monrreales",
+        "p. novelli"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1603-03-02T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1647-08-27T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q207448"
+      ],
+      "death_places": [
+        "Q2656"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "PietroNovelli.jpg",
+      "ulan": "500013323",
+      "dbi": "pietro-novelli",
+      "treccani": "novelli-pietro-detto-il-monrealese",
+      "rkd": "60046",
+      "enwiki": "Pietro Novelli",
+      "itwiki": "Pietro Novelli",
+      "source_url": "https://www.wikidata.org/wiki/Q1394894",
+      "retrieved": "2026-12-04"
+    },
+    "tanzio-da-varallo": {
+      "qid": "Q1056484",
+      "label": "Tanzio da Varallo",
+      "description": "Italian painter (1575-1633)",
+      "aliases": [
+        "Antonio D'Enrico Tanzio Da Varallo",
+        "Antonio d' Enrico",
+        "Antonio d'Enrico",
+        "Antonio d'Enrico Tanzio",
+        "Antonio d'Enrico Tanzio da Varallo",
+        "Antonio d'Errico",
+        "Il Tanzio",
+        "Il Tanzio Tanzio Da Varallo",
+        "Tanzi",
+        "Tanzi di Varallo",
+        "Tanzio",
+        "Tanzio Da Varallo",
+        "Tanzio di Varallo",
+        "da Varallo Tanzio",
+        "enr. ant. tanzio",
+        "il Tanzio",
+        "scuola piemontese Antonio Tanzio"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1575-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1633-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q24848"
+      ],
+      "death_places": [
+        "Q15096"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500032527",
+      "dbi": "d-enrico-antonio-detto-tanzio-da-varallo",
+      "treccani": null,
+      "rkd": "76490",
+      "enwiki": "Tanzio da Varallo",
+      "itwiki": "Tanzio da Varallo",
+      "source_url": "https://www.wikidata.org/wiki/Q1056484",
+      "retrieved": "2026-12-04"
+    },
+    "paolo-de-matteis": {
+      "qid": "Q1851224",
+      "label": "Paolo de Matteis",
+      "description": "Italian painter (1662-1728)",
+      "aliases": [
+        "Mathi",
+        "Mattei Napolitano",
+        "Matteis",
+        "Matteus",
+        "Mattheis",
+        "P. D. Matheon",
+        "P. Matei",
+        "P. Matey",
+        "P. Mathey",
+        "P. Mathies",
+        "P. Mathée",
+        "P. Mattea",
+        "P. Mattei",
+        "P. Matteis",
+        "P. Matthei",
+        "P. de Matens",
+        "P. de Mattei",
+        "P.D. Mattei",
+        "Pablo de Mathei",
+        "Paola da Metti",
+        "Paoli Mattei",
+        "Paolo De Matteis",
+        "Paolo De' Matteis",
+        "Paolo Mathei",
+        "Paolo Mattea",
+        "Paolo Mattei",
+        "Paolo Matteis",
+        "Paolo Matthei",
+        "Paolo da Mattei",
+        "Paolo de Mattei",
+        "Paolo de Matteo",
+        "Paolo de Mattheis",
+        "Paolo de' Matteis",
+        "Paolo de'Mattheis",
+        "Paolo di Mattei",
+        "Paolo di Matteis",
+        "Paolo di Matteo",
+        "Paolo di Mattia",
+        "Paul D'Mattins",
+        "Paul Matei",
+        "Paul Mathei",
+        "Paul Mathey",
+        "Paul Mathé",
+        "Paul Mathée",
+        "Paul Mattei",
+        "Paul Mattey",
+        "Paul Matteys",
+        "Paul Matthee",
+        "Paul Matthei",
+        "Paul Matthey",
+        "Paul Mattheys",
+        "Paul Matthée",
+        "Paul Matté",
+        "Paul de Mathje",
+        "Paulo Mathei",
+        "Paulo Mattei",
+        "Paulo Matteis",
+        "Paulo de Matteis",
+        "Paulo de Mattheis",
+        "Paulo de Matthejs",
+        "Pauluccio de Mattheis",
+        "Paulus Matheys",
+        "Pauolo de Matteis",
+        "Pavolo de Mattei",
+        "Pavolo de Matteis",
+        "de mattis",
+        "p. de matteis",
+        "paolo mattei"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1662-02-09T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1728-07-26T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q842184"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Paolo De Matteis.jpg",
+      "ulan": "500017301",
+      "dbi": "paolo-de-matteis",
+      "treccani": "paolo-de-matteis",
+      "rkd": "54010",
+      "enwiki": "Paolo de Matteis",
+      "itwiki": "Paolo De Matteis",
+      "source_url": "https://www.wikidata.org/wiki/Q1851224",
+      "retrieved": "2026-12-04"
+    },
+    "francesco-mochi": {
+      "qid": "Q1441151",
+      "label": "Francesco Mochi",
+      "description": "Italian sculptor (1580-1654)",
+      "aliases": [
+        "Florentin Pietro Mocchi",
+        "Mochi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1580-07-29T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1654-02-06T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q52089"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500009099",
+      "dbi": "francesco-mochi",
+      "treccani": "francesco-mochi",
+      "rkd": "343724",
+      "enwiki": "Francesco Mochi",
+      "itwiki": "Francesco Mochi",
+      "source_url": "https://www.wikidata.org/wiki/Q1441151",
+      "retrieved": "2026-12-04"
+    },
+    "ferretti": {
+      "qid": "Q1363378",
+      "label": "Giovanni Domenico Ferretti",
+      "description": "Italian painter (1692-1768)",
+      "aliases": [
+        "Feratti",
+        "Ferrati",
+        "Ferretti",
+        "Gian Domenico Ferretti",
+        "Giandomenico Ferretti",
+        "Gio. Domenico Ferretti",
+        "Giovan Domenico Ferretti",
+        "Giovanni Domenico Ferretti Da Imola",
+        "Giovanni Domenico Ferretti da Imola",
+        "Giovanni Ferretti",
+        "L'Imola",
+        "Labée Féretti"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1692-06-15T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1768-08-18T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "GD Ferretti Autorretrato Corredor de Vasari Uffizi.jpg",
+      "ulan": "500021645",
+      "dbi": "giovanni-domenico-ferretti",
+      "treccani": null,
+      "rkd": "27794",
+      "enwiki": "Giovanni Domenico Ferretti",
+      "itwiki": "Giovanni Domenico Ferretti",
+      "source_url": "https://www.wikidata.org/wiki/Q1363378",
+      "retrieved": "2026-12-04"
+    },
+    "benedetto-alfieri": {
+      "qid": "Q381625",
+      "label": "Benedetto Alfieri",
+      "description": "Italian architect (1699-1767)",
+      "aliases": [
+        "Benedetto Alfieri Conte",
+        "Benedetto Innocente Alfieri",
+        "Benedetto Innocenzo Alfieri",
+        "Benedetto, Conte Alfieri"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1699-06-03T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1767-12-06T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q220"
+      ],
+      "death_places": [
+        "Q495"
+      ],
+      "citizenship": [
+        "Q426025"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Benedetto Alfieri.jpg",
+      "ulan": "500024199",
+      "dbi": "benedetto-alfieri",
+      "treccani": "benedetto-alfieri",
+      "rkd": "1104",
+      "enwiki": "Benedetto Alfieri",
+      "itwiki": "Benedetto Alfieri",
+      "source_url": "https://www.wikidata.org/wiki/Q381625",
+      "retrieved": "2026-12-04"
+    },
+    "diziani": {
+      "qid": "Q744250",
+      "label": "Gaspare Diziani",
+      "description": "Italian painter (1689-1767)",
+      "aliases": [
+        "Diziani",
+        "Diziani Gaspare",
+        "Gasparo Ditiano",
+        "Gasparo Diziani",
+        "Gasparo Diziano",
+        "Gasparro Dizziani",
+        "c. diziani",
+        "casparo diziano",
+        "gasparro diziani"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1689-01-24T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1767-08-17T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q6558"
+      ],
+      "death_places": [
+        "Q641"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Portrait of the painter Gaspare Diziani (by Alessandro Longhi).jpg",
+      "ulan": "500018106",
+      "dbi": "gaspare-diziani",
+      "treccani": "gaspare-diziani",
+      "rkd": "23354",
+      "enwiki": "Gaspare Diziani",
+      "itwiki": "Gaspare Diziani",
+      "source_url": "https://www.wikidata.org/wiki/Q744250",
+      "retrieved": "2026-12-04"
     }
   }
 }

@@ -1,0 +1,169 @@
+{
+  "artist_id": "cesare-da-sesto",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1505,
+      "end_year": 1505,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "disputed",
+      "description": "May have trained or worked with Baldassarre Peruzzi in Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cesare_da_Sesto",
+          "excerpt": "He may have trained or worked with Baldassare Peruzzi in Rome in 1505."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesare-da-sesto-001",
+      "artist_id": "cesare-da-sesto"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1508,
+      "end_year": 1508,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "First documents: payments for a (lost) room decoration in the Vatican palace for Julius II.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Cesare_da_Sesto",
+          "excerpt": "I primi documenti che lo riguardano risalgono al 1508, con pagamenti per la decorazione (perduta) di un ambiente dei Palazzi Vaticani a Roma"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-da-sesto_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1508 C. era a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesare-da-sesto-002",
+      "artist_id": "cesare-da-sesto"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1514,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Moved to Sicily around 1513-1514 and painted an altarpiece in Messina for San Giorgio dei Genovesi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Cesare_da_Sesto",
+          "excerpt": "Verso il 1513 si trasferì in Sicilia e dipinse, a Messina, un'importante pala d'altare"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-da-sesto_(Dizionario-Biografico)/",
+          "excerpt": "Verso il 1514 probabilmente si trovava già a Messina"
+        }
+      ],
+      "notes": "Italian Wikipedia: c. 1513; Treccani: probably by 1514.",
+      "episode_id": "cesare-da-sesto-003",
+      "artist_id": "cesare-da-sesto"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1514,
+      "end_year": 1520,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Stayed in Naples for six years (polyptych for Cava de' Tirreni, 1515).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cesare_da_Sesto",
+          "excerpt": "From 1514 he sojourned in Naples for six years."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Cesare_da_Sesto",
+          "excerpt": "Trasferitosi poi a Napoli, realizzò nel 1515 un monumentale polittico per l'abbazia di Cava dei Tirreni"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesare-da-sesto-004",
+      "artist_id": "cesare-da-sesto"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1517,
+      "end_year": 1517,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "Returned to Messina and painted the Adoration of the Magi for San Niccolò (Italian Wikipedia); Treccani reports the view that it was painted in Naples.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Cesare_da_Sesto",
+          "excerpt": "Va segnalato, nel 1517, il suo ritorno a Messina"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cesare_da_Sesto",
+          "excerpt": "Sometime between 1516 and 1519 in Messina, he completed his Adoration of the Magi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesare-da-sesto-005",
+      "artist_id": "cesare-da-sesto"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1520,
+      "end_year": 1523,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Milan (San Rocco polyptych); died there on 27 July 1523.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cesare_da_Sesto",
+          "excerpt": "He returned to Milan in 1520, where he painted the Madonna in Glory with Saints polyptych for the church of San Rocco"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-da-sesto_(Dizionario-Biografico)/",
+          "excerpt": "l'artista morì il 27 luglio 1523 (Motta, 1891) a Milano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesare-da-sesto-006",
+      "artist_id": "cesare-da-sesto"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

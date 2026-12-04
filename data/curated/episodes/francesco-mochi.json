@@ -1,0 +1,220 @@
+{
+  "artist_id": "francesco-mochi",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1599,
+      "end_year": 1603,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Rome around 1599 and trained with Camillo Mariani; guest of Mario Farnese.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Mochi",
+          "excerpt": "He moved to Rome around 1599 and continued his training in the studio of the Venetian-trained sculptor Camillo Mariani."
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-mochi-001",
+      "artist_id": "francesco-mochi"
+    },
+    {
+      "place_id": "carrara",
+      "place_name_in_source": null,
+      "start_year": 1603,
+      "end_year": 1603,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Went at once to Carrara with Tommaso Brandi to choose the marble for the Orvieto Annunciation.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-mochi_(Dizionario-Biografico)/",
+          "excerpt": "si era recato subito a Carrara con Tommaso Brandi per la scelta del marmo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-mochi-002",
+      "artist_id": "francesco-mochi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1609,
+      "end_year": 1612,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Roman house in via Capo le Case, where he carved the St Martha for Sant'Andrea della Valle.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-mochi_(Dizionario-Biografico)/",
+          "excerpt": "la statua lasciò la casa romana del M. di via Capo le Case"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-mochi-003",
+      "artist_id": "francesco-mochi"
+    },
+    {
+      "place_id": "piacenza",
+      "place_name_in_source": null,
+      "start_year": 1612,
+      "end_year": 1629,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Piacenza for the Farnese equestrian monuments, uninterruptedly until 1629 apart from a study trip in 1616 and a journey to Montevarchi in 1622.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Mochi",
+          "excerpt": "Nel 1612 Mochi è a Piacenza, dove rimane sino al 1629"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-mochi_(Dizionario-Biografico)/",
+          "excerpt": "A Piacenza il M. rimase fino al 1629 ininterrottamente"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-mochi-004",
+      "artist_id": "francesco-mochi"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1616,
+      "end_year": 1616,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Study trip to Padua and Venice in spring 1616 to see Donatello's and Verrocchio's equestrian monuments.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-mochi_(Dizionario-Biografico)/",
+          "excerpt": "un viaggio di studio a Padova e a Venezia, dove ebbe modo di confrontarsi con le opere di Donatello e del Verrocchio"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Mochi",
+          "excerpt": "Per realizzarli compì un viaggio a Padova e a Venezia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-mochi-005",
+      "artist_id": "francesco-mochi"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1616,
+      "end_year": 1616,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Same study trip: Venice (Verrocchio's Colleoni, the horses of San Marco).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-mochi_(Dizionario-Biografico)/",
+          "excerpt": "un viaggio di studio a Padova e a Venezia, dove ebbe modo di confrontarsi con le opere di Donatello e del Verrocchio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-mochi-006",
+      "artist_id": "francesco-mochi"
+    },
+    {
+      "place_id": "montevarchi",
+      "place_name_in_source": null,
+      "start_year": 1622,
+      "end_year": 1622,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Journey to Montevarchi for his marriage to Contessa Nacchianti.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-mochi_(Dizionario-Biografico)/",
+          "excerpt": "quello a Montevarchi nel 1622, in occasione delle nozze con Contessa Nacchianti"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-mochi-007",
+      "artist_id": "francesco-mochi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1629,
+      "end_year": 1654,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Reported arrived in Rome in May 1629 at Urban VIII's invitation; worked there (St Veronica, St Peter's) until his death in via Gregoriana in 1654.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-mochi_(Dizionario-Biografico)/",
+          "excerpt": "un Avviso del 12 maggio diceva giunto a Roma, su invito di Urbano VIII"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Mochi",
+          "excerpt": "Morì a Roma, nella casa di via Gregoriana, il 6 febbraio 1654"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-mochi-008",
+      "artist_id": "francesco-mochi"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "orvieto",
+      "year": 1603,
+      "kind": "commission",
+      "description": "Annunciation for Orvieto Cathedral (Angel 1605, Virgin 1608-09); St Thaddeus later (1631, 1641-44).",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Mochi",
+          "excerpt": "La prima importante commissione è del 1603, da parte dell'Opera del Duomo di Orvieto"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

@@ -12,6 +12,7 @@ from collections import Counter
 
 from common import CURATED, DATA, PIPELINE_VERSION, RAW, TODAY, WEB_DATA, normalise_text, read_json, sha1, write_json
 from fetch_sources import cache_path
+import fetch_treccani
 from common import wiki_title_from_url
 
 PERIODS = [("medieval", "Medieval", 1000, 1400), ("early_renaissance", "Early Renaissance", 1400, 1490),
@@ -330,6 +331,13 @@ def main() -> None:
     sources = {}
 
     def register_wp(url, rec=None):
+        if "treccani.it/enciclopedia/" in url:
+            if url not in sources:
+                t = fetch_treccani.fetch(fetch_treccani.dbi_from_url(url))
+                sources[url] = {"id": f"S{len(sources) + 1}", "title": f"{t['title']} - Dizionario Biografico degli Italiani (Treccani)",
+                                "url": url, "type": "Encyclopedia (Treccani, Dizionario Biografico degli Italiani)", "revision": None,
+                                "retrieved": t["retrieved"], "licence": "© Istituto della Enciclopedia Italiana; short quotation"}
+            return sources[url]["id"]
         # key sources by the article's canonical URL so redirects (e.g. Cosimo Tura -> Cosmè Tura) are one source
         c = rec or read_json(cache_path(*wiki_title_from_url(url)))
         key = c["url"]
@@ -438,7 +446,7 @@ def main() -> None:
             "image": f"https://commons.wikimedia.org/wiki/Special:FilePath/{w['image'].replace(' ', '_')}?width=240" if w.get("image") else None,
             "ids": {k: w.get(k) for k in ("qid", "ulan", "dbi", "treccani", "rkd")} | {"enwiki": w.get("enwiki"), "itwiki": w.get("itwiki")},
             "curator_notes": " ".join(filter(None, [cur.get("curator_notes", "")] + [f"Automatic {k} point not mapped: {r}" for k, r in suppressed.items()])),
-            "batch": a.get("batch", "pilot"), "tier": "reviewed",
+            "batch": a.get("batch", "pilot"), "tier": a.get("tier", "reviewed"),
         })
 
     # ---- automatic tier (unreviewed, Wikidata only) -------------------------------------------------------
@@ -484,6 +492,7 @@ def main() -> None:
 
     # ---- quality summary -----------------------------------------------------------------------------
     conf = Counter(e["confidence"] for e in episodes)
+    tier_of = {a["id"]: a["tier"] for a in artists}
     quality = {
         "artists": len(artists), "episodes": len(episodes),
         "curated_episodes": sum(1 for e in episodes if e["origin"] == "curated"),
@@ -500,7 +509,7 @@ def main() -> None:
         "auto_places": sum(1 for p in places.values() if p["id"].startswith("wd-")),
         "by_batch": dict(Counter(a["batch"] for a in artists)),
         "by_tier": dict(Counter(a["tier"] for a in artists)),
-        "episodes_by_tier": dict(Counter("automatic" if e["origin"] == "wikidata-auto" or e["artist_id"].startswith("wd-") else "reviewed" for e in episodes)),
+        "episodes_by_tier": dict(Counter(tier_of[e["artist_id"]] for e in episodes)),
         "auto_tier": auto_stats,
         "associations": len(associations), "excluded_candidates": len(excluded),
         "sources": dict(Counter(s["type"] for s in sources.values())),
@@ -520,7 +529,7 @@ def main() -> None:
              "changed": sorted(k for k in set(new) & set(old) if new[k] != old[k])}
     if prev is None or any(delta.values()):
         entry = {"date": TODAY, "pipeline_version": PIPELINE_VERSION, "artists": len(artists), "episodes": len(episodes),
-                 "extraction_method": "Reviewed tier: Wikidata entity API (birth/death) + curated episodes with verbatim excerpts checked against cached Wikipedia revisions. Automatic tier: Wikidata P19/P20/P937 statements with qualifiers and references, unreviewed.",
+                 "extraction_method": "Reviewed tier: Wikidata entity API (birth/death) + curated episodes with verbatim excerpts checked against cached Wikipedia revisions. Text-extracted tier: episodes extracted from English and Italian Wikipedia and the Treccani Dizionario Biografico degli Italiani, each with a verbatim excerpt checked against the cached text, not individually reviewed. Automatic tier: Wikidata P19/P20/P937 statements with qualifiers and references, unreviewed.",
                  "added": len(delta["added"]), "removed": len(delta["removed"]), "changed": len(delta["changed"]), "detail": delta}
         log = DATA / "changelog" / "CHANGELOG.jsonl"
         log.parent.mkdir(parents=True, exist_ok=True)

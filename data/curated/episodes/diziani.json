@@ -1,0 +1,161 @@
+{
+  "artist_id": "diziani",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "belluno",
+      "place_name_in_source": null,
+      "start_year": 1713,
+      "end_year": 1713,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "A Visitation signed 'A li 24 marzo 1713 - In beluno'.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/gaspare-diziani_(Dizionario-Biografico)/",
+          "excerpt": "La Visita di Maria ad Elisabetta, siglata \"A li 24 marzo 1713-Inbeluno\""
+        }
+      ],
+      "notes": "",
+      "episode_id": "diziani-001",
+      "artist_id": "diziani"
+    },
+    {
+      "place_id": "munich",
+      "place_name_in_source": null,
+      "start_year": 1717,
+      "end_year": 1717,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Paintings for the Munich Residenz (lost) and theatre scenery.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/gaspare-diziani_(Dizionario-Biografico)/",
+          "excerpt": "I dipinti per il palazzo della Residenza di Monaco di Baviera, eseguiti nel 1717, sono andati perduti durante l'ultima guerra mondiale."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gaspare_Diziani",
+          "excerpt": "He also worked as a scenery painter for the theater and opera in Venice, Munich (1717), and later in Dresden"
+        }
+      ],
+      "notes": "",
+      "episode_id": "diziani-002",
+      "artist_id": "diziani"
+    },
+    {
+      "place_id": "dresden",
+      "place_name_in_source": null,
+      "start_year": 1717,
+      "end_year": 1720,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Accompanied the stage designer Alessandro Mauro to Dresden and worked in its theatres.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Gaspare_Diziani",
+          "excerpt": "Dal 1717 accompagnò a Dresda lo scenografo Alessandro Mauro"
+        }
+      ],
+      "notes": "",
+      "episode_id": "diziani-003",
+      "artist_id": "diziani"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1720,
+      "end_year": 1767,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Venice (1720); a founder of the Venetian Academy (1755) and its president (1757, 1766); died in Venice in 1767.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Gaspare_Diziani",
+          "excerpt": "Tornato a Venezia nel 1720"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/gaspare-diziani_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1766 il pittore fu rieletto alla presidenza dell'Accademia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "diziani-004",
+      "artist_id": "diziani"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1726,
+      "end_year": 1726,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Invited by Cardinal Ottoboni to paint a 'magnificent decoration' for San Lorenzo in Damaso.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gaspare_Diziani",
+          "excerpt": "Diziani was invited to Rome by Cardinal Ottoboni in 1726"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/gaspare-diziani_(Dizionario-Biografico)/",
+          "excerpt": "il D. accolse nel 1726 un invito del cardinale veneziano Pietro Ottobon"
+        }
+      ],
+      "notes": "Longhi (1762) places the Roman journey before the German one.",
+      "episode_id": "diziani-005",
+      "artist_id": "diziani"
+    },
+    {
+      "place_id": "castelfranco-veneto",
+      "place_name_in_source": null,
+      "start_year": 1746,
+      "end_year": 1746,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes in Palazzo Riccati, Castelfranco Veneto.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/gaspare-diziani_(Dizionario-Biografico)/",
+          "excerpt": "Gli affreschi realizzati nel 1746 in palazzo Riccati a Castelfranco Veneto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "diziani-006",
+      "artist_id": "diziani"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

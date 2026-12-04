@@ -1,0 +1,97 @@
+{
+  "artist_id": "giunta-pisano",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1241,
+      "end_year": 1241,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Documented in Pisa: owner of land at Calci near Pisa in a sale deed of 28 January 1241.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giunta_Pisano",
+          "excerpt": "Nel 1241 e nel 1254 il pittore è documentato invece a Pisa."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giunta-di-capitino-detto-giunta-pisano_(Dizionario-Biografico)/",
+          "excerpt": "In un documento del 28 genn. 1241, conservato presso l'Archivio arcivescovile di Pisa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giunta-pisano-001",
+      "artist_id": "giunta-pisano"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1254,
+      "end_year": 1254,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Documented again in Pisa.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giunta_Pisano",
+          "excerpt": "Nel 1241 e nel 1254 il pittore è documentato invece a Pisa."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giunta-pisano-002",
+      "artist_id": "giunta-pisano"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "assisi",
+      "year": 1236,
+      "kind": "commission",
+      "description": "Lost crucifix commissioned by Brother Elias for the Franciscan basilica, Assisi.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giunta_Pisano",
+          "excerpt": "A painting of a crucifixion (1236) for the High Altar of the upper church of Assisi no longer exists"
+        }
+      ]
+    },
+    {
+      "place_id": "bologna",
+      "year": 1250,
+      "kind": "artwork",
+      "description": "Signed crucifix, San Domenico, Bologna (dates proposed range from before 1230 to 1254).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giunta_Pisano",
+          "excerpt": "His masterpiece is the imposing Crucifix (1250) in the left transept of Basilica of Saint Dominic in Bologna"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "place_id": "rome",
+      "reason": "Two Roman deeds of May 1239 name the painter's son Leopardo and a workshop assistant, not the painter himself.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giunta_Pisano",
+          "excerpt": "Il 4 maggio del 1239 un atto notarile romano cita il figlio del pittore, di nome Leopardo, come testimone"
+        }
+      ]
+    }
+  ]
+}

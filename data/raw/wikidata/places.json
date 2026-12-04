@@ -2639,6 +2639,304 @@
         "Italy"
       ],
       "retrieved": "2026-12-03"
+    },
+    "Q1085": {
+      "qid": "Q1085",
+      "label": "Prague",
+      "lat": 50.0875,
+      "lon": 14.42139,
+      "country": [
+        "Czech Republic"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q13100630": {
+      "qid": "Q13100630",
+      "label": "Caversaccio",
+      "lat": 45.8129,
+      "lon": 8.9291,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q13372": {
+      "qid": "Q13372",
+      "label": "Carrara",
+      "lat": 44.08333,
+      "lon": 10.1,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q13498": {
+      "qid": "Q13498",
+      "label": "Taranto",
+      "lat": 40.47111,
+      "lon": 17.24306,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q13664": {
+      "qid": "Q13664",
+      "label": "Trapani",
+      "lat": 38.0175,
+      "lon": 12.515,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q13674": {
+      "qid": "Q13674",
+      "label": "Ragusa",
+      "lat": 36.925,
+      "lon": 14.73056,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q1465": {
+      "qid": "Q1465",
+      "label": "Feltre",
+      "lat": 46.01667,
+      "lon": 11.9,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q15096": {
+      "qid": "Q15096",
+      "label": "Province of Vercelli",
+      "lat": 45.31667,
+      "lon": 8.41667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q1903": {
+      "qid": "Q1903",
+      "label": "Catania",
+      "lat": 37.50267,
+      "lon": 15.08727,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q190584": {
+      "qid": "Q190584",
+      "label": "Colbordolo",
+      "lat": 43.82056,
+      "lon": 12.72107,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q193103": {
+      "qid": "Q193103",
+      "label": "Herceg Novi",
+      "lat": 42.45306,
+      "lon": 18.5375,
+      "country": [
+        "Montenegro"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q194005": {
+      "qid": "Q194005",
+      "label": "Augusta",
+      "lat": 37.23028,
+      "lon": 15.21944,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q24848": {
+      "qid": "Q24848",
+      "label": "Alagna Valsesia",
+      "lat": 45.85389,
+      "lon": 7.93722,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q3572": {
+      "qid": "Q3572",
+      "label": "Tunis",
+      "lat": 36.80083,
+      "lon": 10.18,
+      "country": [
+        "Tunisia"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q40699": {
+      "qid": "Q40699",
+      "label": "Sesto Calende",
+      "lat": 45.73333,
+      "lon": 8.63333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q45942": {
+      "qid": "Q45942",
+      "label": "Annaba",
+      "lat": 36.9,
+      "lon": 7.76667,
+      "country": [
+        "Algeria"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q466054": {
+      "qid": "Q466054",
+      "label": "Mahdia",
+      "lat": 35.50472,
+      "lon": 11.06222,
+      "country": [
+        "Tunisia"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q477575": {
+      "qid": "Q477575",
+      "label": "Mazzarino",
+      "lat": 37.3,
+      "lon": 14.2,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q487929": {
+      "qid": "Q487929",
+      "label": "Milazzo",
+      "lat": 38.217,
+      "lon": 15.237,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q489267": {
+      "qid": "Q489267",
+      "label": "Piana degli Albanesi",
+      "lat": 38,
+      "lon": 13.28333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q50195": {
+      "qid": "Q50195",
+      "label": "Imola",
+      "lat": 44.35306,
+      "lon": 11.71472,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q52089": {
+      "qid": "Q52089",
+      "label": "Montevarchi",
+      "lat": 43.5234,
+      "lon": 11.56787,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q6046": {
+      "qid": "Q6046",
+      "label": "Novara",
+      "lat": 45.45,
+      "lon": 8.62,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q6122": {
+      "qid": "Q6122",
+      "label": "Asti",
+      "lat": 44.9,
+      "lon": 8.20694,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q752346": {
+      "qid": "Q752346",
+      "label": "Birgu",
+      "lat": 35.88806,
+      "lon": 14.5225,
+      "country": [
+        "Malta"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q82817": {
+      "qid": "Q82817",
+      "label": "Rufina",
+      "lat": 43.81667,
+      "lon": 11.48333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q842184": {
+      "qid": "Q842184",
+      "label": "Cilento",
+      "lat": 40.33333,
+      "lon": 15.25,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q91341": {
+      "qid": "Q91341",
+      "label": "Pienza",
+      "lat": 43.07861,
+      "lon": 11.67889,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q954866": {
+      "qid": "Q954866",
+      "label": "Koroni",
+      "lat": 36.79694,
+      "lon": 21.95694,
+      "country": [
+        "Greece"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q3853273": {
+      "qid": "Q3853273",
+      "label": "Mazzarino",
+      "lat": null,
+      "lon": null,
+      "country": [],
+      "retrieved": "2026-12-04"
     }
   },
   "enwiki_to_qid": {
@@ -2871,6 +3169,27 @@
     "Rovato": "Q111639",
     "Reggio Emilia": "Q13360",
     "Zola Predosa": "Q95000",
-    "Aranjuez": "Q486792"
+    "Aranjuez": "Q486792",
+    "Augusta, Sicily": "Q194005",
+    "Trapani": "Q13664",
+    "Milazzo": "Q487929",
+    "Catania": "Q1903",
+    "Ragusa, Sicily": "Q13674",
+    "Piana degli Albanesi": "Q489267",
+    "Tunis": "Q3572",
+    "Koroni": "Q954866",
+    "Herceg Novi": "Q193103",
+    "Annaba": "Q45942",
+    "Birgu": "Q752346",
+    "Pienza": "Q91341",
+    "Feltre": "Q1465",
+    "Asti": "Q6122",
+    "Prague": "Q1085",
+    "Novara": "Q6046",
+    "Taranto": "Q13498",
+    "Carrara": "Q13372",
+    "Montevarchi": "Q52089",
+    "Imola": "Q50195",
+    "Mazzarino": "Q3853273"
   }
 }

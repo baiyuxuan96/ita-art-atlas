@@ -1,0 +1,159 @@
+{
+  "artist_id": "coppo-di-marcovaldo",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1260,
+      "end_year": 1260,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First recorded in February 1260 as a painter living in the parish of San Lorenzo, Florence; listed among the Florentine soldiers in the war with Siena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/coppo-di-marcovaldo_(Dizionario-Biografico)/",
+          "excerpt": "È ricordato per la prima volta nel febbraio del 1260, allorché, già pittore ed abitante nella parrocchia di"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Coppo_di_Marcovaldo",
+          "excerpt": "One of the earliest references to Coppo is found in the Book of Montaperti, where his name is listed among Florentines soldiers for the war with Siena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "coppo-di-marcovaldo-001",
+      "artist_id": "coppo-di-marcovaldo"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1260,
+      "end_year": 1261,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Captured by the Sienese at Montaperti (4 September 1260) and held prisoner in Siena; painted the Madonna del Bordone for the Servites there in 1261.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Coppo_di_Marcovaldo",
+          "excerpt": "Nel 1260 partecipò alla battaglia di Montaperti, dove venne catturato dai senesi, come risulta da un elenco di prigionieri tenuti in Siena."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/coppo-di-marcovaldo_(Dizionario-Biografico)/",
+          "excerpt": "Probabilmente catturato a Montaperti (4 sett. 1260) e condotto quindi prigioniero a Siena, nel 1261 eseguì una pala d'altare"
+        }
+      ],
+      "notes": "Treccani says 'probably' captured; the Italian article cites the list of prisoners held in Siena.",
+      "episode_id": "coppo-di-marcovaldo-002",
+      "artist_id": "coppo-di-marcovaldo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1265,
+      "end_year": 1265,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "inferred",
+      "description": "Owner of a house in Borgo San Lorenzo, Florence (October 1265); Treccani presumes he was also working in Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/coppo-di-marcovaldo_(Dizionario-Biografico)/",
+          "excerpt": "Presumibilmente, tuttavia, nel frattempo C. lavorava anche a Firenze"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Coppo_di_Marcovaldo",
+          "excerpt": "Nel 1265 è documentato come proprietario di una casa in Borgo San Lorenzo a Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "coppo-di-marcovaldo-003",
+      "artist_id": "coppo-di-marcovaldo"
+    },
+    {
+      "place_id": "pistoia",
+      "place_name_in_source": null,
+      "start_year": 1265,
+      "end_year": 1269,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "From July 1265 recorded only in Pistoia documents: paid for frescoes in the chapel of San Jacopo in the cathedral (1265 and 1269).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/coppo-di-marcovaldo_(Dizionario-Biografico)/",
+          "excerpt": "Dal luglio del 1265 egli è ricordato esclusivamente in documenti pistoiesi"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Coppo_di_Marcovaldo",
+          "excerpt": "quello stesso anno risulta attivo a Pistoia, dove affrescò la cappella di San Jacopo nel Duomo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "coppo-di-marcovaldo-004",
+      "artist_id": "coppo-di-marcovaldo"
+    },
+    {
+      "place_id": "pistoia",
+      "place_name_in_source": null,
+      "start_year": 1274,
+      "end_year": 1276,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Again working for Pistoia Cathedral with his son Salerno (October 1274); last payment 1276.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/coppo-di-marcovaldo_(Dizionario-Biografico)/",
+          "excerpt": "Nell'ottobre del 1274 il pittore risulta di nuovo impegnato nell'esecuzione di dipinti destinati alla cattedrale di Pistoia."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Coppo_di_Marcovaldo",
+          "excerpt": "Nel 1276 l'ultimo documento riguardo Coppo, un pagamento per la pittura di un \"solarium\" sopra l'altare e il coro della cattedrale pistoiese"
+        }
+      ],
+      "notes": "",
+      "episode_id": "coppo-di-marcovaldo-005",
+      "artist_id": "coppo-di-marcovaldo"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "orvieto",
+      "year": 1265,
+      "kind": "artwork",
+      "description": "Madonna for Santa Maria dei Servi, Orvieto (generally dated 1265-1270).",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/coppo-di-marcovaldo_(Dizionario-Biografico)/",
+          "excerpt": "la Madonna di Orvieto, comunemente datata fra il 1265 e 1270"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

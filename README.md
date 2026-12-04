@@ -2,7 +2,7 @@
 
 An interactive historical atlas of where Italian artists, and foreign-born artists active in Italy, were physically present between about 1000 and 1799. Each location is backed by a source and a confidence level.
 
-This repository holds the **Phase 1–3 pilot** (44 artists) plus **Phase 4 batches 1000–1400** (21 artists), **1400–1490** (25), **1490–1530** (25), **1530–1600** (27), **1600–1700** (26) and **1700–1799** (27), completing Phase 4 (see `data/reports/phase4-summary.md`). It contains a reproducible data pipeline and two research tiers: **274 reviewed artists** (1,611 hand-curated or quoted episodes, including promotion batches 1–3) and **3,105 automatic artists** built from Wikidata statements and marked unreviewed (7,924 episodes; see `data/reports/automatic-tier.md`), and a working map with a time dimension, artist profiles, trajectories, city density, artistic-centre analysis, mobility indicators and a simultaneous-presence view.
+This repository holds the **Phase 1–3 pilot** (44 artists) plus **Phase 4 batches 1000–1400** (21 artists), **1400–1490** (25), **1490–1530** (25), **1530–1600** (27), **1600–1700** (26) and **1700–1799** (27), completing Phase 4 (see `data/reports/phase4-summary.md`). It contains a reproducible data pipeline and three research tiers: **274 reviewed artists** (1,611 hand-curated or quoted episodes, including promotion batches 1–3), **22 text-extracted artists** (a pilot that extracts episodes from Wikipedia and the Treccani *Dizionario Biografico degli Italiani* for artists Wikidata knows only by birth and death; 175 episodes, see `data/reports/pilot-text-extraction.md`) and **3,083 automatic artists** built from Wikidata statements and marked unreviewed (7,882 episodes; see `data/reports/automatic-tier.md`), and a working map with a time dimension, artist profiles, trajectories, city density, artistic-centre analysis, mobility indicators and a simultaneous-presence view.
 
 ## Run it
 
@@ -43,6 +43,8 @@ data/
 pipeline/
   fetch_wikidata.py             resolve artists/places to Wikidata; dates with precision and "circa"
   fetch_sources.py              fetch Wikipedia plain text + revision IDs
+  fetch_treccani.py             fetch Treccani DBI entries (cached locally, git-ignored: copyrighted)
+  extract_text_candidates.py    list candidate presence sentences from Wikipedia + Treccani text
   fetch_auto_tier.py            automatic tier: Wikidata records for the whole candidate pool
   discover_candidates.py        Phase 4 candidate discovery (Wikipedia categories -> Wikidata)
   extract_candidates.py         suggest sentences with place + year + presence verb (research aid)
@@ -79,7 +81,7 @@ The **Data & method** tab in the app explains what the dataset cannot establish.
 
 ## Known limitations and next steps
 
-- Sources are mostly English Wikipedia plus Wikidata. Episodes flagged in their notes should be corroborated with Treccani (DBI), Grove, museum biographies and archival studies. Non-Wikipedia sources are supported by the model but are not yet machine-checked by the validator.
+- Sources are mostly English Wikipedia plus Wikidata. Episodes flagged in their notes should be corroborated with Treccani (DBI), Grove, museum biographies and archival studies. Treccani DBI excerpts are machine-checked like Wikipedia ones (text-extracted tier); other sources are supported by the model but not yet machine-checked. Treccani text is copyrighted, so its cache is not committed and only short excerpts are published.
 - Coverage before 1400 rests on few surviving documents: most medieval artists have a documented location for under half their lives (see `data/reports/phase4-batch1-1000-1400.md`). No women artists before 1375 were found through Wikipedia categories.
 - All mapped places now come from the curated gazetteer; the validator rejects gazetteer entries without Wikidata coordinates.
 - Next steps (see `data/reports/phase4-summary.md`): a corroboration pass against Treccani DBI and Grove for approximate/disputed episodes; filling the 1375–1425 coverage trough, women before 1500 and regional schools; Phase 5 analytic refinements.

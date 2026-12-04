@@ -1,0 +1,169 @@
+{
+  "artist_id": "paolo-de-matteis",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Died in Naples on 26 July 1728 (Treccani). Where he was between 1705 and 1711 is not stated; works for Neapolitan and provincial churches in those years are not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1682,
+      "end_year": 1683,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Went to Rome around 1682, introduced by the Marquis del Carpio to Giovanni Maria Morandi and the Accademia di San Luca.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/paolo-de-matteis_(Dizionario-Biografico)/",
+          "excerpt": "intorno al 1682, si recò a Roma"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Paolo_De_Matteis",
+          "excerpt": "Nel 1682 fu a Roma con Giovanni Maria Morandi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "paolo-de-matteis-001",
+      "artist_id": "paolo-de-matteis"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1683,
+      "end_year": 1703,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Naples in the retinue of the Marquis del Carpio, newly appointed viceroy (1683), and worked there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Paolo_De_Matteis",
+          "excerpt": "al seguito del quale tornò a Napoli dal 1683"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/paolo-de-matteis_(Dizionario-Biografico)/",
+          "excerpt": "Nominato il marchese del Carpio viceré di Napoli (1683), il D. tornò a Napoli"
+        }
+      ],
+      "notes": "",
+      "episode_id": "paolo-de-matteis-002",
+      "artist_id": "paolo-de-matteis"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1703,
+      "end_year": 1705,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Went to Paris at the invitation of the Duc d'Estrées and stayed until 1705 under Louis XIV's protection.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/paolo-de-matteis_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1703, su invito del duca d'Estrées che era stato a Napoli al seguito di Filippo V, il D. si recò a Parigi"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_de_Matteis",
+          "excerpt": "From 1702 to 1705, de' Matteis worked in Paris."
+        }
+      ],
+      "notes": "English Wikipedia: from 1702.",
+      "episode_id": "paolo-de-matteis-003",
+      "artist_id": "paolo-de-matteis"
+    },
+    {
+      "place_id": "taranto",
+      "place_name_in_source": null,
+      "start_year": 1713,
+      "end_year": 1713,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Apulia (1711-1713): frescoed the Apotheosis of St Cataldus in the cappellone of Taranto Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/paolo-de-matteis_(Dizionario-Biografico)/",
+          "excerpt": "il D. si recò in Puglia, dove eseguì nel 1713, nel cappellone del duomo di Taranto, affreschi"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Paolo_De_Matteis",
+          "excerpt": "Tra il 1711 e il 1713 è attestato più volte in Puglia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "paolo-de-matteis-004",
+      "artist_id": "paolo-de-matteis"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1713,
+      "end_year": 1723,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Naples in 1713.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/paolo-de-matteis_(Dizionario-Biografico)/",
+          "excerpt": "Tornato a Napoli nel 1713"
+        }
+      ],
+      "notes": "",
+      "episode_id": "paolo-de-matteis-005",
+      "artist_id": "paolo-de-matteis"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1723,
+      "end_year": 1726,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Lived in Rome serving Cardinal de Polignac; commission from Innocent XIII (to 1725 per Wikipedia, 1726 per Treccani).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/paolo-de-matteis_(Dizionario-Biografico)/",
+          "excerpt": "nel 1723 il D. tornò a Roma, dove si trattenne fino al 1726"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_de_Matteis",
+          "excerpt": "Between 1723 and 1725, de' Matteis lived in Rome, where he received a commission from Pope Innocent XIII."
+        }
+      ],
+      "notes": "",
+      "episode_id": "paolo-de-matteis-006",
+      "artist_id": "paolo-de-matteis"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

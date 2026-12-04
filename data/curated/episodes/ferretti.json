@@ -1,0 +1,157 @@
+{
+  "artist_id": "ferretti",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "imola",
+      "place_name_in_source": null,
+      "start_year": 1708,
+      "end_year": 1708,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "First studies with the Imola painter Francesco Chiusuri.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Domenico_Ferretti",
+          "excerpt": "iniziò, nel 1708 i suoi primi studi presso un oscuro pittore imolese"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferretti-001",
+      "artist_id": "ferretti"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1714,
+      "end_year": 1719,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Bologna (1714) to work with Giovan Gioseffo dal Sole and Felice Torelli, frescoing Bolognese palaces.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Domenico_Ferretti",
+          "excerpt": "Trasferitosi a Bologna nel 1714"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Domenico_Ferretti",
+          "excerpt": "He travelled to Bologna to work under Felice Torelli and then resettled in Florence in 1715."
+        }
+      ],
+      "notes": "Return to Florence: 1715 (English Wikipedia) or 1719 (Italian Wikipedia).",
+      "episode_id": "ferretti-002",
+      "artist_id": "ferretti"
+    },
+    {
+      "place_id": "imola",
+      "place_name_in_source": null,
+      "start_year": 1718,
+      "end_year": 1718,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Cardinal Gozzadini commissioned the fresco of the dome of Imola Cathedral (later remade).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-domenico-ferretti_(Dizionario-Biografico)/",
+          "excerpt": "Gozzadini gli commissionò (1718) la decorazione della cupola della cattedrale di Imola"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferretti-003",
+      "artist_id": "ferretti"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1719,
+      "end_year": 1768,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Florence with a recommendation to Cosimo III; Accademia del Disegno 1717, console from 1732; Carmine frescoes from 1753-55 until his death there in 1768.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Domenico_Ferretti",
+          "excerpt": "Tornato a Firenze nel 1719 con una lettera di raccomandazioni del cardinale Gozzadini"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-domenico-ferretti_(Dizionario-Biografico)/",
+          "excerpt": "continuò a dipingere fino alla morte, avvenuta a Firenze il 18 ag. 1768"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferretti-004",
+      "artist_id": "ferretti"
+    },
+    {
+      "place_id": "pistoia",
+      "place_name_in_source": null,
+      "start_year": 1721,
+      "end_year": 1721,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Ceiling of the great staircase of Palazzo Amati-Cellesi, Pistoia.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Domenico_Ferretti",
+          "excerpt": "the ceiling of the great staircase of the Palazzo Amati-Cellesi in Pistoia (1721)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ferretti-005",
+      "artist_id": "ferretti"
+    },
+    {
+      "place_id": "pistoia",
+      "place_name_in_source": null,
+      "start_year": 1731,
+      "end_year": 1746,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Frescoes in San Prospero e Filippo, Pistoia, considered his masterpiece.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Domenico_Ferretti",
+          "excerpt": "In Pistoia he painted the work that is considered his masterpiece, the frescoes in the church of San Prospero e Filippo (1731–46)."
+        }
+      ],
+      "notes": "A long, intermittent campaign; he lived in Florence.",
+      "episode_id": "ferretti-006",
+      "artist_id": "ferretti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

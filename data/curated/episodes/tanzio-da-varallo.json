@@ -1,0 +1,172 @@
+{
+  "artist_id": "tanzio-da-varallo",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Died in Varallo around 1632 (English Wikipedia); the death point comes from Wikidata.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "varallo",
+      "place_name_in_source": null,
+      "start_year": 1586,
+      "end_year": 1586,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "His family lived at Varallo from 1586.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tanzio_da_Varallo",
+          "excerpt": "His family had lived at Varallo since 1586"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tanzio-da-varallo-001",
+      "artist_id": "tanzio-da-varallo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1600,
+      "end_year": 1615,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Left Valsesia for Rome for the Holy Year with his brother Melchiorre (safe conduct of 11-12 February 1600); away until about 1615, also working in Naples and the Abruzzo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tanzio_da_Varallo",
+          "excerpt": "On 12 February 1600 a safe conduct was issued to Melchiorre and Tanzio to leave Valsesia to visit Rome for the Holy Year."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Tanzio_da_Varallo",
+          "excerpt": "Il periodo di sua permanenza lontano dalla Valsesia durò verosimilmente sino al 1615"
+        }
+      ],
+      "notes": "Treccani dates the safe conduct 11 February 1600.",
+      "episode_id": "tanzio-da-varallo-002",
+      "artist_id": "tanzio-da-varallo"
+    },
+    {
+      "place_id": "varallo",
+      "place_name_in_source": null,
+      "start_year": 1611,
+      "end_year": 1611,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "disputed",
+      "description": "An 'Antonio, son of Giovanni d'Enrico' is mentioned at Varallo in 1611.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tanzio_da_Varallo",
+          "excerpt": "in 1611 an ‘Antonio, son of Giovanni d’Enrico’ is mentioned at Varallo."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/d-enrico-antonio-detto-tanzio-da-varallo_(Dizionario-Biografico)/",
+          "excerpt": "esclude che si riferisca al D. stesso un documento valsesiano che lo indicherebbe presente a Varallo il 13 genn. 1611"
+        }
+      ],
+      "notes": "Treccani argues the document cannot refer to him, given dated works in Campania and Abruzzo in that decade.",
+      "episode_id": "tanzio-da-varallo-003",
+      "artist_id": "tanzio-da-varallo"
+    },
+    {
+      "place_id": "varallo",
+      "place_name_in_source": null,
+      "start_year": 1616,
+      "end_year": 1628,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Frescoes for the Sacro Monte di Varallo: chapel XXVII (1616-17), XXXIV (1619-20), XXVIII (1628).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tanzio_da_Varallo",
+          "excerpt": "Between 1616 and 1617, with his brother Giovanni, he decorated Chapel XXVII at the Sacro Monte di Varallo"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Tanzio_da_Varallo",
+          "excerpt": "Subito dopo, in immediata successione, il lavoro al Monte proseguì con gli affreschi della cappella XXXIV (Pilato si lava le mani), (1619-20)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "tanzio-da-varallo-004",
+      "artist_id": "tanzio-da-varallo"
+    },
+    {
+      "place_id": "novara",
+      "place_name_in_source": null,
+      "start_year": 1627,
+      "end_year": 1629,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes of the Guardian Angel chapel in San Gaudenzio, Novara (contract 19 February 1627; signed and dated 1629).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/d-enrico-antonio-detto-tanzio-da-varallo_(Dizionario-Biografico)/",
+          "excerpt": "il 19 febbr. 1627 con il contratto tra il pittore e Ottavio Nazzari per la decorazione ad affresco della cappella dell'Angelo custode in S.Gaudenzio a Novara, terminata nel 1629"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tanzio-da-varallo-005",
+      "artist_id": "tanzio-da-varallo"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1631,
+      "end_year": 1632,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoes in Santa Maria della Pace and Sant'Antonio Abate, Milan.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tanzio_da_Varallo",
+          "excerpt": "Annuncio dei pastori, Adorazione dei pastori, Gloria angelica, 1631–32, fresco, Milan, Santa Maria della Pace."
+        }
+      ],
+      "notes": "",
+      "episode_id": "tanzio-da-varallo-006",
+      "artist_id": "tanzio-da-varallo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": [
+    {
+      "place_id": "naples",
+      "reason": "Cotta's list of places where he 'left works' (Naples, Apulia, Venice, Vienna) is undated and does not establish stays.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tanzio_da_Varallo",
+          "excerpt": "he left works, both of figures and landscapes, in Naples, in several places in Apulia, in Venice and in Vienna"
+        }
+      ]
+    }
+  ]
+}

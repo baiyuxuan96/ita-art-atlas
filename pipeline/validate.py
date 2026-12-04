@@ -1,7 +1,7 @@
 """Step 8a: validate curated episodes against the gazetteer, Wikidata cache and cached source text.
 
-Every Wikipedia excerpt must occur verbatim (after whitespace/quote normalisation) in the cached
-revision of the cited article. Exit code 1 if any error is found.
+Every Wikipedia or Treccani excerpt must occur verbatim (after whitespace/quote normalisation) in the
+cached revision of the cited article. Exit code 1 if any error is found.
 """
 from __future__ import annotations
 
@@ -10,6 +10,7 @@ import sys
 from authoring import CONFIDENCE, EVENT_TYPES
 from common import CURATED, RAW, normalise_text, read_json, wiki_title_from_url, write_json
 from fetch_sources import fetch
+import fetch_treccani
 
 WD_PROPS = {"P19": "birth_places", "P20": "death_places", "P569": "birth_dates", "P570": "death_dates"}
 
@@ -39,11 +40,14 @@ def main() -> int:
         if not url or not ex:
             errors.append(f"{where}: source needs url and excerpt")
             return
-        if "wikipedia.org/wiki/" not in url:
-            warnings.append(f"{where}: non-Wikipedia source not machine-checked: {url}")
-            return
         if url not in text_cache:
-            text_cache[url] = normalise_text(fetch(*wiki_title_from_url(url))["text"])
+            if "treccani.it/enciclopedia/" in url:
+                text_cache[url] = normalise_text(fetch_treccani.fetch(fetch_treccani.dbi_from_url(url))["text"])
+            elif "wikipedia.org/wiki/" in url:
+                text_cache[url] = normalise_text(fetch(*wiki_title_from_url(url))["text"])
+            else:
+                warnings.append(f"{where}: source not machine-checked: {url}")
+                return
         if normalise_text(ex) not in text_cache[url]:
             errors.append(f"{where}: excerpt not found in {url}: {ex[:90]!r}")
 

@@ -111,7 +111,7 @@
   }
 
   const DEFAULT_FILTERS = {
-    categories: ["A", "B", "U"], tiers: ["reviewed", "automatic"], disciplines: [], periods: [], classes: CLASS_INFO.map((c) => c[0]),
+    categories: ["A", "B", "U"], tiers: ["reviewed", "extracted", "automatic"], disciplines: [], periods: [], classes: CLASS_INFO.map((c) => c[0]),
     includeTemporary: true, includeUncertain: true, includeApproximate: true, includeLifeEvents: true,
     mostSpecific: true, carryForward: true, locationCountry: "", birthCountry: "", birthTerritory: "", gender: "",
   };

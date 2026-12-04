@@ -3,3 +3,5 @@ __pycache__/
 .claude/settings.local.json
 # full dataset snapshots: git history now preserves every previous build
 data/changelog/atlas-before-*.json
+# Treccani DBI text is copyrighted: cached locally for checking, never published
+data/raw/treccani/

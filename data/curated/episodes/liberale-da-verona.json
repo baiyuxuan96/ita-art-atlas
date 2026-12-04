@@ -1,0 +1,159 @@
+{
+  "artist_id": "liberale-da-verona",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Death: 1526 (English Wikipedia lead), 1527 or shortly after (Italian Wikipedia), 1536 (Vasari, contradicted by the 1529 Verona register).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1455,
+      "end_year": 1465,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Registered in Verona aged ten in 1455; still living there in January 1465, a witness for the Olivetans of Santa Maria in Organo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/liberale-di-iacopo-da-verona_(Dizionario-Biografico)/",
+          "excerpt": "Nacque attorno al 1445 a Verona, dove risulta registrato nel 1455 all'età di dieci anni."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/liberale-di-iacopo-da-verona_(Dizionario-Biografico)/",
+          "excerpt": "nel 1465 L. abitava ancora a Verona"
+        }
+      ],
+      "notes": "",
+      "episode_id": "liberale-da-verona-001",
+      "artist_id": "liberale-da-verona"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1467,
+      "end_year": 1476,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Illuminator of the choir books of Siena Cathedral from 1467 (recommended to the Opera in February 1467) until he left Siena in April-May 1476.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Liberale_da_Verona",
+          "excerpt": "prima di trasferirsi a Siena intorno al 1467."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/liberale-di-iacopo-da-verona_(Dizionario-Biografico)/",
+          "excerpt": "Nei primi mesi del 1467 L. si trovava a Siena"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/liberale-di-iacopo-da-verona_(Dizionario-Biografico)/",
+          "excerpt": "un documento del 14 febbr. 1467 attesta che gli olivetani del convento fuori porta Tufi (Monte Oliveto Minore) lo avevano raccomandato ai fattori dell'Opera"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/liberale-di-iacopo-da-verona_(Dizionario-Biografico)/",
+          "excerpt": "Fra aprile e maggio 1476 L. lasciò Siena per trasferirsi nuovamente a Monte Oliveto Maggiore."
+        }
+      ],
+      "notes": "The Sienese documents have a gap between 1469 and August 1472.",
+      "episode_id": "liberale-da-verona-002",
+      "artist_id": "liberale-da-verona"
+    },
+    {
+      "place_id": "monte-oliveto-maggiore",
+      "place_name_in_source": null,
+      "start_year": 1476,
+      "end_year": 1476,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved from Siena back to the abbey of Monte Oliveto Maggiore.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/liberale-di-iacopo-da-verona_(Dizionario-Biografico)/",
+          "excerpt": "Fra aprile e maggio 1476 L. lasciò Siena per trasferirsi nuovamente a Monte Oliveto Maggiore."
+        }
+      ],
+      "notes": "",
+      "episode_id": "liberale-da-verona-003",
+      "artist_id": "liberale-da-verona"
+    },
+    {
+      "place_id": "rovato",
+      "place_name_in_source": null,
+      "start_year": 1481,
+      "end_year": 1481,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "inferred",
+      "description": "Contract with his uncle Nicolò Solimani to fresco the Tonso chapel in the Annunziata at Rovato (lost).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Liberale_da_Verona",
+          "excerpt": "Liberale ricompare nella documentazione il 9 settembre 1481, quando sottoscrisse con lo zio Nicolò Solimani un contratto per la realizzazione degli affreschi della cappella Tonso nella chiesa della Santissima Annunziata a Rovato"
+        }
+      ],
+      "notes": "Where the contract was signed is not stated; the frescoes would require work on site.",
+      "episode_id": "liberale-da-verona-004",
+      "artist_id": "liberale-da-verona"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1488,
+      "end_year": 1527,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Verona by 1488 (lawsuit with the carpenters' guild); domiciled in San Giovanni in Valle in 1492; there until his death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/liberale-di-iacopo-da-verona_(Dizionario-Biografico)/",
+          "excerpt": "A quella data L. si era ormai stabilito a Verona, dove fra luglio e agosto 1488 sostenne una lite giudiziaria contro la locale arte dei falegnami."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Liberale_da_Verona",
+          "excerpt": "Nel XVI secolo Liberale risulta stabilmente insediato a Verona."
+        }
+      ],
+      "notes": "",
+      "episode_id": "liberale-da-verona-005",
+      "artist_id": "liberale-da-verona"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "venice",
+      "year": 1487,
+      "kind": "commission",
+      "description": "Altarpiece for the Olivetans of Sant'Elena, Venice; the contract required it to be painted in his Verona workshop.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Liberale_da_Verona",
+          "excerpt": "il contratto prevedeva che l'opera fosse eseguita nella bottega veronese dell'artista"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

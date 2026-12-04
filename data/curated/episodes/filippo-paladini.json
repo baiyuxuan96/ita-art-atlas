@@ -1,0 +1,169 @@
+{
+  "artist_id": "filippo-paladini",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Dated altarpieces 1601-1613 across Sicily (Palermo, Messina, Militello, Caltagirone) are works, not documented stays, and are not mapped. Death: Mazzarino 1614 (Susinno) or 'presumably Palermo', 15 December 1614 (Treccani). Allowed to return to Tuscany in 1610.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1576,
+      "end_year": 1586,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Enrolled in the Accademia del Disegno in Florence (1576, again 1578); in 1586 sentenced in absentia to three years in the galleys for an assault.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/filippo-paladini_(Dizionario-Biografico)/",
+          "excerpt": "Paladini risulta immatricolato presso l'Accademia del disegno di Firenze nel 1576"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/filippo-paladini_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1586, a Firenze, per aver aggredito un certo Pierfrancesco di Giambattista de' Giovanni, Paladini, contumace, fu condannato a tre anni di galea."
+        }
+      ],
+      "notes": "",
+      "episode_id": "filippo-paladini-001",
+      "artist_id": "filippo-paladini"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1583,
+      "end_year": 1583,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Stay at the Este villa of Medelana near Ferrara, painting portraits of Marfisa d'Este and Torquato Tasso.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/filippo-paladini_(Dizionario-Biografico)/",
+          "excerpt": "Di recente è stato accertato un suo soggiorno presso Ferrara nel 1583, nella delizia estensedi Medelana"
+        }
+      ],
+      "notes": "Medelana is a villa outside Ferrara; mapped at Ferrara.",
+      "episode_id": "filippo-paladini-002",
+      "artist_id": "filippo-paladini"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1587,
+      "end_year": 1587,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Captured early in 1587 and deported to Pisa, then to Malta.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/filippo-paladini_(Dizionario-Biografico)/",
+          "excerpt": "Agli inizi del 1587 venne catturato, e in seguito deportato a Pisa e poi a Malta"
+        }
+      ],
+      "notes": "",
+      "episode_id": "filippo-paladini-003",
+      "artist_id": "filippo-paladini"
+    },
+    {
+      "place_id": "valletta",
+      "place_name_in_source": null,
+      "start_year": 1587,
+      "end_year": 1595,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Convict on Malta with substantial freedom, working for Grand Master Hugues de Verdalle (signed works of 1589 in the Grand Master's palace, Valletta); left in summer 1595.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/filippo-paladini_(Dizionario-Biografico)/",
+          "excerpt": "Agli inizi del 1587 venne catturato, e in seguito deportato a Pisa e poi a Malta"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/filippo-paladini_(Dizionario-Biografico)/",
+          "excerpt": "Nell'estate del 1595 lasciò Malta"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Filippo_Paladini",
+          "excerpt": "nel 1590 fugge sull'isola di Malta, rimanendovi per cinque anni."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Filippo_Paladino",
+          "excerpt": "he was imprisoned and subsequently exiled to Malta."
+        }
+      ],
+      "notes": "Arrival: 1587 (Treccani), c. 1586 (English Wikipedia), 1590 (Italian Wikipedia).",
+      "episode_id": "filippo-paladini-004",
+      "artist_id": "filippo-paladini"
+    },
+    {
+      "place_id": "ragusa-sicily",
+      "place_name_in_source": null,
+      "start_year": 1598,
+      "end_year": 1598,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Living in Ragusa (Sicily), per a power of attorney of 8 September 1598.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/filippo-paladini_(Dizionario-Biografico)/",
+          "excerpt": "Purtroppo mancano sue notizie fino al 1598, quando risulta abitante a Ragusa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "filippo-paladini-005",
+      "artist_id": "filippo-paladini"
+    },
+    {
+      "place_id": "mazzarino",
+      "place_name_in_source": null,
+      "start_year": 1601,
+      "end_year": 1614,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Bought a vineyard at Mazzarino (1601) and settled there under the patronage of Fabrizio Branciforti.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/filippo-paladini_(Dizionario-Biografico)/",
+          "excerpt": "Paladini acquistò una vigna a Mazzarino"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/filippo-paladini_(Dizionario-Biografico)/",
+          "excerpt": "decise di stabilirsi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "filippo-paladini-006",
+      "artist_id": "filippo-paladini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

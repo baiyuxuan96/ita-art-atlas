@@ -1,32 +1,32 @@
 {
   "artists": 3379,
-  "episodes": 9535,
-  "curated_episodes": 1072,
-  "wikidata_episodes": 539,
-  "episodes_with_text_evidence": 1043,
+  "episodes": 9668,
+  "curated_episodes": 1205,
+  "wikidata_episodes": 581,
+  "episodes_with_text_evidence": 1173,
   "undated_episodes": 1609,
   "by_confidence": {
-    "approximate": 5717,
-    "well_documented": 3070,
-    "disputed": 515,
+    "approximate": 5754,
+    "well_documented": 3152,
+    "disputed": 526,
     "confirmed": 207,
-    "inferred": 26
+    "inferred": 29
   },
   "by_event_type": {
     "birth": 3080,
-    "documented_presence": 20,
-    "final_residence": 139,
-    "death": 2741,
-    "long_term_residence": 164,
-    "professional_activity": 2894,
-    "appointment": 142,
-    "temporary_visit": 97,
-    "uncertain_presence": 25,
-    "workshop": 78,
-    "education": 87,
-    "childhood": 12,
-    "journey": 42,
-    "exile": 14
+    "documented_presence": 25,
+    "final_residence": 143,
+    "death": 2743,
+    "long_term_residence": 180,
+    "professional_activity": 2935,
+    "appointment": 148,
+    "temporary_visit": 101,
+    "uncertain_presence": 31,
+    "workshop": 97,
+    "education": 96,
+    "childhood": 14,
+    "journey": 58,
+    "exile": 17
   },
   "by_period": {
     "medieval": 150,
@@ -52,12 +52,12 @@
     "other": 6
   },
   "by_birth_country": {
-    "Italy": 2758,
+    "Italy": 2759,
     "Germany": 6,
     "Belgium": 118,
     "France": 37,
     "Switzerland": 10,
-    "Unknown": 411,
+    "Unknown": 410,
     "Croatia": 5,
     "Greece": 4,
     "Netherlands": 13,
@@ -175,8 +175,17 @@
     "vitale-da-bologna",
     "wiligelmo"
   ],
-  "auto_places_needing_review": [],
-  "auto_places": 613,
+  "auto_places_needing_review": [
+    "Alagna Valsesia",
+    "Caversaccio",
+    "Cilento",
+    "Colbordolo",
+    "Mahdia",
+    "Province of Vercelli",
+    "Rufina",
+    "Sesto Calende"
+  ],
+  "auto_places": 604,
   "by_batch": {
     "pilot": 44,
     "phase4-1000-1400": 21,
@@ -188,25 +197,28 @@
     "promotion-1-1375-1425": 25,
     "promotion-2-documented": 27,
     "promotion-3-regions": 27,
-    "automatic": 3105
+    "pilot-text-extraction": 22,
+    "automatic": 3083
   },
   "by_tier": {
     "reviewed": 274,
-    "automatic": 3105
+    "extracted": 22,
+    "automatic": 3083
   },
   "episodes_by_tier": {
     "reviewed": 1611,
-    "automatic": 7924
+    "extracted": 175,
+    "automatic": 7882
   },
   "auto_tier": {
-    "included": 3105,
-    "category A": 2621,
-    "birth/death only": 2492,
+    "included": 3083,
+    "category A": 2599,
+    "birth/death only": 2470,
     "excluded: born abroad, no work recorded in Italy": 535,
     "excluded: birthplace unknown, no Italian link": 57,
     "work episodes (undated)": 1416,
     "excluded: no visual-art occupation": 75,
-    "places refused: country/region": 217,
+    "places refused: country/region": 214,
     "excluded: no usable dates": 450,
     "work episodes (dated)": 1249,
     "with dated work location": 613,
@@ -214,12 +226,13 @@
     "category B": 187,
     "places refused: no coordinates": 7
   },
-  "associations": 54,
-  "excluded_candidates": 9,
+  "associations": 68,
+  "excluded_candidates": 13,
   "sources": {
-    "Encyclopedia (English Wikipedia)": 274,
-    "Structured data (Wikidata)": 272,
-    "Encyclopedia (Italian Wikipedia)": 99,
+    "Encyclopedia (English Wikipedia)": 296,
+    "Structured data (Wikidata)": 294,
+    "Encyclopedia (Italian Wikipedia)": 121,
+    "Encyclopedia (Treccani, Dizionario Biografico degli Italiani)": 22,
     "Structured data (Wikidata, automatic tier)": 1
   }
 }

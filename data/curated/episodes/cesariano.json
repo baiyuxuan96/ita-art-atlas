@@ -1,0 +1,198 @@
+{
+  "artist_id": "cesariano",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Treccani gives his birthplace as Prospiano near Olgiate Olona (1483); Italian Wikipedia reports a revised birth date from a Madrid manuscript.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1493,
+      "end_year": 1496,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Worked in Parma, married there and painted the sacristy of San Giovanni Evangelista.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Cesare_Cesariano",
+          "excerpt": "Dal 1493 al 1496 lavorò a Parma, dove si sposò e dipinse la sagrestia di San Giovanni Evangelista."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cesare_Cesariano",
+          "excerpt": "in the early 1500s he worked at Parma, where he painted the sacristy of San Giovanni Evangelista."
+        }
+      ],
+      "notes": "English Wikipedia dates the Parma sacristy to the early 1500s.",
+      "episode_id": "cesariano-001",
+      "artist_id": "cesariano"
+    },
+    {
+      "place_id": "reggio-emilia",
+      "place_name_in_source": null,
+      "start_year": 1496,
+      "end_year": 1507,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Fled Parma and lived for a long time in Reggio Emilia (paintings for the podestà paid in March 1503), hence 'Cesare da Reggio'.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Cesare_Cesariano",
+          "excerpt": "dal 1496 visse per un periodo piuttosto lungo a Reggio Emilia"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cesare_Cesariano",
+          "excerpt": "In 1496 he lived for a period at Reggio Emilia"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-cesariano_(Dizionario-Biografico)/",
+          "excerpt": "Ma in questi stessi anni il C. lavorava anche a Reggio, dove il 13 marzo 1503"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesariano-002",
+      "artist_id": "cesariano"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1507,
+      "end_year": 1512,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Lived in Rome from 1507, meeting Perugino, Pinturicchio and Signorelli.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Cesare_Cesariano",
+          "excerpt": "Dal 1507 visse a Roma dove entrò in contatto con il Perugino, il Pinturicchio e Luca Signorelli"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cesare_Cesariano",
+          "excerpt": "In 1507 he was in Rome, where he met Perugino, Pinturicchio and Luca Signorelli."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesariano-003",
+      "artist_id": "cesariano"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1512,
+      "end_year": 1515,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Milan with the Sforza restoration as fortification engineer and court architect to Massimiliano Sforza; fled the castle when Francis I entered Milan (October 1515).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cesare_Cesariano",
+          "excerpt": "However, most of his activity was in Milan, where he returned in 1512-1513 as military engineer at Maximilian Sforza's court."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-cesariano_(Dizionario-Biografico)/",
+          "excerpt": "il C. si salvò a stento fuggendo dal castello"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesariano-004",
+      "artist_id": "cesariano"
+    },
+    {
+      "place_id": "asti",
+      "place_name_in_source": null,
+      "start_year": 1518,
+      "end_year": 1518,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Surveying and hydraulic works at Asti, including channelling the Tanaro.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-cesariano_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1518 il C. eseguì un'opera di ingegneria agrimensoria e idraulica ad Asti"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesariano-005",
+      "artist_id": "cesariano"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1524,
+      "end_year": 1535,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Enrolled among the Milanese engineers (1524); ducal engineer (1528), architect of the city (1533) and a director of the cathedral works (1535).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-cesariano_(Dizionario-Biografico)/",
+          "excerpt": "nel 1524 il C. era iscritto tra gli ingegneri collegiati milanesi"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Cesare_Cesariano",
+          "excerpt": "Nel 1528 ottenne dal governatore spagnolo l'incarico di ingegnere ducale, mentre cinque anni dopo ricevette il riconoscimento di architetto della città di Milano e, infine, nel 1535 fu uno dei direttori della fabbrica della cattedrale."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cesariano-006",
+      "artist_id": "cesariano"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "piacenza",
+      "year": 1512,
+      "kind": "artwork",
+      "description": "Altarpiece completed for Sant'Eufemia, Piacenza.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Cesare_Cesariano",
+          "excerpt": "nel 1512 completò una pala d'altare per la chiesa di Sant'Eufemia a Piacenza"
+        }
+      ]
+    },
+    {
+      "place_id": "como",
+      "year": 1521,
+      "kind": "publication",
+      "description": "His Vitruvius translation printed at Como by Gottardo da Ponte.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Cesare_Cesariano",
+          "excerpt": "Il testo fu edito a Como nel 1521"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}
