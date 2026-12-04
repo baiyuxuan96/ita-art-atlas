@@ -61,13 +61,20 @@
     }, [playing, speed]);
 
     const openArtist = useCallback((id) => { setArtistId(id); setPlaceId(null); setView("map"); }, []);
+    // open an artist with the map moved to their birth year (or first dated episode), so the trajectory
+    // is shown against contemporaries rather than artists of whatever year the map was left at
+    const openArtistAtStart = useCallback((id) => {
+      const start = M.lifeBounds(ix.artistMap.get(id), ix.byArtist.get(id) || [])[0];
+      if (start != null) { setPlaying(false); setYear(clamp(start, Y0, Y1)); }
+      openArtist(id);
+    }, [ix, openArtist]);
     const openPlace = useCallback((id) => { setPlaceId(id); setArtistId(null); setView("map"); }, []);
 
     if (err) return html`<div className="loading">Could not load data/atlas.json: ${err}. Serve the web/ folder over HTTP (see README).</div>`;
     if (!ix) return html`<div className="loading">Loading the atlas…</div>`;
 
     const panel = view === "map" && (artistId || placeId);
-    const ctx = { ix, year, setYear, filters, setFilters, opts, setOpts, artistId, setArtistId, placeId, setPlaceId, openArtist, openPlace, playing, setPlaying, speed, setSpeed, setView, flowRange, setFlowRange };
+    const ctx = { ix, year, setYear, filters, setFilters, opts, setOpts, artistId, setArtistId, placeId, setPlaceId, openArtist, openPlace, playing, setPlaying, speed, setSpeed, setView, flowRange, setFlowRange, openArtistAtStart };
     return html`<div className="app">
       <header className="top">
         <h1>Atlante dei Percorsi Artistici<span>Italian artists on the move, 1000–1799</span></h1>
@@ -823,7 +830,7 @@
     ["max_distance_km", "Max km from birthplace"], ["years_away_from_birthplace", "Years away"], ["long_term_episodes", "Long-term"],
     ["temporary_episodes", "Temporary"], ["dispersion_km", "Dispersion km"], ["documented_lifespan_coverage", "Lifespan coverage"],
   ];
-  function MobilityPage({ ix, filters, openArtist }) {
+  function MobilityPage({ ix, filters, openArtistAtStart: openArtist }) {
     const [sort, setSort] = useState(["max_distance_km", -1]);
     const [groupBy, setGroupBy] = useState("period");
     const arts = ix.artists.filter((a) => M.artistPasses(a, filters));
