@@ -1,0 +1,88 @@
+{
+  "artist_id": "vito-danna",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "acireale",
+      "place_name_in_source": null,
+      "start_year": 1736,
+      "end_year": 1744,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "Apprenticed to Pietro Paolo Vasta (1736-1744); English and Italian Wikipedia place the workshop at Acireale, Treccani says Vasta then lived in Palermo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vito_D'Anna",
+          "excerpt": "He studied in Acireale under Pietro Paolo Vasta from 1736 to 1744"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/vito-d-anna_(Dizionario-Biografico)/",
+          "excerpt": "che risiedeva allora a Palermo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vito-danna-001",
+      "artist_id": "vito-danna"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1746,
+      "end_year": null,
+      "start_qualifier": "after",
+      "end_qualifier": null,
+      "event_type": "education",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "After the birth of his son Alessandro (1746), went to Rome on his father-in-law's advice to train with Corrado Giaquinto.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Vito_D'Anna",
+          "excerpt": "Dopo la nascita di Alessandro, su consiglio del suocero, si trasferì a Roma per un periodo di apprendistato presso Corrado Giaquinto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vito-danna-002",
+      "artist_id": "vito-danna"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1744,
+      "end_year": 1769,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Fresco painter in Palermo (Santa Caterina, Palazzo Isnello 1760, Santissimo Salvatore 1763-65); 'commorante in Palermo' in 1762; died there on 13 October 1769.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vito_D'Anna",
+          "excerpt": "when he returned to Palermo."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/vito-d-anna_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Palermo il 13 ott. 1769"
+        }
+      ],
+      "notes": "Italian Wikipedia dates the return to Palermo 1751; an undated stay in Rome after 1744 is reported by older writers (Treccani).",
+      "episode_id": "vito-danna-003",
+      "artist_id": "vito-danna"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

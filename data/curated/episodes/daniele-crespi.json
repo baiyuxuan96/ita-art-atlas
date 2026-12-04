@@ -1,0 +1,97 @@
+{
+  "artist_id": "daniele-crespi",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1619,
+      "end_year": 1629,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First recorded in 1619 working with Moncalvo in San Vittore al Corpo, Milan; Milanese works of the 1620s (Supper of St Carlo, 1628).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daniele_Crespi",
+          "excerpt": "he is first recorded in 1619 as working with local painter Guglielmo Caccia, called Moncalvo, working on an assignment in a church of San Vittore al Corpo, Milan."
+        }
+      ],
+      "notes": "",
+      "episode_id": "daniele-crespi-001",
+      "artist_id": "daniele-crespi"
+    },
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1629,
+      "end_year": 1630,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "At the Certosa di Pavia (altarpiece dedicated 1628; choir frescoes signed 1630); left in June 1630.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Daniele_Crespi",
+          "excerpt": "Tra il 1629 e il 1630, «La sua permanenza alla Certosa di Pavia"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Daniele_Crespi",
+          "excerpt": "In June 1630, Crespi left Pavia to return to his family in Milan, where plague had broken out."
+        }
+      ],
+      "notes": "The Italian article reports the anecdote of a flight from Milan after killing a model; treat as legend.",
+      "episode_id": "daniele-crespi-002",
+      "artist_id": "daniele-crespi"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1630,
+      "end_year": 1630,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "well_documented",
+      "description": "Died of plague in Milan on 19 July 1630.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/daniele-crespi_(Dizionario-Biografico)/",
+          "excerpt": "Il C. morì di peste a Milano il 19 luglio del 1630."
+        }
+      ],
+      "notes": "",
+      "episode_id": "daniele-crespi-003",
+      "artist_id": "daniele-crespi"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "piacenza",
+      "year": 1623,
+      "kind": "commission",
+      "description": "Frieze painting for Santa Maria di Campagna, Piacenza (payments 1623, 1626).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daniele_Crespi",
+          "excerpt": "In 1623, Crespi received the first of two payments (the second was in 1626) for painting part of a frieze in Santa Maria di Campagna, Piacenza."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

@@ -1,0 +1,218 @@
+{
+  "artist_id": "felice-giani",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Born at San Sebastiano Curone (1758). His later career (Paris 1803, Milan, Faenza until 1823) falls outside the atlas's range.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1778,
+      "end_year": 1780,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Training in Bologna with Ubaldo Gandolfi and Domenico Pedrini; prize at the Accademia Clementina.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/felice-giani_(Dizionario-Biografico)/",
+          "excerpt": "il suo arrivo nel 1778 a Bologna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "felice-giani-001",
+      "artist_id": "felice-giani"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1780,
+      "end_year": 1786,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Rome (1780), lodged by the Doria Pamphili; Accademia di San Luca and studios of Batoni and Unterberger.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/felice-giani_(Dizionario-Biografico)/",
+          "excerpt": "nel 1780, lasciò Bologna per Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "felice-giani-002",
+      "artist_id": "felice-giani"
+    },
+    {
+      "place_id": "faenza",
+      "place_name_in_source": null,
+      "start_year": 1786,
+      "end_year": 1787,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Decorated the Galleria dei Cento Pacifici in Faenza (finished January 1787).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Felice_Giani",
+          "excerpt": "In 1786, Giani moved to Faenza"
+        }
+      ],
+      "notes": "",
+      "episode_id": "felice-giani-003",
+      "artist_id": "felice-giani"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1787,
+      "end_year": 1794,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Rome, where he lived until 1794 (Palazzo Altieri, 1789).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/felice-giani_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1787 il G. risulta essere di nuovo a Roma, dove risiedette fino al 1794."
+        }
+      ],
+      "notes": "",
+      "episode_id": "felice-giani-004",
+      "artist_id": "felice-giani"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1789,
+      "end_year": 1789,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Went to Bologna on his election to the Accademia Clementina.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/felice-giani_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1789, anno in cui si recò a Bologna perché eletto accademico della Clementina"
+        }
+      ],
+      "notes": "",
+      "episode_id": "felice-giani-005",
+      "artist_id": "felice-giani"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1794,
+      "end_year": 1794,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Study journey to Naples, Herculaneum and Pompeii after his second Roman period.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Felice_Giani",
+          "excerpt": "Giani completò la sua formazione con un viaggio a Napoli, Ercolano e Pompei"
+        }
+      ],
+      "notes": "",
+      "episode_id": "felice-giani-006",
+      "artist_id": "felice-giani"
+    },
+    {
+      "place_id": "faenza",
+      "place_name_in_source": null,
+      "start_year": 1794,
+      "end_year": 1799,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Faenza (1794), where he founded an academy (Palazzo Laderchi).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/felice-giani_(Dizionario-Biografico)/",
+          "excerpt": "Il G. promosse una nuova accademia a Faenza, ove rientrò nel 1794."
+        }
+      ],
+      "notes": "",
+      "episode_id": "felice-giani-007",
+      "artist_id": "felice-giani"
+    },
+    {
+      "place_id": "jesi",
+      "place_name_in_source": null,
+      "start_year": 1796,
+      "end_year": 1798,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Vault of the Teatro della Concordia (1796) and palace decorations in Jesi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/felice-giani_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1796 il G. si recò a Jesi per decorare la volta del teatro della Concordia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "felice-giani-008",
+      "artist_id": "felice-giani"
+    },
+    {
+      "place_id": "perugia",
+      "place_name_in_source": null,
+      "start_year": 1797,
+      "end_year": 1797,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Decorated Palazzo Piazza in Perugia.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/felice-giani_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1797 eseguì la decorazione di palazzo Piazza a Perugia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "felice-giani-009",
+      "artist_id": "felice-giani"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

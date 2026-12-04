@@ -1,0 +1,230 @@
+{
+  "artist_id": "lampi",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "salzburg",
+      "place_name_in_source": null,
+      "start_year": 1768,
+      "end_year": 1768,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Sent to Salzburg to train with his cousin Pietro Antonio Lorenzoni.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-lampi_(Dizionario-Biografico)/",
+          "excerpt": "nel 1768 il L. venne inviato a perfezionarsi a Salisburgo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lampi-001",
+      "artist_id": "lampi"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1772,
+      "end_year": 1772,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "In Verona, in contact with Cignaroli's pupils and a pupil of Francesco Lorenzi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Battista_Lampi",
+          "excerpt": "per poi spostarsi nel 1772 a Verona"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lampi-002",
+      "artist_id": "lampi"
+    },
+    {
+      "place_id": "trento",
+      "place_name_in_source": null,
+      "start_year": 1772,
+      "end_year": 1778,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Portraitist in Trento: first documented portraits (1772); daughter baptised there in September 1773.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-lampi_(Dizionario-Biografico)/",
+          "excerpt": "Le prime opere documentate sono i ritratti di Giuseppe Bassetti e della moglie Antonia del Monte, eseguiti a Trento nel 1772"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Johann_Baptist_von_Lampi_the_Elder",
+          "excerpt": "In 1773 he went to Trento, where he learned to become a portraitist in canvases and miniatures."
+        }
+      ],
+      "notes": "",
+      "episode_id": "lampi-003",
+      "artist_id": "lampi"
+    },
+    {
+      "place_id": "rovereto",
+      "place_name_in_source": null,
+      "start_year": 1779,
+      "end_year": 1779,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Stayed in Rovereto painting portraits of the Festi and Lodron families.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-lampi_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1779 il pittore soggiornò a Rovereto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lampi-004",
+      "artist_id": "lampi"
+    },
+    {
+      "place_id": "innsbruck",
+      "place_name_in_source": null,
+      "start_year": 1779,
+      "end_year": 1783,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Innsbruck at the end of 1779; portrait of Archduchess Maria Elisabeth (1781).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-lampi_(Dizionario-Biografico)/",
+          "excerpt": "Alla fine del 1779 il L. si trasferì a Innsbruck"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lampi-005",
+      "artist_id": "lampi"
+    },
+    {
+      "place_id": "klagenfurt",
+      "place_name_in_source": null,
+      "start_year": 1782,
+      "end_year": 1782,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Called to Klagenfurt by Archduchess Maria Anna; his son Francesco was born there on 22 January 1782.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Battista_Lampi",
+          "excerpt": "Fu così chiamato a Klagenfurt dall'arciduchessa Maria Anna d'Asburgo-Lorena"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-lampi_(Dizionario-Biografico)/",
+          "excerpt": "Francesco, nato a Klagenfurt il 22 genn. 1782"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lampi-006",
+      "artist_id": "lampi"
+    },
+    {
+      "place_id": "vienna",
+      "place_name_in_source": null,
+      "start_year": 1783,
+      "end_year": 1791,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Arrived in Vienna with his family (1783); member (1785) and professor (1786) of the Academy.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-lampi_(Dizionario-Biografico)/",
+          "excerpt": "La vera meta del L. era tuttavia Vienna, dove giunse con la famiglia nel 1783."
+        }
+      ],
+      "notes": "",
+      "episode_id": "lampi-007",
+      "artist_id": "lampi"
+    },
+    {
+      "place_id": "saint-petersburg",
+      "place_name_in_source": null,
+      "start_year": 1792,
+      "end_year": 1797,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Portraitist at Catherine II's court in St Petersburg (arrived 20 January 1792; 1791 per English Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-lampi_(Dizionario-Biografico)/",
+          "excerpt": "Partì quindi alla volta di San Pietroburgo, dove giunse il 20 genn. 1792."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Johann_Baptist_von_Lampi_the_Elder",
+          "excerpt": "In 1791, he moved to Saint Petersburg where the Empress gave him a hereditary knighthood."
+        }
+      ],
+      "notes": "",
+      "episode_id": "lampi-008",
+      "artist_id": "lampi"
+    },
+    {
+      "place_id": "vienna",
+      "place_name_in_source": null,
+      "start_year": 1797,
+      "end_year": 1799,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Vienna (1797); honorary citizen in 1799; died there in 1830.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Johann_Baptist_von_Lampi_the_Elder",
+          "excerpt": "He returned to Vienna in 1797 and became its honorary citizen in 1799."
+        }
+      ],
+      "notes": "",
+      "episode_id": "lampi-009",
+      "artist_id": "lampi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

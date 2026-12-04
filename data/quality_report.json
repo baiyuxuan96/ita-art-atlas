@@ -1,31 +1,31 @@
 {
   "artists": 3379,
-  "episodes": 9668,
-  "curated_episodes": 1205,
-  "wikidata_episodes": 581,
-  "episodes_with_text_evidence": 1173,
-  "undated_episodes": 1609,
+  "episodes": 9808,
+  "curated_episodes": 1348,
+  "wikidata_episodes": 626,
+  "episodes_with_text_evidence": 1315,
+  "undated_episodes": 1612,
   "by_confidence": {
-    "approximate": 5754,
-    "well_documented": 3152,
-    "disputed": 526,
+    "approximate": 5780,
+    "well_documented": 3262,
+    "disputed": 530,
     "confirmed": 207,
     "inferred": 29
   },
   "by_event_type": {
-    "birth": 3080,
-    "documented_presence": 25,
-    "final_residence": 143,
-    "death": 2743,
-    "long_term_residence": 180,
-    "professional_activity": 2935,
-    "appointment": 148,
-    "temporary_visit": 101,
-    "uncertain_presence": 31,
-    "workshop": 97,
-    "education": 96,
-    "childhood": 14,
-    "journey": 58,
+    "birth": 3081,
+    "documented_presence": 29,
+    "final_residence": 150,
+    "death": 2746,
+    "long_term_residence": 197,
+    "professional_activity": 2979,
+    "appointment": 155,
+    "temporary_visit": 109,
+    "uncertain_presence": 32,
+    "workshop": 115,
+    "education": 107,
+    "childhood": 17,
+    "journey": 74,
     "exile": 17
   },
   "by_period": {
@@ -37,9 +37,9 @@
     "eighteenth_century": 867
   },
   "by_category": {
-    "A": 2864,
+    "A": 2865,
     "B": 218,
-    "U": 297
+    "U": 296
   },
   "by_discipline": {
     "painter": 2816,
@@ -52,12 +52,12 @@
     "other": 6
   },
   "by_birth_country": {
-    "Italy": 2759,
+    "Italy": 2760,
     "Germany": 6,
     "Belgium": 118,
     "France": 37,
     "Switzerland": 10,
-    "Unknown": 410,
+    "Unknown": 409,
     "Croatia": 5,
     "Greece": 4,
     "Netherlands": 13,
@@ -177,15 +177,23 @@
   ],
   "auto_places_needing_review": [
     "Alagna Valsesia",
+    "Arretium",
+    "Busto Arsizio",
+    "Cagli",
+    "Canda",
     "Caversaccio",
     "Cilento",
     "Colbordolo",
+    "Fossano",
     "Mahdia",
+    "Morazzone",
     "Province of Vercelli",
+    "Romeno",
     "Rufina",
+    "San Sebastiano Curone",
     "Sesto Calende"
   ],
-  "auto_places": 604,
+  "auto_places": 594,
   "by_batch": {
     "pilot": 44,
     "phase4-1000-1400": 21,
@@ -198,41 +206,42 @@
     "promotion-2-documented": 27,
     "promotion-3-regions": 27,
     "pilot-text-extraction": 22,
-    "automatic": 3083
+    "text-extraction-2": 25,
+    "automatic": 3058
   },
   "by_tier": {
     "reviewed": 274,
-    "extracted": 22,
-    "automatic": 3083
+    "extracted": 47,
+    "automatic": 3058
   },
   "episodes_by_tier": {
     "reviewed": 1611,
-    "extracted": 175,
-    "automatic": 7882
+    "extracted": 363,
+    "automatic": 7834
   },
   "auto_tier": {
-    "included": 3083,
-    "category A": 2599,
-    "birth/death only": 2470,
+    "included": 3058,
+    "category A": 2575,
+    "birth/death only": 2445,
     "excluded: born abroad, no work recorded in Italy": 535,
     "excluded: birthplace unknown, no Italian link": 57,
     "work episodes (undated)": 1416,
     "excluded: no visual-art occupation": 75,
-    "places refused: country/region": 214,
+    "places refused: country/region": 212,
     "excluded: no usable dates": 450,
     "work episodes (dated)": 1249,
     "with dated work location": 613,
-    "category U": 297,
+    "category U": 296,
     "category B": 187,
     "places refused: no coordinates": 7
   },
-  "associations": 68,
-  "excluded_candidates": 13,
+  "associations": 72,
+  "excluded_candidates": 15,
   "sources": {
-    "Encyclopedia (English Wikipedia)": 296,
-    "Structured data (Wikidata)": 294,
-    "Encyclopedia (Italian Wikipedia)": 121,
-    "Encyclopedia (Treccani, Dizionario Biografico degli Italiani)": 22,
+    "Encyclopedia (English Wikipedia)": 321,
+    "Structured data (Wikidata)": 319,
+    "Encyclopedia (Italian Wikipedia)": 141,
+    "Encyclopedia (Treccani, Dizionario Biografico degli Italiani)": 46,
     "Structured data (Wikidata, automatic tier)": 1
   }
 }

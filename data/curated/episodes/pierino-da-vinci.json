@@ -1,0 +1,119 @@
+{
+  "artist_id": "pierino-da-vinci",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1534,
+      "end_year": 1546,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Living in the family house at the Canto alla Briga, Florence (tax of 1534); trained with Bandinelli and Tribolo, working at the Medici villa of Castello.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pierino_da_Vinci",
+          "excerpt": "Nel 1534 suo padre versava la decima per un'abitazione al \"Canto alla Briga\" a Firenze, in cui viveva anche Pierino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pierino-da-vinci-001",
+      "artist_id": "pierino-da-vinci"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1546,
+      "end_year": 1547,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Second, longer stay in Rome (about a year) under the protection of the banker Francesco Bandini; an earlier brief Roman trip preceded it.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pierino_da_Vinci",
+          "excerpt": "Nel 1546, non ancora diciassettenne, Pierino partì per un secondo e più significativo soggiorno romano"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/pier-francesco-di-bartolomeo-detto-pierino-da-vinci_(Dizionario-Biografico)/",
+          "excerpt": "un primo fugace viaggio romano compiuto certamente prima del 1547"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pierino-da-vinci-002",
+      "artist_id": "pierino-da-vinci"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1547,
+      "end_year": 1552,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Tuscany in 1547 and settled in Pisa with his protector Luca Martini (resident there in September 1552).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pierino_da_Vinci",
+          "excerpt": "Pierino si stabilì dunque a Pisa col suo amico e protettore"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/pier-francesco-di-bartolomeo-detto-pierino-da-vinci_(Dizionario-Biografico)/",
+          "excerpt": "Nel corso del 1547 Pierino rientrò in Toscana."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/pier-francesco-di-bartolomeo-detto-pierino-da-vinci_(Dizionario-Biografico)/",
+          "excerpt": "Pierino continuò nel frattempo a vivere a Pisa, dove nel settembre 1552 dettò una procura"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pierino-da-vinci-003",
+      "artist_id": "pierino-da-vinci"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1552,
+      "end_year": 1552,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Genoa with Luca Martini (October-December 1552); fell ill and returned to Pisa by sea the next month.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pierino_da_Vinci",
+          "excerpt": "Nell'ottobre del 1552 si trovava a Genova al seguito di Luca Martini"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/pier-francesco-di-bartolomeo-detto-pierino-da-vinci_(Dizionario-Biografico)/",
+          "excerpt": "Pierino, ammalatosi, si trattenne presso il Di Negro, per rientrare a Pisa, via mare da Livorno, il mese seguente."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pierino-da-vinci-004",
+      "artist_id": "pierino-da-vinci"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

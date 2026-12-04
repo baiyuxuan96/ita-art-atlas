@@ -1,0 +1,226 @@
+{
+  "artist_id": "bortoloni",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "His family moved to Venice when he was a child, keeping ties with the Polesine.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Mattia_Bortoloni",
+          "excerpt": "Quando ancora Mattia era un bambino la famiglia, pur mantenendo i rapporti con il territorio d'origine, si trasferì a Venezia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bortoloni-001",
+      "artist_id": "bortoloni"
+    },
+    {
+      "place_id": "piombino-dese",
+      "place_name_in_source": null,
+      "start_year": 1716,
+      "end_year": 1717,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoed Palladio's Villa Cornaro at Piombino Dese for Andrea Corner (from December 1716 to summer 1717); married there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Mattia_Bortoloni",
+          "excerpt": "Nel dicembre del 1716, appena ventenne, Andrea Corner gli commissionò l'incarico di decorare la palladiana villa Cornaro"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Mattia_Bortoloni",
+          "excerpt": "Nell'estate del 1717, dopo la fine dell'esteso lavoro, Bortoloni sposò Vittoria Vettorelli, in una non identificata chiesa di Piombino."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bortoloni-002",
+      "artist_id": "bortoloni"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1735,
+      "end_year": 1738,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Active in Ferrara, the only Venetian painter there in those years (cathedral altarpiece 1735, oratory of Santi Cosma e Damiano 1738).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Mattia_Bortoloni",
+          "excerpt": "Tra il 1735 ed il 1738 fu attivo a Ferrara"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bortoloni-003",
+      "artist_id": "bortoloni"
+    },
+    {
+      "place_id": "monza",
+      "place_name_in_source": null,
+      "start_year": 1741,
+      "end_year": 1741,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes of the Corpus Domini chapel in Monza Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mattia-bortoloni_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1741, infatti, il B. è documentato a Monza"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bortoloni-004",
+      "artist_id": "bortoloni"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1742,
+      "end_year": 1745,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Active in Milan (San Barnaba 1742, San Vittore al Corpo 1745).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Mattia_Bortoloni",
+          "excerpt": "A Milano fu attivo anche nei temi sacri"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bortoloni-005",
+      "artist_id": "bortoloni"
+    },
+    {
+      "place_id": "vicoforte",
+      "place_name_in_source": null,
+      "start_year": 1746,
+      "end_year": 1748,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Frescoed the immense oval dome of the sanctuary of Vicoforte near Mondovì.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mattia-bortoloni_(Dizionario-Biografico)/",
+          "excerpt": "Il B. vi lavorò dal 1746 al '48"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bortoloni-006",
+      "artist_id": "bortoloni"
+    },
+    {
+      "place_id": "bergamo",
+      "place_name_in_source": null,
+      "start_year": 1749,
+      "end_year": 1750,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Began the frescoes of Santi Bartolomeo e Stefano, Bergamo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Mattia_Bortoloni",
+          "excerpt": "Soltanto nel 1749 tornò a lavorare nei territori della Serenissima iniziando gli affreschi della chiesa dei Santi Bartolomeo e Stefano a Bergamo."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bortoloni-007",
+      "artist_id": "bortoloni"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1750,
+      "end_year": 1750,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "approximate",
+      "description": "Wrote from Milan on 13 March 1750; died suddenly in his Milan house in summer 1750 (the Italian article's lead gives Bergamo).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Mattia_Bortoloni",
+          "excerpt": "Bortoloni era morto improvvisamente nella sua casa milanese nell'estate del 1750"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/mattia-bortoloni_(Dizionario-Biografico)/",
+          "excerpt": "Il 13 marzo 1750 il B. scriveva da Milano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bortoloni-008",
+      "artist_id": "bortoloni"
+    },
+    {
+      "place_id": "bergamo",
+      "place_name_in_source": null,
+      "start_year": 1750,
+      "end_year": 1750,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "The lead of the Italian article (and Wikidata) gives Bergamo as his place of death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Mattia_Bortoloni",
+          "excerpt": "Mattia Bortoloni (San Bellino e battezzato a Canda (Italia), 31 marzo 1696 – Bergamo, 1750)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bortoloni-009",
+      "artist_id": "bortoloni"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

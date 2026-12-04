@@ -1,0 +1,115 @@
+{
+  "artist_id": "giacomo-torelli",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Birth: 1 October 1604 (Treccani) or 1 September 1608 (Italian Wikipedia).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "jesi",
+      "place_name_in_source": null,
+      "start_year": 1637,
+      "end_year": 1637,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Stage machinery for the intermezzi of the Filarmindo at Jesi.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giacomo-torelli_(Dizionario-Biografico)/",
+          "excerpt": "si occupò delle macchine sceniche e degli ingegni per gli Intermedii da rapresentarsi in musica nel Filarmindo (Jesi, 1637)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giacomo-torelli-001",
+      "artist_id": "giacomo-torelli"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1640,
+      "end_year": 1645,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Venice by 1640: scenery and machines for the Teatro Novissimo (La finta pazza, 1641) and Santi Giovanni e Paolo (1644).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giacomo-torelli_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1640 Torelli doveva già essersi stabilito a Venezia."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giacomo_Torelli",
+          "excerpt": "His first documented work was in January 1641 for the opening of the Teatro Novissimo in Venice"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giacomo-torelli-002",
+      "artist_id": "giacomo-torelli"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1645,
+      "end_year": 1661,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Sent to the French court in spring 1645; stage designer for Mazarin (Orfeo 1647, Andromède 1650, ballets de cour); his French career ended in 1661.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giacomo-torelli_(Dizionario-Biografico)/",
+          "excerpt": "Nella primavera del 1645 Torelli si trasferì a Parigi."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giacomo_Torelli",
+          "excerpt": "La sua carriera francese terminò nel 1661"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giacomo-torelli-003",
+      "artist_id": "giacomo-torelli"
+    },
+    {
+      "place_id": "fano",
+      "place_name_in_source": null,
+      "start_year": 1662,
+      "end_year": 1678,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned home to Fano (1662), held civic offices, designed the Teatro della Fortuna (1677); died there on 17 June 1678.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giacomo-torelli_(Dizionario-Biografico)/",
+          "excerpt": "Rimpatriato nel 1662, grazie alla notorietà raggiunta ricoprì in Fano alcune cariche politiche"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giacomo_Torelli",
+          "excerpt": "He died in Fano in 1678."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giacomo-torelli-004",
+      "artist_id": "giacomo-torelli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,157 @@
+{
+  "artist_id": "cantarini",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Undated stays in Venice with Claudio Ridolfi during his training are not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1634,
+      "end_year": 1639,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Pupil in Guido Reni's studio in Bologna (c. 1630-32 per Treccani, c. 1634 per English Wikipedia, 1635-1639 per Italian Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simone_Cantarini",
+          "excerpt": "Presumably around 1634 Cantarini joined Reni's studio"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Simone_Cantarini",
+          "excerpt": "il soggiorno quadriennale (1635-1639) bolognese, presso la bottega di Guido Reni"
+        }
+      ],
+      "notes": "Start date disputed: c. 1630-32 (Treccani), c. 1634 (English Wikipedia), 1635 (Italian Wikipedia).",
+      "episode_id": "cantarini-001",
+      "artist_id": "cantarini"
+    },
+    {
+      "place_id": "pesaro",
+      "place_name_in_source": null,
+      "start_year": 1639,
+      "end_year": 1639,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in Pesaro, at least briefly, for his sister's wedding.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cantarini-simone-detto-il-pesarese_(Dizionario-Biografico)/",
+          "excerpt": "il C. tornò a Pesaro, almeno per un breve periodo, in occasione delle nozze di sua sorella, nel 1639"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cantarini-002",
+      "artist_id": "cantarini"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1640,
+      "end_year": 1641,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Brief trip to Rome to study ancient sculpture and Raphael.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simone_Cantarini",
+          "excerpt": "He made a brief trip to Rome in 1640 or 1641."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Simone_Cantarini",
+          "excerpt": "Intorno al 1641 Cantarini soggiornò a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cantarini-003",
+      "artist_id": "cantarini"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1642,
+      "end_year": 1647,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Bologna after Reni's death (1642).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simone_Cantarini",
+          "excerpt": "After Reni's death in 1642, Cantarini returned to Bologna."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cantarini-004",
+      "artist_id": "cantarini"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1647,
+      "end_year": 1648,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Invited to Mantua by Carlo II Gonzaga-Nevers.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simone_Cantarini",
+          "excerpt": "In 1647, Cantarini was invited to Mantua by Carlo II Gonzaga of Nevers."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cantarini-005",
+      "artist_id": "cantarini"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1648,
+      "end_year": 1648,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Fell ill and went to Verona on his doctor's advice; died there on 15 October 1648.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cantarini-simone-detto-il-pesarese_(Dizionario-Biografico)/",
+          "excerpt": "il suo medico gli consigliò di cambiare aria recandosi a Verona, ma vi morì poco dopo, il 15 ott. 1648"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cantarini-006",
+      "artist_id": "cantarini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

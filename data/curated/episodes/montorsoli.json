@@ -1,0 +1,214 @@
+{
+  "artist_id": "montorsoli",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1521,
+      "end_year": 1534,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Assistant to Michelangelo at the Medici Chapel and Laurentian Library, San Lorenzo, Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Angelo_Montorsoli",
+          "excerpt": "From 1521 to 1534 he was employed as an assistant to Michelangelo Buonarroti at the Medici Chapel"
+        }
+      ],
+      "notes": "",
+      "episode_id": "montorsoli-001",
+      "artist_id": "montorsoli"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1532,
+      "end_year": 1533,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Called to Rome by Michelangelo for the tomb of Julius II; restored antiquities in the Belvedere for Clement VII.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/angelo-di-michele-detto-il-montorsoli_(Dizionario-Biografico)/",
+          "excerpt": "nel 1532 lo chiamò a Roma per collaborare all'esecuzione della tomba di Giulio II"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Angelo_Montorsoli",
+          "excerpt": "In 1532 he was summoned by Pope Clement VII to the Belvedere courtyard to restore many of the antique sculptures there."
+        }
+      ],
+      "notes": "",
+      "episode_id": "montorsoli-002",
+      "artist_id": "montorsoli"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1539,
+      "end_year": 1547,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Genoa from 1539 to 1547 (tomb of Andrea Doria, San Matteo).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/angelo-di-michele-detto-il-montorsoli_(Dizionario-Biografico)/",
+          "excerpt": "Il soggiorno del Montorsoli a Genova - se si toglie la breve corsa a Napoli, tra il '42 e il '43, per mettere a sesto la tomba sannazzariana - va dal 1539 al 1547."
+        }
+      ],
+      "notes": "",
+      "episode_id": "montorsoli-003",
+      "artist_id": "montorsoli"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1542,
+      "end_year": 1543,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Brief trip to Naples to install the Sannazaro tomb.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/angelo-di-michele-detto-il-montorsoli_(Dizionario-Biografico)/",
+          "excerpt": "la breve corsa a Napoli, tra il '42 e il '43, per mettere a sesto la tomba sannazzariana"
+        }
+      ],
+      "notes": "",
+      "episode_id": "montorsoli-004",
+      "artist_id": "montorsoli"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1547,
+      "end_year": 1547,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in Rome, where he met the envoys of the Messina Senate.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/angelo-di-michele-detto-il-montorsoli_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1547, ultimati i lavori a Genova, il Montorsoli tornò a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "montorsoli-005",
+      "artist_id": "montorsoli"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1547,
+      "end_year": 1557,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Messina from September 1547 for a decade: Fountain of Orion, Fountain of Neptune, San Lorenzo, Lantern tower.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/angelo-di-michele-detto-il-montorsoli_(Dizionario-Biografico)/",
+          "excerpt": "nel settembre dello stesso anno era già in Messina, ove iniziava un fervido decennio di attività (1547-1557)"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Angelo_Montorsoli",
+          "excerpt": "Si stabilì a Messina tra il 1547 e il 1557"
+        }
+      ],
+      "notes": "",
+      "episode_id": "montorsoli-006",
+      "artist_id": "montorsoli"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1559,
+      "end_year": 1561,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in the Servite order: high altar of Santa Maria dei Servi, Bologna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/angelo-di-michele-detto-il-montorsoli_(Dizionario-Biografico)/",
+          "excerpt": "dal 1559 al 1561 a Bologna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "montorsoli-007",
+      "artist_id": "montorsoli"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1561,
+      "end_year": 1563,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Founder of the Accademia del Disegno (1562-63) at the Santissima Annunziata; died in Florence on 31 August 1563.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/angelo-di-michele-detto-il-montorsoli_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Firenze il 31 ag. 1563."
+        }
+      ],
+      "notes": "",
+      "episode_id": "montorsoli-008",
+      "artist_id": "montorsoli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": [
+    {
+      "place_id": null,
+      "reason": "A brief trip to France in Cardinal de Tournon's retinue is undated and names only the country.",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/angelo-di-michele-detto-il-montorsoli_(Dizionario-Biografico)/",
+          "excerpt": "un breve viaggio in Francia al seguito del cardinale Turone"
+        }
+      ]
+    }
+  ]
+}

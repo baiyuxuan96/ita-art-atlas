@@ -1,0 +1,203 @@
+{
+  "artist_id": "aspetti",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1577,
+      "end_year": 1599,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Joined Patriarch Giovanni Grimani's household in Venice (1577) for sixteen years; lived in the parish of Santa Maria Formosa (from 1580).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiziano_Aspetti",
+          "excerpt": "His family contacts definitely allowed Aspetti to join the household of Giovanni Grimani in Venice in 1577"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Tiziano_Aspetti",
+          "excerpt": "nel 1577 a Venezia Aspetti poté passare al servizio di Giovanni Grimani"
+        }
+      ],
+      "notes": "",
+      "episode_id": "aspetti-001",
+      "artist_id": "aspetti"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1593,
+      "end_year": 1595,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frequent stays in his native Padua while working on the altar of Sant'Antonio in the Santo (commission 6 November 1593).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tiziano-aspetti_(Dizionario-Biografico)/",
+          "excerpt": "specie nel periodo 1593-95 cuirisale la sua attività all'altare del Santo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "aspetti-002",
+      "artist_id": "aspetti"
+    },
+    {
+      "place_id": "carrara",
+      "place_name_in_source": null,
+      "start_year": 1599,
+      "end_year": 1599,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Living at Carrara in October 1599.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tiziano-aspetti_(Dizionario-Biografico)/",
+          "excerpt": "Il 30 ott. 1599 lo troviamo in Toscana, con dimora a Carrara"
+        }
+      ],
+      "notes": "",
+      "episode_id": "aspetti-003",
+      "artist_id": "aspetti"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1602,
+      "end_year": 1602,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Briefly in Padua (3 May 1602).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tiziano-aspetti_(Dizionario-Biografico)/",
+          "excerpt": "il 3 maggio 1602 - pare fugacemente - a Padova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "aspetti-004",
+      "artist_id": "aspetti"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1602,
+      "end_year": 1602,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Wrote from Verona to the Mantuan court (26 July 1602).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tiziano-aspetti_(Dizionario-Biografico)/",
+          "excerpt": "è del 26luglio dello stesso anno la lettera che, da Verona, egli indirizzava alla corte di Mantova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "aspetti-005",
+      "artist_id": "aspetti"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1602,
+      "end_year": 1604,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Venice by 1602 (with his pupil Felice Palma).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiziano_Aspetti",
+          "excerpt": "he returned to Venice in or by 1602."
+        }
+      ],
+      "notes": "",
+      "episode_id": "aspetti-006",
+      "artist_id": "aspetti"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1604,
+      "end_year": 1606,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Left Venice for good with Antonio Grimani, nuncio to Tuscany; lived in Camillo Berzighelli's house in Pisa; died there in 1606.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tiziano-aspetti_(Dizionario-Biografico)/",
+          "excerpt": "l'A. lasciava Venezia per Pisa, dove fu accolto in casa di Camillo Berziglielli"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/tiziano-aspetti_(Dizionario-Biografico)/",
+          "excerpt": "La morte dell'artista si colloca con sicurezza tra il 27 luglio e il 3 nov. 1606"
+        }
+      ],
+      "notes": "",
+      "episode_id": "aspetti-007",
+      "artist_id": "aspetti"
+    },
+    {
+      "place_id": "massa",
+      "place_name_in_source": null,
+      "start_year": 1605,
+      "end_year": 1605,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "At Massa (13 January 1605), delegating Iacopo Palma in a marble transaction.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tiziano-aspetti_(Dizionario-Biografico)/",
+          "excerpt": "a Massa, dove il 13 genn. 1605 delegava Iacopo Palma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "aspetti-008",
+      "artist_id": "aspetti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

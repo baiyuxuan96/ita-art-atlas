@@ -1,0 +1,61 @@
+{
+  "artist_id": "orsola-caccia",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bianze",
+      "place_name_in_source": null,
+      "start_year": 1620,
+      "end_year": 1625,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Entered the Ursuline convent at Bianzè around 1620 and stayed until 15 April 1625.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/orsola-maddalena-caccia_(Dizionario-Biografico)/",
+          "excerpt": "Intorno al 1620 la C. entrò nel convento delle orsoline di Bianzé, dove rimase fino al 15 apr. 1625"
+        }
+      ],
+      "notes": "",
+      "episode_id": "orsola-caccia-001",
+      "artist_id": "orsola-caccia"
+    },
+    {
+      "place_id": "moncalvo",
+      "place_name_in_source": null,
+      "start_year": 1625,
+      "end_year": 1676,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved with her sisters to the new convent founded by her father at Moncalvo, where she painted until her death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Orsola_Maddalena_Caccia",
+          "excerpt": "In 1625, Orsola and her sisters moved to the newly founded convent."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Orsola_Caccia",
+          "excerpt": "solo nel 1625 si trasferisce in un nuovo convento di Moncalvo con le tre sorelle per il volere del padre"
+        }
+      ],
+      "notes": "",
+      "episode_id": "orsola-caccia-002",
+      "artist_id": "orsola-caccia"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

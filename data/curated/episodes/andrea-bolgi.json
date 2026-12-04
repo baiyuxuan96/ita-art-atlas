@@ -1,0 +1,88 @@
+{
+  "artist_id": "andrea-bolgi",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "His youth was spent between Florence, Carrara, Massa and Livorno with Pietro Tacca; undated.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1626,
+      "end_year": 1649,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Rome in 1626 to join Bernini's workshop (baldacchino, St Helena for St Peter's, 1634-39); the Roman period ends in 1649.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_Bolgi",
+          "excerpt": "Bolgi si trasferì a Roma nel 1626, ventenne."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/bolgi-andrea-detto-il-carrarino_(Dizionario-Biografico)/",
+          "excerpt": "E con l'anno 1649 arriviamo alla fine del periodo romano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-bolgi-001",
+      "artist_id": "andrea-bolgi"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1640,
+      "end_year": 1642,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "First stay in Naples to install ten panels of Borromini's Filomarino altar.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bolgi-andrea-detto-il-carrarino_(Dizionario-Biografico)/",
+          "excerpt": "È del 1640-42 un primo soggiorno del B. a Napoli"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-bolgi-002",
+      "artist_id": "andrea-bolgi"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1651,
+      "end_year": 1656,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Naples (not before late 1651), noted for portrait busts; died there of plague in 1656.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_Bolgi",
+          "excerpt": "Il trasferimento a Napoli non è databile prima della fine del 1651."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/bolgi-andrea-detto-il-carrarino_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Napoli, di peste, nel 1656."
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-bolgi-003",
+      "artist_id": "andrea-bolgi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

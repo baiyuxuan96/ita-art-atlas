@@ -3092,6 +3092,292 @@
       "period": "eighteenth_century",
       "batch": "pilot-text-extraction",
       "tier": "extracted"
+    },
+    {
+      "artist_id": "adamo-chiusole",
+      "enwiki": "Adamo Chiusole",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "volterrano",
+      "enwiki": "Baldassare Franceschini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "morazzone",
+      "enwiki": "Pier Francesco Mazzucchelli",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "giacomo-torelli",
+      "enwiki": "Giacomo Torelli",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "daniele-crespi",
+      "enwiki": "Daniele Crespi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "andrea-bolgi",
+      "enwiki": "Andrea Bolgi",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cantarini",
+      "enwiki": "Simone Cantarini",
+      "category": "A",
+      "disciplines": [
+        "engraver",
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "orsola-caccia",
+      "enwiki": "Orsola Maddalena Caccia",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "zoboli",
+      "enwiki": "Jacopo Zoboli",
+      "category": "A",
+      "disciplines": [
+        "engraver",
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "vito-danna",
+      "enwiki": "Vito D'Anna",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bortoloni",
+      "enwiki": "Mattia Bortoloni",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "gaetano-lapis",
+      "enwiki": "Gaetano Lapis",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "felice-giani",
+      "enwiki": "Felice Giani",
+      "category": "A",
+      "disciplines": [
+        "engraver",
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "lampi",
+      "enwiki": "Johann Baptist von Lampi the Elder",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "aspetti",
+      "enwiki": "Tiziano Aspetti",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "salimbeni",
+      "enwiki": "Ventura Salimbeni",
+      "category": "A",
+      "disciplines": [
+        "engraver",
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "montorsoli",
+      "enwiki": "Giovanni Angelo Montorsoli",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "pierino-da-vinci",
+      "enwiki": "Pierino da Vinci",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "buontalenti",
+      "enwiki": "Bernardo Buontalenti",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "palmezzano",
+      "enwiki": "Marco Palmezzano",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "tribolo",
+      "enwiki": "Niccolò Tribolo",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bergognone",
+      "enwiki": "Ambrogio Bergognone",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "giovanni-di-paolo",
+      "enwiki": "Giovanni di Paolo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bartolo-di-fredi",
+      "enwiki": "Bartolo di Fredi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "margaritone",
+      "enwiki": "Margaritone d'Arezzo",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "text-extraction-2",
+      "tier": "extracted"
     }
   ]
 }

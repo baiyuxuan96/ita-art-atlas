@@ -1,0 +1,101 @@
+{
+  "artist_id": "gaetano-lapis",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Rome young; brief apprenticeship with Cristoforo Creo, then in Sebastiano Conca's workshop (perhaps met at Cagli in 1720).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gaetano_Lapis",
+          "excerpt": "He moved to Rome at a young age and, after a brief apprenticeship with Cristoforo Creo, entered the workshop of Sebastiano Conca"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gaetano-lapis-001",
+      "artist_id": "gaetano-lapis"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1732,
+      "end_year": 1733,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Fresco of the Battle of Ponte a Valiano in the Palazzo Pubblico, Siena.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gaetano_Lapis",
+          "excerpt": "Siena Palazzo Pubblico,The Battle of Ponte a Valiano, (1732-33)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gaetano-lapis-002",
+      "artist_id": "gaetano-lapis"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1754,
+      "end_year": 1773,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "After years of frequent moves between Rome and Cagli, settled permanently in Rome (1754); worked for the Borghese from 1766; died there by April 1773.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/gaetano-lapis_(Dizionario-Biografico)/",
+          "excerpt": "si è concordi nel datare il suo definitivo trasferimento nella capitale pontificia al 1754"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Gaetano_Lapis",
+          "excerpt": "By 1754, he was living permanently in Rome."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/gaetano-lapis_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Roma entro l'aprile del 1773"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gaetano-lapis-003",
+      "artist_id": "gaetano-lapis"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "jesi",
+      "year": 1743,
+      "kind": "artwork",
+      "description": "Martyrdom of St Lawrence for Jesi Cathedral (1743-44).",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/gaetano-lapis_(Dizionario-Biografico)/",
+          "excerpt": "Tra il 1743 e il 1744 si collocano due importanti dipinti per la città di Jesi"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

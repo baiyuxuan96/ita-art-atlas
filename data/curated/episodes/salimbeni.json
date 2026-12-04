@@ -1,0 +1,215 @@
+{
+  "artist_id": "salimbeni",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Treccani: baptised 26 January 1569 (English Wikipedia gives birth 20 January 1568).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1585,
+      "end_year": 1595,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Rome, active by 1585 in Giandomenico Angelini's workshop; Vatican Library frescoes under Sixtus V (1588); married there in 1588.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/salimbeni-alessandro-detto-ventura_(Dizionario-Biografico)/",
+          "excerpt": "nel 1585 era sicuramente già attivo presso la bottega di Giandomenico Angelini"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ventura_Salimbeni",
+          "excerpt": "Ventura possibly spent some time in North Italy before going to Rome, where he worked from 1588"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salimbeni-001",
+      "artist_id": "salimbeni"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1590,
+      "end_year": 1590,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "A transitory stay in Siena to ratify the sale of a house (12 July 1590).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/salimbeni-alessandro-detto-ventura_(Dizionario-Biografico)/",
+          "excerpt": "Il 12 luglio 1590 è attestato a Siena per ratificare la vendita di una casa, ma fu una presenza transitoria"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salimbeni-002",
+      "artist_id": "salimbeni"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1595,
+      "end_year": 1613,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Siena (1595): oratory of the Santissima Trinità (to 1601), Palazzo Pubblico (1597-98), cathedral choir (1608-11); died there in 1613.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/salimbeni-alessandro-detto-ventura_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1595 Ventura rientrò a Siena"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ventura_Salimbeni",
+          "excerpt": "Ventura died on 23 November 1613"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salimbeni-003",
+      "artist_id": "salimbeni"
+    },
+    {
+      "place_id": "assisi",
+      "place_name_in_source": null,
+      "start_year": 1600,
+      "end_year": 1600,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoes in the chapel of San Massimino, Santa Maria degli Angeli, Assisi.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ventura_Salimbeni",
+          "excerpt": "The frescoes in the vault of the chapel of San Massimino in Santa Maria degli Angeli, Assisi, were also painted around 1600"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salimbeni-004",
+      "artist_id": "salimbeni"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1605,
+      "end_year": 1608,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Lunettes with Bernardino Poccetti in the Chiostro dei Morti of the Santissima Annunziata, Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/salimbeni-alessandro-detto-ventura_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1605 lavorò a Firenze insieme a Bernardino Poccetti"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salimbeni-005",
+      "artist_id": "salimbeni"
+    },
+    {
+      "place_id": "lucca",
+      "place_name_in_source": null,
+      "start_year": 1606,
+      "end_year": 1606,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Among his frequent stays away from Siena; signed the St Catherine of Alexandria in Lucca.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/salimbeni-alessandro-detto-ventura_(Dizionario-Biografico)/",
+          "excerpt": "proprio a Lucca Ventura firmò nel 1606 la Santa Caterina d'Alessandria"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/salimbeni-alessandro-detto-ventura_(Dizionario-Biografico)/",
+          "excerpt": "I soggiorni più frequenti riguardarono, oltre a Firenze, Lucca e Pisa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salimbeni-006",
+      "artist_id": "salimbeni"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1607,
+      "end_year": 1609,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Paintings for Pisa Cathedral and San Frediano.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/salimbeni-alessandro-detto-ventura_(Dizionario-Biografico)/",
+          "excerpt": "Fu quindi a Pisa, dove nel 1607 ricevette un pagamento dall'Opera del duomo"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Ventura_Salimbeni",
+          "excerpt": "Tra il 1607 e il 1609 lavora a Pisa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salimbeni-007",
+      "artist_id": "salimbeni"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1610,
+      "end_year": 1611,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Worked in Genoa with Agostino Tassi (Baldinucci).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ventura_Salimbeni",
+          "excerpt": "Salimbeni is recorded in Genoa in 1610–11"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/salimbeni-alessandro-detto-ventura_(Dizionario-Biografico)/",
+          "excerpt": "Secondo Filippo Baldinucci, nel 1610 Salimbeni si recò a Genova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "salimbeni-008",
+      "artist_id": "salimbeni"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

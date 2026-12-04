@@ -2937,6 +2937,247 @@
       "lon": null,
       "country": [],
       "retrieved": "2026-12-04"
+    },
+    "Q1012797": {
+      "qid": "Q1012797",
+      "label": "Ostia",
+      "lat": 41.75417,
+      "lon": 12.2875,
+      "country": [
+        "Italy",
+        "Roman Empire"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q1155": {
+      "qid": "Q1155",
+      "label": "Busto Arsizio",
+      "lat": 45.61196,
+      "lon": 8.8518,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q13370": {
+      "qid": "Q13370",
+      "label": "Massa",
+      "lat": 44.03333,
+      "lon": 10.13333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q17664": {
+      "qid": "Q17664",
+      "label": "San Sebastiano Curone",
+      "lat": 44.7875,
+      "lon": 9.06583,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q17827": {
+      "qid": "Q17827",
+      "label": "Moncalvo",
+      "lat": 45.05111,
+      "lon": 8.26639,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q190514": {
+      "qid": "Q190514",
+      "label": "Cagli",
+      "lat": 43.547,
+      "lon": 12.6473,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q19319": {
+      "qid": "Q19319",
+      "label": "Acireale",
+      "lat": 37.6125,
+      "lon": 15.16556,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q20050": {
+      "qid": "Q20050",
+      "label": "Fossano",
+      "lat": 44.55,
+      "lon": 7.73333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q20555": {
+      "qid": "Q20555",
+      "label": "Vicoforte",
+      "lat": 44.36667,
+      "lon": 7.85,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q24873": {
+      "qid": "Q24873",
+      "label": "Bianzè",
+      "lat": 45.3,
+      "lon": 8.11667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q279373": {
+      "qid": "Q279373",
+      "label": "Rovereto",
+      "lat": 45.88333,
+      "lon": 11.03417,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q299972": {
+      "qid": "Q299972",
+      "label": "Pomarolo",
+      "lat": 45.9281,
+      "lon": 11.04308,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q300957": {
+      "qid": "Q300957",
+      "label": "Romeno",
+      "lat": 46.4,
+      "lon": 11.11667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q34611": {
+      "qid": "Q34611",
+      "label": "Piombino Dese",
+      "lat": 45.6067,
+      "lon": 11.9979,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q34667": {
+      "qid": "Q34667",
+      "label": "Canda",
+      "lat": 45.03333,
+      "lon": 11.51667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q34713": {
+      "qid": "Q34713",
+      "label": "Salzburg",
+      "lat": 47.8,
+      "lon": 13.045,
+      "country": [
+        "Austria"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q40644": {
+      "qid": "Q40644",
+      "label": "Morazzone",
+      "lat": 45.76667,
+      "lon": 8.83333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q41753": {
+      "qid": "Q41753",
+      "label": "Klagenfurt am Wörthersee",
+      "lat": 46.61667,
+      "lon": 14.3,
+      "country": [
+        "Austria"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q51440": {
+      "qid": "Q51440",
+      "label": "Civitella del Tronto",
+      "lat": 42.77194,
+      "lon": 13.66667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q52981": {
+      "qid": "Q52981",
+      "label": "Faenza",
+      "lat": 44.28556,
+      "lon": 11.88333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q6252": {
+      "qid": "Q6252",
+      "label": "Monza",
+      "lat": 45.58361,
+      "lon": 9.27361,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q6285": {
+      "qid": "Q6285",
+      "label": "Varese",
+      "lat": 45.81667,
+      "lon": 8.83333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q83056": {
+      "qid": "Q83056",
+      "label": "Matelica",
+      "lat": 43.25659,
+      "lon": 13.00959,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q9160295": {
+      "qid": "Q9160295",
+      "label": "Arretium",
+      "lat": 43.46306,
+      "lon": 11.87806,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
     }
   },
   "enwiki_to_qid": {
@@ -3190,6 +3431,22 @@
     "Carrara": "Q13372",
     "Montevarchi": "Q52089",
     "Imola": "Q50195",
-    "Mazzarino": "Q3853273"
+    "Mazzarino": "Q3853273",
+    "Pomarolo": "Q299972",
+    "Rovereto": "Q279373",
+    "Matelica": "Q83056",
+    "Ostia Antica": "Q1012797",
+    "Civitella del Tronto": "Q51440",
+    "Massa, Tuscany": "Q13370",
+    "Varese": "Q6285",
+    "Bianzè": "Q24873",
+    "Moncalvo": "Q17827",
+    "Acireale": "Q19319",
+    "Piombino Dese": "Q34611",
+    "Monza": "Q6252",
+    "Vicoforte": "Q20555",
+    "Faenza": "Q52981",
+    "Salzburg": "Q34713",
+    "Klagenfurt": "Q41753"
   }
 }

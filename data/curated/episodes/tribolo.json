@@ -1,0 +1,295 @@
+{
+  "artist_id": "tribolo",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "A second Bolognese stay (San Petronio, 1530s) is recorded by Vasari but not dated in the sources. Designs for the botanical gardens of Pisa (1544-45) are not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1517,
+      "end_year": 1517,
+      "start_qualifier": "before",
+      "end_qualifier": "before",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Visited Venice with Benvenuto Cellini before settling back in Florence in 1517.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Niccolò_Tribolo",
+          "excerpt": "Visitò Venezia con Benvenuto Cellini"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tribolo-001",
+      "artist_id": "tribolo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1517,
+      "end_year": 1523,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Working on his own in Florence from 1517 (present at a notarial act in 1521).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Niccolò_Tribolo",
+          "excerpt": "From 1517 he had returned from Venice to Florence, working on his own."
+        }
+      ],
+      "notes": "",
+      "episode_id": "tribolo-002",
+      "artist_id": "tribolo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1523,
+      "end_year": 1524,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First documented in Rome in 1523-24, near the Sansovino circle.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pericoli-niccolo-detto-il-tribolo_(Dizionario-Biografico)/",
+          "excerpt": "il Tribolo è documentato per la prima volta nella città pontificia tra il 1523 e il 1524"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tribolo-003",
+      "artist_id": "tribolo"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1525,
+      "end_year": 1527,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Bologna for the marble doorways of San Petronio (from 15 June 1525).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pericoli-niccolo-detto-il-tribolo_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1525, con il monumento romano ancora in lavorazione, il Tribolo si trasferì a Bologna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tribolo-004",
+      "artist_id": "tribolo"
+    },
+    {
+      "place_id": "carrara",
+      "place_name_in_source": null,
+      "start_year": 1527,
+      "end_year": 1527,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Carrara between 7 October and 13 November 1527 to value an altar in the cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pericoli-niccolo-detto-il-tribolo_(Dizionario-Biografico)/",
+          "excerpt": "La presenza a Carrara è tuttavia certa solo nel 1527"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tribolo-005",
+      "artist_id": "tribolo"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1527,
+      "end_year": 1528,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "After Barbazza's death (1527), moved to Pisa to work on the cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pericoli-niccolo-detto-il-tribolo_(Dizionario-Biografico)/",
+          "excerpt": "Con la morte di Barbazza nel 1527, motivo per cui si abbandonò il progetto petroniano, Tribolo mosse verso Pisa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tribolo-006",
+      "artist_id": "tribolo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1528,
+      "end_year": 1530,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Back in Florence under the restored Republic; during the siege (1529-30) secretly built a model of the city.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pericoli-niccolo-detto-il-tribolo_(Dizionario-Biografico)/",
+          "excerpt": "Il riscatto repubblicano seguito al sacco di Roma (1527) accompagnò il rientro del Tribolo a Firenze."
+        }
+      ],
+      "notes": "",
+      "episode_id": "tribolo-007",
+      "artist_id": "tribolo"
+    },
+    {
+      "place_id": "loreto",
+      "place_name_in_source": null,
+      "start_year": 1530,
+      "end_year": 1533,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Called to Loreto by Clement VII for the reliefs of the Santa Casa; stayed with his family until July 1533 (living at Recanati in 1532).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pericoli-niccolo-detto-il-tribolo_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1530 il Tribolo fu chiamato a Loreto per ordine di Clemente VII"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/pericoli-niccolo-detto-il-tribolo_(Dizionario-Biografico)/",
+          "excerpt": "Qui egli si trattenne con la famiglia fino al luglio 1533"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tribolo-008",
+      "artist_id": "tribolo"
+    },
+    {
+      "place_id": "recanati",
+      "place_name_in_source": null,
+      "start_year": 1532,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Lived at Recanati with his partners Raffaello da Montelupo and Francesco da Sangallo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pericoli-niccolo-detto-il-tribolo_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1532 i tre risiedevano stabilmente a Recanati"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tribolo-009",
+      "artist_id": "tribolo"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1535,
+      "end_year": 1535,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Went to Venice with Cellini at Jacopo Sansovino's request.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pericoli-niccolo-detto-il-tribolo_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1535, in compagnia di Cellini, si recò a Venezia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tribolo-010",
+      "artist_id": "tribolo"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1536,
+      "end_year": 1550,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Court artist to Cosimo I in Florence: Charles V's entry (1536), Villa di Castello gardens, ducal engineer (Parte Guelfa 1549); died there in September 1550.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pericoli-niccolo-detto-il-tribolo_(Dizionario-Biografico)/",
+          "excerpt": "Tornato a Firenze lavorò nel 1536 allo stemma in pietra con due Vittorie per la Fortezza da Basso"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/pericoli-niccolo-detto-il-tribolo_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Firenze nel settembre 1550"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tribolo-011",
+      "artist_id": "tribolo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1538,
+      "end_year": 1538,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Journey to Rome to study ancient grotesques.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pericoli-niccolo-detto-il-tribolo_(Dizionario-Biografico)/",
+          "excerpt": "un viaggio a Roma nel 1538 appositamente pensato per studiare le grotte all'antica"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tribolo-012",
+      "artist_id": "tribolo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

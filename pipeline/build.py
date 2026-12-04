@@ -431,6 +431,11 @@ def main() -> None:
 
         enwiki_txt = read_json(cache_path("en", a["enwiki"]))
         register_wp(enwiki_txt["url"], enwiki_txt)
+        # Wikidata may lack a birth or death place that a curated episode supplies
+        if not bplaces:
+            bplaces = list(dict.fromkeys(e["place_id"] for e in art_eps if e["event_type"] == "birth"))
+        if not dplaces:
+            dplaces = list(dict.fromkeys(e["place_id"] for e in art_eps if e["event_type"] == "death"))
         bp = bplaces[0] if bplaces else None
         artists.append({
             "id": aid, "name": a.get("display_name") or w["label"] or a["enwiki"], "aliases": w["aliases"][:12],

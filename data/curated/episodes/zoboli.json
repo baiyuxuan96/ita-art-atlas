@@ -1,0 +1,107 @@
+{
+  "artist_id": "zoboli",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Altarpieces for Brescia (1732-48), Coimbra (1745) and Madrid (1754) were painted in Rome and sent.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1701,
+      "end_year": 1707,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Studied in Bologna under Giovan Gioseffo dal Sole.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Zoboli",
+          "excerpt": "he briefly relocated to Bologna where he studied under Giovan Sole from 1701 to 1707."
+        }
+      ],
+      "notes": "",
+      "episode_id": "zoboli-001",
+      "artist_id": "zoboli"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1707,
+      "end_year": 1712,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Frescoes in the Ducal Palace of Modena, under Stringa and then Consetti.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Zoboli",
+          "excerpt": "Upon returning to Modena, he worked on the frescoes of Ducal Palace of Modena from 1707 to 1712"
+        }
+      ],
+      "notes": "",
+      "episode_id": "zoboli-002",
+      "artist_id": "zoboli"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1712,
+      "end_year": 1767,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Rome (1712 or 1713) and lived there until his death: Palazzo Petroni (1718-35), Palazzo Farnese (1738-60); Virtuosi al Pantheon 1718; died 22 February 1767.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_Zoboli",
+          "excerpt": "He then moved to Rome in 1712 or 1713, where he resided until his death."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giacomo-filippo-zoboli_(Dizionario-Biografico)/",
+          "excerpt": "Morì il 22 febbraio 1767 a Roma"
+        }
+      ],
+      "notes": "Nicola Pio says he moved to Rome aged 31.",
+      "episode_id": "zoboli-003",
+      "artist_id": "zoboli"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1714,
+      "end_year": 1714,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Returned home to paint an altarpiece for Spilamberto.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giacomo-filippo-zoboli_(Dizionario-Biografico)/",
+          "excerpt": "già nel 1714 ritornò in patria per dipingere la Madonna col Bambino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "zoboli-004",
+      "artist_id": "zoboli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

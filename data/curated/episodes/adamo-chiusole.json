@@ -1,0 +1,90 @@
+{
+  "artist_id": "adamo-chiusole",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Later writings were printed at Rovereto (1778, 1784), Vicenza (1782) and Verona (1785); printing places are not evidence of residence.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pomarolo",
+      "place_name_in_source": null,
+      "start_year": 1728,
+      "end_year": 1728,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "birth",
+      "duration_type": "point",
+      "confidence": "well_documented",
+      "description": "Born at Chiusole, a hamlet of Pomarolo in the Vallagarina (Trentino).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adamo_Chiusole",
+          "excerpt": "He was born in Chiusole, a neighborhood of Pomarolo in the Vallagarina"
+        },
+        {
+          "wikidata_property": "P569"
+        }
+      ],
+      "notes": "",
+      "episode_id": "adamo-chiusole-001",
+      "artist_id": "adamo-chiusole"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1740,
+      "end_year": 1758,
+      "start_qualifier": "after",
+      "end_qualifier": "before",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Studied in Rome under Pompeo Batoni, living in Palazzo Colonna; made Count of the Sacred Palace and Knight of the Golden Spur by Benedict XIV (pope 1740-1758). Earlier studies in Siena are undated.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adamo_Chiusole",
+          "excerpt": "He studied first in Siena, then in Rome under Pompeo Battoni."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Adamo_Chiusole",
+          "excerpt": "He was named Count of the Holy Palace and Knight of the Order of the Golden Spur by Pope Benedict XIV."
+        }
+      ],
+      "notes": "Dates bounded only by Benedict XIV's pontificate; his Componimenti were printed at Siena in 1751.",
+      "episode_id": "adamo-chiusole-002",
+      "artist_id": "adamo-chiusole"
+    },
+    {
+      "place_id": "rovereto",
+      "place_name_in_source": null,
+      "start_year": 1787,
+      "end_year": 1787,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "well_documented",
+      "description": "Died in Rovereto.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adamo_Chiusole",
+          "excerpt": "He died in Rovereto."
+        },
+        {
+          "wikidata_property": "P570"
+        }
+      ],
+      "notes": "",
+      "episode_id": "adamo-chiusole-003",
+      "artist_id": "adamo-chiusole"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

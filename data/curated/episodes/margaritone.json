@@ -1,0 +1,38 @@
+{
+  "artist_id": "margaritone",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Works in and around Arezzo (Montelungo Madonna, Santa Margherita altarpiece) and architecture attributed to him in Ancona are not documented stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "arezzo",
+      "place_name_in_source": null,
+      "start_year": 1262,
+      "end_year": 1262,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "His only documentary record: living in Arezzo, a witness in the cloister of San Michele.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Margaritone_d'Arezzo",
+          "excerpt": "The only documentary record of his existence dates from 1262, when he lived in Arezzo."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/margarito-d-arezzo_(Dizionario-Biografico)/",
+          "excerpt": "come si desume dal documento del 1262, l'unico in cui viene menzionato"
+        }
+      ],
+      "notes": "",
+      "episode_id": "margaritone-001",
+      "artist_id": "margaritone"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

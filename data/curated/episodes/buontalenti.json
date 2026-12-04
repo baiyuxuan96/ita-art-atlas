@@ -1,0 +1,122 @@
+{
+  "artist_id": "buontalenti",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Fortifications (Portoferraio, Terra del Sole, Livorno) and palaces in Pisa and Siena are designs without a documented stay.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1547,
+      "end_year": 1556,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Orphaned in 1547 and taken in at the ducal court in Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bernardo-buontalenti_(Dizionario-Biografico)/",
+          "excerpt": "rimasto orfano nel 1547, venne accolto presso la corte ducale"
+        }
+      ],
+      "notes": "",
+      "episode_id": "buontalenti-001",
+      "artist_id": "buontalenti"
+    },
+    {
+      "place_id": "ostia",
+      "place_name_in_source": null,
+      "start_year": 1556,
+      "end_year": 1556,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Military engineer for the Duke of Alba at Ostia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bernardo-buontalenti_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1556 fuattivo, come ingegnere militare, per il duca d'Alba ad Ostia e a Civitella del Tronto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "buontalenti-002",
+      "artist_id": "buontalenti"
+    },
+    {
+      "place_id": "civitella-del-tronto",
+      "place_name_in_source": null,
+      "start_year": 1556,
+      "end_year": 1556,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Military engineer for the Duke of Alba at Civitella del Tronto.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bernardo-buontalenti_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1556 fuattivo, come ingegnere militare, per il duca d'Alba ad Ostia e a Civitella del Tronto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "buontalenti-003",
+      "artist_id": "buontalenti"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1557,
+      "end_year": 1608,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Florence from 1557 in the service of the Medici; court architect after Vasari's death (1574); died in Florence on 6 June 1608. After the Spanish journey he seems never to have left Tuscany.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bernardo-buontalenti_(Dizionario-Biografico)/",
+          "excerpt": "Dal 1557 il B. fua Firenze"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/bernardo-buontalenti_(Dizionario-Biografico)/",
+          "excerpt": "era di nuovo a Firenze e sembra che non abbia oltrepassato più i confini della Toscana"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Bernardo_Buontalenti",
+          "excerpt": "Morì a Firenze il 6 giugno 1608"
+        }
+      ],
+      "notes": "",
+      "episode_id": "buontalenti-004",
+      "artist_id": "buontalenti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": [
+    {
+      "place_id": "madrid",
+      "reason": "Journey to Spain with Francesco de' Medici (1562 per English Wikipedia, 1563 per Treccani); the sources name only the country.",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bernardo-buontalenti_(Dizionario-Biografico)/",
+          "excerpt": "nel 1563 si recò in Spagna al seguito di Francesco de' Medici"
+        }
+      ]
+    }
+  ]
+}

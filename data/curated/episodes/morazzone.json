@@ -1,0 +1,249 @@
+{
+  "artist_id": "morazzone",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1593,
+      "end_year": 1597,
+      "start_qualifier": "by",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "His family moved to Rome when he was a child; a document of 1593 shows him living in via dei Bergamaschi; left Rome around 1597.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mazzucchelli-pier-francesco-detto-il-morazzone_(Dizionario-Biografico)/",
+          "excerpt": "il nome del M. ricorre in un documento del 1593, dal quale si deduce che egli viveva a Roma, nella via dei Bergamaschi"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pier_Francesco_Mazzucchelli",
+          "excerpt": "Around 1597, for reasons that are not clear, Morazzone left Rome, and by 1598 he was in Varese."
+        }
+      ],
+      "notes": "",
+      "episode_id": "morazzone-001",
+      "artist_id": "morazzone"
+    },
+    {
+      "place_id": "varese",
+      "place_name_in_source": null,
+      "start_year": 1598,
+      "end_year": 1601,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Documented in Varese from September 1598 (married at Morazzone in November 1598).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mazzucchelli-pier-francesco-detto-il-morazzone_(Dizionario-Biografico)/",
+          "excerpt": "Dal settembre 1598 il M. è documentato a Varese."
+        }
+      ],
+      "notes": "",
+      "episode_id": "morazzone-002",
+      "artist_id": "morazzone"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1602,
+      "end_year": 1602,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Worked for Milan Cathedral on the canvases of the life of Carlo Borromeo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pier_Francesco_Mazzucchelli",
+          "excerpt": "In 1602 he worked in Milan Cathedral"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morazzone-003",
+      "artist_id": "morazzone"
+    },
+    {
+      "place_id": "varallo",
+      "place_name_in_source": null,
+      "start_year": 1605,
+      "end_year": 1606,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "First work at the Sacro Monte di Varallo: frescoes of the Ascent to Calvary chapel.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pier_Francesco_Mazzucchelli",
+          "excerpt": "In 1605–6 Morazzone worked for the first time on the Sacro Monte di Varallo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morazzone-004",
+      "artist_id": "morazzone"
+    },
+    {
+      "place_id": "como",
+      "place_name_in_source": null,
+      "start_year": 1608,
+      "end_year": 1613,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Very active in Como: frescoes in the sacristy of the Mansionari of the cathedral (paid 1611-12), Sant'Agostino (1612).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Morazzone_(pittore)",
+          "excerpt": "Tra il 1608 e il 1613 il Morazzone fu molto attivo nella città di Como"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morazzone-005",
+      "artist_id": "morazzone"
+    },
+    {
+      "place_id": "varallo",
+      "place_name_in_source": null,
+      "start_year": 1610,
+      "end_year": 1616,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Chapels of the Ecce Homo and the Condemnation at the Sacro Monte di Varallo (documented 1610-1616).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mazzucchelli-pier-francesco-detto-il-morazzone_(Dizionario-Biografico)/",
+          "excerpt": "dove egli è documentato dal 1610 al 1616"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morazzone-006",
+      "artist_id": "morazzone"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1618,
+      "end_year": 1623,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Series for the Savoy court painted in Turin.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pier_Francesco_Mazzucchelli",
+          "excerpt": "The series was painted in Turin between 1618 and 1623"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morazzone-007",
+      "artist_id": "morazzone"
+    },
+    {
+      "place_id": "novara",
+      "place_name_in_source": null,
+      "start_year": 1619,
+      "end_year": 1620,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes of the chapel of the Buona Morte in San Gaudenzio, Novara.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pier_Francesco_Mazzucchelli",
+          "excerpt": "The artist was in Novara towards 1620 to execute the frescoes and the canvas of the Last Judgement"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morazzone-008",
+      "artist_id": "morazzone"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1623,
+      "end_year": 1623,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Stay at the court of Duke Ferdinando Gonzaga in Mantua.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mazzucchelli-pier-francesco-detto-il-morazzone_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1623 è ricordato un soggiorno del M. a Mantova presso il duca Ferdinando Gonzaga"
+        }
+      ],
+      "notes": "",
+      "episode_id": "morazzone-009",
+      "artist_id": "morazzone"
+    },
+    {
+      "place_id": "piacenza",
+      "place_name_in_source": null,
+      "start_year": 1623,
+      "end_year": 1626,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Called to Piacenza to fresco the cathedral dome; dead by May 1626, when Guercino took over.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mazzucchelli-pier-francesco-detto-il-morazzone_(Dizionario-Biografico)/",
+          "excerpt": "Sempre nel 1623 il M. fu chiamato a Piacenza, forse dal vescovo Giovanni Linati, per affrescare la cupola del duomo"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Morazzone_(pittore)",
+          "excerpt": "Nel 1626 fu chiamato a Piacenza"
+        }
+      ],
+      "notes": "Italian Wikipedia dates the call to 1626. Treccani: whether he died at Piacenza or Morazzone is unknown.",
+      "episode_id": "morazzone-010",
+      "artist_id": "morazzone"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

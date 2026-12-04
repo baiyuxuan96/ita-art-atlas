@@ -1,0 +1,55 @@
+{
+  "artist_id": "giovanni-di-paolo",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1420,
+      "end_year": 1482,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Mentioned in Sienese documents from 1420; in the painters' guild by 1428 and its rector in 1441; career documented to 1475; died, probably in Siena, before 27 March 1482.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-di-paolo_(Dizionario-Biografico)/",
+          "excerpt": "G. è menzionato in diversi documenti a partire dal 1420"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-di-paolo_(Dizionario-Biografico)/",
+          "excerpt": "Per il 1428 egli è documentato nella corporazione dei pittori senesi, di cui fu rettore nel 1441."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-di-paolo_(Dizionario-Biografico)/",
+          "excerpt": "Morì prima del 27 marzo 1482 verosimilmente a Siena."
+        }
+      ],
+      "notes": "English Wikipedia dates his will to 29 January 1484 and his death before 27 March of that year.",
+      "episode_id": "giovanni-di-paolo-001",
+      "artist_id": "giovanni-di-paolo"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "pienza",
+      "year": 1463,
+      "kind": "artwork",
+      "description": "Altarpiece for Pienza Cathedral.",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-di-paolo_(Dizionario-Biografico)/",
+          "excerpt": "La pala di G. nella cattedrale di Pienza è datata 1463"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

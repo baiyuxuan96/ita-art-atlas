@@ -23568,6 +23568,1594 @@
       "itwiki": "Gaspare Diziani",
       "source_url": "https://www.wikidata.org/wiki/Q744250",
       "retrieved": "2026-12-04"
+    },
+    "adamo-chiusole": {
+      "qid": "Q16853428",
+      "label": "Adamo Chiusole",
+      "description": "Italian painter (1728-1787)",
+      "aliases": [
+        "Adam Chiusole",
+        "Adamo Clusolo",
+        "Adamo, Conte Chiusole",
+        "Adamo, Conte Clusolo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1728-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1787-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [],
+      "death_places": [],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500056971",
+      "dbi": null,
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Adamo Chiusole",
+      "itwiki": null,
+      "source_url": "https://www.wikidata.org/wiki/Q16853428",
+      "retrieved": "2026-12-04"
+    },
+    "volterrano": {
+      "qid": "Q2403504",
+      "label": "Baldassare Franceschini",
+      "description": "Italian painter (1611-1690)",
+      "aliases": [
+        "Baldassar Franceschini",
+        "Baldassar Franceschini detto il Volterrano",
+        "Baldassar Volterrano",
+        "Baldassare Franceschini",
+        "Baldassare Franceschini il Volterrano",
+        "Baldassare Franchescini",
+        "Baldassarre Franceschini",
+        "Baldassarre Franceschini detto il Volterrano",
+        "Baldassarre Franchechini",
+        "Baldassarre Francheschino",
+        "Baldassarre Franchescini",
+        "Baldassarre Franzesino",
+        "Baldessare Franceschini",
+        "Baldessari (Volterrano) Franceschini",
+        "Balthasar Franceschini",
+        "Bardassar Franceschini",
+        "Bardassar Franceschini detto il Volterrano",
+        "Franceschini",
+        "Franceschini Baldassarre",
+        "Franceschini detto il Volterano",
+        "Franceschini o Volterrano",
+        "Franchechini",
+        "Francheschino",
+        "Franchescini",
+        "Franzesino",
+        "Il Volterrano",
+        "Il Volterrano Franceschini",
+        "Voltefano",
+        "Volterani",
+        "Volterano",
+        "Volterrane",
+        "Volterrano",
+        "Vulterrano",
+        "b. franceschini",
+        "called Volterrano Baldassare Franchescini",
+        "called il Volterrano Baldassar Franceschini",
+        "il Volterrano",
+        "il Volterrano Franceschini",
+        "il Volterrano Giuniore"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1611-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1690-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q103305"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Self-portrait by Baldassare Franceschini, called Il Volterrano.jpg",
+      "ulan": "500025277",
+      "dbi": "baldassarre-detto-il-volterrano-franceschini",
+      "treccani": null,
+      "rkd": "28886",
+      "enwiki": "Baldassare Franceschini",
+      "itwiki": "Volterrano",
+      "source_url": "https://www.wikidata.org/wiki/Q2403504",
+      "retrieved": "2026-12-04"
+    },
+    "morazzone": {
+      "qid": "Q2253952",
+      "label": "Pier Francesco Mazzucchelli",
+      "description": "Italian painter (1573-1626)",
+      "aliases": [
+        "Pier Francesco Mazzucchelli",
+        "Pier Francesco Mazzucchelli detto il Morazzone",
+        "Генерал Моразцоне П'єр Франческо Мацукеллі",
+        "Генерал П'єтро Франческо Маццукеллі, Мораццоне",
+        "Мараццоне",
+        "Мацучеллі. Моранцоне.",
+        "Маццуккеллі",
+        "Маццучеллі Мараццоне",
+        "Маццучеллі Мораццоне",
+        "Моразоне",
+        "Моранцоне",
+        "Моранцоні",
+        "Морарзоне",
+        "Морасоне",
+        "Морацсон",
+        "Мораццоне",
+        "Мораццоні",
+        "Мурасоне",
+        "Мурозоне",
+        "Називається Morazzone Pier Francesco Mazzucheli",
+        "П'єр Франческо Маццучеллі",
+        "П'єр Франческо Мораццоне",
+        "П'єр Франческо Чезаре Маццукі",
+        "П'єтро Франческо Мацукеллі, «Мораццоне».",
+        "лицар Мораццоні з Мілана",
+        "мурасон",
+        "мурозон"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1573-07-03T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1573-07-29T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1626-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q40644"
+      ],
+      "death_places": [
+        "Q13329"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500011549",
+      "dbi": "mazzucchelli-pier-francesco-detto-il-morazzone",
+      "treccani": "pier-francesco-mazzucchelli-detto-il-morazzone",
+      "rkd": "57621",
+      "enwiki": "Pier Francesco Mazzucchelli",
+      "itwiki": "Morazzone (pittore)",
+      "source_url": "https://www.wikidata.org/wiki/Q2253952",
+      "retrieved": "2026-12-04"
+    },
+    "giacomo-torelli": {
+      "qid": "Q357872",
+      "label": "Giacomo Torelli",
+      "description": "Italian stage designer, engineer, and architect (1608-1678)",
+      "aliases": [
+        "Cavaliere Giacomo Torelli",
+        "Cavaliere Torelli",
+        "Giacomo Cavalein Torelli",
+        "Giacomo Torello",
+        "Jacopo Torelli"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1608-09-01T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1678-06-17T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13142"
+      ],
+      "death_places": [
+        "Q13142"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Ritratto Giacomo Torelli.jpg",
+      "ulan": "500045636",
+      "dbi": "giacomo-torelli",
+      "treccani": "giacomo-torelli",
+      "rkd": "120423",
+      "enwiki": "Giacomo Torelli",
+      "itwiki": "Giacomo Torelli",
+      "source_url": "https://www.wikidata.org/wiki/Q357872",
+      "retrieved": "2026-12-04"
+    },
+    "daniele-crespi": {
+      "qid": "Q25200",
+      "label": "Daniele Crespi",
+      "description": "Italian painter (1598-1630)",
+      "aliases": [
+        "Crespi",
+        "D. Crespi",
+        "Daniel Crespi",
+        "Daniel Crespo Milanese",
+        "Daniele",
+        "Daniele Crispo",
+        "Danielle Crespi",
+        "Daniello Milanese",
+        "Davide Crespi",
+        "domenico crespi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1598-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1630-07-19T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1155"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500012468",
+      "dbi": "daniele-crespi",
+      "treccani": "daniele-crespi",
+      "rkd": "19078",
+      "enwiki": "Daniele Crespi",
+      "itwiki": "Daniele Crespi",
+      "source_url": "https://www.wikidata.org/wiki/Q25200",
+      "retrieved": "2026-12-04"
+    },
+    "andrea-bolgi": {
+      "qid": "Q762342",
+      "label": "Andrea Bolgi",
+      "description": "Baroque sculptor",
+      "aliases": [
+        "Il Carrarino",
+        "il Carrarino Bolgi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1605-06-21T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1656-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13372"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Andrea bolgi, monumento di laura frangipani, 1637, 02.jpg",
+      "ulan": "500031663",
+      "dbi": "bolgi-andrea-detto-il-carrarino",
+      "treccani": null,
+      "rkd": "420244",
+      "enwiki": "Andrea Bolgi",
+      "itwiki": "Andrea Bolgi",
+      "source_url": "https://www.wikidata.org/wiki/Q762342",
+      "retrieved": "2026-12-04"
+    },
+    "cantarini": {
+      "qid": "Q573430",
+      "label": "Simone Cantarini",
+      "description": "Italian etcher and painter (1612-1648)",
+      "aliases": [
+        "Cantarini",
+        "Cantarini Sim. da Besaro",
+        "Canterini",
+        "Canterini d. o Simeone da Pesaro",
+        "Canterini d.o Simeone da Pesaro",
+        "Cantirini",
+        "Contarini",
+        "Gio. Contrarini",
+        "Il Pesarese",
+        "Il Pesarese Cantarini",
+        "J. de Pezaro",
+        "Le Pesarese",
+        "Le Pesarèze",
+        "Le Pesateze",
+        "Le Pezareze",
+        "Pesarese",
+        "Pesaresi",
+        "Pesaresse",
+        "Pesaressi",
+        "Pesaro",
+        "Pesarès",
+        "Pezaraze",
+        "Pezares",
+        "Pezaresse",
+        "Pezareze",
+        "Pezarès",
+        "Pezarèse",
+        "Pisaresi",
+        "Pézarès",
+        "S. Cantareni",
+        "S. Cantarini",
+        "S. D. Pisaro",
+        "S. Da Pessaro",
+        "S. Pesero",
+        "S. Pisaro",
+        "S. da Pesaro",
+        "S. da Pesero",
+        "S. da Pisaro",
+        "S. de Pearro",
+        "S. de Pesaro",
+        "S. de Pesarro",
+        "S. de Pesera",
+        "S. de Pesero",
+        "S. de Pessaro",
+        "S. di Pesari",
+        "S. di Pesaro",
+        "S. diPesaro",
+        "S. du Pesaro",
+        "S.D. Pesaro",
+        "S.da Pesaro",
+        "San. da Pessaro",
+        "Schüler des Corregio d'Apessara",
+        "Sim. Cantarini da Besaro",
+        "Sim. da Pesaro",
+        "Sim.e Contarini",
+        "Simeon Cantarini",
+        "Simeone Cantarini",
+        "Simon",
+        "Simon C.",
+        "Simon Cantarin",
+        "Simon Cantarini",
+        "Simon Cantarini Pesarese",
+        "Simon Cantarini da Pesaro",
+        "Simon Cantarino",
+        "Simon Cantarino allievo di Guido",
+        "Simon Cantarino da Pesaro",
+        "Simon Cantarino detto il Pesarese allievo di Guido",
+        "Simon Contarini",
+        "Simon Pesarese",
+        "Simon da Pesaro",
+        "Simon da Pesaro Querino",
+        "Simon da Pessaro",
+        "Simon de Passero",
+        "Simon de Pesara",
+        "Simon de Pesares",
+        "Simon de Pesaro",
+        "Simon de Pesero",
+        "Simon de Pessaro",
+        "Simon de Pezaro",
+        "Simon di Pesaro",
+        "Simone",
+        "Simone Cantalini",
+        "Simone Cantarin",
+        "Simone Cantarini Pesarese",
+        "Simone Cantarini il Pesarese",
+        "Simone Cantarino",
+        "Simone Cantarino Pesarese",
+        "Simone Cantarino Pesarese Scolare di Guido Reni",
+        "Simone Cantarino da Pesaro",
+        "Simone Canterini da Pesaro",
+        "Simone Canterini detto da Pesaro",
+        "Simone Canterino",
+        "Simone Cantirini",
+        "Simone Contarini",
+        "Simone Da Pesaro",
+        "Simone Pes.e",
+        "Simone Pesero",
+        "Simone da Pesaro",
+        "Simone da Pesero",
+        "Simone da Pessaro",
+        "Simone da Pisaro",
+        "Simone da' Pesaro",
+        "Simone de Pearro",
+        "Simone de Pesaro",
+        "Simone de Pesarro",
+        "Simone de Pesero",
+        "Simone de Pessaro",
+        "Simone di Pesari",
+        "Simone di Pesaro",
+        "Simone diPesaro",
+        "Simone, Genannt Il Pesaro Cantarini",
+        "Simone, gen. Il Pesarese Cantarini",
+        "The Pesarese",
+        "cantarini simone da pesaro",
+        "dit Le Pezareze Simon Cantarini",
+        "dit Pezarès Cantarini",
+        "dit le Pesarese Simon Cantarini",
+        "dit le Pesareze Simon Cantarini",
+        "dit le Pezarese Simon Cantarine",
+        "dit le Pezarese Simone Cantarini",
+        "dit le Pezaresse Simon Cantarini",
+        "dit le Pésarese Simon Cantariny",
+        "dit le Pézarese Simon Cantarini",
+        "genannt il Pesarese Simon Cantarini",
+        "il Pesarese",
+        "il Pesarese Cantarini",
+        "ou le Pezareze Simon Cantarini",
+        "s. cantarini",
+        "simone cantarini gen. pesarese"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1612-04-12T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1648-10-15T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13134"
+      ],
+      "death_places": [
+        "Q2028"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Simone Cantarini, self portrait.jpg",
+      "ulan": "500008734",
+      "dbi": "cantarini-simone-detto-il-pesarese",
+      "treccani": "simone-cantarini",
+      "rkd": "15152",
+      "enwiki": "Simone Cantarini",
+      "itwiki": "Simone Cantarini",
+      "source_url": "https://www.wikidata.org/wiki/Q573430",
+      "retrieved": "2026-12-04"
+    },
+    "orsola-caccia": {
+      "qid": "Q3356695",
+      "label": "Orsola Maddalena Caccia",
+      "description": "Italian painter of the Baroque period (1596-1676)",
+      "aliases": [
+        "Maddalena Orsola Caccia",
+        "Maddealena Caccia",
+        "Orsola Maddalena Moncalvo",
+        "Orsola Maddalena Moncalvo in Caccia",
+        "Theodora Caccia",
+        "Ursula Magdalena Caccia",
+        "Ursula-Magdelena Caccia",
+        "figlia del Moncalvo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1596-12-04T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1676-07-26T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q17827"
+      ],
+      "death_places": [
+        "Q17827"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581072"
+      ],
+      "image": "Fruit and Flowers - MET DP-19715-001.jpg",
+      "ulan": "500024887",
+      "dbi": "orsola-maddalena-caccia",
+      "treccani": null,
+      "rkd": "14651",
+      "enwiki": "Orsola Maddalena Caccia",
+      "itwiki": "Orsola Caccia",
+      "source_url": "https://www.wikidata.org/wiki/Q3356695",
+      "retrieved": "2026-12-04"
+    },
+    "zoboli": {
+      "qid": "Q6120001",
+      "label": "Jacopo Zoboli",
+      "description": "Italian artist (1681-1767)",
+      "aliases": [
+        "Giacomo Zobboli",
+        "Giacomo Zoboli",
+        "Giacomo Zoboli Modenese",
+        "J. Zoboli",
+        "Zobboli",
+        "Zoboli"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1681-05-23T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1767-02-22T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q279"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Giacomo Zoboli, Autoritratto in età giovanile, Museo Civico di Modena.jpg",
+      "ulan": "500019693",
+      "dbi": "giacomo-filippo-zoboli",
+      "treccani": null,
+      "rkd": "86481",
+      "enwiki": "Jacopo Zoboli",
+      "itwiki": "Giacomo Zoboli",
+      "source_url": "https://www.wikidata.org/wiki/Q6120001",
+      "retrieved": "2026-12-04"
+    },
+    "vito-danna": {
+      "qid": "Q1641348",
+      "label": "Vito D'Anna",
+      "description": "Italian painter (1718-1769)",
+      "aliases": [
+        "Vite D'Anna",
+        "Vito D' Anna",
+        "Vito d' Anna",
+        "Vito d'Anna"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1718-10-14T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1720-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1769-10-13T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2656"
+      ],
+      "death_places": [
+        "Q2656"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Vito danna.jpg",
+      "ulan": "500047715",
+      "dbi": "vito-d-anna",
+      "treccani": "vito-d-anna",
+      "rkd": "1946",
+      "enwiki": "Vito D'Anna",
+      "itwiki": "Vito D'Anna",
+      "source_url": "https://www.wikidata.org/wiki/Q1641348",
+      "retrieved": "2026-12-04"
+    },
+    "bortoloni": {
+      "qid": "Q465530",
+      "label": "Mattia Bortoloni",
+      "description": "Italian painter (1695-1750)",
+      "aliases": [
+        "Bortoloni",
+        "Matteo Bortoloni",
+        "Mattia Bortolani",
+        "Mattia Bortoli",
+        "Mattio Bortoloni"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1695-03-31T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1696-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1750-06-09T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q34667"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Mattia Bortoloni, self portrait.jpg",
+      "ulan": "500015738",
+      "dbi": "mattia-bortoloni",
+      "treccani": null,
+      "rkd": "10878",
+      "enwiki": "Mattia Bortoloni",
+      "itwiki": "Mattia Bortoloni",
+      "source_url": "https://www.wikidata.org/wiki/Q465530",
+      "retrieved": "2026-12-04"
+    },
+    "gaetano-lapis": {
+      "qid": "Q769383",
+      "label": "Gaetano Lapis",
+      "description": "Italian painter (1706-1773)",
+      "aliases": [
+        "Gaetano Lapis di Cagli",
+        "Lapis",
+        "il Caraccetto Lapis"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1706-08-13T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1773-04-01T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q190514"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500020238",
+      "dbi": "gaetano-lapis",
+      "treccani": "gaetano-lapis",
+      "rkd": "48088",
+      "enwiki": "Gaetano Lapis",
+      "itwiki": "Gaetano Lapis",
+      "source_url": "https://www.wikidata.org/wiki/Q769383",
+      "retrieved": "2026-12-04"
+    },
+    "felice-giani": {
+      "qid": "Q3105258",
+      "label": "Felice Giani",
+      "description": "Italian engraver and painter (1758-1823)",
+      "aliases": [
+        "Felice Gianni",
+        "Gianni Felice"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1758-12-15T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1823-01-21T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q17664"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "FELICE-GIANI-AUTORITRATTO-1779.jpg",
+      "ulan": "500027353",
+      "dbi": "felice-giani",
+      "treccani": "felice-giani",
+      "rkd": "31413",
+      "enwiki": "Felice Giani",
+      "itwiki": "Felice Giani",
+      "source_url": "https://www.wikidata.org/wiki/Q3105258",
+      "retrieved": "2026-12-04"
+    },
+    "lampi": {
+      "qid": "Q699740",
+      "label": "Johann Baptist von Lampi the Elder",
+      "description": "Austrian-Italian painter (1751–1830)",
+      "aliases": [
+        "Giambattista Lampi",
+        "Gian Battista Lampi",
+        "Giovanni Battista Lampi",
+        "Giovanni Battista Lampi d.Ä.",
+        "Giovanni Battista Lampi the Elder",
+        "Giovanni Battista d. Ä. Lampi",
+        "Guilio Lampi",
+        "J. B. Lampi d. Ae.",
+        "J. B. Lampi d. Ält.",
+        "Jan Chrzciciel Lampi",
+        "Joh. Bapt. Lampi d. Ältere",
+        "Joh. Baptist Lampi d. Ä.",
+        "Joh. Baptist Lampi der Aeltere",
+        "Johann Bapt. Lampi. d. Ältere",
+        "Johann Baptist Edler Von Lamp",
+        "Johann Baptist Edler Von Lampi",
+        "Johann Baptist I von Lampi",
+        "Johann Baptist Lampi",
+        "Johann Baptist Lampi I",
+        "Johann Baptist Lampi d. Ä.",
+        "Johann Baptist Lampi the Elder",
+        "Johann Baptist Reichsritter de Lampi der Ältere",
+        "Johann Baptist Reichsritter von Lampi d. Ält.",
+        "Johann Baptist Von Lampi",
+        "Johann Baptist de Lampi",
+        "Johann Baptist von Lampi",
+        "Johann Baptist von Lampi der Ältere",
+        "Johann Baptist, I Lampi",
+        "Johann Baptist, d. Ä. Lampi",
+        "Johann Baptiste Lampi",
+        "Johann Battista Lampi I",
+        "Johann Ritter v. Lampi der Ältere",
+        "Johann Ritter von Lampi der Ältere",
+        "Juan Bautista Lampi",
+        "Juan Butista Lampi el Viejo",
+        "Lampi der Aeltere",
+        "alteren lampi",
+        "der altere johann baptist de lampi",
+        "der Ältere Johann B. Ritter v. Lampi",
+        "der Ältere Johann Ritter von Lampi",
+        "giovanni-battista lampi",
+        "j. b. lampi",
+        "j. b. lampi d. a.",
+        "joh. bapt. lampi",
+        "joh. bapt. lampi d. a.",
+        "joh. baptist lampi",
+        "joh. baptist lampi d. alt.",
+        "johann b. lampi",
+        "johann b. lampi d. a.",
+        "johann b. lampi der altere",
+        "johann bapt. lampi",
+        "johann bapt. lampi d. a.",
+        "johann bapt. lampi der altere",
+        "johann baptist lampi",
+        "johann baptist lampi d. a.",
+        "johann baptist lampi d. ae.",
+        "johann baptist lampi d. aelt.",
+        "johann baptist lampi d. altere",
+        "johann baptist lampi d.a.",
+        "johann baptist lampi der altere",
+        "johann baptist ritter von lampi",
+        "johann baptist ritter von lampi d. a.",
+        "johann baptiste lampi",
+        "lampi",
+        "lampi der altere",
+        "lampi j. der altere",
+        "lampi johann baptist",
+        "älteren Lampi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1751-12-31T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1830-02-11T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q300957"
+      ],
+      "death_places": [
+        "Q1741"
+      ],
+      "citizenship": [
+        "Q131964",
+        "Q1231403"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Giovanni Battista Lampi autoritratto Innsbruck.jpg",
+      "ulan": "500004776",
+      "dbi": "giovanni-battista-lampi",
+      "treccani": "giovanni-battista-lampi",
+      "rkd": "253152",
+      "enwiki": "Johann Baptist von Lampi the Elder",
+      "itwiki": "Giovanni Battista Lampi",
+      "source_url": "https://www.wikidata.org/wiki/Q699740",
+      "retrieved": "2026-12-04"
+    },
+    "aspetti": {
+      "qid": "Q323978",
+      "label": "Tiziano Aspetti",
+      "description": "Italian artist (1559-1606)",
+      "aliases": [
+        "De Aspectis",
+        "Titiano de Aspectis",
+        "Titianus de Aspettis",
+        "aspetti",
+        "tizian aspetti",
+        "tiziano aspetti"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1559-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1606-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q617"
+      ],
+      "death_places": [
+        "Q13375"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Tiziano Aspetti.jpg",
+      "ulan": "500030358",
+      "dbi": "tiziano-aspetti",
+      "treccani": "tiziano-aspetti",
+      "rkd": "2743",
+      "enwiki": "Tiziano Aspetti",
+      "itwiki": "Tiziano Aspetti",
+      "source_url": "https://www.wikidata.org/wiki/Q323978",
+      "retrieved": "2026-12-04"
+    },
+    "salimbeni": {
+      "qid": "Q1397817",
+      "label": "Ventura Salimbeni",
+      "description": "Italian painter (1568-1613)",
+      "aliases": [
+        "Aventura Salimbeni",
+        "Bevilacqua Salimbeni",
+        "Bonnaventure Sahicbini",
+        "Cav.r ventura Salimbeni",
+        "Cavag. Salinbene",
+        "Salembeni",
+        "Salimbene",
+        "Salimbeni",
+        "Salinbene",
+        "V. Salembeni",
+        "V. Salimbeni",
+        "Ven. Salembini",
+        "Ventura",
+        "Ventura Di Arcangelo Salimbeni",
+        "Ventura Lanberti",
+        "Ventura Salembene",
+        "Ventura Salembeni",
+        "Ventura Salembini",
+        "Ventura Salimbene",
+        "Ventura Salimbeni Senese",
+        "Ventura Salimbeni sanese",
+        "Ventura Salinbene",
+        "Ventura Salinbeni",
+        "Ventura Salmibeni Senese",
+        "Ventura Solembeni",
+        "Ventura di Arcangelo Salimbeni",
+        "Ventura di Archangelo Salimbeni",
+        "Ventura gen. Il Bav. Bevilacqua Salimbene",
+        "Venturas Salimbine",
+        "Vintura Salimbeni",
+        "a. salimbeni",
+        "cav. ventura salimbene",
+        "gen. Cavaliere Bevilacqua Bonaventura Salimbeni"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1568-01-20T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1613-11-23T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2751"
+      ],
+      "death_places": [
+        "Q2751"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Ventura Salimbeni, by Bernardino Capitelli.jpg",
+      "ulan": "500013995",
+      "dbi": "salimbeni-alessandro-detto-ventura",
+      "treccani": null,
+      "rkd": "69379",
+      "enwiki": "Ventura Salimbeni",
+      "itwiki": "Ventura Salimbeni",
+      "source_url": "https://www.wikidata.org/wiki/Q1397817",
+      "retrieved": "2026-12-04"
+    },
+    "montorsoli": {
+      "qid": "Q27040",
+      "label": "Giovanni Angelo Montorsoli",
+      "description": "Italian sculptor (1507-1563)",
+      "aliases": [
+        "Angelo Di Michel D'Angelo Da Poggibonsi Giovanni Angelo Da Montorsoli",
+        "Angelo Di Michel D'Angelo Da Poggibonsi Montorsi",
+        "Angelo Di Michele D' Angelo Da Poggibonsi Montorsi",
+        "Angelo Di Michele D' Angelo Da Poggibonsi Montorsoli",
+        "Angelo di Michele d' Angelo da Poggibonsi",
+        "Florentin Fr. Joan. Angelo Montorsoli",
+        "Fra Giovann' Agnolo Montorsoli",
+        "Giovan Angelo Montorsoli",
+        "Giovani Angelo Montorsoli",
+        "Giovann' Agnolo Montorsoli",
+        "Giovanni Agnolo Montorsoli",
+        "Giovanni Agnolo da Montorsoli",
+        "Giovanni Angelo Montorsi",
+        "Giovanni Angiolo Montorsoli",
+        "fra giovanni angelo montorsoli",
+        "il Montorsoli"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1507-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1563-08-31T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q148540"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Portret van beeldhouwer Giovanni Angelo Montorsoli Portretten van kunstenaars (serietitel), RP-P-1909-4900 cropped.jpg",
+      "ulan": "500032802",
+      "dbi": "angelo-di-michele-detto-il-montorsoli",
+      "treccani": "giovanni-angelo-montorsoli",
+      "rkd": "57444",
+      "enwiki": "Giovanni Angelo Montorsoli",
+      "itwiki": "Giovanni Angelo Montorsoli",
+      "source_url": "https://www.wikidata.org/wiki/Q27040",
+      "retrieved": "2026-12-04"
+    },
+    "pierino-da-vinci": {
+      "qid": "Q2257005",
+      "label": "Pierino da Vinci",
+      "description": "Italian sculptor (1530-1553)",
+      "aliases": [
+        "Pier Francesco di Bartolomeo",
+        "Pier Francesco di Bartolomeo di Ser Piero da Vinci",
+        "Pierfrancesco di Bartolomeo di Ser Piero da Vinci",
+        "Pierino Da Vinci"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1530-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1530-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1529-00-00T00:00:00Z",
+          "precision": 7,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1553-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1553-01-00T00:00:00Z",
+          "precision": 7,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q154184"
+      ],
+      "death_places": [
+        "Q13375"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Vite de' più eccellenti pittori, scultori e architetti (1791) (14765199145).jpg",
+      "ulan": "500005438",
+      "dbi": "pier-francesco-di-bartolomeo-detto-pierino-da-vinci",
+      "treccani": null,
+      "rkd": "63391",
+      "enwiki": "Pierino da Vinci",
+      "itwiki": "Pierino da Vinci",
+      "source_url": "https://www.wikidata.org/wiki/Q2257005",
+      "retrieved": "2026-12-04"
+    },
+    "buontalenti": {
+      "qid": "Q822980",
+      "label": "Bernardo Buontalenti",
+      "description": "Italian stage designer, architect, theatrical designer, military engineer and artist (1531-1608)",
+      "aliases": [
+        "Bernardo Delle Girandole",
+        "Bernardo Timante Buonacorsi",
+        "Bernardo delle Girandole",
+        "Bernardo delle Girandole Buontalenti",
+        "Buontalenti",
+        "Timante"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1531-12-15T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1523-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1608-06-06T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q154849"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Bernardo Buontalenti.jpg",
+      "ulan": "500025452",
+      "dbi": "bernardo-buontalenti",
+      "treccani": "bernardo-buontalenti",
+      "rkd": "14080",
+      "enwiki": "Bernardo Buontalenti",
+      "itwiki": "Bernardo Buontalenti",
+      "source_url": "https://www.wikidata.org/wiki/Q822980",
+      "retrieved": "2026-12-04"
+    },
+    "palmezzano": {
+      "qid": "Q912991",
+      "label": "Marco Palmezzano",
+      "description": "Italian renaissance painter (c.1460-1539)",
+      "aliases": [
+        "Marchus de Melotius",
+        "Marco Palmegiani",
+        "Marco Palmesano",
+        "Marco Palmesano da Forlì",
+        "Marco Palmezzani",
+        "Palmesani",
+        "Palmesani da Forli",
+        "Palmezzani",
+        "Palmezzani de Forli",
+        "Palmezzano",
+        "marco Palmegiano",
+        "marco di antonio palmezzano"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1460-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1539-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q13367"
+      ],
+      "death_places": [
+        "Q13367"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Palmezzano selfp.JPG",
+      "ulan": "500016842",
+      "dbi": "marco-palmezzano",
+      "treccani": null,
+      "rkd": "61634",
+      "enwiki": "Marco Palmezzano",
+      "itwiki": "Marco Palmezzano",
+      "source_url": "https://www.wikidata.org/wiki/Q912991",
+      "retrieved": "2026-12-04"
+    },
+    "tribolo": {
+      "qid": "Q1360130",
+      "label": "Niccolò Tribolo",
+      "description": "Italian artist (1500-1550)",
+      "aliases": [
+        "Il Pericoli",
+        "Il Tribolo",
+        "Niccolo Pericoli",
+        "Niccolo Tribolo",
+        "Niccolò Pericoli",
+        "Niccolò dei Pericoli, Il Tribolo",
+        "Niccolò di Raffaello de' Pericoli",
+        "Niccolò di Raffaello de' Pericoli Tribolo",
+        "gen. il tribolo Niccolo Pericolo",
+        "il Tribolo Tribolo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1497-05-17T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1550-09-07T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q2252973"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Vite de' più eccellenti pittori, scultori e architetti (1791) (14762025601).jpg",
+      "ulan": "500021284",
+      "dbi": "pericoli-niccolo-detto-il-tribolo",
+      "treccani": null,
+      "rkd": "78187",
+      "enwiki": "Niccolò Tribolo",
+      "itwiki": "Niccolò Tribolo",
+      "source_url": "https://www.wikidata.org/wiki/Q1360130",
+      "retrieved": "2026-12-04"
+    },
+    "bergognone": {
+      "qid": "Q7789",
+      "label": "Ambrogio Bergognone",
+      "description": "Italian Renaissance painter",
+      "aliases": [
+        "A. Borgognone",
+        "Ambrogio",
+        "Ambrogio Borgognone",
+        "Ambrogio Brecognono",
+        "Ambrogio Stefani da Fossano Bergognone",
+        "Ambrogio Stefani da Fossano Borgognone",
+        "Ambrogio Stefani da Fossano, Il Bergognone",
+        "Ambrogio da Fosano Bergognone",
+        "Ambrogio da Fossano",
+        "Ambrogio da Fossano Bergognone",
+        "Ambrogio da Fossano Borgognone",
+        "Ambrogio da Fossano detto il Bergognone",
+        "Ambrogio di Fossano",
+        "Ambrogio di Stefano",
+        "Ambrogio di Stefano Bergognone da Fossano",
+        "Ambrogio di Stefano da Fossano",
+        "Ambrosius",
+        "Ambrosius Bergognone",
+        "Bergognone",
+        "Borgognone",
+        "Il Bergognone",
+        "ambrogio di stefano borgognone"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1453-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1523-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1522-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q20050"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500032198",
+      "dbi": "ambrogio-da-fossano-detto-il-bergognone",
+      "treccani": "ambrogio-da-fossano-detto-il-bergognone",
+      "rkd": "10781",
+      "enwiki": "Ambrogio Bergognone",
+      "itwiki": "Bergognone",
+      "source_url": "https://www.wikidata.org/wiki/Q7789",
+      "retrieved": "2026-12-04"
+    },
+    "giovanni-di-paolo": {
+      "qid": "Q946420",
+      "label": "Giovanni di Paolo",
+      "description": "Italian painter and illustrator of manuscripts (c. 1403-1482)",
+      "aliases": [
+        "Giovanni dal Poggio",
+        "Giovanni di Paolo di Grazi",
+        "Giovanni di Paolo di Grazia"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1403-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1399-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1398-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1482-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2751"
+      ],
+      "death_places": [
+        "Q2751"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500116438",
+      "dbi": "giovanni-di-paolo",
+      "treccani": "giovanni-di-paolo",
+      "rkd": "31894",
+      "enwiki": "Giovanni di Paolo",
+      "itwiki": "Giovanni di Paolo",
+      "source_url": "https://www.wikidata.org/wiki/Q946420",
+      "retrieved": "2026-12-04"
+    },
+    "bartolo-di-fredi": {
+      "qid": "Q177415",
+      "label": "Bartolo di Fredi",
+      "description": "Italian painter (1330-1410)",
+      "aliases": [
+        "Bartalo del maestro Fredi",
+        "Bartalo di Maestro Fredi",
+        "Bartalus Fredis",
+        "Bartalus magistri Fredi",
+        "Bartholus Magistri Fredis de Senis",
+        "Bartholus magistri Fredi",
+        "Bartolo",
+        "Bartolo Battiloro",
+        "Bartolo Di Fredi",
+        "Bartolo Di Fredi Battilore",
+        "Bartolo Di Fredi Battilori",
+        "Bartolo Senese",
+        "Bartolo del Maestro Fredi dipintore",
+        "Bartolo di Fredi Battilore",
+        "Bartolo di Fredi Battilori",
+        "Bartolo di Fredi Cini",
+        "Bartolo di Maestro Fredi",
+        "Bartolo di Manfredi de' Battilori",
+        "Bartolommeo Di Manfredi",
+        "Bartolommeo di Fredi",
+        "Bartolommeo di Manfredi",
+        "Bartolus Magistri Fredi de Senis",
+        "Bartolus magistri Fredi pictor",
+        "Manfredi de' Battilori",
+        "di Fredi Bartolo",
+        "fredi di bartolo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1330-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1410-01-26T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2751"
+      ],
+      "death_places": [
+        "Q2751"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Fredi, Bartolo di - 'Presentation of Mary in the Temple, ca. 1360, Tempra & Gilding on wood, 29 x 43 cm.jpg",
+      "ulan": "500031914",
+      "dbi": "bartolo-di-fredi",
+      "treccani": "bartolo-di-fredi-battilori",
+      "rkd": "4791",
+      "enwiki": "Bartolo di Fredi",
+      "itwiki": "Bartolo di Fredi",
+      "source_url": "https://www.wikidata.org/wiki/Q177415",
+      "retrieved": "2026-12-04"
+    },
+    "margaritone": {
+      "qid": "Q2518566",
+      "label": "Margaritone d'Arezzo",
+      "description": "Italian painter from Arezzo (1240-1290)",
+      "aliases": [
+        "Margarit de Aritio",
+        "Margarito d'Arezzo",
+        "Margarito di Magnano da Arezzo",
+        "Margarito of Arezzo",
+        "Margaritone",
+        "Margaritone Aretino",
+        "Margaritone D'Arezzo",
+        "Margaritone Di Magnano Da Arezzo",
+        "Margaritone di Arezzo",
+        "Margaritone di Magnano da Arezzo",
+        "da Arezzo Margarito"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1240-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1250-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1290-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13378"
+      ],
+      "death_places": [
+        "Q9160295"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "006 le vite, margaritone.jpg",
+      "ulan": "500025562",
+      "dbi": "margarito-d-arezzo",
+      "treccani": null,
+      "rkd": "52576",
+      "enwiki": "Margaritone d'Arezzo",
+      "itwiki": "Margaritone d'Arezzo",
+      "source_url": "https://www.wikidata.org/wiki/Q2518566",
+      "retrieved": "2026-12-04"
     }
   }
 }

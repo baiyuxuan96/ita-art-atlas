@@ -1,0 +1,314 @@
+{
+  "artist_id": "volterrano",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1628,
+      "end_year": 1629,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Placed in Matteo Rosselli's workshop in Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Volterrano",
+          "excerpt": "nel 1628 entrasse a bottega da Matteo Rosselli"
+        }
+      ],
+      "notes": "",
+      "episode_id": "volterrano-001",
+      "artist_id": "volterrano"
+    },
+    {
+      "place_id": "volterra",
+      "place_name_in_source": null,
+      "start_year": 1629,
+      "end_year": 1630,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to Volterra because of the plague and painted his first known frescoes there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Volterrano",
+          "excerpt": "Per via della pestilenza, il Franceschini tornò a Volterra un anno dopo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "volterrano-002",
+      "artist_id": "volterrano"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1631,
+      "end_year": 1690,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Florentine career: Petraia loggia frescoes for Don Lorenzo de' Medici (1637-46), Santissima Annunziata, Niccolini chapel, cupola of the Annunziata (1680-83).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/baldassarre-detto-il-volterrano-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "ai quali lavorò dall'ottobre del 1637 per circa dieci anni"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/baldassarre-detto-il-volterrano-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Firenze il 7 genn. 1690"
+        }
+      ],
+      "notes": "Return from Volterra undated; Petraia lies just outside Florence.",
+      "episode_id": "volterrano-003",
+      "artist_id": "volterrano"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1640,
+      "end_year": 1641,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Study journey paid for by Don Lorenzo: Bologna, Ferrara, Venice and Parma (Italian Wikipedia: 1639-1641).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/baldassarre-detto-il-volterrano-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "fra il 1640 e il 1641, tra Bologna, Ferrara, Venezia e Parma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "volterrano-004",
+      "artist_id": "volterrano"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1640,
+      "end_year": 1641,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Same journey: Ferrara.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/baldassarre-detto-il-volterrano-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "fra il 1640 e il 1641, tra Bologna, Ferrara, Venezia e Parma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "volterrano-005",
+      "artist_id": "volterrano"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1640,
+      "end_year": 1641,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Same journey: Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/baldassarre-detto-il-volterrano-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "fra il 1640 e il 1641, tra Bologna, Ferrara, Venezia e Parma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "volterrano-006",
+      "artist_id": "volterrano"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1640,
+      "end_year": 1641,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Same journey: Parma.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/baldassarre-detto-il-volterrano-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "fra il 1640 e il 1641, tra Bologna, Ferrara, Venezia e Parma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "volterrano-007",
+      "artist_id": "volterrano"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1651,
+      "end_year": 1651,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Study trip to Emilia for Marchese Niccolini (August 1651): Bologna, Modena, Sassuolo and Parma.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Volterrano",
+          "excerpt": "nell'agosto 1651 in Emilia (Bologna, Modena, Sassuolo e Parma)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "volterrano-008",
+      "artist_id": "volterrano"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1651,
+      "end_year": 1651,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Same trip: Modena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Volterrano",
+          "excerpt": "nell'agosto 1651 in Emilia (Bologna, Modena, Sassuolo e Parma)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "volterrano-009",
+      "artist_id": "volterrano"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1651,
+      "end_year": 1651,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Same trip: Parma.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Volterrano",
+          "excerpt": "nell'agosto 1651 in Emilia (Bologna, Modena, Sassuolo e Parma)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "volterrano-010",
+      "artist_id": "volterrano"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1653,
+      "end_year": 1653,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Rome from February to April 1653, painting an Aurora in Palazzo Del Bufalo in return for hospitality.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/baldassarre-detto-il-volterrano-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "nel 1653 a Roma, ove il F. soggiornò tra febbraio e aprile"
+        }
+      ],
+      "notes": "",
+      "episode_id": "volterrano-011",
+      "artist_id": "volterrano"
+    },
+    {
+      "place_id": "volterra",
+      "place_name_in_source": null,
+      "start_year": 1689,
+      "end_year": 1689,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "disputed",
+      "description": "English Wikipedia says he died at Volterra on 6 January 1689; Treccani and Italian Wikipedia say Florence, 7 January 1690 (1689 Florentine style).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baldassare_Franceschini",
+          "excerpt": "Franceschini died of apoplexy at Volterra on 6 January 1689."
+        }
+      ],
+      "notes": "",
+      "episode_id": "volterrano-012",
+      "artist_id": "volterrano"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1690,
+      "end_year": 1690,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "well_documented",
+      "description": "Died in Florence on 7 January 1690 and was buried at Santa Maria Novella.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/baldassarre-detto-il-volterrano-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Firenze il 7 genn. 1690"
+        }
+      ],
+      "notes": "",
+      "episode_id": "volterrano-013",
+      "artist_id": "volterrano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

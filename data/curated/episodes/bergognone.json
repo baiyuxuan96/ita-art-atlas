@@ -1,0 +1,170 @@
+{
+  "artist_id": "bergognone",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1481,
+      "end_year": 1481,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In the Milanese painters' register of 1481, living in the parish of San Galdino, Porta Romana.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bergognone",
+          "excerpt": "Risulta presente nella matricola dei pittori dell'Università di Milano del 1481"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bergognone-001",
+      "artist_id": "bergognone"
+    },
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1488,
+      "end_year": 1494,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Principal painter at the Certosa di Pavia (frescoes and nine altarpieces).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/ambrogio-da-fossano-detto-il-bergognone_(Dizionario-Biografico)/",
+          "excerpt": "Sicuramente attivo, per tali documenti e per date su dipinti, dal 1488 al 1494 alla Certosa di Pavia"
+        }
+      ],
+      "notes": "The Certosa lies a few kilometres north of Pavia; mapped at Pavia.",
+      "episode_id": "bergognone-002",
+      "artist_id": "bergognone"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1494,
+      "end_year": 1495,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Milan: frescoes in Santa Maria presso San Satiro (c. 1495).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ambrogio_Bergognone",
+          "excerpt": "In 1494, Bergognone returned to Milan."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/ambrogio-da-fossano-detto-il-bergognone_(Dizionario-Biografico)/",
+          "excerpt": "nel 1495 a Milano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bergognone-003",
+      "artist_id": "bergognone"
+    },
+    {
+      "place_id": "lodi",
+      "place_name_in_source": null,
+      "start_year": 1498,
+      "end_year": 1500,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes (destroyed) in the apse of the Incoronata, Lodi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/ambrogio-da-fossano-detto-il-bergognone_(Dizionario-Biografico)/",
+          "excerpt": "nel 1498-1500 a Lodi (affreschi distrutti nell'abside dell'Incoronata)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ambrogio_Bergognone",
+          "excerpt": "In 1497, he began work on paintings for the church of the Incoronata in the neighboring comune of Lodi."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bergognone-004",
+      "artist_id": "bergognone"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1512,
+      "end_year": 1512,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "His signature appears in a public document of Milan.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ambrogio_Bergognone",
+          "excerpt": "In 1512, his signature appears in a public document of Milan."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bergognone-005",
+      "artist_id": "bergognone"
+    },
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1514,
+      "end_year": 1514,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Brief return to the Certosa di Pavia: Madonna del Latte in the refectory vault.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bergognone",
+          "excerpt": "un breve ritorno alla Certosa di Pavia (1514)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bergognone-006",
+      "artist_id": "bergognone"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "bergamo",
+      "year": 1508,
+      "kind": "artwork",
+      "description": "Polyptych for Santo Spirito, Bergamo.",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/ambrogio-da-fossano-detto-il-bergognone_(Dizionario-Biografico)/",
+          "excerpt": "Sono del 1508 il polittico di Santo Spirito a Bergamo"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

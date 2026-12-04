@@ -7123,6 +7123,436 @@
         }
       ],
       "qid": "Q477575"
+    },
+    {
+      "place_id": "pomarolo",
+      "name": "Pomarolo",
+      "enwiki": "Pomarolo",
+      "aliases": [
+        "Chiusole"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1415,
+          "name": "Prince-Bishopric of Trento / Castelbarco lordship"
+        },
+        {
+          "start": 1416,
+          "end": 1508,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1509,
+          "end": 1799,
+          "name": "County of Tyrol (Habsburg)"
+        }
+      ]
+    },
+    {
+      "place_id": "rovereto",
+      "name": "Rovereto",
+      "enwiki": "Rovereto",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1415,
+          "name": "Prince-Bishopric of Trento / Castelbarco lordship"
+        },
+        {
+          "start": 1416,
+          "end": 1508,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1509,
+          "end": 1799,
+          "name": "County of Tyrol (Habsburg)"
+        }
+      ]
+    },
+    {
+      "place_id": "matelica",
+      "name": "Matelica",
+      "enwiki": "Matelica",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "ostia",
+      "name": "Ostia",
+      "enwiki": "Ostia Antica",
+      "aliases": [
+        "Ostia"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "civitella-del-tronto",
+      "name": "Civitella del Tronto",
+      "enwiki": "Civitella del Tronto",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "massa",
+      "name": "Massa",
+      "enwiki": "Massa, Tuscany",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1472,
+          "name": "Lordships of Lunigiana"
+        },
+        {
+          "start": 1473,
+          "end": 1795,
+          "name": "Marquisate (from 1664 Principality) of Massa and Carrara"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cispadane / Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "varese",
+      "name": "Varese",
+      "enwiki": "Varese",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "bianze",
+      "name": "Bianzè",
+      "enwiki": "Bianzè",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1426,
+          "name": "Commune of Vercelli / Visconti"
+        },
+        {
+          "start": 1427,
+          "end": 1797,
+          "name": "Duchy of Savoy (from 1720 Kingdom of Sardinia)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Piedmont"
+        }
+      ]
+    },
+    {
+      "place_id": "moncalvo",
+      "name": "Moncalvo",
+      "enwiki": "Moncalvo",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1305,
+          "name": "Marquisate of Montferrat (Aleramici)"
+        },
+        {
+          "start": 1306,
+          "end": 1532,
+          "name": "Marquisate of Montferrat (Palaiologoi)"
+        },
+        {
+          "start": 1533,
+          "end": 1707,
+          "name": "Montferrat under the Gonzaga (Duchy from 1574)"
+        },
+        {
+          "start": 1708,
+          "end": 1797,
+          "name": "Savoyard states (Kingdom of Sardinia from 1720)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Piedmont"
+        }
+      ]
+    },
+    {
+      "place_id": "acireale",
+      "name": "Acireale",
+      "enwiki": "Acireale",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "piombino-dese",
+      "name": "Piombino Dese",
+      "enwiki": "Piombino Dese",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1404,
+          "name": "Commune / Lordship of Padua (Carrara)"
+        },
+        {
+          "start": 1405,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "monza",
+      "name": "Monza",
+      "enwiki": "Monza",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
+    },
+    {
+      "place_id": "vicoforte",
+      "name": "Vicoforte",
+      "enwiki": "Vicoforte",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1415,
+          "name": "County of Savoy"
+        },
+        {
+          "start": 1416,
+          "end": 1712,
+          "name": "Duchy of Savoy"
+        },
+        {
+          "start": 1713,
+          "end": 1797,
+          "name": "Kingdom of Sardinia (Savoyard)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Piedmont"
+        }
+      ]
+    },
+    {
+      "place_id": "faenza",
+      "name": "Faenza",
+      "enwiki": "Faenza",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1312,
+          "name": "Commune of Faenza"
+        },
+        {
+          "start": 1313,
+          "end": 1500,
+          "name": "Lordship of Faenza (Manfredi)"
+        },
+        {
+          "start": 1501,
+          "end": 1796,
+          "name": "Papal States"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "salzburg",
+      "name": "Salzburg",
+      "enwiki": "Salzburg",
+      "aliases": [
+        "Salisburgo"
+      ],
+      "modern_country": "Austria",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Prince-Archbishopric of Salzburg (Holy Roman Empire)"
+        }
+      ]
+    },
+    {
+      "place_id": "klagenfurt",
+      "name": "Klagenfurt",
+      "enwiki": "Klagenfurt",
+      "aliases": [],
+      "modern_country": "Austria",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1334,
+          "name": "Duchy of Carinthia"
+        },
+        {
+          "start": 1335,
+          "end": 1799,
+          "name": "Duchy of Carinthia (Habsburg)"
+        }
+      ]
     }
   ]
 }
