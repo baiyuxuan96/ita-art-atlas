@@ -37,6 +37,11 @@ COARSE_PLACE_CLASSES = {
 ITALY = "Q38"
 
 
+
+def country_or_unknown(c):
+    """Missing or unresolved modern countries (None, "?") are reported as "Unknown"."""
+    return c if c and c != "?" else "Unknown"
+
 def period_for(birth, death):
     """Assign a period from the floruit (birth + 30, else death - 20)."""
     fl = birth + 30 if birth is not None else (death - 20 if death is not None else None)
@@ -265,7 +270,7 @@ def build_auto_tier(artists, episodes, places, qid_to_pid, sources, territory):
                       "disputed": len(by) > 1, "places": [pid_for(x) for x in r["birth_places"] if place_ok(x)]},
             "death": {"display": " / ".join(fmt_date(d) for d in r["death_dates"]) or "unknown", "year": dy[0] if dy else None,
                       "disputed": len(dy) > 1, "places": [pid_for(x) for x in r["death_places"] if place_ok(x)]},
-            "birth_modern_country": places[bpid]["modern_country"] if bpid else None,
+            "birth_modern_country": country_or_unknown(places[bpid]["modern_country"] if bpid else None),
             "birth_historical_territory": territory(bpid, by[0] if by else None) if bpid else None,
             "gender": {"Q6581072": "female", "Q6581097": "male"}.get((r.get("sex_or_gender") or [None])[0], "unknown"),
             "category": cat, "disciplines": disc, "period": period,
@@ -425,7 +430,7 @@ def main() -> None:
                       "disputed": len(by) > 1, "places": bplaces},
             "death": {"display": " / ".join(fmt_date(d) for d in w["death_dates"]) or "unknown", "year": dy[0] if dy else None,
                       "disputed": len(dy) > 1, "places": dplaces},
-            "birth_modern_country": places[bp]["modern_country"] if bp else None,
+            "birth_modern_country": country_or_unknown(places[bp]["modern_country"] if bp else None),
             "birth_historical_territory": territory(bp, by[0] if by else None) if bp else None,
             "gender": {"Q6581072": "female", "Q6581097": "male"}.get((w.get("sex_or_gender") or [None])[0], "unknown"),
             "category": a["category"], "disciplines": a["disciplines"], "period": a["period"],
