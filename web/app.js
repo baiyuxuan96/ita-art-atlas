@@ -161,7 +161,7 @@
       <div className="chips">${M.CLASS_INFO.map(([k, l, v]) => html`<button key=${k} className=${"chip" + (f.classes.includes(k) ? " on" : "")} onClick=${() => toggle("classes", k)}><span className="sw" style=${{ background: `var(${v})` }}></span>${l}</button>`)}</div>
       <h3>Evidence</h3>
       <label className="row small" title="Between two documented episodes, keep the artist at the last documented location (after a temporary visit: the last residence). Presumed positions are drawn faded.">
-        <input type="checkbox" checked=${f.carryForward} onChange=${(e) => set("carryForward", e.target.checked)} /><b>Presume last known location</b>&nbsp;between documented episodes</label>
+        <input type="checkbox" checked=${f.carryForward} onChange=${(e) => set("carryForward", e.target.checked)} /><b>Presume last known location</b></label>
       <label className="row small"><input type="checkbox" checked=${f.includeTemporary} onChange=${(e) => set("includeTemporary", e.target.checked)} />Include temporary visits & journeys</label>
       <label className="row small"><input type="checkbox" checked=${f.includeApproximate} onChange=${(e) => set("includeApproximate", e.target.checked)} />Include approximate dates</label>
       <label className="row small"><input type="checkbox" checked=${f.includeUncertain} onChange=${(e) => set("includeUncertain", e.target.checked)} />Include disputed / inferred episodes</label>
@@ -796,7 +796,14 @@
     const m = useMemo(() => M.centresMatrix(ix, filters, from, to, step), [ix, filters, step]);
     const rows = useMemo(() => [...m.cells].map(([pid, arr]) => [pid, arr, new Set(arr.flatMap((s) => [...s])).size]).sort((a, b) => b[2] - a[2]).slice(0, nRows), [m, nRows]);
     const totals = m.totals.map((s) => s.size);
-    const cw = step <= 10 ? 14 : step <= 25 ? 24 : 40, LBL = 130, rh = 20, W = LBL + m.nb * cw + 60, H = (rows.length + 2) * rh + 30;
+    // cells stretch to fill the page width; below the minimum the matrix scrolls horizontally
+    const box = useRef(null), [boxW, setBoxW] = useState(0);
+    useEffect(() => {
+      const ro = new ResizeObserver(([e]) => setBoxW(e.contentRect.width));
+      ro.observe(box.current); return () => ro.disconnect();
+    }, []);
+    const LBL = 130, minCw = step <= 10 ? 14 : step <= 25 ? 24 : 40;
+    const cw = Math.max(minCw, Math.floor((boxW - LBL - 16) / m.nb)), rh = 20, W = LBL + m.nb * cw + 16, H = (rows.length + 2) * rh + 30;
     let maxV = 0;
     rows.forEach(([, arr]) => arr.forEach((s, b) => { const v = norm ? (totals[b] ? s.size / totals[b] : 0) : s.size; if (v > maxV) maxV = v; }));
     const fill = (v) => `color-mix(in srgb, var(--heat-1) ${Math.round((v / (maxV || 1)) * 100)}%, var(--heat-0))`;
@@ -809,7 +816,7 @@
         <label>Rows <select value=${nRows} onChange=${(e) => setNRows(+e.target.value)}><option>10</option><option>20</option><option>40</option></select></label>
         <span className="muted small">Filters on the left apply. Click a cell to open the map at that time and place.</span>
       </div>
-      <div className="heat"><svg width=${W} height=${H}>
+      <div className="heat" ref=${box}><svg width=${W} height=${H}>
         ${Array.from({ length: m.nb }, (_, b) => (b * step) % 100 === 0 ? html`<text key=${b} x=${LBL + b * cw} y="14">${from + b * step}</text>` : null)}
         <text x=${LBL - 6} y=${20 + rh * 0.7} textAnchor="end" style=${{ fontWeight: 600 }}>All places (dataset)</text>
         ${totals.map((t, b) => html`<g key=${b}><rect x=${LBL + b * cw} y="20" width=${cw - 1} height=${rh - 2} fill="var(--panel-2)" /><text x=${LBL + b * cw + cw / 2} y=${20 + rh * 0.68} textAnchor="middle">${t || ""}</text></g>`)}
@@ -878,7 +885,6 @@
         <div className="card"><b>${q.artists}</b><span>artists (${q.by_category.A || 0} A · ${q.by_category.B || 0} B · ${q.women} women)</span></div>
         <div className="card"><b>${q.episodes}</b><span>geographical episodes</span></div>
         ${q.by_tier && html`<div className="card"><b>${q.by_tier.reviewed || 0} + ${q.by_tier.automatic || 0}</b><span>reviewed + automatic (unreviewed) artists</span></div>`}
-        ${q.by_batch && html`<div className="card"><b>${Object.keys(q.by_batch).length}</b><span>batches · ${Object.entries(q.by_batch).map(([k, v]) => `${k}: ${v}`).join(" · ")}</span></div>`}
         <div className="card"><b>${q.curated_episodes}</b><span>curated with a verbatim source excerpt</span></div>
         <div className="card"><b>${q.wikidata_episodes}</b><span>birth/death episodes from Wikidata statements</span></div>
         <div className="card"><b>${q.undated_episodes}</b><span>undated episodes (listed, not mapped)</span></div>

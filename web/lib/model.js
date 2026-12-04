@@ -103,7 +103,9 @@
     // only places that carry at least one episode (region-level Wikidata places are kept for profiles but never mapped)
     const usedPlaces = new Set(data.episodes.map((e) => e.place_id));
     const countries = [...new Set([...usedPlaces].map((id) => places[id].modern_country))].sort();
-    const birthCountries = [...new Set(data.artists.map((a) => a.birth_modern_country).filter(Boolean))].sort();
+    // missing or unresolved birth countries (null, "?") are shown and filtered as "Unknown", listed last
+    for (const a of data.artists) if (!a.birth_modern_country || a.birth_modern_country === "?") a.birth_modern_country = "Unknown";
+    const birthCountries = [...new Set(data.artists.map((a) => a.birth_modern_country))].sort((p, q) => (p === "Unknown") - (q === "Unknown") || p.localeCompare(q));
     const birthTerritories = [...new Set(data.artists.map((a) => a.birth_historical_territory).filter(Boolean))].sort();
     return { ...data, artistMap: artists, byArtist, sourceMap: sources, assocByArtist, exclByArtist, countries, birthCountries, birthTerritories };
   }
