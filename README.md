@@ -86,4 +86,14 @@ The **Data & method** tab in the app explains what the dataset cannot establish.
 
 ## Licences
 
-Text excerpts and short biographies are quoted from Wikipedia (CC BY-SA 4.0); Wikidata is CC0. The basemap is © Esri and © OpenStreetMap contributors. Portraits are loaded from Wikimedia Commons.
+- **Code** (`pipeline/`, `web/` except `web/data/`): [MIT](LICENSE).
+- **Data** (`data/`, `web/data/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse and adapt it with credit.
+- **Third-party content keeps its own terms.**
+  - Text excerpts and short biographies quoted from Wikipedia remain under CC BY-SA 4.0.
+  - Wikidata is CC0.
+  - The basemap is © Esri and © OpenStreetMap contributors.
+  - Portraits are loaded from Wikimedia Commons under their individual licences.
+
+## How to cite
+
+> baiyuxuan96 (2026). *Atlas of Artistic Journeys: Italian artists on the move, 1000–1799*. https://baiyuxuan96.github.io/ita-art-atlas/ (data: CC BY 4.0).

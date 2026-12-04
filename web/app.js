@@ -938,7 +938,7 @@
       <h3>Sources (${ix.sources.length})</h3>
       <table className="data"><thead><tr><th>Source</th><th>Type</th><th>Revision</th><th>Retrieved</th><th>Licence</th></tr></thead>
         <tbody>${ix.sources.map((s) => html`<tr key=${s.id}><td><a href=${s.revision_url || s.url} target="_blank" rel="noopener">${s.title}</a></td><td>${s.type}</td><td>${s.revision || "–"}</td><td>${s.retrieved}</td><td>${s.licence}</td></tr>`)}</tbody></table>
-      <p className="small muted">Basemap © OpenStreetMap contributors © CARTO. Portraits from Wikimedia Commons. Short biographies quote Wikipedia (CC BY-SA 4.0).</p>
+      <p className="small muted">Licences: code <a href="https://github.com/baiyuxuan96/ita-art-atlas/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a>; compiled data <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, reusable with credit. Quoted excerpts and short biographies from Wikipedia stay under CC BY-SA 4.0; Wikidata is CC0. Basemap © Esri and © OpenStreetMap contributors. Portraits from Wikimedia Commons.</p>
     </div></div>`;
   }
 
