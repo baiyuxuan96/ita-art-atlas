@@ -1,4 +1,4 @@
-# Atlante dei Percorsi Artistici
+# Atlas of Artistic Journeys
 
 An interactive historical atlas of where Italian artists, and foreign-born artists active in Italy, were physically present between about 1000 and 1799. Each location is backed by a source and a confidence level.
 

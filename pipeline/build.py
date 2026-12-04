@@ -506,7 +506,7 @@ def main() -> None:
         "sources": dict(Counter(s["type"] for s in sources.values())),
     }
 
-    out = {"meta": {"title": "Atlante dei Percorsi Artistici", "compact": True, "built": TODAY, "pipeline_version": PIPELINE_VERSION,
+    out = {"meta": {"title": "Atlas of Artistic Journeys", "compact": True, "built": TODAY, "pipeline_version": PIPELINE_VERSION,
                     "year_range": [1000, 1799], "periods": [dict(zip(("id", "label", "start", "end"), p)) for p in PERIODS]},
            "artists": [compact_artist(a) for a in artists], "places": places, "episodes": [compact_episode(e) for e in episodes], "associations": associations,
            "excluded_candidates": excluded, "sources": list(sources.values()), "quality": quality}

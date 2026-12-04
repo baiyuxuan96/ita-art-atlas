@@ -1,4 +1,4 @@
-"""Shared helpers for the Atlante pipeline (stdlib only, so it runs anywhere with Python 3.10+)."""
+"""Shared helpers for the atlas pipeline (stdlib only, so it runs anywhere with Python 3.10+)."""
 from __future__ import annotations
 
 import hashlib

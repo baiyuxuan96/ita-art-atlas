@@ -1,4 +1,4 @@
-/* Atlante dei Percorsi Artistici - interface (React 18 + htm, Leaflet). No build step required. */
+/* Atlas of Artistic Journeys - interface (React 18 + htm, Leaflet). No build step required. */
 (function () {
   "use strict";
   const { useState, useEffect, useMemo, useRef, useCallback } = React;
@@ -76,7 +76,7 @@
     const ctx = { ix, year, setYear, filters, setFilters, opts, setOpts, artistId, setArtistId, placeId, setPlaceId, openArtist, openPlace, playing, setPlaying, speed, setSpeed, setView, flowRange, setFlowRange };
     return html`<div className="app">
       <header className="top">
-        <h1>Atlante dei Percorsi Artistici<span>Italian artists on the move, 1000–1799</span></h1>
+        <h1>Atlas of Artistic Journeys<span>Italian artists on the move, 1000–1799</span></h1>
         <nav className="tabs">
           ${[["map", "Map"], ["flows", "Flows"], ["centres", "Artistic centres"], ["mobility", "Mobility"], ["data", "Data & method"]].map(([k, l]) =>
             html`<button key=${k} className=${view === k ? "on" : ""} onClick=${() => setView(k)}>${l}</button>`)}
