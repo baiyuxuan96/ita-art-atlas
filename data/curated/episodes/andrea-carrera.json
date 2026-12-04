@@ -1,0 +1,74 @@
+{
+  "artist_id": "andrea-carrera",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Born in Trapani (1590); his many altarpieces for Trapani and Alcamo are works, not documented stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "catania",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "After Jesuit schooling in Trapani, went to Catania to take a doctorate in canon and civil law (undated).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/andrea-carrera_(Dizionario-Biografico)/",
+          "excerpt": "si recò poi a Catania per addottorarsi in diritto canonico e civile"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-carrera-001",
+      "artist_id": "andrea-carrera"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1672,
+      "end_year": 1677,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Frescoes of the Sacrament chapel in Palermo Cathedral (1672) and in San Giuseppe dei Teatini; died in Palermo in February 1677.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/andrea-carrera_(Dizionario-Biografico)/",
+          "excerpt": "Sempre per la cattedrale di Palermo eseguì nel 1672 la decorazione a fresco della cappella del Sacramento"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/andrea-carrera_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Palermo nel febbraio del 1677"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-carrera-002",
+      "artist_id": "andrea-carrera"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "trapani",
+      "year": 1634,
+      "kind": "artwork",
+      "description": "St George and the Dragon, Trapani Cathedral.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Carrera",
+          "excerpt": "Saint George and the Dragon (1634) canvas, Trapani Cathedral, Trapani."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

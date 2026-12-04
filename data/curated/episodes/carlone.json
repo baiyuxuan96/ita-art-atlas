@@ -1,0 +1,314 @@
+{
+  "artist_id": "carlone",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "ljubljana",
+      "place_name_in_source": null,
+      "start_year": 1702,
+      "end_year": 1703,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Followed his master Giulio Quaglio to Ljubljana, where Quaglio frescoed the cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-innocenzo-carloni_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1702-03 il C. seguì ancora il maestro a Lubiana"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlone-001",
+      "artist_id": "carlone"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1706,
+      "end_year": 1710,
+      "start_qualifier": "after",
+      "end_qualifier": "circa",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Went to Rome after 1706 to study under Francesco Trevisani.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-innocenzo-carloni_(Dizionario-Biografico)/",
+          "excerpt": "Dopo il 1706 il C. si recò a Roma per perfezionare la propria educazione pittorica"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlone-002",
+      "artist_id": "carlone"
+    },
+    {
+      "place_id": "passau",
+      "place_name_in_source": null,
+      "start_year": 1714,
+      "end_year": 1714,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Fresco painter at the episcopal court of Passau; altarpiece for the Jesuits there (1714).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-innocenzo-carloni_(Dizionario-Biografico)/",
+          "excerpt": "Qualche anno dopo lavorò come frescante alla corte vescovile di Passavia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlone-003",
+      "artist_id": "carlone"
+    },
+    {
+      "place_id": "vienna",
+      "place_name_in_source": null,
+      "start_year": 1715,
+      "end_year": 1727,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Vienna around 1715 at Prince Eugene's call (Lower Belvedere, 1716; palace halls 1721-23).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-innocenzo-carloni_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1715 circa si stabilì a Vienna chiamato dal principe Eugenio di Savoia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlone-004",
+      "artist_id": "carlone"
+    },
+    {
+      "place_id": "linz",
+      "place_name_in_source": null,
+      "start_year": 1717,
+      "end_year": 1717,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Fresco of the council hall in the Landhaus, Linz.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-innocenzo-carloni_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1717 gli venne affidata la decorazione della sala del Consiglio nel Landhaus di Linz"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlone-005",
+      "artist_id": "carlone"
+    },
+    {
+      "place_id": "bratislava",
+      "place_name_in_source": null,
+      "start_year": 1721,
+      "end_year": 1721,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes in Bratislava Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-innocenzo-carloni_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1721 il C. eseguiva gli affreschi del duomo di Bratislava"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlone-006",
+      "artist_id": "carlone"
+    },
+    {
+      "place_id": "prague",
+      "place_name_in_source": null,
+      "start_year": 1727,
+      "end_year": 1729,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved with his family to Prague to decorate Palazzo Clam-Gallas; still there in January 1729.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-innocenzo-carloni_(Dizionario-Biografico)/",
+          "excerpt": "Nello stesso anno si trasferì con la famiglia a Praga per decorare lo scalone e due sale del palazzo Clam Gallas"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlone-007",
+      "artist_id": "carlone"
+    },
+    {
+      "place_id": "ludwigsburg",
+      "place_name_in_source": null,
+      "start_year": 1730,
+      "end_year": 1733,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Frescoes of the palace of Ludwigsburg (signed 1733).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-innocenzo-carloni_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1730 il C. fu chiamato di nuovo a Ludwigsburg dove fino al 1733"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlone-008",
+      "artist_id": "carlone"
+    },
+    {
+      "place_id": "ansbach",
+      "place_name_in_source": null,
+      "start_year": 1734,
+      "end_year": 1734,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Ceiling of the great hall of the Ansbach Residenz for the Margrave.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-innocenzo-carloni_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1734, per incarico del margravio Carlo Guglielmo Federico, affrescò il soffitto del salone del castello della residenza di Ansbach"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlone-009",
+      "artist_id": "carlone"
+    },
+    {
+      "place_id": "val-d-intelvi",
+      "place_name_in_source": null,
+      "start_year": 1737,
+      "end_year": 1775,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Italy (1735-37) to settle in his native Val d'Intelvi, painting churches across Lombardy; died at Scaria on 17 May 1775.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-innocenzo-carloni_(Dizionario-Biografico)/",
+          "excerpt": "Il C. morì a Scaria il 17 maggio 1775."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Carlo_Innocenzo_Carloni",
+          "excerpt": "A partire dal 1735 rientra stabilmente in Lombardia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlone-010",
+      "artist_id": "carlone"
+    },
+    {
+      "place_id": "val-d-intelvi",
+      "place_name_in_source": null,
+      "start_year": 1775,
+      "end_year": 1775,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "well_documented",
+      "description": "Died at Scaria in the Val d'Intelvi on 17 May 1775 (Wikidata also lists Vienna).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-innocenzo-carloni_(Dizionario-Biografico)/",
+          "excerpt": "Il C. morì a Scaria il 17 maggio 1775."
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlone-011",
+      "artist_id": "carlone"
+    },
+    {
+      "place_id": "monza",
+      "place_name_in_source": null,
+      "start_year": 1738,
+      "end_year": 1744,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Frescoes in Monza Cathedral for some six or seven years.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-innocenzo-carloni_(Dizionario-Biografico)/",
+          "excerpt": "Dal 1738 per circa sei-sette anni lavorò nel duomo di Monza"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlone-012",
+      "artist_id": "carlone"
+    },
+    {
+      "place_id": "asti",
+      "place_name_in_source": null,
+      "start_year": 1773,
+      "end_year": 1773,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Vast decoration of Asti Cathedral, despite his age.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-innocenzo-carloni_(Dizionario-Biografico)/",
+          "excerpt": "alla vasta decorazione del duomo di Asti (1773)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlone-013",
+      "artist_id": "carlone"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

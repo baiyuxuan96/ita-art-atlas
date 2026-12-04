@@ -1,0 +1,268 @@
+{
+  "artist_id": "pompeo-leoni",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Born c. 1530; Treccani doubts he was born in Milan (family from Arezzo).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1540,
+      "end_year": 1540,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Rome as a child.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pompeo-leoni_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1540 fu a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pompeo-leoni-001",
+      "artist_id": "pompeo-leoni"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1542,
+      "end_year": 1549,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Joined his father Leone in Milan after 1542 and trained as a sculptor.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pompeo-leoni_(Dizionario-Biografico)/",
+          "excerpt": "dopo il 1542 raggiunse il padre a Milano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pompeo-leoni-002",
+      "artist_id": "pompeo-leoni"
+    },
+    {
+      "place_id": "brussels",
+      "place_name_in_source": null,
+      "start_year": 1549,
+      "end_year": 1549,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Taken by his father to Brussels as an assistant.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pompeo-leoni_(Dizionario-Biografico)/",
+          "excerpt": "nel 1549 lo portò con sé a Bruxelles in qualità di aiuto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pompeo-leoni-003",
+      "artist_id": "pompeo-leoni"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1551,
+      "end_year": 1551,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Study trip to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pompeo-leoni_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1551, compiuto un viaggio di formazione nell'Urbe"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pompeo-leoni-004",
+      "artist_id": "pompeo-leoni"
+    },
+    {
+      "place_id": "innsbruck",
+      "place_name_in_source": null,
+      "start_year": 1551,
+      "end_year": 1551,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Entered Cardinal Granvelle's service and chased a bronze portrait of Charles V at Innsbruck.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pompeo-leoni_(Dizionario-Biografico)/",
+          "excerpt": "per il quale rinettò a Innsbruck un ritratto ovato di Carlo V"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pompeo-leoni-005",
+      "artist_id": "pompeo-leoni"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1554,
+      "end_year": 1556,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Two medals of Ercole II d'Este suggest a stay in Ferrara.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pompeo-leoni_(Dizionario-Biografico)/",
+          "excerpt": "che testimoniano un trascurato passaggio dell'artista per Ferrara"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pompeo-leoni-006",
+      "artist_id": "pompeo-leoni"
+    },
+    {
+      "place_id": "brussels",
+      "place_name_in_source": null,
+      "start_year": 1556,
+      "end_year": 1556,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Brought his father's Habsburg bronze portraits to Brussels.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pompeo-leoni_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1556 condusse a Bruxelles i ritratti asburgici"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pompeo-leoni-007",
+      "artist_id": "pompeo-leoni"
+    },
+    {
+      "place_id": "valladolid",
+      "place_name_in_source": null,
+      "start_year": 1557,
+      "end_year": 1560,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Royal sculptor from 1557, first at the court in Valladolid (Mary of Hungary), then in Madrid.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pompeo-leoni_(Dizionario-Biografico)/",
+          "excerpt": "Dal 1557 il L. divenne dunque scultore reale e fu attivo prima alla corte di Valladolid"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pompeo-leoni-008",
+      "artist_id": "pompeo-leoni"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1561,
+      "end_year": 1582,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Royal sculptor to Philip II in Madrid, where he lived mainly and bought a house (Joanna of Austria 1574; El Escorial altar from 1579).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pompeo-leoni_(Dizionario-Biografico)/",
+          "excerpt": "lo scultore continuò tuttavia a risiedere prevalentemente a Madrid"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pompeo-leoni-009",
+      "artist_id": "pompeo-leoni"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1582,
+      "end_year": 1589,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Left Spain on 16 March 1582 to cast the Escorial bronzes in Milan with his father, travelling to Rome, Bologna, Florence and Venice for workmen.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pompeo-leoni_(Dizionario-Biografico)/",
+          "excerpt": "Partito dalla Spagna il 16 marzo 1582"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/pompeo-leoni_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1580 un nuovo contratto stabilì che il L. realizzasse le figure e gli elementi architettonici in bronzo a Milano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pompeo-leoni-010",
+      "artist_id": "pompeo-leoni"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1590,
+      "end_year": 1608,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Madrid (inherited his father's knighthood 1590); died there on 9 October 1608.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pompeo-leoni_(Dizionario-Biografico)/",
+          "excerpt": "Alla morte, sopraggiunta a Madrid il 9 ott. 1608"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pompeo-leoni-011",
+      "artist_id": "pompeo-leoni"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

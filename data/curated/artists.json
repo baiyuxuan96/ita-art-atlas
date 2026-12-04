@@ -3378,6 +3378,291 @@
       "period": "medieval",
       "batch": "text-extraction-2",
       "tier": "extracted"
+    },
+    {
+      "artist_id": "ottavio-amigoni",
+      "enwiki": "Ottavio Amigoni",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "antonio-grano",
+      "enwiki": "Antonino Grano",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "engraver",
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "dionisio-lazzari",
+      "enwiki": "Dionisio Lazzari",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "andrea-carrera",
+      "enwiki": "Andrea Carrera",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "tiarini",
+      "enwiki": "Alessandro Tiarini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bombelli",
+      "enwiki": "Sebastiano Bombelli",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cecco-bravo",
+      "enwiki": "Cecco Bravo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "antonio-longo",
+      "enwiki": "Antonio Longo (painter)",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "carlone",
+      "enwiki": "Carlo Carlone",
+      "category": "A",
+      "disciplines": [
+        "engraver",
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "sanfelice",
+      "enwiki": "Ferdinando Sanfelice",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "marabitti",
+      "enwiki": "Ignazio Marabitti",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cybei",
+      "enwiki": "Giovanni Antonio Cybei",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "lodoli",
+      "enwiki": "Carlo Lodoli",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "prospero-spani",
+      "enwiki": "Prospero Spani",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cerano",
+      "enwiki": "Giovanni Battista Crespi",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "girolamo-maggi",
+      "enwiki": "Girolamo Maggi",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bitti",
+      "enwiki": "Bernardo Bitti",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "pompeo-leoni",
+      "enwiki": "Pompeo Leoni",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "ghetti",
+      "enwiki": "Bartolomeo Ghetti (painter)",
+      "category": "U",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "silvio-cosini",
+      "enwiki": "Silvio Cosini",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "vincenzo-degli-azani",
+      "enwiki": "Vincenzo degli Azani",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "canavesio",
+      "enwiki": "Giovanni Canavesio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "andrea-de-litio",
+      "enwiki": "Andrea de Litio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "giovanni-bartoli",
+      "enwiki": "Giovanni Bartoli",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "medieval",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "gerini",
+      "enwiki": "Niccolò di Pietro Gerini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "text-extraction-3",
+      "tier": "extracted"
     }
   ]
 }

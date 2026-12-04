@@ -1,0 +1,61 @@
+{
+  "artist_id": "sanfelice",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Many designs for Salerno, Capua and Portici are architectural projects without a documented stay.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1698,
+      "end_year": 1748,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Introduced to Francesco Solimena in 1698; architect, painter and festival designer in Naples (Palazzo Sanfelice 1724-28); died there on 1 April 1748.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/ferdinando-sanfelice_(Dizionario-Biografico)/",
+          "excerpt": "lo introdusse nel 1698 presso Francesco Solimena"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/ferdinando-sanfelice_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Napoli il 1° aprile 1748"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sanfelice-001",
+      "artist_id": "sanfelice"
+    },
+    {
+      "place_id": "nardo",
+      "place_name_in_source": null,
+      "start_year": 1710,
+      "end_year": 1714,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Active at Nardò, where his brother Antonio was bishop, from 1710 (cathedral works 1714).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Ferdinando_Sanfelice",
+          "excerpt": "Ferdinando fu attivo presso la città pugliese dal 1710"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sanfelice-002",
+      "artist_id": "sanfelice"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

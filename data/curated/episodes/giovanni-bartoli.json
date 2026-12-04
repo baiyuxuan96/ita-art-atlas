@@ -1,0 +1,147 @@
+{
+  "artist_id": "giovanni-bartoli",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "avignon",
+      "place_name_in_source": null,
+      "start_year": 1364,
+      "end_year": 1385,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Goldsmith to the papal court at Avignon, where he lived almost continuously ('argentario Avinione commorante', 1367): golden roses, reliquaries, coinage (1373), with returns to Siena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-di-bartolo-da-siena_(Dizionario-Biografico)/",
+          "excerpt": "a quella data l'artista aveva già lasciato Siena per la corte papale ad Avignone, città nella quale risiedette quasi continuativamente"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_di_Bartolo",
+          "excerpt": "Nel 1367 è definito nei documenti «argentario Avinione commorante», orafo residente ad Avignone"
+        }
+      ],
+      "notes": "Last Avignon payment recorded in 1385.",
+      "episode_id": "giovanni-bartoli-001",
+      "artist_id": "giovanni-bartoli"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1368,
+      "end_year": 1370,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Followed the papal Curia to Rome under Urban V ('Curiam Romanam sequenti', 1368): reliquary busts of Sts Peter and Paul for the Lateran; returned to Avignon with the pope in 1370.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_di_Bartolo",
+          "excerpt": "nel 1368 compare invece come «Johanni Bartoli de Senis argentario, Curiam Romanam sequenti», al seguito della Curia romana"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-di-bartolo-da-siena_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1370 G. fece probabilmente ritorno ad Avignone sempre al seguito di Urbano V"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-bartoli-002",
+      "artist_id": "giovanni-bartoli"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1373,
+      "end_year": 1373,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in Siena, where he bought a house in the parish of San Salvatore.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_di_Bartolo",
+          "excerpt": "Nel 1373 Giovanni si trovava a Siena, dove acquistò una casa nel territorio della parrocchia di San Salvatore."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-bartoli-003",
+      "artist_id": "giovanni-bartoli"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1380,
+      "end_year": 1380,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Siena for a second marriage contract and work for the cathedral; back in France the same year.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-di-bartolo-da-siena_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1380 il nome dell'artista si registra ancora a Siena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-bartoli-004",
+      "artist_id": "giovanni-bartoli"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1404,
+      "end_year": 1404,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Last record: commissioned in Siena to make two candlesticks for the cathedral works.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_di_Bartolo",
+          "excerpt": "L'ultima notizia documentaria risale al 1404, quando a Siena gli furono commissionati due grandi candelabri per l'Opera del duomo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-bartoli-005",
+      "artist_id": "giovanni-bartoli"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "catania",
+      "year": 1376,
+      "kind": "commission",
+      "description": "Reliquary bust of St Agatha for Catania Cathedral (commissioned 1376, taken to Catania 1377).",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_di_Bartolo",
+          "excerpt": "nel 1377 il reliquiario fu portato a Catania."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

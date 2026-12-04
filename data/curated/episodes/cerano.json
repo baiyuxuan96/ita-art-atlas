@@ -1,0 +1,84 @@
+{
+  "artist_id": "cerano",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Early frescoes and altarpieces after 1594 at Cerano, Trecate and Mortara are works in small towns south of Novara, not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1591,
+      "end_year": 1632,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Milan by 1591 (payment from Renato Borromeo); Quadroni of St Carlo (1602-03, 1610); professor at the Accademia Ambrosiana (1621-23); died there in 1632.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Il_Cerano",
+          "excerpt": "Nel 1591 l'artista si era già stabilito a Milano."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Crespi",
+          "excerpt": "On 14 December 1591 a Giovanni Battista Crespi was paid for paintings (untraced) in three rooms of the Palazzo Borromeo, Milan."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cerano-001",
+      "artist_id": "cerano"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1596,
+      "end_year": 1596,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Study journey to Rome with his patron Federico Borromeo, probably visiting Bologna and Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Il_Cerano",
+          "excerpt": "Risale al 1596 il suo viaggio di aggiornamento a Roma, al seguito del suo principale mecenate, Federico Borromeo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cerano-002",
+      "artist_id": "cerano"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1617,
+      "end_year": 1617,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "In contact with the Gonzaga (1616-18); probably in Mantua in September 1617.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Crespi",
+          "excerpt": "Between 1616 and 1618, the artist was in contact with the Gonzaga family in Mantua, and he was probably there in September 1617."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cerano-003",
+      "artist_id": "cerano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

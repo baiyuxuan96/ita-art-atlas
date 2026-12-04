@@ -1,0 +1,222 @@
+{
+  "artist_id": "girolamo-maggi",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1546,
+      "end_year": 1546,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Studied at Perugia, then Pisa, where he took his law degree (1546) and heard Robortello.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Girolamo_Maggi",
+          "excerpt": "A Pisa ottenne il dottorato nel 1546 e due anni dopo ritornò nella sua città natale."
+        }
+      ],
+      "notes": "",
+      "episode_id": "girolamo-maggi-001",
+      "artist_id": "girolamo-maggi"
+    },
+    {
+      "place_id": "perugia",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Studied first at the University of Perugia, then Pisa (and Bologna).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Girolamo_Maggi",
+          "excerpt": "he went at first to the nearby University of Perugia, then to that of Pisa, and finally to that of Bologna."
+        }
+      ],
+      "notes": "",
+      "episode_id": "girolamo-maggi-002",
+      "artist_id": "girolamo-maggi"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1548,
+      "end_year": 1548,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Sent by his fellow citizens to visit Cosimo I.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Girolamo_Maggi",
+          "excerpt": "In 1548, he was requested by his fellow citizens to visit Cosimo I de' Medici, Grand Duke of Tuscany."
+        }
+      ],
+      "notes": "",
+      "episode_id": "girolamo-maggi-003",
+      "artist_id": "girolamo-maggi"
+    },
+    {
+      "place_id": "anghiari",
+      "place_name_in_source": null,
+      "start_year": 1548,
+      "end_year": 1560,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Anghiari practising law; in charge of its fortification for Cosimo I (1552).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/girolamo-maggi_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1552 fu incaricato da Cosimo I di seguire i progetti di fortificazione di Anghiari"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/girolamo-maggi_(Dizionario-Biografico)/",
+          "excerpt": "Negli anni successivi esercitò la professione giuridica nella sua città"
+        }
+      ],
+      "notes": "",
+      "episode_id": "girolamo-maggi-004",
+      "artist_id": "girolamo-maggi"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1553,
+      "end_year": 1553,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Visit to Bologna (and probably Ferrara).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/girolamo-maggi_(Dizionario-Biografico)/",
+          "excerpt": "è nota una sua visita a Bologna nel 1553"
+        }
+      ],
+      "notes": "",
+      "episode_id": "girolamo-maggi-005",
+      "artist_id": "girolamo-maggi"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1553,
+      "end_year": 1553,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Probably visited Ferrara on the same journey, meeting Giraldi Cinzio.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/girolamo-maggi_(Dizionario-Biografico)/",
+          "excerpt": "e probabilmente anche a Ferrara (dove conobbe Giovan Battista Giraldi Cin"
+        }
+      ],
+      "notes": "",
+      "episode_id": "girolamo-maggi-006",
+      "artist_id": "girolamo-maggi"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1560,
+      "end_year": 1570,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Venice (1560); military engineer to the Republic around 1570.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/girolamo-maggi_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1560 si stabilì a Venezia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "girolamo-maggi-007",
+      "artist_id": "girolamo-maggi"
+    },
+    {
+      "place_id": "nicosia",
+      "place_name_in_source": null,
+      "start_year": 1570,
+      "end_year": 1570,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Landed in Cyprus on 25 May 1570; sent by Bragadin to Nicosia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/girolamo-maggi_(Dizionario-Biografico)/",
+          "excerpt": "Da Marcantonio Bragadin il M. fu mandato a Nicosia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "girolamo-maggi-008",
+      "artist_id": "girolamo-maggi"
+    },
+    {
+      "place_id": "famagusta",
+      "place_name_in_source": null,
+      "start_year": 1570,
+      "end_year": 1571,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Defended besieged Famagusta (from 25 February 1571); captured by the Ottomans in August 1571 and taken to Constantinople as a slave.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/girolamo-maggi_(Dizionario-Biografico)/",
+          "excerpt": "dopo la caduta della città fu richiamato a Famagosta, sotto assedio dal 25 febbr. 1571"
+        }
+      ],
+      "notes": "",
+      "episode_id": "girolamo-maggi-009",
+      "artist_id": "girolamo-maggi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

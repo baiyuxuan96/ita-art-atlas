@@ -1,0 +1,203 @@
+{
+  "artist_id": "tiarini",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1590,
+      "end_year": 1597,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Trained in Bologna under Prospero Fontana until his death in 1597.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alessandro_Tiarini",
+          "excerpt": "received his first training in Bologna under her father, Prospero Fontana, until the latter’s death in 1597."
+        }
+      ],
+      "notes": "",
+      "episode_id": "tiarini-001",
+      "artist_id": "tiarini"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1599,
+      "end_year": 1606,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Left Bologna after a quarrel; in Florence for about seven years (Accademia del Disegno, 23 February 1599, 'sta col Passignano'); San Marco frescoes.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/alessandro-tiarini_(Dizionario-Biografico)/",
+          "excerpt": "Tiarini si immatricolò nell'Accademia del disegno di Firenze il 23 febbraio 1599"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alessandro_Tiarini",
+          "excerpt": "Forced to leave Bologna because of a lawsuit, Tiarini then went to Florence, where he is documented between 1599 and 1606."
+        }
+      ],
+      "notes": "",
+      "episode_id": "tiarini-002",
+      "artist_id": "tiarini"
+    },
+    {
+      "place_id": "pescia",
+      "place_name_in_source": null,
+      "start_year": 1602,
+      "end_year": 1604,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Commissions in provincial Tuscany, including visits to Pescia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alessandro_Tiarini",
+          "excerpt": "including Pescia, which he visited between 1602 and 1604."
+        }
+      ],
+      "notes": "",
+      "episode_id": "tiarini-003",
+      "artist_id": "tiarini"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1606,
+      "end_year": 1668,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Bologna around 1606-07, perhaps at Ludovico Carracci's request; on the painters' council (1618); died there on 20 February 1668.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alessandro_Tiarini",
+          "excerpt": "Around 1606–7 Tiarini returned to Bologna, possibly at the request of Ludovico Carracci."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alessandro_Tiarini",
+          "excerpt": "He died in Bologna on 8 February 1668, aged 90."
+        }
+      ],
+      "notes": "Death: 8 February (English Wikipedia) or 20 February 1668 (Treccani).",
+      "episode_id": "tiarini-004",
+      "artist_id": "tiarini"
+    },
+    {
+      "place_id": "reggio-emilia",
+      "place_name_in_source": null,
+      "start_year": 1619,
+      "end_year": 1619,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes of the Ruggeri-Brami chapel in the Basilica della Ghiara, Reggio (paid March-May 1619).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/alessandro-tiarini_(Dizionario-Biografico)/",
+          "excerpt": "I pagamenti, corrisposti tra il 2 marzo e il 17 maggio 1619, testimoniano un lavoro condotto velocemente e senza ripensamenti."
+        }
+      ],
+      "notes": "",
+      "episode_id": "tiarini-005",
+      "artist_id": "tiarini"
+    },
+    {
+      "place_id": "reggio-emilia",
+      "place_name_in_source": null,
+      "start_year": 1626,
+      "end_year": 1626,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Began the apse of the Ghiara (Coronation of the Virgin), interrupted by illness.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/alessandro-tiarini_(Dizionario-Biografico)/",
+          "excerpt": "Iniziato nel 1626 con la realizzazione dell'Incoronazione della Vergine nel casino absidale"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tiarini-006",
+      "artist_id": "tiarini"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1626,
+      "end_year": 1627,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Modena with his pupil Luca Ferrari to paint Prince Francesco's portrait.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/alessandro-tiarini_(Dizionario-Biografico)/",
+          "excerpt": "Tra la fine del 1626 e l'inizio del 1627 il maestro era a Modena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tiarini-007",
+      "artist_id": "tiarini"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1628,
+      "end_year": 1628,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoed the Sala di Erminia in the Farnese Palazzo del Giardino, Parma (paid 1 December 1628).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/alessandro-tiarini_(Dizionario-Biografico)/",
+          "excerpt": "Tiarini era ancora a Parma nel 1628"
+        }
+      ],
+      "notes": "",
+      "episode_id": "tiarini-008",
+      "artist_id": "tiarini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

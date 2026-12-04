@@ -1,0 +1,143 @@
+{
+  "artist_id": "cybei",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1721,
+      "end_year": 1728,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Went to Rome aged fifteen to work with Agostino Cornacchini (Charlemagne, St Peter's).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-antonio-cybei_(Dizionario-Biografico)/",
+          "excerpt": "All'età di quindici anni il C. si recò a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cybei-001",
+      "artist_id": "cybei"
+    },
+    {
+      "place_id": "carrara",
+      "place_name_in_source": null,
+      "start_year": 1728,
+      "end_year": 1750,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Carrara around 1728, working for his uncle Giovanni Baratta and running the workshop from 1742.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-antonio-cybei_(Dizionario-Biografico)/",
+          "excerpt": "Ritornato a Carrara verso il 1728, il C. si mise a lavorare per lo zio Giovanni Baratta."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cybei-002",
+      "artist_id": "cybei"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1750,
+      "end_year": 1750,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Moved to Rome to study painting with Corrado Giaquinto.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Antonio_Cybei",
+          "excerpt": "Nel 1750 si trasferisce a Roma e si dedica all'arte della pittura nello studio di Corrado Giaquinto."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cybei-003",
+      "artist_id": "cybei"
+    },
+    {
+      "place_id": "carrara",
+      "place_name_in_source": null,
+      "start_year": 1769,
+      "end_year": 1784,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First director of the Accademia di Belle Arti of Carrara (26 September 1769) until his death there on 7 September 1784.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-antonio-cybei_(Dizionario-Biografico)/",
+          "excerpt": "Il 26 settembre del 1769 la duchessa Maria Teresa nominò l'artista primo direttore della nuova Accademia di belle arti di Carrara"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-antonio-cybei_(Dizionario-Biografico)/",
+          "excerpt": "Il C. morì a Carrara il 7 sett. 1784"
+        }
+      ],
+      "notes": "Back in Carrara from Rome at an undated time in the 1750s.",
+      "episode_id": "cybei-004",
+      "artist_id": "cybei"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1770,
+      "end_year": 1770,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Met Admiral Orlov in Pisa and made his portrait bust.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Antonio_Cybei",
+          "excerpt": "Nel 1770 conosce a Pisa l'ammiraglio Aleksej Orlov"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cybei-005",
+      "artist_id": "cybei"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "modena",
+      "year": 1774,
+      "kind": "artwork",
+      "description": "Equestrian monument of Duke Francesco III d'Este, Modena (destroyed 1796).",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Antonio_Cybei",
+          "excerpt": "Nel 1774 Cybei completa la sua opera più conosciuta, il monumento equestre del Duca Francesco III d'Este"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

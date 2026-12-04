@@ -1,0 +1,199 @@
+{
+  "artist_id": "andrea-de-litio",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Treccani is much more cautious than the Italian article, which reconstructs a detailed itinerary partly from attributions.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "celano",
+      "place_name_in_source": null,
+      "start_year": 1440,
+      "end_year": 1441,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Moved to nearby Celano and collaborated with the Master of the Beffi Triptych on a fresco cycle.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_De_Litio",
+          "excerpt": "verso il 1440, si spostò nella vicina Celano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-de-litio-001",
+      "artist_id": "andrea-de-litio"
+    },
+    {
+      "place_id": "norcia",
+      "place_name_in_source": null,
+      "start_year": 1442,
+      "end_year": 1442,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Documented working in Norcia with Bartolomeo di Tommaso, Giambono di Corrado and others (contract of 29 April 1442).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_de_Litio",
+          "excerpt": "Documents from 1442 have him working in Norcia as Andrea di Giovanni de Leccio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-de-litio-002",
+      "artist_id": "andrea-de-litio"
+    },
+    {
+      "place_id": "atri",
+      "place_name_in_source": null,
+      "start_year": 1445,
+      "end_year": 1450,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "First stay at Atri, where he lived and kept a workshop from 1445 to 1481 with many absences.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_De_Litio",
+          "excerpt": "Ad Atri Andrea De Litio dimorò e aprì bottega per un lungo periodo che va dal 1445 al 1481"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-de-litio-003",
+      "artist_id": "andrea-de-litio"
+    },
+    {
+      "place_id": "sulmona",
+      "place_name_in_source": null,
+      "start_year": 1449,
+      "end_year": 1450,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoes in Sulmona, just before going to L'Aquila.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_De_Litio",
+          "excerpt": "subito dopo aver ultimato gli affreschi di Sulmona"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-de-litio-004",
+      "artist_id": "andrea-de-litio"
+    },
+    {
+      "place_id": "l-aquila",
+      "place_name_in_source": null,
+      "start_year": 1450,
+      "end_year": 1450,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Went to L'Aquila for a commission received in 1449.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_De_Litio",
+          "excerpt": "nel 1450, subito dopo aver ultimato gli affreschi di Sulmona, si reca nel capoluogo abruzzese"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-de-litio-005",
+      "artist_id": "andrea-de-litio"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1451,
+      "end_year": 1453,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "Italian Wikipedia places him in Florence by 1451, presumably collaborating with Fra Angelico, Piero della Francesca, Domenico Veneziano and Sassetta.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_De_Litio",
+          "excerpt": "Entro il 1451 il Nostro è ritornato a Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-de-litio-006",
+      "artist_id": "andrea-de-litio"
+    },
+    {
+      "place_id": "atri",
+      "place_name_in_source": null,
+      "start_year": 1453,
+      "end_year": 1481,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Second and third stays at Atri: frescoes of the cathedral choir (completed 1475), with journeys across Abruzzo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_De_Litio",
+          "excerpt": "Secondo soggiorno atriano (1453- 1460)"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Andrea_De_Litio",
+          "excerpt": "Ad Atri Andrea De Litio dimorò e aprì bottega per un lungo periodo che va dal 1445 al 1481"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-de-litio-007",
+      "artist_id": "andrea-de-litio"
+    },
+    {
+      "place_id": "guardiagrele",
+      "place_name_in_source": null,
+      "start_year": 1473,
+      "end_year": 1473,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "His only signed and dated work, the fresco of St Christopher at Guardiagrele.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/andrea-delitio_(Dizionario-Biografico)/",
+          "excerpt": "Proprio a Guardiagrele esiste l'unica opera firmata e datata (\"Andrea Delitio 1473 fecit hoc opus\")"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-de-litio-008",
+      "artist_id": "andrea-de-litio"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

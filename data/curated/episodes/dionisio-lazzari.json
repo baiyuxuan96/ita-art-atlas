@@ -1,0 +1,61 @@
+{
+  "artist_id": "dionisio-lazzari",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1637,
+      "end_year": 1689,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Marble-worker and architect in Naples: enrolled in the guild (1637), Girolamini (from 1654), Santa Teresa degli Scalzi altar (1674); died in Naples on 9 August 1689.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Dionisio_Lazzari",
+          "excerpt": "nel 1637, ad appena vent'anni, viene iscritto alla corporazione degli scalpellini e marmorari"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/dionisio-lazzari_(Dizionario-Biografico)/",
+          "excerpt": "Il L. morì a Napoli il 9 ag. 1689"
+        }
+      ],
+      "notes": "",
+      "episode_id": "dionisio-lazzari-001",
+      "artist_id": "dionisio-lazzari"
+    },
+    {
+      "place_id": "gaeta",
+      "place_name_in_source": null,
+      "start_year": 1644,
+      "end_year": 1649,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Completed the crypt of Sant'Erasmo in Gaeta Cathedral begun by his father.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Dionisio_Lazzari",
+          "excerpt": "Tra il 1644 e il 1649 completa la cripta di Sant'Erasmo del duomo di Gaeta"
+        }
+      ],
+      "notes": "",
+      "episode_id": "dionisio-lazzari-002",
+      "artist_id": "dionisio-lazzari"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

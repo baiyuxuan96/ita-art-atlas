@@ -1,0 +1,172 @@
+{
+  "artist_id": "antonio-longo",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "trento",
+      "place_name_in_source": null,
+      "start_year": 1763,
+      "end_year": 1766,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Studied moral theology for three years in Trento before his ordination (24 May 1766).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Longo",
+          "excerpt": "dopo che aveva studiato la morale per tre anni a Trento"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-longo-001",
+      "artist_id": "antonio-longo"
+    },
+    {
+      "place_id": "varena",
+      "place_name_in_source": null,
+      "start_year": 1767,
+      "end_year": 1775,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Living at Varena in the Val di Fiemme without a post (1767); frescoes there (1770).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Longo",
+          "excerpt": "Nel 1767 il Longo viveva a Varena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-longo-002",
+      "artist_id": "antonio-longo"
+    },
+    {
+      "place_id": "moena",
+      "place_name_in_source": null,
+      "start_year": 1776,
+      "end_year": 1778,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Chaplain at Moena, close to the fresco painter Valentino Rovisi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-longo_(Dizionario-Biografico)/",
+          "excerpt": "il trasferimento del L. a Moena, dove tra il 1776 e il 1778 fu cappellano della locale chiesa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-longo-003",
+      "artist_id": "antonio-longo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1780,
+      "end_year": 1798,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Rome in spring 1780 as a chaplain, with a recommendation from the imperial agent; expelled as an Austrian subject by the Roman Republic (1798).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Longo",
+          "excerpt": "Nella primavera del 1780 il Longo coronò il sogno di trasferirsi a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-longo-004",
+      "artist_id": "antonio-longo"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1780,
+      "end_year": 1798,
+      "start_qualifier": "after",
+      "end_qualifier": "before",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "His light duties in Rome let him visit the city and travel as far as Naples.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Longo",
+          "excerpt": "gli permisero di visitare la città e di spingersi fino a Napoli"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-longo-005",
+      "artist_id": "antonio-longo"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1798,
+      "end_year": 1798,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Passed through Venice on his way home (July 1798).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-longo_(Dizionario-Biografico)/",
+          "excerpt": "verso la fine di luglio, passando per Venezia, giunse a Varena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-longo-006",
+      "artist_id": "antonio-longo"
+    },
+    {
+      "place_id": "varena",
+      "place_name_in_source": null,
+      "start_year": 1798,
+      "end_year": 1799,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back at Varena, where he continued to paint (died 1820).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-longo_(Dizionario-Biografico)/",
+          "excerpt": "verso la fine di luglio, passando per Venezia, giunse a Varena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-longo-007",
+      "artist_id": "antonio-longo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

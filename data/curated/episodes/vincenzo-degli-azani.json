@@ -1,0 +1,126 @@
+{
+  "artist_id": "vincenzo-degli-azani",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1519,
+      "end_year": 1520,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Recorded in Palermo in 1519 and 1520.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/vincenzo-degli-azani_(Dizionario-Biografico)/",
+          "excerpt": "È ricordato a Palermo nel 1519, 1520 e dal 1529 al 1557."
+        }
+      ],
+      "notes": "",
+      "episode_id": "vincenzo-degli-azani-001",
+      "artist_id": "vincenzo-degli-azani"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1521,
+      "end_year": 1527,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "A spell in Rome under Raphael's influence, which he left at the Sack of 1527.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vincenzo_degli_Azani",
+          "excerpt": "Vincenzo left the city in 1527 at the time of its pillage and returned to Sicily"
+        }
+      ],
+      "notes": "Start inferred from his Palermo records of 1519-20.",
+      "episode_id": "vincenzo-degli-azani-002",
+      "artist_id": "vincenzo-degli-azani"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1527,
+      "end_year": 1527,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Documented in Naples on his way back to Sicily.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Vincenzo_degli_Azani",
+          "excerpt": "durante il rientro la sua presenza è documentata a Napoli, a Messina e infine a Palermo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vincenzo-degli-azani-003",
+      "artist_id": "vincenzo-degli-azani"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1527,
+      "end_year": 1529,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "A stay in Messina on the way back from Rome (1527-1529), reported by some sources.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/vincenzo-degli-azani_(Dizionario-Biografico)/",
+          "excerpt": "Alcuni parlano di un suo soggiorno messinese al ritorno da Roma (1527-1529)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "vincenzo-degli-azani-004",
+      "artist_id": "vincenzo-degli-azani"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1529,
+      "end_year": 1557,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Palermo from 1529 until his burial on 16 July 1557.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/vincenzo-degli-azani_(Dizionario-Biografico)/",
+          "excerpt": "È ricordato a Palermo nel 1519, 1520 e dal 1529 al 1557."
+        }
+      ],
+      "notes": "",
+      "episode_id": "vincenzo-degli-azani-005",
+      "artist_id": "vincenzo-degli-azani"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

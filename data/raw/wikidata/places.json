@@ -3178,6 +3178,397 @@
         "Italy"
       ],
       "retrieved": "2026-12-04"
+    },
+    "Q102661": {
+      "qid": "Q102661",
+      "label": "Pescia",
+      "lat": 43.90171,
+      "lon": 10.68978,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q14859": {
+      "qid": "Q14859",
+      "label": "Ansbach",
+      "lat": 49.3,
+      "lon": 10.58333,
+      "country": [
+        "Germany"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q171080": {
+      "qid": "Q171080",
+      "label": "Kotor",
+      "lat": 42.42539,
+      "lon": 18.77119,
+      "country": [
+        "Montenegro"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q1780": {
+      "qid": "Q1780",
+      "label": "Bratislava",
+      "lat": 48.1517,
+      "lon": 17.10931,
+      "country": [
+        "Slovakia"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q193190": {
+      "qid": "Q193190",
+      "label": "Famagusta",
+      "lat": 35.11667,
+      "lon": 33.95,
+      "country": [
+        "Cyprus",
+        "Northern Cyprus"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q20494": {
+      "qid": "Q20494",
+      "label": "Norcia",
+      "lat": 42.7926,
+      "lon": 13.09318,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q216903": {
+      "qid": "Q216903",
+      "label": "Castelnuovo di Garfagnana",
+      "lat": 44.12194,
+      "lon": 10.40556,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q219330": {
+      "qid": "Q219330",
+      "label": "Pietrasanta",
+      "lat": 43.94519,
+      "lon": 10.21827,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q241298": {
+      "qid": "Q241298",
+      "label": "Albenga",
+      "lat": 44.04911,
+      "lon": 8.21302,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q269516": {
+      "qid": "Q269516",
+      "label": "Pigna",
+      "lat": 43.93254,
+      "lon": 7.66375,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q269823": {
+      "qid": "Q269823",
+      "label": "Taggia",
+      "lat": 43.84386,
+      "lon": 7.85093,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q2868": {
+      "qid": "Q2868",
+      "label": "Lima",
+      "lat": -12.06,
+      "lon": -77.0375,
+      "country": [
+        "Peru"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q3476": {
+      "qid": "Q3476",
+      "label": "L'Aquila",
+      "lat": 42.35401,
+      "lon": 13.39199,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q3825702": {
+      "qid": "Q3825702",
+      "label": "Juli District",
+      "lat": -16.21347,
+      "lon": -69.45862,
+      "country": [
+        "Peru"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q3856": {
+      "qid": "Q3856",
+      "label": "Nicosia",
+      "lat": 35.1725,
+      "lon": 33.365,
+      "country": [
+        "Cyprus"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q387498": {
+      "qid": "Q387498",
+      "label": "La Brigue",
+      "lat": 44.0625,
+      "lon": 7.61639,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q41329": {
+      "qid": "Q41329",
+      "label": "Linz",
+      "lat": 48.30583,
+      "lon": 14.28639,
+      "country": [
+        "Austria"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q4190": {
+      "qid": "Q4190",
+      "label": "Passau",
+      "lat": 48.57482,
+      "lon": 13.46097,
+      "country": [
+        "Germany"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q437": {
+      "qid": "Q437",
+      "label": "Ljubljana",
+      "lat": 46.05139,
+      "lon": 14.50611,
+      "country": [
+        "Slovenia"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q481544": {
+      "qid": "Q481544",
+      "label": "Alcamo",
+      "lat": 37.96667,
+      "lon": 12.96667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q50079": {
+      "qid": "Q50079",
+      "label": "Celano",
+      "lat": 42.08431,
+      "lon": 13.54775,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q50157": {
+      "qid": "Q50157",
+      "label": "Sulmona",
+      "lat": 42.04803,
+      "lon": 13.9262,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q504215": {
+      "qid": "Q504215",
+      "label": "Ayacucho",
+      "lat": -13.16306,
+      "lon": -74.22444,
+      "country": [
+        "Peru"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q51420": {
+      "qid": "Q51420",
+      "label": "Atri",
+      "lat": 42.58333,
+      "lon": 13.98333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q52063": {
+      "qid": "Q52063",
+      "label": "Anghiari",
+      "lat": 43.54167,
+      "lon": 12.055,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q52169": {
+      "qid": "Q52169",
+      "label": "Nardò",
+      "lat": 40.17972,
+      "lon": 18.03333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q5582862": {
+      "qid": "Q5582862",
+      "label": "Cusco",
+      "lat": -13.51694,
+      "lon": -71.97861,
+      "country": [
+        "Peru"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q60050": {
+      "qid": "Q60050",
+      "label": "Moena",
+      "lat": 46.37683,
+      "lon": 11.65935,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q622": {
+      "qid": "Q622",
+      "label": "Ludwigsburg",
+      "lat": 48.8975,
+      "lon": 9.19194,
+      "country": [
+        "Germany"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q66003": {
+      "qid": "Q66003",
+      "label": "Rueun",
+      "lat": 46.76639,
+      "lon": 9.14972,
+      "country": [
+        "Switzerland"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q835843": {
+      "qid": "Q835843",
+      "label": "Varėna",
+      "lat": 54.21667,
+      "lon": 24.56667,
+      "country": [
+        "Lithuania"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q9573": {
+      "qid": "Q9573",
+      "label": "Pinerolo",
+      "lat": 44.88731,
+      "lon": 7.33195,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q19925016": {
+      "qid": "Q19925016",
+      "label": "Scaria",
+      "lat": 45.98694,
+      "lon": 9.04583,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q22593": {
+      "qid": "Q22593",
+      "label": "Romagnano Sesia",
+      "lat": 45.63333,
+      "lon": 8.38333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q327680": {
+      "qid": "Q327680",
+      "label": "Varena",
+      "lat": 46.30508,
+      "lon": 11.45878,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q406": {
+      "qid": "Q406",
+      "label": "Istanbul",
+      "lat": 41.01,
+      "lon": 28.96028,
+      "country": [
+        "Turkey"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q47624": {
+      "qid": "Q47624",
+      "label": "Lanzo d'Intelvi",
+      "lat": 45.98333,
+      "lon": 9.03333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q50100": {
+      "qid": "Q50100",
+      "label": "Lecce nei Marsi",
+      "lat": 41.93472,
+      "lon": 13.68778,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
+    },
+    "Q73489": {
+      "qid": "Q73489",
+      "label": "Camerino",
+      "lat": 43.13333,
+      "lon": 13.06667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-04"
     }
   },
   "enwiki_to_qid": {
@@ -3447,6 +3838,38 @@
     "Vicoforte": "Q20555",
     "Faenza": "Q52981",
     "Salzburg": "Q34713",
-    "Klagenfurt": "Q41753"
+    "Klagenfurt": "Q41753",
+    "Pinerolo": "Q9573",
+    "Albenga": "Q241298",
+    "Taggia": "Q269823",
+    "Pigna, Liguria": "Q269516",
+    "La Brigue": "Q387498",
+    "Celano": "Q50079",
+    "Sulmona": "Q50157",
+    "Atri, Abruzzo": "Q51420",
+    "L'Aquila": "Q3476",
+    "Nardò": "Q52169",
+    "Norcia": "Q20494",
+    "Pescia": "Q102661",
+    "Anghiari": "Q52063",
+    "Nicosia": "Q3856",
+    "Famagusta": "Q193190",
+    "Castelnuovo di Garfagnana": "Q216903",
+    "Pietrasanta": "Q219330",
+    "Lima": "Q2868",
+    "Cusco": "Q5582862",
+    "Juli, Peru": "Q3825702",
+    "Ayacucho": "Q504215",
+    "Rueun": "Q66003",
+    "Alcamo": "Q481544",
+    "Varena": "Q835843",
+    "Moena": "Q60050",
+    "Ljubljana": "Q437",
+    "Passau": "Q4190",
+    "Linz": "Q41329",
+    "Bratislava": "Q1780",
+    "Ludwigsburg": "Q622",
+    "Ansbach": "Q14859",
+    "Kotor": "Q171080"
   }
 }

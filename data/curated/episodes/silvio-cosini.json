@@ -1,0 +1,303 @@
+{
+  "artist_id": "silvio-cosini",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Death: Milan, 16 December 1545 (Italian Wikipedia, after Vasari); Treccani calls Vasari's report wrong, since he is recorded at Pietrasanta in 1549.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "carrara",
+      "place_name_in_source": null,
+      "start_year": 1521,
+      "end_year": 1521,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "First secure record: present at Carrara.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/silvio-cosini_(Dizionario-Biografico)/",
+          "excerpt": "La prima notizia sicura si riferisce ad una sua presenza a Carrara nel 1521"
+        }
+      ],
+      "notes": "",
+      "episode_id": "silvio-cosini-001",
+      "artist_id": "silvio-cosini"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1522,
+      "end_year": 1527,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Strozzi tomb in Santa Maria Novella (1522-26) and ornaments of the tomb of Lorenzo de' Medici in the New Sacristy (March-December 1524).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Silvio_Cosini",
+          "excerpt": "Tra marzo e dicembre 1524, Cosini qui scolpì i capitelli satirici"
+        }
+      ],
+      "notes": "",
+      "episode_id": "silvio-cosini-002",
+      "artist_id": "silvio-cosini"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1528,
+      "end_year": 1531,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Working for Pisa Cathedral from February 1528 (candelabrum angels, 1528-30); resident in Pisa in May 1530, dividing his time with Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/silvio-cosini_(Dizionario-Biografico)/",
+          "excerpt": "Il 31 maggio 1530, mentre era residente a Pisa"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/silvio-cosini_(Dizionario-Biografico)/",
+          "excerpt": "Già nel febbraio 1528 il C. risulta attivo anche alle dipendenze della primaziale di Pisa"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Silvio_Cosini",
+          "excerpt": "Come attestano i documenti, in questi anni Cosini si divideva tra Firenze e Pisa, dove aveva preso casa almeno dal 1530."
+        }
+      ],
+      "notes": "",
+      "episode_id": "silvio-cosini-003",
+      "artist_id": "silvio-cosini"
+    },
+    {
+      "place_id": "castelnuovo-di-garfagnana",
+      "place_name_in_source": null,
+      "start_year": 1529,
+      "end_year": 1529,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "At Castelnuovo di Garfagnana on 19 or 20 October 1529 to take the death mask of Niccolò Capponi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/silvio-cosini_(Dizionario-Biografico)/",
+          "excerpt": "Il 19 o 20 ott. 1529 il C. era a Castelnuovo di Garfagnana a ritrarre la maschera di Niccolò Capponi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "silvio-cosini-004",
+      "artist_id": "silvio-cosini"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1530,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First Genoese stay: stucco ornaments for Andrea Doria's Villa del Principe.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Silvio_Cosini",
+          "excerpt": "dopo il suo primo soggiorno genovese (1530-1532)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "silvio-cosini-005",
+      "artist_id": "silvio-cosini"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1532,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Briefly back in Florence to assist Giovanni da Udine with the stuccoes of the New Sacristy vault.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Silvio_Cosini",
+          "excerpt": "Cosini dovette rientrare a Firenze per un breve periodo, per coadiuvare Giovanni da Udine"
+        }
+      ],
+      "notes": "",
+      "episode_id": "silvio-cosini-006",
+      "artist_id": "silvio-cosini"
+    },
+    {
+      "place_id": "pietrasanta",
+      "place_name_in_source": null,
+      "start_year": 1532,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Took a house at Pietrasanta with his brother Vincenzo (summer 1532).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Silvio_Cosini",
+          "excerpt": "Nell'estate del 1532, prende casa a Pietrasanta insieme al fratello Vincenzo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "silvio-cosini-007",
+      "artist_id": "silvio-cosini"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1533,
+      "end_year": 1533,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Venice, called by Jacopo Sansovino to carve his tomb (lost).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Silvio_Cosini",
+          "excerpt": "già nel 1533 i due si trovano a Venezia, chiamati da Jacopo Sansovino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "silvio-cosini-008",
+      "artist_id": "silvio-cosini"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1533,
+      "end_year": 1534,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Stuccoes in the Chapel of the Arca at the Santo, Padua, on a monthly salary until mid-June 1534; Pietà for the Monte di Pietà (1534).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/silvio-cosini_(Dizionario-Biografico)/",
+          "excerpt": "Sempre nel 1533 il C. risultava operoso a Padova"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/silvio-cosini_(Dizionario-Biografico)/",
+          "excerpt": "Per tale lavoro gli veniva assegnato un salario mensile di 54 lire, fino alla metà di giugno del 1534."
+        }
+      ],
+      "notes": "",
+      "episode_id": "silvio-cosini-009",
+      "artist_id": "silvio-cosini"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1538,
+      "end_year": 1544,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Second Genoese period: ornaments in San Matteo (1538-40), palace of Antonio Doria (1541-44); in Genoa on 26 April 1542.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/silvio-cosini_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1542 il C. era nuovamente a Genova"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/silvio-cosini_(Dizionario-Biografico)/",
+          "excerpt": "Tra il 1541 e il 1544 era operoso anche nella decorazione del palazzo di Antonio Doria all'Acquasola, sempre a Genova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "silvio-cosini-010",
+      "artist_id": "silvio-cosini"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "uncertain_presence",
+      "duration_type": "unknown",
+      "confidence": "disputed",
+      "description": "Vasari says that from Genoa he set off for France, turned back, stopped in Milan and worked in the cathedral, dying there; Treccani rejects the Milan death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/silvio-cosini_(Dizionario-Biografico)/",
+          "excerpt": "e fermatosi in Milano, lavorò nel duomo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "silvio-cosini-011",
+      "artist_id": "silvio-cosini"
+    },
+    {
+      "place_id": "pietrasanta",
+      "place_name_in_source": null,
+      "start_year": 1549,
+      "end_year": 1549,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Last record: the Pietrasanta tax roll of 1549.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/silvio-cosini_(Dizionario-Biografico)/",
+          "excerpt": "l'ultima notizia dello scultore è infatti nell'estimo di Pietrasanta del 1549"
+        }
+      ],
+      "notes": "",
+      "episode_id": "silvio-cosini-012",
+      "artist_id": "silvio-cosini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

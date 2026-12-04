@@ -1,0 +1,107 @@
+{
+  "artist_id": "bombelli",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Treccani also mentions earlier calls to the courts of Bavaria, Florence, Mantua and Parma, without dates; not mapped. Death: 4 May (Wikipedia) or 7 May 1719 (Treccani).",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1655,
+      "end_year": 1663,
+      "start_qualifier": "before",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Venice before 1660, training by copying Veronese.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sebastiano-bombelli_(Dizionario-Biografico)/",
+          "excerpt": "Prima del 1660 si trasferì a Venezia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bombelli-001",
+      "artist_id": "bombelli"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1663,
+      "end_year": 1665,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "At Guercino's school in Bologna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sebastiano-bombelli_(Dizionario-Biografico)/",
+          "excerpt": "tra il 1663 e il 1665 fu a Bologna, alla scuola del Guercino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bombelli-002",
+      "artist_id": "bombelli"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1665,
+      "end_year": 1719,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Venice around 1665 and lived there for life as a celebrated portraitist (in the painters' guild 1687-1700); died there in May 1719.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sebastiano-bombelli_(Dizionario-Biografico)/",
+          "excerpt": "Rientrato a Venezia verso il 1665, vi dimorò per tutta la vita, salvo qualche viaggio in Italia e all'estero"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Bombelli",
+          "excerpt": "Infirm in the last years of his life, he died in Venice on 4 May 1719."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bombelli-003",
+      "artist_id": "bombelli"
+    },
+    {
+      "place_id": "vienna",
+      "place_name_in_source": null,
+      "start_year": 1685,
+      "end_year": 1685,
+      "start_qualifier": "before",
+      "end_qualifier": "before",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Two journeys to Vienna before 1685 to portray Emperor Leopold's family.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sebastiano-bombelli_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1685 aveva già compiuto due viaggi a Vienna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bombelli-004",
+      "artist_id": "bombelli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

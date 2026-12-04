@@ -25156,6 +25156,1194 @@
       "itwiki": "Margaritone d'Arezzo",
       "source_url": "https://www.wikidata.org/wiki/Q2518566",
       "retrieved": "2026-12-04"
+    },
+    "ottavio-amigoni": {
+      "qid": "Q3357736",
+      "label": "Ottavio Amigoni",
+      "description": "Italian painter (1606-1661)",
+      "aliases": [
+        "Octavius Amigoni",
+        "Ottavo Amigoni"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1606-10-16T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1661-10-28T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q6221"
+      ],
+      "death_places": [
+        "Q6221"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Brescia Sette Angeli dell'Apocalisse Ottavio Amigoni.jpg",
+      "ulan": "500022512",
+      "dbi": "ottavio-amigoni",
+      "treccani": null,
+      "rkd": "1540",
+      "enwiki": "Ottavio Amigoni",
+      "itwiki": "Ottavio Amigoni",
+      "source_url": "https://www.wikidata.org/wiki/Q3357736",
+      "retrieved": "2026-12-04"
+    },
+    "antonio-grano": {
+      "qid": "Q602297",
+      "label": "Antonio Grano",
+      "description": "Italian painter",
+      "aliases": [
+        "Antonino Grano",
+        "Antonino Nino Grano"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1669-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1660-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1718-04-15T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2656"
+      ],
+      "death_places": [
+        "Q2656"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500005181",
+      "dbi": "antonio-grano",
+      "treccani": null,
+      "rkd": "33335",
+      "enwiki": "Antonino Grano",
+      "itwiki": "Antonio Grano",
+      "source_url": "https://www.wikidata.org/wiki/Q602297",
+      "retrieved": "2026-12-04"
+    },
+    "dionisio-lazzari": {
+      "qid": "Q2257644",
+      "label": "Dionisio Lazzari",
+      "description": "Italian artist (1617-1689)",
+      "aliases": [
+        "Dionisio Lazari"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1617-10-17T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1689-08-09T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2634"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500015227",
+      "dbi": "dionisio-lazzari",
+      "treccani": "dionisio-lazzari",
+      "rkd": null,
+      "enwiki": "Dionisio Lazzari",
+      "itwiki": "Dionisio Lazzari",
+      "source_url": "https://www.wikidata.org/wiki/Q2257644",
+      "retrieved": "2026-12-04"
+    },
+    "andrea-carrera": {
+      "qid": "Q493604",
+      "label": "Andrea Carrera",
+      "description": "painter (1590-1677)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1590-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1600-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1677-02-03T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13664"
+      ],
+      "death_places": [
+        "Q13664"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": null,
+      "dbi": "andrea-carrera",
+      "treccani": null,
+      "rkd": "316715",
+      "enwiki": "Andrea Carrera",
+      "itwiki": "Andrea Carrera",
+      "source_url": "https://www.wikidata.org/wiki/Q493604",
+      "retrieved": "2026-12-04"
+    },
+    "tiarini": {
+      "qid": "Q2248508",
+      "label": "Alessandro Tiarini",
+      "description": "Italian painter (1577-1668)",
+      "aliases": [
+        "A. Tiarini",
+        "Alessandro Tiarrini",
+        "Alex. Tiarini",
+        "Alexandre Thiarini",
+        "Alexandre Tiarini",
+        "Allessandro Tiarini",
+        "Jarini Bolognese",
+        "Jarino",
+        "Tarini",
+        "Tearini",
+        "Tearino Bolognese",
+        "Thiarini",
+        "Tiarini",
+        "Tiarini bologneso",
+        "Tiarini da Bologna",
+        "Tiarinj",
+        "Tiarino",
+        "Tiarrini",
+        "a. tiarini"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1577-03-20T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1668-02-08T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1891"
+      ],
+      "death_places": [
+        "Q1891"
+      ],
+      "citizenship": [
+        "Q170174"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Alessandro Tiarini Autorretrato Galleria Savelli Bolonia.jpg",
+      "ulan": "500015327",
+      "dbi": "alessandro-tiarini",
+      "treccani": "alessandro-tiarini",
+      "rkd": "77384",
+      "enwiki": "Alessandro Tiarini",
+      "itwiki": "Alessandro Tiarini",
+      "source_url": "https://www.wikidata.org/wiki/Q2248508",
+      "retrieved": "2026-12-04"
+    },
+    "bombelli": {
+      "qid": "Q963486",
+      "label": "Sebastiano Bombelli",
+      "description": "Italian painter (1635-1719)",
+      "aliases": [
+        "Bombeli",
+        "Bombella",
+        "Bombelli",
+        "Sebastiano Bombel",
+        "seb. bombelli"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1635-10-00T00:00:00Z",
+          "precision": 10,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1719-05-07T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2790"
+      ],
+      "death_places": [
+        "Q641"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Teutsche Academie - Sebastiano Bombelli - 0515 (cropped).jpg",
+      "ulan": "500005634",
+      "dbi": "sebastiano-bombelli",
+      "treccani": "sebastiano-bombelli",
+      "rkd": "10210",
+      "enwiki": "Sebastiano Bombelli",
+      "itwiki": "Sebastiano Bombelli",
+      "source_url": "https://www.wikidata.org/wiki/Q963486",
+      "retrieved": "2026-12-04"
+    },
+    "cecco-bravo": {
+      "qid": "Q2313382",
+      "label": "Cecco Bravo",
+      "description": "Italian painter (1601-1661)",
+      "aliases": [
+        "Ceco Bravo",
+        "Fr. Montelatrici",
+        "Francesco Montelatici",
+        "Francesco Montilatici",
+        "Francesco Montlatici",
+        "Il Cecco Bravo",
+        "Montelatto",
+        "detto Cecco Bravo Francesco Montelatici"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1601-11-15T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1661-12-11T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q1735"
+      ],
+      "citizenship": [
+        "Q142"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500018818",
+      "dbi": "montelatici-francesco-detto-cecco-bravo",
+      "treccani": null,
+      "rkd": "57393",
+      "enwiki": "Cecco Bravo",
+      "itwiki": "Cecco Bravo",
+      "source_url": "https://www.wikidata.org/wiki/Q2313382",
+      "retrieved": "2026-12-04"
+    },
+    "antonio-longo": {
+      "qid": "Q18352661",
+      "label": "Antonio Longo",
+      "description": "Italian painter (1742-1820)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1742-04-14T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1820-05-26T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q327680"
+      ],
+      "death_places": [
+        "Q327680"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": null,
+      "dbi": "antonio-longo",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Antonio Longo (painter)",
+      "itwiki": "Antonio Longo",
+      "source_url": "https://www.wikidata.org/wiki/Q18352661",
+      "retrieved": "2026-12-04"
+    },
+    "carlone": {
+      "qid": "Q1041995",
+      "label": "Carlo Carlone",
+      "description": "painter",
+      "aliases": [
+        "Carlo Carlone",
+        "Carlo Carloni",
+        "Carlo Innocenz Carlone",
+        "Carlo Innocenzo Carlone",
+        "Carlo Innocenzo Carloni",
+        "Carlo Innozenz Carlone",
+        "Carlo Innozenz Carloni",
+        "Carlone",
+        "Carlunio",
+        "Innocenzo Carlone",
+        "carlo carlone"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1686-11-00T00:00:00Z",
+          "precision": 10,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1775-05-17T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q19925016"
+      ],
+      "death_places": [
+        "Q47624",
+        "Q1741"
+      ],
+      "citizenship": [
+        "Q153529"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500018857",
+      "dbi": "carlo-innocenzo-carloni",
+      "treccani": null,
+      "rkd": "15417",
+      "enwiki": "Carlo Carlone",
+      "itwiki": "Carlo Innocenzo Carloni",
+      "source_url": "https://www.wikidata.org/wiki/Q1041995",
+      "retrieved": "2026-12-04"
+    },
+    "sanfelice": {
+      "qid": "Q3068734",
+      "label": "Ferdinando Sanfelice",
+      "description": "Italian late Baroque architect and painter (1675-1748)",
+      "aliases": [
+        "Ferdinandus Sanfelicius",
+        "Sanfelice"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1675-02-18T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1748-04-01T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1748-04-02T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2634"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Ferdinando Sanfelice.jpg",
+      "ulan": "500023373",
+      "dbi": "ferdinando-sanfelice",
+      "treccani": "ferdinando-sanfelice",
+      "rkd": "69624",
+      "enwiki": "Ferdinando Sanfelice",
+      "itwiki": "Ferdinando Sanfelice",
+      "source_url": "https://www.wikidata.org/wiki/Q3068734",
+      "retrieved": "2026-12-04"
+    },
+    "marabitti": {
+      "qid": "Q470547",
+      "label": "Ignazio Marabitti",
+      "description": "Italian artist (1719-1797)",
+      "aliases": [
+        "Francesco Ignazio Marabitti",
+        "Ignazio marabitti"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1719-01-06T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1797-01-10T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2656"
+      ],
+      "death_places": [
+        "Q2656"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Palermo 15 07 2018 12.jpg",
+      "ulan": "500027489",
+      "dbi": "francesco-ignazio-marabitti",
+      "treccani": "ignazio-marabitti",
+      "rkd": "343637",
+      "enwiki": "Ignazio Marabitti",
+      "itwiki": "Ignazio Marabitti",
+      "source_url": "https://www.wikidata.org/wiki/Q470547",
+      "retrieved": "2026-12-04"
+    },
+    "cybei": {
+      "qid": "Q1525733",
+      "label": "Giovanni Antonio Cybei",
+      "description": "Italian sculptor (1706-1784)",
+      "aliases": [
+        "Giovanni Antonio Cibei"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1706-02-03T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1784-09-07T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13372"
+      ],
+      "death_places": [
+        "Q13372"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Cybei Cattedrale Savona.jpg",
+      "ulan": "500105792",
+      "dbi": "giovanni-antonio-cybei",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Giovanni Antonio Cybei",
+      "itwiki": "Giovanni Antonio Cybei",
+      "source_url": "https://www.wikidata.org/wiki/Q1525733",
+      "retrieved": "2026-12-04"
+    },
+    "lodoli": {
+      "qid": "Q601642",
+      "label": "Carlo Lodoli",
+      "description": "Italian architect (1690-1761)",
+      "aliases": [
+        "Carlo Cristoforo Ignazio Antonio Lodoli",
+        "Cristoforo Ignazio Antonio Lodoli"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1690-11-28T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1761-10-27T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q641"
+      ],
+      "death_places": [
+        "Q617"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Carlo Lodoli by Alessandro Longhi.jpg",
+      "ulan": "500092405",
+      "dbi": "carlo-lodoli",
+      "treccani": "carlo-lodoli",
+      "rkd": null,
+      "enwiki": "Carlo Lodoli",
+      "itwiki": "Carlo Lodoli",
+      "source_url": "https://www.wikidata.org/wiki/Q601642",
+      "retrieved": "2026-12-04"
+    },
+    "prospero-spani": {
+      "qid": "Q7250912",
+      "label": "Prospero Spani",
+      "description": "Italian sculptor (1516-1584)",
+      "aliases": [
+        "Prospero Clementi",
+        "Prospero Sogari"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1516-02-16T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1584-05-25T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13360"
+      ],
+      "death_places": [
+        "Q13360"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500023231",
+      "dbi": "sogari-prospero-detto-il-clemente",
+      "treccani": "sogari-prospero-detto-il-clemente",
+      "rkd": "74117",
+      "enwiki": "Prospero Spani",
+      "itwiki": "Prospero Sogari",
+      "source_url": "https://www.wikidata.org/wiki/Q7250912",
+      "retrieved": "2026-12-04"
+    },
+    "cerano": {
+      "qid": "Q1525857",
+      "label": "Giovanni Battista Crespi",
+      "description": "painter, sculptor and architect (1573–1632)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1573-12-23T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1557-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1632-10-23T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q22593"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500115415",
+      "dbi": "crespi-giovanni-battista-detto-il-cerano",
+      "treccani": "crespi-giovanni-battista-detto-il-cerano",
+      "rkd": "19080",
+      "enwiki": "Giovanni Battista Crespi",
+      "itwiki": "Il Cerano",
+      "source_url": "https://www.wikidata.org/wiki/Q1525857",
+      "retrieved": "2026-12-04"
+    },
+    "girolamo-maggi": {
+      "qid": "Q5564769",
+      "label": "Girolamo Maggi",
+      "description": "Italian scholar and scientist",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1523-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1572-05-27T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q52063"
+      ],
+      "death_places": [
+        "Q406"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": null,
+      "dbi": "girolamo-maggi",
+      "treccani": "girolamo-magi",
+      "rkd": null,
+      "enwiki": "Girolamo Maggi",
+      "itwiki": "Girolamo Maggi",
+      "source_url": "https://www.wikidata.org/wiki/Q5564769",
+      "retrieved": "2026-12-04"
+    },
+    "bitti": {
+      "qid": "Q8246824",
+      "label": "Bernardo Bitti",
+      "description": "Italian painter and sculptor (1548-1610)",
+      "aliases": [
+        "Aloiso Bernardo Giovanni Democrito Bitta",
+        "Democrito Bernardo Bitti"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1548-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1610-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q73489"
+      ],
+      "death_places": [
+        "Q2868"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500079493",
+      "dbi": "bernardo-bitti",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Bernardo Bitti",
+      "itwiki": "Bernardo Bitti",
+      "source_url": "https://www.wikidata.org/wiki/Q8246824",
+      "retrieved": "2026-12-04"
+    },
+    "pompeo-leoni": {
+      "qid": "Q1858775",
+      "label": "Pompeo Leoni",
+      "description": "Italian sculptor",
+      "aliases": [
+        "Pompeo Lioni",
+        "Pompeyo Leoni"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1533-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1530-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1608-10-09T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q490"
+      ],
+      "death_places": [
+        "Q2807"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "El Greco - Portrait of a Sculptor - WGA10449.jpg",
+      "ulan": "500037449",
+      "dbi": "pompeo-leoni",
+      "treccani": "pompeo-leoni",
+      "rkd": "129580",
+      "enwiki": "Pompeo Leoni",
+      "itwiki": "Pompeo Leoni",
+      "source_url": "https://www.wikidata.org/wiki/Q1858775",
+      "retrieved": "2026-12-04"
+    },
+    "ghetti": {
+      "qid": "Q3635376",
+      "label": "Bartolomeo Ghetti",
+      "description": "Italian painter",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1501-00-00T00:00:00Z",
+          "precision": 7,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1536-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [],
+      "death_places": [],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": null,
+      "dbi": null,
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Bartolomeo Ghetti (painter)",
+      "itwiki": "Bartolomeo Ghetti",
+      "source_url": "https://www.wikidata.org/wiki/Q3635376",
+      "retrieved": "2026-12-04"
+    },
+    "silvio-cosini": {
+      "qid": "Q3960853",
+      "label": "Silvio Cosini",
+      "description": "sculptor (1495–1549)",
+      "aliases": [
+        "Silvio Ceparelli",
+        "Silvio Chogini",
+        "Silvio Chusini",
+        "Silvio Cipparelli",
+        "Silvio Qugini",
+        "Silvio da Fiesole",
+        "Silvio da Fiesole Chusini",
+        "Silvio da Fiesole Cosini",
+        "Silvio di fu Giovanni di Neri de' Ceparelli",
+        "Silvio di fu Giovanni di Neri de' Ceparelli Chusini",
+        "Silvio di fu Giovanni di Neri de' Ceparelli Cosini"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1495-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1549-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q82670"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500028818",
+      "dbi": "silvio-cosini",
+      "treccani": null,
+      "rkd": "429965",
+      "enwiki": "Silvio Cosini",
+      "itwiki": "Silvio Cosini",
+      "source_url": "https://www.wikidata.org/wiki/Q3960853",
+      "retrieved": "2026-12-04"
+    },
+    "vincenzo-degli-azani": {
+      "qid": "Q1617909",
+      "label": "Vincenzo degli Azani",
+      "description": "Italian Renaissance painter (d. 1557)",
+      "aliases": [
+        "Aimola",
+        "Degli Azani",
+        "II Romano",
+        "Il Romano",
+        "Romano II",
+        "Vinc.o Rom.o",
+        "Vincenzo Aniemolo",
+        "Vincenzo Da Pavia",
+        "Vincenzo Degli Azani",
+        "Vincenzo Degli Azani Da Pavia",
+        "Vincenzo Romano",
+        "Vincenzo da Pavia",
+        "Vincenzo degli Azani da Pavia",
+        "Vincenzo lo Romano",
+        "Vingenzo lo romano",
+        "lo romano"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1486-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1557-07-16T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q6259"
+      ],
+      "death_places": [
+        "Q2656"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500023427",
+      "dbi": "vincenzo-degli-azani",
+      "treccani": null,
+      "rkd": "3125",
+      "enwiki": "Vincenzo degli Azani",
+      "itwiki": "Vincenzo degli Azani",
+      "source_url": "https://www.wikidata.org/wiki/Q1617909",
+      "retrieved": "2026-12-04"
+    },
+    "canavesio": {
+      "qid": "Q3107123",
+      "label": "Giovanni Canavesio",
+      "description": "Italian painter (1450-1500)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1450-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1500-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q9573"
+      ],
+      "death_places": [],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Giovanni canavesio, polittico di san domenico tra i padri della chiesa, 1472 ca. 01.jpg",
+      "ulan": "500004852",
+      "dbi": "giovanni-canavesio",
+      "treccani": "giovanni-canavesio",
+      "rkd": "15083",
+      "enwiki": "Giovanni Canavesio",
+      "itwiki": "Giovanni Canavesio",
+      "source_url": "https://www.wikidata.org/wiki/Q3107123",
+      "retrieved": "2026-12-04"
+    },
+    "andrea-de-litio": {
+      "qid": "Q2846428",
+      "label": "Andrea de Litio",
+      "description": "15th century Italian painter (c.1420-c.1495)",
+      "aliases": [
+        "Andrea De Lisio",
+        "Andrea De Litio",
+        "Andrea Delicio",
+        "Andrea Delisio",
+        "Andrea Delitio",
+        "Andrea Delitio The Younger",
+        "Andrea de Lecce",
+        "Andrea, the younger Delitio",
+        "Andrea,The Younger Delitio",
+        "Andreas De Litio",
+        "Andreas de Litio"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1420-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1495-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q50100"
+      ],
+      "death_places": [
+        "Q51420"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "De Litio Commiato di Maria.jpg",
+      "ulan": "500027233",
+      "dbi": "andrea-delitio",
+      "treccani": "andrea-delitio",
+      "rkd": "21760",
+      "enwiki": "Andrea de Litio",
+      "itwiki": "Andrea De Litio",
+      "source_url": "https://www.wikidata.org/wiki/Q2846428",
+      "retrieved": "2026-12-04"
+    },
+    "giovanni-bartoli": {
+      "qid": "Q5563690",
+      "label": "Giovanni Bartoli",
+      "description": "Italian sculptor and jewelmaker",
+      "aliases": [
+        "Giovanni di Bartolo"
+      ],
+      "birth_dates": [],
+      "death_dates": [
+        {
+          "value": "+1404-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2751"
+      ],
+      "death_places": [],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": null,
+      "dbi": "giovanni-di-bartolo-da-siena",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Giovanni Bartoli",
+      "itwiki": "Giovanni di Bartolo",
+      "source_url": "https://www.wikidata.org/wiki/Q5563690",
+      "retrieved": "2026-12-04"
+    },
+    "gerini": {
+      "qid": "Q1077403",
+      "label": "Niccolò di Pietro Gerini",
+      "description": "Italian painter (1368–1415)",
+      "aliases": [
+        "Gerini",
+        "Niccolo Di Pietro Gerini",
+        "Niccolo Gerini",
+        "Niccolo di Pietro Gerini",
+        "Niccolò Di Pietro Gerini",
+        "Niccolò Gerini",
+        "Nicolo di Pietro Gerini",
+        "Nicolò di Pietro Gerini"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1368-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1415-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Niccolò di Pietro Gerini - The Trinity - Google Art Project.jpg",
+      "ulan": "500021490",
+      "dbi": "niccolo-di-pietro-gerini",
+      "treccani": "niccolo-di-pietro-gerini",
+      "rkd": "31070",
+      "enwiki": "Niccolò di Pietro Gerini",
+      "itwiki": "Niccolò di Pietro Gerini",
+      "source_url": "https://www.wikidata.org/wiki/Q1077403",
+      "retrieved": "2026-12-04"
     }
   }
 }

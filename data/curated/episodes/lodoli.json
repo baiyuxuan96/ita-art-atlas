@@ -1,0 +1,153 @@
+{
+  "artist_id": "lodoli",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "kotor",
+      "place_name_in_source": null,
+      "start_year": 1706,
+      "end_year": 1709,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Ran away to Cattaro (Kotor) and entered the Observant Franciscan convent.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-lodoli_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1706 si recò clandestinamente (il padre non approvava la sua scelta) a Cattaro, dove entrò nel convento dei francescani osservanti."
+        }
+      ],
+      "notes": "",
+      "episode_id": "lodoli-001",
+      "artist_id": "lodoli"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1709,
+      "end_year": 1713,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Transferred to the Aracoeli in Rome, where he lived three years and became passionate about architecture.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Lodoli",
+          "excerpt": "In 1709 he was transferred to the monastery of Santa Maria in Ara Coeli in Rome"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-lodoli_(Dizionario-Biografico)/",
+          "excerpt": "A Roma, dove visse tre anni"
+        }
+      ],
+      "notes": "Treccani: about 1710.",
+      "episode_id": "lodoli-002",
+      "artist_id": "lodoli"
+    },
+    {
+      "place_id": "forli",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Several years in the Franciscan convent of Forlì (undated; before his Verona years).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Carlo_Lodoli",
+          "excerpt": "diversi anni di permanenza nei conventi di Forlì e Verona"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lodoli-003",
+      "artist_id": "lodoli"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1715,
+      "end_year": 1720,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Taught science to Veronese noblemen and philosophy to the novices of San Bernardino.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Lodoli",
+          "excerpt": "From 1715 to 1720 he lived in Verona"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lodoli-004",
+      "artist_id": "lodoli"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1720,
+      "end_year": 1761,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Teacher of theology in Venice and the centre of the 'new architecture' circle; commissioner of the Holy Land hospice (1739-51).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Lodoli",
+          "excerpt": "In 1720 Lodoli was transferred to Venice to teach theology"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lodoli-005",
+      "artist_id": "lodoli"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1761,
+      "end_year": 1761,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "well_documented",
+      "description": "Died in Padua, where he had gone for treatment, on 27 October 1761.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-lodoli_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Padova, dove si era recato per curarsi, il 27 ott. 1761"
+        }
+      ],
+      "notes": "",
+      "episode_id": "lodoli-006",
+      "artist_id": "lodoli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

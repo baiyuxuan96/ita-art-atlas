@@ -1,0 +1,88 @@
+{
+  "artist_id": "cecco-bravo",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1625,
+      "end_year": 1660,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Florentine career: altarpiece commission 1625, own workshop at Porta Rossa from 1629, Casa Buonarroti (1636), Palazzo Pitti, academician 1637-1659.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/montelatici-francesco-detto-cecco-bravo_(Dizionario-Biografico)/",
+          "excerpt": "Dal 1629 risulta altresì titolare di una bottega presso Porta Rossa"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cecco_Bravo",
+          "excerpt": "On 14 February 1625, Archdeacon Pietro Niccolini, who would become Archbishop of Florence in 1632, commissioned him an altarpiece for the church of San Simeone."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cecco-bravo-001",
+      "artist_id": "cecco-bravo"
+    },
+    {
+      "place_id": "pistoia",
+      "place_name_in_source": null,
+      "start_year": 1633,
+      "end_year": 1633,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Six lunettes of the life of Blessed Bonaventura Bonaccorsi, Santissima Annunziata, Pistoia.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cecco_Bravo",
+          "excerpt": "In 1633, Bravo decorated the church of Santissima Annunziata in Pistoia with six lunettes"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cecco-bravo-002",
+      "artist_id": "cecco-bravo"
+    },
+    {
+      "place_id": "innsbruck",
+      "place_name_in_source": null,
+      "start_year": 1660,
+      "end_year": 1661,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Court painter to Archduke Ferdinand Charles and Anna de' Medici; moved to Innsbruck on 1 June 1660 and died there in December 1661.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/montelatici-francesco-detto-cecco-bravo_(Dizionario-Biografico)/",
+          "excerpt": "Il 1° giugno 1660 Montelatici si trasferì a Innsbruck presso la corte dell'arciduca Ferdinando Carlo d'Austria"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cecco_Bravo",
+          "excerpt": "Bravo died in Innsbruck on 11 December 1661, aged 60."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cecco-bravo-003",
+      "artist_id": "cecco-bravo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

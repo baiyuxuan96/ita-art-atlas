@@ -1,0 +1,130 @@
+{
+  "artist_id": "antonio-grano",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1678,
+      "end_year": 1678,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Restored Pietro Novelli's frescoes of the Virtues in the Gesù at Casa Professa, Palermo (July 1678).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Grano",
+          "excerpt": "La prima documentazione della sua attività risale al luglio del 1678"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-grano-001",
+      "artist_id": "antonio-grano"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1679,
+      "end_year": 1681,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Absent from Palermo records until 1681, probably on a first journey to Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Grano",
+          "excerpt": "ciò probabilmente in concomitanza con un primo viaggio che il Grano intraprese per Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-grano-002",
+      "artist_id": "antonio-grano"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1681,
+      "end_year": 1718,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painter and engraver in Palermo (telone for the cathedral 1682, Noviziato frescoes 1687, Pietà 1708-12); died there on 15 April 1718.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-grano_(Dizionario-Biografico)/",
+          "excerpt": "Ritornato in Sicilia, il 31 luglio 1682 stipulò con il procuratore"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-grano_(Dizionario-Biografico)/",
+          "excerpt": "Il G. morì a Palermo il 15 apr. 1718"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-grano-003",
+      "artist_id": "antonio-grano"
+    },
+    {
+      "place_id": "monreale",
+      "place_name_in_source": null,
+      "start_year": 1692,
+      "end_year": 1692,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes in the Crucifix chapel of Monreale Cathedral (lost).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-grano_(Dizionario-Biografico)/",
+          "excerpt": "nella cattedrale di Monreale affrescò nella cappella del Crocifisso la Battaglia degli angeli contro Lucifero"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-grano-004",
+      "artist_id": "antonio-grano"
+    },
+    {
+      "place_id": "alcamo",
+      "place_name_in_source": null,
+      "start_year": 1708,
+      "end_year": 1710,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes of Paradise in the church of Santi Paolo e Bartolomeo, Alcamo.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Grano",
+          "excerpt": "Alcamo 1708 - 1710, Paradiso, affreschi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-grano-005",
+      "artist_id": "antonio-grano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

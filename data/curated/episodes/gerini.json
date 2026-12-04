@@ -1,0 +1,111 @@
+{
+  "artist_id": "gerini",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1366,
+      "end_year": 1414,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Florentine painter: with Jacopo di Cione from 1366, in the Medici e Speziali guild 1368, Bigallo façade 1386, Orsanmichele 1408-09; died in Florence before February 1416.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Niccolò_di_Pietro_Gerini",
+          "excerpt": "In 1368, Niccolò Dipintore is identified as a member of the Arte dei Medici e Speziali Guild"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Niccolò_di_Pietro_Gerini",
+          "excerpt": "Gerini is recorded as collaborating with Jacopo di Cione on frescoes for the Guild hall of the Judges and Notaries in Florence in 1366."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/niccolo-di-pietro-gerini_(Dizionario-Biografico)/",
+          "excerpt": "Il G. morì prima del febbraio del 1416"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gerini-001",
+      "artist_id": "gerini"
+    },
+    {
+      "place_id": "volterra",
+      "place_name_in_source": null,
+      "start_year": 1383,
+      "end_year": 1383,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Fresco of the Annunciation in the Palazzo dei Priori, Volterra, with Jacopo di Cione.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/niccolo-di-pietro-gerini_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1383 \"magister Nicolaus\" è documentato insieme con \"magister Iacobus de Florentia\" nel palazzo dei Priori di Volterra"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gerini-002",
+      "artist_id": "gerini"
+    },
+    {
+      "place_id": "prato",
+      "place_name_in_source": null,
+      "start_year": 1391,
+      "end_year": 1392,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes in Palazzo Datini and the chapter house of San Francesco, Prato (1390-95 per Italian Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Niccolò_di_Pietro_Gerini",
+          "excerpt": "Between 1391 and 1392 he worked in Prato where he frescoed Palazzo Datini"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gerini-003",
+      "artist_id": "gerini"
+    },
+    {
+      "place_id": "prato",
+      "place_name_in_source": null,
+      "start_year": 1411,
+      "end_year": 1411,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in Prato with his son Bindo to fresco the façade of Palazzo Datini (lost).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/niccolo-di-pietro-gerini_(Dizionario-Biografico)/",
+          "excerpt": "essi tornarono a lavorare a Prato, per realizzare gli affreschi, perduti, sulla facciata di palazzo Datini"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gerini-004",
+      "artist_id": "gerini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

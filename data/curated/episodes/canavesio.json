@@ -1,0 +1,143 @@
+{
+  "artist_id": "canavesio",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "An itinerant painter-priest in western Liguria and the County of Nice after 1472.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pinerolo",
+      "place_name_in_source": null,
+      "start_year": 1450,
+      "end_year": 1450,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Recorded as a master painter in Pinerolo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Canavesio",
+          "excerpt": "The earliest document about Canavesio dates to 1450, when he was recorded as a \"master artist\" in the Piedmontese town of Pinerolo."
+        }
+      ],
+      "notes": "",
+      "episode_id": "canavesio-001",
+      "artist_id": "canavesio"
+    },
+    {
+      "place_id": "albenga",
+      "place_name_in_source": null,
+      "start_year": 1472,
+      "end_year": 1477,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Albenga with his brother Giacomo (10 November 1472); heraldic fresco on the façade of the bishop's palace (1477). By now a priest.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-canavesio_(Dizionario-Biografico)/",
+          "excerpt": "Il suo soggiorno ad Albenga dovette protrarsi a lungo"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Canavesio",
+          "excerpt": "1477, he did a heraldic painting on the facade of Palazzo Vescovile."
+        }
+      ],
+      "notes": "",
+      "episode_id": "canavesio-002",
+      "artist_id": "canavesio"
+    },
+    {
+      "place_id": "taggia",
+      "place_name_in_source": null,
+      "start_year": 1482,
+      "end_year": 1482,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Crucifixion in the chapter house of the Dominican convent, Taggia (April 1482).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Canavesio",
+          "excerpt": "1482 April, he painted a Crucifixion in the chapter house of Dominican convent in Taggia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "canavesio-003",
+      "artist_id": "canavesio"
+    },
+    {
+      "place_id": "pigna",
+      "place_name_in_source": null,
+      "start_year": 1482,
+      "end_year": 1482,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Passion cycle in fresco at San Bernardo, Pigna (October 1482).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Canavesio",
+          "excerpt": "1482 October, he finished his first surviving Passion cycle in fresco at San Bernardo in Pigna."
+        }
+      ],
+      "notes": "",
+      "episode_id": "canavesio-004",
+      "artist_id": "canavesio"
+    },
+    {
+      "place_id": "la-brigue",
+      "place_name_in_source": null,
+      "start_year": 1491,
+      "end_year": 1492,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Altarpiece (March 1491) and fresco decoration (completed 12 October 1492) of Notre-Dame des Fontaines, La Brigue.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Canavesio",
+          "excerpt": "1492 October 12, he did several paintings for this pilgrimage chapel and finished its decoration."
+        }
+      ],
+      "notes": "",
+      "episode_id": "canavesio-005",
+      "artist_id": "canavesio"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "pigna",
+      "year": 1500,
+      "kind": "artwork",
+      "description": "St Michael polyptych for the parish church of Pigna.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Canavesio",
+          "excerpt": "1500 January, he finished the polyptych dedicated to St.Michael in the parish church of Pigna."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

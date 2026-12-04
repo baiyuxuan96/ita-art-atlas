@@ -1,0 +1,61 @@
+{
+  "artist_id": "marabitti",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "Works for Catania, Syracuse, Monreale and Trapani were made in his Palermo workshop.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1740,
+      "end_year": 1745,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Rome from 1740-41, aged twenty, with Filippo Della Valle, until about 1745.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-ignazio-marabitti_(Dizionario-Biografico)/",
+          "excerpt": "a Roma, dove giunse appena ventenne, tra il 1740 e il 1741, e dove si trattenne fino al 1745 circa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "marabitti-001",
+      "artist_id": "marabitti"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1745,
+      "end_year": 1797,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Leading sculptor in Palermo (Fontana del Genio in Villa Giulia, 1778); died there on 10 January 1797.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-ignazio-marabitti_(Dizionario-Biografico)/",
+          "excerpt": "Il M. morì a Palermo il 10 genn. 1797."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Ignazio_Marabitti",
+          "excerpt": "Nel 1778 realizzò la Fontana di Villa Giulia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "marabitti-002",
+      "artist_id": "marabitti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

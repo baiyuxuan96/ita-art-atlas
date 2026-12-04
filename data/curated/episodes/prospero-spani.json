@@ -1,0 +1,166 @@
+{
+  "artist_id": "prospero-spani",
+  "curated": "2026-12-04",
+  "last_modified": "2026-12-04",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "reggio-emilia",
+      "place_name_in_source": null,
+      "start_year": 1544,
+      "end_year": 1584,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Sculptor in his native Reggio: cathedral façade from 1544 to his death, many tombs and statues; died there on 25 May 1584.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Prospero_Sogari",
+          "excerpt": "A partire dal 1544, ma a fasi alterne, e fino alla sua morte, Prospero Clemente si occupò del progetto della facciata"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sogari-prospero-detto-il-clemente_(Dizionario-Biografico)/",
+          "excerpt": "L'artista morì a Reggio il 25 maggio 1584"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-spani-001",
+      "artist_id": "prospero-spani"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1546,
+      "end_year": 1546,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Parma with his uncle to install the Prati monument in the cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Prospero_Sogari",
+          "excerpt": "Sicuramente intorno al 1546, Prospero si trovava a Parma con lo zio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-spani-002",
+      "artist_id": "prospero-spani"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1550,
+      "end_year": 1550,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Went to Rome to perfect his art and saw Michelangelo's works.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Prospero_Sogari",
+          "excerpt": "nel 1550 quando decise di andare a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-spani-003",
+      "artist_id": "prospero-spani"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1567,
+      "end_year": 1567,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Sent by the Reggio community to Ferrara, Padua and Venice to find a gift for Duke Alfonso II.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sogari-prospero-detto-il-clemente_(Dizionario-Biografico)/",
+          "excerpt": "l'artista fu inviato, già alla fine del 1567, a Ferrara, Padova e Venezia alla ricerca di un dono per il duca"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-spani-004",
+      "artist_id": "prospero-spani"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1567,
+      "end_year": 1567,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Same journey: Padua.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sogari-prospero-detto-il-clemente_(Dizionario-Biografico)/",
+          "excerpt": "l'artista fu inviato, già alla fine del 1567, a Ferrara, Padova e Venezia alla ricerca di un dono per il duca"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-spani-005",
+      "artist_id": "prospero-spani"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1567,
+      "end_year": 1567,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Same journey: Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sogari-prospero-detto-il-clemente_(Dizionario-Biografico)/",
+          "excerpt": "l'artista fu inviato, già alla fine del 1567, a Ferrara, Padova e Venezia alla ricerca di un dono per il duca"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-spani-006",
+      "artist_id": "prospero-spani"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "mantua",
+      "year": 1549,
+      "kind": "commission",
+      "description": "Tomb of Bishop Andreasi in Mantua (contract 17 April 1549).",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sogari-prospero-detto-il-clemente_(Dizionario-Biografico)/",
+          "excerpt": "Il 17 aprile 1549 Sogari sottoscrisse una convenzione con gli eredi del vescovo Andreasi"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}
