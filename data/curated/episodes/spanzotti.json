@@ -1,0 +1,215 @@
+{
+  "artist_id": "spanzotti",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Altarpieces and frescoes for Rivarolo Canavese, Ivrea and Turin Cathedral are works, not dated stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "casale-monferrato",
+      "place_name_in_source": null,
+      "start_year": 1470,
+      "end_year": 1481,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Grew up and trained in Casale, where his painter father settled by August 1470; still documented there in 1480.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Martino_Spanzotti",
+          "excerpt": "Nel 1480 è ancora documentato a Casale"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/spanzotti-giovanni-martino-detto-giovanni-martino-de-campanigo_(Dizionario-Biografico)/",
+          "excerpt": "Pietro è attestato a Casale Monferrato, appena diventata capitale del marchesato paleologo, a partire dall’agosto 1470"
+        }
+      ],
+      "notes": "",
+      "episode_id": "spanzotti-001",
+      "artist_id": "spanzotti"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1475,
+      "end_year": 1475,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "A direct contact with Francesco del Cossa's school in Bologna in the mid-1470s is thought probable.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Martino_Spanzotti",
+          "excerpt": "Probabile sembra, verso la metà degli anni settanta, un suo contatto diretto in Bologna con la scuola di Francesco del Cossa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "spanzotti-002",
+      "artist_id": "spanzotti"
+    },
+    {
+      "place_id": "vercelli",
+      "place_name_in_source": null,
+      "start_year": 1481,
+      "end_year": 1498,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Master with a workshop in Vercelli (first recorded 5 November 1481; house with shop rented 1491).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Martino_Spanzotti",
+          "excerpt": "Viene documentato a Vercelli tra il 1481 ed il 1498"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/spanzotti-giovanni-martino-detto-giovanni-martino-de-campanigo_(Dizionario-Biografico)/",
+          "excerpt": "il 5 novembre 1481 egli compare per la prima volta a Vercelli"
+        }
+      ],
+      "notes": "",
+      "episode_id": "spanzotti-003",
+      "artist_id": "spanzotti"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1488,
+      "end_year": 1488,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Must have stayed in Milan at least twice, the last time towards the end of the 1480s, to keep up with Lombard painting.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Martino_Spanzotti",
+          "excerpt": "A Milano dovette soggiornare almeno in due riprese (l'ultima delle quali verso la fine degli anni ottanta)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "spanzotti-004",
+      "artist_id": "spanzotti"
+    },
+    {
+      "place_id": "casale-monferrato",
+      "place_name_in_source": null,
+      "start_year": 1489,
+      "end_year": 1501,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Resident and citizen of Casale (1489, January 1498, July 1500; oratory of the Compagnia degli Angeli 1501).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/spanzotti-giovanni-martino-detto-giovanni-martino-de-campanigo_(Dizionario-Biografico)/",
+          "excerpt": "un atto del 18 agosto 1489 specifica che Giovanni Martino risiedeva a Casale"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/spanzotti-giovanni-martino-detto-giovanni-martino-de-campanigo_(Dizionario-Biografico)/",
+          "excerpt": "Il 29 luglio 1500 un documento lo dà comunque residente a Casale"
+        }
+      ],
+      "notes": "",
+      "episode_id": "spanzotti-005",
+      "artist_id": "spanzotti"
+    },
+    {
+      "place_id": "chivasso",
+      "place_name_in_source": null,
+      "start_year": 1502,
+      "end_year": 1513,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Chivasso from August 1502 (frescoes on the town gates); wrote from there to the Duke of Savoy in 1507.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/spanzotti-giovanni-martino-detto-giovanni-martino-de-campanigo_(Dizionario-Biografico)/",
+          "excerpt": "il 5 di agosto però Spanzotti era a Chivasso"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Martino_Spanzotti",
+          "excerpt": "A Chivasso operò sino al 1513 quando prese la cittadinanza a Torino come pittore alla corte dei Savoia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "spanzotti-006",
+      "artist_id": "spanzotti"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1514,
+      "end_year": 1524,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Turin as painter to the Savoy court (citizenship 1513; present 1520; payment 1524).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/spanzotti-giovanni-martino-detto-giovanni-martino-de-campanigo_(Dizionario-Biografico)/",
+          "excerpt": "il trasferimento in quest’ultima città dovette avvenire nel 1514"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/spanzotti-giovanni-martino-detto-giovanni-martino-de-campanigo_(Dizionario-Biografico)/",
+          "excerpt": "A Torino il pittore risulta presente il 3 aprile e nuovamente il 20 settembre 1520"
+        }
+      ],
+      "notes": "",
+      "episode_id": "spanzotti-007",
+      "artist_id": "spanzotti"
+    },
+    {
+      "place_id": "chivasso",
+      "place_name_in_source": null,
+      "start_year": 1525,
+      "end_year": 1528,
+      "start_qualifier": "exact",
+      "end_qualifier": "before",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned for good to Chivasso (fine 1525, tax roll 1526); recorded as dead there on 2 November 1528.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/spanzotti-giovanni-martino-detto-giovanni-martino-de-campanigo_(Dizionario-Biografico)/",
+          "excerpt": "Probabilmente Spanzotti tornò definitivamente a Chivasso, dove furono redatti gli ultimi documenti che lo riguardano"
+        }
+      ],
+      "notes": "Last recorded alive in 1526; dead by 2 November 1528.",
+      "episode_id": "spanzotti-008",
+      "artist_id": "spanzotti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

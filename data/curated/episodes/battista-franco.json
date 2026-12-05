@@ -1,0 +1,132 @@
+{
+  "artist_id": "battista-franco",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1535,
+      "end_year": 1536,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Rome (Accademia di San Luca 1535); worked under Antonio da Sangallo on the decorations for Charles V's entry (March 1536).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/franco-battista-detto-il-samolei_(Dizionario-Biografico)/",
+          "excerpt": "Nel marzo 1536 partecipò, sotto la direzione di Antonio da Sangallo, all'allestimento dell'apparato per l'arrivo a Roma di Carlo V."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Battista_Franco",
+          "excerpt": "Si iscrisse all'Accademia nazionale di San Luca nel 1535."
+        }
+      ],
+      "notes": "",
+      "episode_id": "battista-franco-001",
+      "artist_id": "battista-franco"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1536,
+      "end_year": 1539,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Florence for the wedding of Duke Alessandro (June 1536), then in Cosimo I's service (Montemurlo allegory 1537; wedding decorations January 1539).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/franco-battista-detto-il-samolei_(Dizionario-Biografico)/",
+          "excerpt": "Sempre a Firenze lavorò agli apparati decorativi per le nozze del duca Alessandro de' Medici con Margherita d'Austria celebrate il 29 giugno 1536."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/franco-battista-detto-il-samolei_(Dizionario-Biografico)/",
+          "excerpt": "Nel gennaio del 1539, in vista delle nozze del duca Cosimo I con Eleonora di Toledo, il F. fu coinvolto a Firenze nell'esecuzione dell'apparato decorativo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "battista-franco-002",
+      "artist_id": "battista-franco"
+    },
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": 1545,
+      "end_year": 1551,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In the service of the Duke of Urbino (cathedral vault 1545; wedding arches January 1548; recalled 1551).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battista_Franco_Veneziano",
+          "excerpt": "From 1545–51 he painted in Urbino."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/franco-battista-detto-il-samolei_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1551 il F. fu richiamato dal duca Guidobaldo a Urbino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "battista-franco-003",
+      "artist_id": "battista-franco"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1554,
+      "end_year": 1561,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in his native Venice by 1554 (will 1555; Libreria Vecchia 1556-60; Scala d'Oro of the Doge's Palace); died there in 1561.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Battista_Franco",
+          "excerpt": "si risolse a tornare a Venezia dove è documentato vi si trovasse già nel 1554."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/franco-battista-detto-il-samolei_(Dizionario-Biografico)/",
+          "excerpt": "Il F. morì a Venezia nel 1561."
+        }
+      ],
+      "notes": "Treccani suggests he was already painting in Venice in 1552.",
+      "episode_id": "battista-franco-004",
+      "artist_id": "battista-franco"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "fabriano",
+      "year": 1547,
+      "kind": "artwork",
+      "description": "Altarpiece for Fabriano Cathedral (1547-50).",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/franco-battista-detto-il-samolei_(Dizionario-Biografico)/",
+          "excerpt": "Tra il 1547 e il 1550 eseguì la pala d'altare con la Madonna, il Bambino e cinque santi per il duomo di Fabriano."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

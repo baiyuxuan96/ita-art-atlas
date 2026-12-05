@@ -1,0 +1,161 @@
+{
+  "artist_id": "pellegrino-da-san-daniele",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Many works for San Daniele, Gemona, Spilimbergo and other Friulian towns (1491-1547) are commissions; only Udine and Ferrara are documented stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "udine",
+      "place_name_in_source": null,
+      "start_year": 1487,
+      "end_year": 1503,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Udine from 1487 (with Domenico da Tolmezzo from 1488); independent from 1491; town councillor (1501); documented there in October 1503.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/martino-da-udine-detto-pellegrino-da-san-daniele_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1487 M. risulta infatti presente al testamento di Domenico"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/martino-da-udine-detto-pellegrino-da-san-daniele_(Dizionario-Biografico)/",
+          "excerpt": "Documentato a Udine nell’ottobre del 1503"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pellegrino-da-san-daniele-001",
+      "artist_id": "pellegrino-da-san-daniele"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1504,
+      "end_year": 1505,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "At the Este court in Ferrara from January 1504, living there with his son in November 1505.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/martino-da-udine-detto-pellegrino-da-san-daniele_(Dizionario-Biografico)/",
+          "excerpt": "M. ricompare a Ferrara nel gennaio del 1504."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/martino-da-udine-detto-pellegrino-da-san-daniele_(Dizionario-Biografico)/",
+          "excerpt": "nel novembre dello stesso anno risiedeva a Ferrara"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pellegrino-da-san-daniele-002",
+      "artist_id": "pellegrino-da-san-daniele"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1507,
+      "end_year": 1507,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in Ferrara in October-November 1507.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/martino-da-udine-detto-pellegrino-da-san-daniele_(Dizionario-Biografico)/",
+          "excerpt": "Nell’ottobre 1507 M. rientrò a Ferrara"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pellegrino-da-san-daniele-003",
+      "artist_id": "pellegrino-da-san-daniele"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1512,
+      "end_year": 1513,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Again in Ferrara (November 1512 - January 1513), finally dismissed in June 1513.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/martino-da-udine-detto-pellegrino-da-san-daniele_(Dizionario-Biografico)/",
+          "excerpt": "In novembre fu nuovamente a Ferrara, dove è documentato nel gennaio 1513"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pellegrino-da-san-daniele-004",
+      "artist_id": "pellegrino-da-san-daniele"
+    },
+    {
+      "place_id": "udine",
+      "place_name_in_source": null,
+      "start_year": 1514,
+      "end_year": 1547,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "A long residence in Friuli, working in Udine (Porta Poscolle 1514, Annunciation 1519, San Pietro 1542-43); died in Udine on 17 December 1547.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/martino-da-udine-detto-pellegrino-da-san-daniele_(Dizionario-Biografico)/",
+          "excerpt": "che morì a Udine il 17 dic. 1547."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/martino-da-udine-detto-pellegrino-da-san-daniele_(Dizionario-Biografico)/",
+          "excerpt": "Nel luglio 1519 gli venne commissionata dalla Confraternita dei calzolai di Udine"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pellegrino-da-san-daniele-005",
+      "artist_id": "pellegrino-da-san-daniele"
+    },
+    {
+      "place_id": "assisi",
+      "place_name_in_source": null,
+      "start_year": 1534,
+      "end_year": 1534,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Pilgrimage to Assisi, where he signed the outer wall of the Porziuncola with his wife.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/martino-da-udine-detto-pellegrino-da-san-daniele_(Dizionario-Biografico)/",
+          "excerpt": "Il lungo domicilio in patria venne interrotto da un pellegrinaggio compiuto ad Assisi nel 1534"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pellegrino-da-san-daniele-006",
+      "artist_id": "pellegrino-da-san-daniele"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

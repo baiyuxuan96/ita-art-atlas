@@ -1,0 +1,80 @@
+{
+  "artist_id": "pietrafesa",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Active 1608-53 across Basilicata, the Principato Citra and northern Calabria; the altarpieces (Potenza, Abriola, Pietrapertosa and elsewhere) are works, not dated stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1595,
+      "end_year": 1601,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Apprenticed at fifteen to Fabrizio Santafede in Naples (notarial act of September 1595).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-de-gregorio_(Dizionario-Biografico)/",
+          "excerpt": "Compì il suo apprendistato pittorico a Napoli presso la bottega di Fabrizio Santafede, del quale fu allievo tra il 1595 e il 1601"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietrafesa-001",
+      "artist_id": "pietrafesa"
+    },
+    {
+      "place_id": "pignola",
+      "place_name_in_source": null,
+      "start_year": 1637,
+      "end_year": 1637,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "long_term_residence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "His son was born at Pignola (then Vignola) around 1637.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_De_Gregorio_(pittore)",
+          "excerpt": "dopo la nascita del figlio a Vignola (1637 ca., oggi Pignola)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietrafesa-002",
+      "artist_id": "pietrafesa"
+    },
+    {
+      "place_id": "satriano-di-lucania",
+      "place_name_in_source": null,
+      "start_year": 1637,
+      "end_year": 1656,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Retired to his native Pietrafesa (now Satriano di Lucania), where he lived until his death in 1656.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_De_Gregorio_(pittore)",
+          "excerpt": "si ritira a Pietrafesa, dove vive fino alla morte avvenuta nell'anno 1656."
+        }
+      ],
+      "notes": "English Wikipedia has him die of plague at Pignola; Treccani has him buried in Pignola's parish church.",
+      "episode_id": "pietrafesa-003",
+      "artist_id": "pietrafesa"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

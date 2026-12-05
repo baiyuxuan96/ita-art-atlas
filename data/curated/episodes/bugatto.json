@@ -1,0 +1,180 @@
+{
+  "artist_id": "bugatto",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1458,
+      "end_year": 1460,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First recorded in Milan Cathedral's accounts (1458) and at the Sforza court (portrait of Ippolita Sforza, 1460).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zanetto_Bugatto",
+          "excerpt": "The first documentation of Bugatto's work are recorded in Milan Cathedral's account books for a small commission for a procession in 1458."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bugatto-001",
+      "artist_id": "bugatto"
+    },
+    {
+      "place_id": "brussels",
+      "place_name_in_source": null,
+      "start_year": 1460,
+      "end_year": 1463,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Sent by Duchess Bianca Maria to train in Rogier van der Weyden's workshop.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zanetto_Bugatto",
+          "excerpt": "After this work, Bugatto was sent to Brussels from 26 December 1460 to May 1463 to study under Flemish painter Rogier van der Weyden."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bugatto-002",
+      "artist_id": "bugatto"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1463,
+      "end_year": 1476,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Court portraitist to the Sforza in Milan (estimate of the San Vincenzo in Prato frescoes 1465; gold medals 1470-71; San Celso 1473); dead by March 1476.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/zanetto-bugatti_(Dizionario-Biografico)/",
+          "excerpt": "il B. tornò a Milano nel 1463"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/zanetto-bugatti_(Dizionario-Biografico)/",
+          "excerpt": "Nel marzo del 1476 il B. doveva essere già morto"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bugatto-003",
+      "artist_id": "bugatto"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1468,
+      "end_year": 1468,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Sent to the court of Louis XI to portray Bona of Savoy, Galeazzo Maria Sforza's intended bride.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zanetto_Bugatto",
+          "excerpt": "In 1468, Bugatto was sent to Paris to paint a portrait of Bona of Savoy"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Zanetto_Bugatto",
+          "excerpt": "Nel 1468 compie un altro viaggio, questa volta in Francia: presso la corte di Luigi XI ritrae la giovane Bona di Savoia"
+        }
+      ],
+      "notes": "Italian sources say only 'France', at the court of Louis XI.",
+      "episode_id": "bugatto-004",
+      "artist_id": "bugatto"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1471,
+      "end_year": 1471,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Summoned by the duke and duchess during their visit to the Gonzaga (July 1471); whether he went is not recorded.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zanetto_Bugatto",
+          "excerpt": "In 1471 Duke Galeazzo and Duchess Bona of Savoy spent a month-long visit in Mantua where they sent for Bugatto to meet them."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bugatto-005",
+      "artist_id": "bugatto"
+    },
+    {
+      "place_id": "vigevano",
+      "place_name_in_source": null,
+      "start_year": 1472,
+      "end_year": 1472,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Worked with Bonifacio Bembo and Leonardo Ponzoni at Santa Maria delle Grazie near Vigevano.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Zanetto_Bugatto",
+          "excerpt": "nel 1472 lavora con Bonifacio Bembo e Leonardo Ponzoni in Santa Maria delle Grazie presso Vigevano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bugatto-006",
+      "artist_id": "bugatto"
+    },
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1474,
+      "end_year": 1474,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Called to paint the ducal chapel in the castle of Pavia with Bembo and Foppa.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zanetto_Bugatto",
+          "excerpt": "In 1474 Bugatto competed with Bembo and Vincenzo Foppa for a contract to paint the frescoes and the altarpiece at the chapel in the Castello Sforza in Pavia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bugatto-007",
+      "artist_id": "bugatto"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

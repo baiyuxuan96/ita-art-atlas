@@ -3967,6 +3967,186 @@
         "Italy"
       ],
       "retrieved": "2026-12-05"
+    },
+    "Q13386": {
+      "qid": "Q13386",
+      "label": "Lecce",
+      "lat": 40.35201,
+      "lon": 18.16914,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q159605": {
+      "qid": "Q159605",
+      "label": "Tivoli",
+      "lat": 41.96667,
+      "lon": 12.8,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q17830": {
+      "qid": "Q17830",
+      "label": "Montabone",
+      "lat": 44.69972,
+      "lon": 8.39167,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q40832": {
+      "qid": "Q40832",
+      "label": "Vigevano",
+      "lat": 45.31667,
+      "lon": 8.86667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q42966": {
+      "qid": "Q42966",
+      "label": "Bozzolo",
+      "lat": 45.10247,
+      "lon": 10.48398,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q43011": {
+      "qid": "Q43011",
+      "label": "Gazzuolo",
+      "lat": 45.06667,
+      "lon": 10.58333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q46168": {
+      "qid": "Q46168",
+      "label": "Montegalda",
+      "lat": 45.45,
+      "lon": 11.68333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q46179": {
+      "qid": "Q46179",
+      "label": "Mason Vicentino",
+      "lat": 45.71667,
+      "lon": 11.6,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q47424": {
+      "qid": "Q47424",
+      "label": "Pellio Intelvi",
+      "lat": 45.98333,
+      "lon": 9.06667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q51825": {
+      "qid": "Q51825",
+      "label": "Conversano",
+      "lat": 40.96667,
+      "lon": 17.11667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q52227": {
+      "qid": "Q52227",
+      "label": "Aulla",
+      "lat": 44.21667,
+      "lon": 9.96667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q52639": {
+      "qid": "Q52639",
+      "label": "Pignola",
+      "lat": 40.56667,
+      "lon": 15.78333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q52673": {
+      "qid": "Q52673",
+      "label": "Satriano di Lucania",
+      "lat": 40.545,
+      "lon": 15.63917,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q53302": {
+      "qid": "Q53302",
+      "label": "Palmanova",
+      "lat": 45.9,
+      "lon": 13.31667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q546": {
+      "qid": "Q546",
+      "label": "Trieste",
+      "lat": 45.65028,
+      "lon": 13.77028,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q58722": {
+      "qid": "Q58722",
+      "label": "Orta di Atella",
+      "lat": 40.96667,
+      "lon": 14.26667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q6596": {
+      "qid": "Q6596",
+      "label": "Gorizia",
+      "lat": 45.9352,
+      "lon": 13.6193,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q9269": {
+      "qid": "Q9269",
+      "label": "Chieri",
+      "lat": 45.01388,
+      "lon": 7.82235,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
     }
   },
   "enwiki_to_qid": {
@@ -4292,6 +4472,19 @@
     "Fossombrone": "Q190646",
     "Velletri": "Q189236",
     "Paestum": "Q329967",
-    "Busto Arsizio": "Q1155"
+    "Busto Arsizio": "Q1155",
+    "Pignola": "Q52639",
+    "Satriano di Lucania": "Q52673",
+    "Lecce": "Q13386",
+    "Conversano": "Q51825",
+    "Trieste": "Q546",
+    "Gorizia": "Q6596",
+    "Montegalda": "Q46168",
+    "Chieri": "Q9269",
+    "Aulla": "Q52227",
+    "Tivoli, Lazio": "Q159605",
+    "Bozzolo": "Q42966",
+    "Gazzuolo": "Q43011",
+    "Vigevano": "Q40832"
   }
 }

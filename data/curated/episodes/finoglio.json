@@ -1,0 +1,92 @@
+{
+  "artist_id": "finoglio",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Paintings for Lauria, Montesarchio, Airola and the Buen Retiro in Madrid were sent, not stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "lecce",
+      "place_name_in_source": null,
+      "start_year": 1610,
+      "end_year": 1623,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Present in Lecce from around 1610, probably with his own workshop (Stories of Abraham, San Giovanni d'Aymo); married there before May 1623.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Paolo_Finoglio",
+          "excerpt": "Intorno al 1610 è attestata la sua presenza a Lecce, dove probabilmente ebbe una sua bottega"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/paolo-finoglio_(Dizionario-Biografico)/",
+          "excerpt": "Nel capoluogo salentino il F. stabilì la propria residenza per un lungo periodo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "finoglio-001",
+      "artist_id": "finoglio"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1626,
+      "end_year": 1634,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Naples (Circumcision for the Certosa di San Martino, paid May 1626; chapel of St Martin, 1631).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Paolo_Finoglio",
+          "excerpt": "Intorno al 1626 Finoglio fece ritorno a Napoli."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/paolo-finoglio_(Dizionario-Biografico)/",
+          "excerpt": "Si trasferì a Napoli qualche tempo dopo, considerato che soltanto tre anni dopo, nel maggio 1626"
+        }
+      ],
+      "notes": "Treccani argues for a move soon after May 1623.",
+      "episode_id": "finoglio-002",
+      "artist_id": "finoglio"
+    },
+    {
+      "place_id": "conversano",
+      "place_name_in_source": null,
+      "start_year": 1635,
+      "end_year": 1645,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled at Conversano at the court of Count Giangirolamo II Acquaviva (resident by January 1635); the Gerusalemme liberata cycle; died suddenly in 1645.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/paolo-finoglio_(Dizionario-Biografico)/",
+          "excerpt": "Nel gennaio 1635 il suo nome compare in un documento notarile stipulato a Conversano, dove il F. viene detto residente"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Paolo_Finoglio",
+          "excerpt": "Intorno al 1635 il Finoglio si stabilì a Conversano presso la corte di Giangirolamo II Acquaviva d'Aragona"
+        }
+      ],
+      "notes": "",
+      "episode_id": "finoglio-003",
+      "artist_id": "finoglio"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

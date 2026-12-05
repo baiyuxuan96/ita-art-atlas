@@ -1,0 +1,276 @@
+{
+  "artist_id": "bison",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Most of his career falls after 1799; the episodes are kept for completeness.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1779,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "His family moved to Brescia when he was a child; first trained there with Romani and Gandini.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-bernardino-bison_(Dizionario-Biografico)/",
+          "excerpt": "la famiglia si trasferì a Brescia quando il B. era ancora bambino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bison-001",
+      "artist_id": "bison"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1779,
+      "end_year": 1789,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Studied with Antonio Maria Zanetti the Younger and at the Venetian Academy (1779-89); friend of Gian Antonio Selva.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-bernardino-bison_(Dizionario-Biografico)/",
+          "excerpt": "Frequentò l'Accademia dal 1779 al 1789"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-bernardino-bison_(Dizionario-Biografico)/",
+          "excerpt": "La famiglia si stabilì poi a Venezia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bison-002",
+      "artist_id": "bison"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1787,
+      "end_year": 1787,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Followed Selva to Ferrara to decorate Palazzo Bottoni.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giuseppe_Bernardino_Bison",
+          "excerpt": "tanto da seguirlo nel 1787 a Ferrara e ricevere l'incarico di decorare palazzo Bottoni."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bison-003",
+      "artist_id": "bison"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1787,
+      "end_year": 1792,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "In Padua with the scene designer Antonio Mauro (Obizzi theatre; Catajo 1790; Palazzo Maffetti-Manzoni 1792).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giuseppe_Bernardino_Bison",
+          "excerpt": "Nello stesso anno Giuseppe Bernardino Bison è documentato anche a Padova"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giuseppe_Bernardino_Bison",
+          "excerpt": "Sempre in Padova è documentata nel, 1792, la decorazione di Palazzo Maffetti-Manzoni"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bison-004",
+      "artist_id": "bison"
+    },
+    {
+      "place_id": "treviso",
+      "place_name_in_source": null,
+      "start_year": 1793,
+      "end_year": 1793,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Work took him to Treviso (after the Trevigiano, 1791).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-bernardino-bison_(Dizionario-Biografico)/",
+          "excerpt": "nel 1793 a Treviso"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bison-005",
+      "artist_id": "bison"
+    },
+    {
+      "place_id": "treviso",
+      "place_name_in_source": null,
+      "start_year": 1798,
+      "end_year": 1800,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Painted the Chariot of the Sun in Selva's Casino Soderini, Treviso.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giuseppe_Bernardino_Bison",
+          "excerpt": "nel Casino Soderini a Treviso, ove dipinge il Carro del Sole"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bison-006",
+      "artist_id": "bison"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1798,
+      "end_year": 1800,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Frescoes in Palazzo Dolfin Manin, Venice, with Selva.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Bernardino_Bison",
+          "excerpt": "From 1798 to 1800, he collaborated with Selva on decorations at the Palazzo Dolfin Manin in Venice."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bison-007",
+      "artist_id": "bison"
+    },
+    {
+      "place_id": "zadar",
+      "place_name_in_source": null,
+      "start_year": 1807,
+      "end_year": 1807,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Work took him to Zara.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-bernardino-bison_(Dizionario-Biografico)/",
+          "excerpt": "nel 1807 a Zara e a Trieste"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bison-008",
+      "artist_id": "bison"
+    },
+    {
+      "place_id": "trieste",
+      "place_name_in_source": null,
+      "start_year": 1807,
+      "end_year": 1807,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Work took him to Trieste (sets for the Teatro Nuovo).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-bernardino-bison_(Dizionario-Biografico)/",
+          "excerpt": "nel 1807 a Zara e a Trieste"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bison-009",
+      "artist_id": "bison"
+    },
+    {
+      "place_id": "gorizia",
+      "place_name_in_source": null,
+      "start_year": 1810,
+      "end_year": 1811,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Gorizia, working for the Teatro Nuovo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-bernardino-bison_(Dizionario-Biografico)/",
+          "excerpt": "nel 1810-11 a Gorizia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bison-010",
+      "artist_id": "bison"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1831,
+      "end_year": 1844,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Milan from 1831, supplying paintings to a dealer; exhibited at Brera; died there poor on 24 August 1844.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-bernardino-bison_(Dizionario-Biografico)/",
+          "excerpt": "nel 1831 a Milano, dove si impegnò a consegnare annualmente una certa quantità di dipinti"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-bernardino-bison_(Dizionario-Biografico)/",
+          "excerpt": "morì povero, a Milano, il 24 ag. 1844"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bison-011",
+      "artist_id": "bison"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,153 @@
+{
+  "artist_id": "cerato",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "The Rovigo seminary and works at Schio and Abano are designs, not stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "vicenza",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1733,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Schooled by the Jesuits in Vicenza.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/domenico-cerato_(Dizionario-Biografico)/",
+          "excerpt": "Studiò a Vicenza, nelle scuole dei gesuiti"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cerato-001",
+      "artist_id": "cerato"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1733,
+      "end_year": 1734,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Enrolled at the Padua seminary.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/domenico-cerato_(Dizionario-Biografico)/",
+          "excerpt": "nell'anno scolastico 1733-1734 figura iscritto al seminario di Padova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cerato-002",
+      "artist_id": "cerato"
+    },
+    {
+      "place_id": "vicenza",
+      "place_name_in_source": null,
+      "start_year": 1749,
+      "end_year": 1759,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Vicenza after inheriting from his father; active as an architect in the city and province from 1749 (Palazzo Civena Trissino extension, 1750).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Domenico_Cerato",
+          "excerpt": "Dal 1749 è attivo come architetto a Vicenza e nella provincia, lavorando soprattutto per gli ordini religiosi."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cerato-003",
+      "artist_id": "cerato"
+    },
+    {
+      "place_id": "montegalda",
+      "place_name_in_source": null,
+      "start_year": 1759,
+      "end_year": 1763,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "After controversies in Vicenza, accepted the hospitality of his friend Giuseppe Toaldo, archpriest of Montegalda from 1759.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/domenico-cerato_(Dizionario-Biografico)/",
+          "excerpt": "tornò utile al C. accettare l'ospitalità dell'astronomo e meteorologo Giuseppe Toaldo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cerato-004",
+      "artist_id": "cerato"
+    },
+    {
+      "place_id": "vicenza",
+      "place_name_in_source": null,
+      "start_year": 1763,
+      "end_year": 1765,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Vicenza as a boarder with the Somaschi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/domenico-cerato_(Dizionario-Biografico)/",
+          "excerpt": "ritorna, pensionante presso i somaschi, nella sua Vicenza"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cerato-005",
+      "artist_id": "cerato"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1766,
+      "end_year": 1792,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Followed Toaldo to Padua (1766): observatory in the Castelvecchio tower (1767-77); school of architecture (1769-71) and university chair (1771); Prato della Valle (1775); civic hospital; died there on 30 May 1792.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Domenico_Cerato",
+          "excerpt": "In 1766 Cerato moved to Padua at the invitation of the astronomer Giuseppe Toaldo."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/domenico-cerato_(Dizionario-Biografico)/",
+          "excerpt": "Il C. mori in Padova il 30 maggio 1792"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cerato-006",
+      "artist_id": "cerato"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

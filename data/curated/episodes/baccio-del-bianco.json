@@ -1,0 +1,253 @@
+{
+  "artist_id": "baccio-del-bianco",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Fortress projects for Prato and Pistoia (1642) are designs.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1612,
+      "end_year": 1620,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Studied painting under Giovanni Bilivert in his native Florence.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi_Baccio_del_Bianco",
+          "excerpt": "He studied painting under Giovanni Bilivert from 1612 to 1620."
+        }
+      ],
+      "notes": "",
+      "episode_id": "baccio-del-bianco-001",
+      "artist_id": "baccio-del-bianco"
+    },
+    {
+      "place_id": "bratislava",
+      "place_name_in_source": null,
+      "start_year": 1620,
+      "end_year": 1622,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Assisted Giovanni Pieroni on a fortress at Pressburg (Bratislava).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi_Baccio_del_Bianco",
+          "excerpt": "In 1620 he visited Germania and travelled to the Hungary, where he assisted Giovanni de Galliano Pieroni (1586–1654) in construction of a fortress in Pressburg (now Bratislava)."
+        }
+      ],
+      "notes": "Treccani has him leave Florence with Pieroni only in spring 1622.",
+      "episode_id": "baccio-del-bianco-002",
+      "artist_id": "baccio-del-bianco"
+    },
+    {
+      "place_id": "vienna",
+      "place_name_in_source": null,
+      "start_year": 1622,
+      "end_year": 1622,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "In Vienna, in the service of Emperor Ferdinand II.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi_Baccio_del_Bianco",
+          "excerpt": "In 1622 he went to Vienna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "baccio-del-bianco-003",
+      "artist_id": "baccio-del-bianco"
+    },
+    {
+      "place_id": "prague",
+      "place_name_in_source": null,
+      "start_year": 1622,
+      "end_year": 1625,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Sent by Pieroni to Prague, living in Hradčany; frescoes in the Wallenstein Palace.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/baccio-del-bianco_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1622-23 il Pieroni lo inviò insieme al Boccacci a Praga"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/baccio-del-bianco_(Dizionario-Biografico)/",
+          "excerpt": "Non si conosce la data precisa della partenza del D. da Praga (sett. 1625 o 1626?)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "baccio-del-bianco-004",
+      "artist_id": "baccio-del-bianco"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1625,
+      "end_year": 1625,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "A stop in Milan on the way home.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/baccio-del-bianco_(Dizionario-Biografico)/",
+          "excerpt": "Dopo una sosta a Milano il D. tornò a Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "baccio-del-bianco-005",
+      "artist_id": "baccio-del-bianco"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1625,
+      "end_year": 1650,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Florence, opening a school of perspective and architecture (Viviani was a pupil); Casa Buonarroti (1628); festival designer and engineer of the Parte Guelfa from 1637.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi_Baccio_del_Bianco",
+          "excerpt": "was back in Florence in 1625"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/baccio-del-bianco_(Dizionario-Biografico)/",
+          "excerpt": "Dopo una sosta a Milano il D. tornò a Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "baccio-del-bianco-006",
+      "artist_id": "baccio-del-bianco"
+    },
+    {
+      "place_id": "livorno",
+      "place_name_in_source": null,
+      "start_year": 1626,
+      "end_year": 1627,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Livorno as a fortifications expert.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/baccio-del-bianco_(Dizionario-Biografico)/",
+          "excerpt": "il D. fu nel 1626-27 a Livorno"
+        }
+      ],
+      "notes": "",
+      "episode_id": "baccio-del-bianco-007",
+      "artist_id": "baccio-del-bianco"
+    },
+    {
+      "place_id": "prato",
+      "place_name_in_source": null,
+      "start_year": 1647,
+      "end_year": 1650,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Rebuilt the interior of San Domenico, Prato, after the lightning strike of 1647.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/baccio-del-bianco_(Dizionario-Biografico)/",
+          "excerpt": "dopo aver condotto a buon punto la ricostruzione dell'interno della chiesa di S."
+        }
+      ],
+      "notes": "",
+      "episode_id": "baccio-del-bianco-008",
+      "artist_id": "baccio-del-bianco"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1650,
+      "end_year": 1650,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Stopped in Genoa with the Spinola on his way to Spain.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/baccio-del-bianco_(Dizionario-Biografico)/",
+          "excerpt": "con una sosta a Genova in casa Spinola"
+        }
+      ],
+      "notes": "",
+      "episode_id": "baccio-del-bianco-009",
+      "artist_id": "baccio-del-bianco"
+    },
+    {
+      "place_id": "madrid",
+      "place_name_in_source": null,
+      "start_year": 1651,
+      "end_year": 1657,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Stage designer to Philip IV (Calderón's La fiera, el rayo y la piedra 1652, Andrómeda y Perseo 1653); died in the Buen Retiro palace on 29 June 1657.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Baccio_del_Bianco",
+          "excerpt": "A Madrid fece scenografie per commedie"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/baccio-del-bianco_(Dizionario-Biografico)/",
+          "excerpt": "morì nel palazzo del Retiro, a Madrid"
+        }
+      ],
+      "notes": "Italian Wikipedia has him called to Spain in 1650 and dying in 1656; Treccani gives 29 June 1657.",
+      "episode_id": "baccio-del-bianco-010",
+      "artist_id": "baccio-del-bianco"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,249 @@
+{
+  "artist_id": "moncalvo",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Chapels at the Sacro Monte di Crea (c. 1590) and many Piedmontese altarpieces are works, not dated stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "moncalvo",
+      "place_name_in_source": null,
+      "start_year": 1593,
+      "end_year": 1605,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Bought a house at Moncalvo (10 December 1593), the first sure sign of his move there; property dealings 1602, 1604.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/caccia-guglielmo-detto-il-moncalvo_(Dizionario-Biografico)/",
+          "excerpt": "Il 10 dic. 1593 il C. acquista una casa in Moncalvo, ed è questo il primo indizio sicuro del suo trasferimento"
+        }
+      ],
+      "notes": "",
+      "episode_id": "moncalvo-001",
+      "artist_id": "moncalvo"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1595,
+      "end_year": 1595,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Stylistic change suggesting a trip to Bologna to see the young Carracci's works.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/caccia-guglielmo-detto-il-moncalvo_(Dizionario-Biografico)/",
+          "excerpt": "probabilmente determinato da un viaggio a Bologna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "moncalvo-002",
+      "artist_id": "moncalvo"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1605,
+      "end_year": 1608,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked for Charles Emmanuel I in Turin with Federico Zuccari (Grand Gallery, Palazzo Madama, Viboccone; payments 1605 - June 1608).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Guglielmo_Caccia",
+          "excerpt": "Tra il 1605-1607 dipinse la galleria di Palazzo Reale di Torino voluta da Carlo Emanuele I"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/caccia-guglielmo-detto-il-moncalvo_(Dizionario-Biografico)/",
+          "excerpt": "Non è che il primo di una lunga serie di pagamenti torinesi che dureranno per tutto il 1606 e il 1607 e si esauriranno solo con il giugno 1608."
+        }
+      ],
+      "notes": "",
+      "episode_id": "moncalvo-003",
+      "artist_id": "moncalvo"
+    },
+    {
+      "place_id": "chieri",
+      "place_name_in_source": null,
+      "start_year": 1606,
+      "end_year": 1606,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Stayed at Chieri (frescoes and canvases in San Domenico).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Guglielmo_Caccia",
+          "excerpt": "Il pittore soggiornò a Chieri attorno al 1606"
+        }
+      ],
+      "notes": "",
+      "episode_id": "moncalvo-004",
+      "artist_id": "moncalvo"
+    },
+    {
+      "place_id": "moncalvo",
+      "place_name_in_source": null,
+      "start_year": 1608,
+      "end_year": 1613,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Back at Moncalvo.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/caccia-guglielmo-detto-il-moncalvo_(Dizionario-Biografico)/",
+          "excerpt": "Dopo il 1608 i termini di riferimento per la biografia del C., tornato a Moncalvo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "moncalvo-005",
+      "artist_id": "moncalvo"
+    },
+    {
+      "place_id": "novara",
+      "place_name_in_source": null,
+      "start_year": 1613,
+      "end_year": 1615,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painted the apse vault, dome and choir of San Marco, Novara (October 1613 - April 1615).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/caccia-guglielmo-detto-il-moncalvo_(Dizionario-Biografico)/",
+          "excerpt": "Marco a Novara e il coro di questa stessa chiesa furono compiuti tra l'ottobre del 1613 e l'aprile del 1615"
+        }
+      ],
+      "notes": "",
+      "episode_id": "moncalvo-006",
+      "artist_id": "moncalvo"
+    },
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1614,
+      "end_year": 1619,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Lived in Pavia, where he already owned a house (sibyls in Santa Maria di Canepanova; Sant'Anna for the Carmine, 1618).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Guglielmo_Caccia",
+          "excerpt": "Tra il 1614 e il 1619 Guglielmo Caccia risiedette a Pavia, dove l'artista era già proprietario di una casa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "moncalvo-007",
+      "artist_id": "moncalvo"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1617,
+      "end_year": 1617,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Milan (receipt of 28 November 1617 for a dome).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/caccia-guglielmo-detto-il-moncalvo_(Dizionario-Biografico)/",
+          "excerpt": "Alla fine del 1617 lo sappiamo a Milano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "moncalvo-008",
+      "artist_id": "moncalvo"
+    },
+    {
+      "place_id": "monza",
+      "place_name_in_source": null,
+      "start_year": 1619,
+      "end_year": 1619,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Temporarily in Monza (Beheading of the Baptist in the cathedral).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/caccia-guglielmo-detto-il-moncalvo_(Dizionario-Biografico)/",
+          "excerpt": "la presenza a Monza dell'artista è ricordata nel 1619 dal Borsieri"
+        }
+      ],
+      "notes": "",
+      "episode_id": "moncalvo-009",
+      "artist_id": "moncalvo"
+    },
+    {
+      "place_id": "moncalvo",
+      "place_name_in_source": null,
+      "start_year": 1619,
+      "end_year": 1625,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned home at the end of 1619, working with his daughter Orsola Maddalena; founded an Ursuline convent; died at Moncalvo on 13 November 1625.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/caccia-guglielmo-detto-il-moncalvo_(Dizionario-Biografico)/",
+          "excerpt": "dopo il ritorno in patria sul finire del 1619"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/caccia-guglielmo-detto-il-moncalvo_(Dizionario-Biografico)/",
+          "excerpt": "La morte del C. è registrata nei libri parrocchiali di Moncalvo in data 13 nov. 1625"
+        }
+      ],
+      "notes": "",
+      "episode_id": "moncalvo-010",
+      "artist_id": "moncalvo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,157 @@
+{
+  "artist_id": "ercole-ferrata",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Statues for Siena Cathedral (1668-74) and the Ericeira fountain in Lisbon were made in Rome.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1637,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Placed as a youth with the sculptor Tommaso Orsolino in Genoa, whose pupil and collaborator he became.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Ercole_Ferrata",
+          "excerpt": "si trasferì da giovane a Genova dove divenne allievo e collaboratore di Tommaso Orsolino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ercole-ferrata-001",
+      "artist_id": "ercole-ferrata"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1637,
+      "end_year": 1645,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Sailed to Naples, where he was by 1637, working with Fanzago and Finelli (Annunziata 1641, San Giovanni a Carbonara 1643).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/ercole-ferrata_(Dizionario-Biografico)/",
+          "excerpt": "si imbarcò alla volta di Napoli, dove certamente già si trovava nel 1637"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/ercole-ferrata_(Dizionario-Biografico)/",
+          "excerpt": "Ancora documentato a Napoli nel 1645"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ercole-ferrata-002",
+      "artist_id": "ercole-ferrata"
+    },
+    {
+      "place_id": "l-aquila",
+      "place_name_in_source": null,
+      "start_year": 1645,
+      "end_year": 1647,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to L'Aquila at the call of a local merchant; spent some months in Rome meanwhile.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/ercole-ferrata_(Dizionario-Biografico)/",
+          "excerpt": "il F. si trasferì quindi a L'Aquila, chiamatovi da un mercante locale"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ercole-ferrata-003",
+      "artist_id": "ercole-ferrata"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1647,
+      "end_year": 1686,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Rome by 1647: pupil of Algardi, then collaborator of Bernini; own workshop from c. 1659; directed the Medici academy with Ciro Ferri (1673); died there on 11 July 1686.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/ercole-ferrata_(Dizionario-Biografico)/",
+          "excerpt": "entro il 1647, vi si trasferì definitivamente"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/ercole-ferrata_(Dizionario-Biografico)/",
+          "excerpt": "Il F. morì a Roma l'11 luglio 1686"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ercole-ferrata-004",
+      "artist_id": "ercole-ferrata"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1677,
+      "end_year": 1677,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Recalled to Florence to unpack the Grand Duke's antique sculptures sent from Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ercole_Ferrata",
+          "excerpt": "Ercole Ferrata was recalled to Florence to unpack and see to them."
+        }
+      ],
+      "notes": "",
+      "episode_id": "ercole-ferrata-005",
+      "artist_id": "ercole-ferrata"
+    },
+    {
+      "place_id": "val-d-intelvi",
+      "place_name_in_source": "Pellio",
+      "start_year": 1685,
+      "end_year": 1685,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Last journey to his native Pellio, returning to Rome early in 1686.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Ercole_Ferrata",
+          "excerpt": "proprio nel dicembre 1685 è documentato l'ultimo viaggio a Pellio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ercole-ferrata-006",
+      "artist_id": "ercole-ferrata"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

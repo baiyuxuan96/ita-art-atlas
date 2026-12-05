@@ -1,0 +1,159 @@
+{
+  "artist_id": "antonio-campi",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Treccani calls him active 'mainly in Cremona and Milan'; the Milan works of 1579-80 (San Marco, San Maurizio, San Paolo Converso) are not separately dated stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "cremona",
+      "place_name_in_source": null,
+      "start_year": 1546,
+      "end_year": 1587,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painter, architect and historian of Cremona (Sant'Ilario altarpiece 1546; San Sigismondo; architect of the cathedral works from 1580; Cremona fedelissima 1585); died there in January 1587.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Campi",
+          "excerpt": "Antonio Campi died in Cremona in January 1587."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Campi",
+          "excerpt": "From 1580 Campi served as architect for the Fabbrica del Duomo, (Cathedral Works), Cremona"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-campi-001",
+      "artist_id": "antonio-campi"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1564,
+      "end_year": 1564,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "First stay in Milan, frescoing the presbytery of San Paolo Converso.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Campi",
+          "excerpt": "Va datato in questi anni il primo soggiorno a Milano, dove cominciò a decorare la chiesa di San Paolo Converso"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-campi_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1564 il C. è documentato, insieme con i fratelli, negli Annali della Fabbrica del duomo di Milano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-campi-002",
+      "artist_id": "antonio-campi"
+    },
+    {
+      "place_id": "lodi",
+      "place_name_in_source": null,
+      "start_year": 1569,
+      "end_year": 1569,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoed the choir of Lodi Cathedral (destroyed 1764).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-campi_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1569 l'artista risulta operoso a Lodi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-campi-003",
+      "artist_id": "antonio-campi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1582,
+      "end_year": 1583,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Said to have worked in the Vatican as an architect, made a knight by Gregory XIII (May 1583).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Campi",
+          "excerpt": "This fresco, commissioned in 1582, was probably completed after a journey to Rome, where Antonio is said to have worked in the Vatican"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-campi-004",
+      "artist_id": "antonio-campi"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1586,
+      "end_year": 1586,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Began the ceiling of San Paolo Converso, Milan, with his brother Vincenzo.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Campi",
+          "excerpt": "Also in 1586, with his brother Vincenzo Campi, Antonio began to paint the ceiling of San Paolo Converso, Milan."
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-campi-005",
+      "artist_id": "antonio-campi"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "brescia",
+      "year": 1549,
+      "kind": "artwork",
+      "description": "Paintings with his brother Giulio for the Sala dei Giureconsulti of the Loggia, Brescia.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Campi",
+          "excerpt": "per la sala dei Giureconsulti del palazzo della Loggia di Brescia, nel 1549"
+        }
+      ]
+    },
+    {
+      "place_id": "piacenza",
+      "year": 1571,
+      "kind": "commission",
+      "description": "Contract for work in Santa Maria di Campagna, Piacenza.",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-campi_(Dizionario-Biografico)/",
+          "excerpt": "Maria di Campagna in Piacenza (contratto del 1571)."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

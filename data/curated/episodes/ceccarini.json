@@ -1,0 +1,272 @@
+{
+  "artist_id": "ceccarini",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1724,
+      "end_year": 1729,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Followed Francesco Mancini to Rome and studied in his workshop.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ceccarini",
+          "excerpt": "From 1724, when he followed Mancini to Rome, his movements are documented."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ceccarini",
+          "excerpt": "His first stay in the city, which coincided with a long period of study, ended in 1729"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceccarini-001",
+      "artist_id": "ceccarini"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1731,
+      "end_year": 1735,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Rome (February 1731 - March 1735).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sebastiano-ceccarini_(Dizionario-Biografico)/",
+          "excerpt": "fu a Roma dal febbraio 1731 al marzo 1735"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceccarini-002",
+      "artist_id": "ceccarini"
+    },
+    {
+      "place_id": "pesaro",
+      "place_name_in_source": null,
+      "start_year": 1735,
+      "end_year": 1738,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Study tour from March 1735: Pesaro, Urbino, Perugia, Bologna, Venice and Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sebastiano-ceccarini_(Dizionario-Biografico)/",
+          "excerpt": "quando intraprese un viaggio di istruzione a Pesaro, Urbino, Perugia, Bologna, Venezia, Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceccarini-003",
+      "artist_id": "ceccarini"
+    },
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": 1735,
+      "end_year": 1738,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Same study tour: Urbino.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sebastiano-ceccarini_(Dizionario-Biografico)/",
+          "excerpt": "quando intraprese un viaggio di istruzione a Pesaro, Urbino, Perugia, Bologna, Venezia, Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceccarini-004",
+      "artist_id": "ceccarini"
+    },
+    {
+      "place_id": "perugia",
+      "place_name_in_source": null,
+      "start_year": 1735,
+      "end_year": 1738,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Same study tour: Perugia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sebastiano-ceccarini_(Dizionario-Biografico)/",
+          "excerpt": "quando intraprese un viaggio di istruzione a Pesaro, Urbino, Perugia, Bologna, Venezia, Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceccarini-005",
+      "artist_id": "ceccarini"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1735,
+      "end_year": 1738,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Same study tour: Bologna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sebastiano-ceccarini_(Dizionario-Biografico)/",
+          "excerpt": "quando intraprese un viaggio di istruzione a Pesaro, Urbino, Perugia, Bologna, Venezia, Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceccarini-006",
+      "artist_id": "ceccarini"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1735,
+      "end_year": 1738,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Same study tour: Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sebastiano-ceccarini_(Dizionario-Biografico)/",
+          "excerpt": "quando intraprese un viaggio di istruzione a Pesaro, Urbino, Perugia, Bologna, Venezia, Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceccarini-007",
+      "artist_id": "ceccarini"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1738,
+      "end_year": 1738,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "End of the study tour: married Candida Marini in Florence on 14 October 1738.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Sebastiano_Ceccarini",
+          "excerpt": "Venezia e Firenze, e lì sposò Candida Marini, romana, il 14 ottobre 1738."
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceccarini-008",
+      "artist_id": "ceccarini"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1744,
+      "end_year": 1754,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Again in Rome (portraits of Cardinal Spada, the Cardinal of York).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sebastiano_Ceccarini",
+          "excerpt": "and from 1744 to 1754"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceccarini-009",
+      "artist_id": "ceccarini"
+    },
+    {
+      "place_id": "fano",
+      "place_name_in_source": null,
+      "start_year": 1755,
+      "end_year": 1783,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "From 1755 divided his time between Rome and his native Fano, with longer stays in Fano (copies and restoration of Domenichino's frescoes, 1757-62); died there on 26 August 1783.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sebastiano-ceccarini_(Dizionario-Biografico)/",
+          "excerpt": "Dal 1755 in poi i suoi soggiorni si divisero tra Roma e Fano"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sebastiano-ceccarini_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Fano il 26 ag. 1783"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceccarini-010",
+      "artist_id": "ceccarini"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1771,
+      "end_year": 1771,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Rome, writing to Fano's magistrates for honorary citizenship.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sebastiano-ceccarini_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1771 il C. era a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ceccarini-011",
+      "artist_id": "ceccarini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

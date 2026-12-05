@@ -1,32 +1,32 @@
 {
   "artists": 3379,
-  "episodes": 10251,
-  "curated_episodes": 1796,
-  "wikidata_episodes": 811,
-  "episodes_with_text_evidence": 1753,
-  "undated_episodes": 1633,
+  "episodes": 10387,
+  "curated_episodes": 1932,
+  "wikidata_episodes": 860,
+  "episodes_with_text_evidence": 1887,
+  "undated_episodes": 1638,
   "by_confidence": {
-    "approximate": 5926,
-    "well_documented": 3554,
-    "disputed": 535,
+    "approximate": 5973,
+    "well_documented": 3642,
+    "disputed": 536,
     "confirmed": 207,
     "inferred": 29
   },
   "by_event_type": {
     "birth": 3081,
-    "documented_presence": 49,
-    "final_residence": 174,
+    "documented_presence": 53,
+    "final_residence": 187,
     "death": 2745,
-    "long_term_residence": 216,
-    "professional_activity": 3098,
-    "appointment": 204,
-    "temporary_visit": 120,
-    "uncertain_presence": 46,
-    "workshop": 192,
-    "education": 149,
-    "childhood": 24,
-    "journey": 135,
-    "exile": 18
+    "long_term_residence": 223,
+    "professional_activity": 3127,
+    "appointment": 224,
+    "temporary_visit": 125,
+    "uncertain_presence": 53,
+    "workshop": 212,
+    "education": 161,
+    "childhood": 25,
+    "journey": 151,
+    "exile": 20
   },
   "by_period": {
     "medieval": 150,
@@ -195,9 +195,14 @@
     "Lecce nei Marsi",
     "Lucignano",
     "Mahdia",
+    "Mason Vicentino",
+    "Montabone",
     "Morazzone",
     "Offanengo",
+    "Orta di Atella",
+    "Palmanova",
     "Parodi Ligure",
+    "Pellio Intelvi",
     "Pozzuoli",
     "Province of Vercelli",
     "Raccuja",
@@ -213,7 +218,7 @@
     "Vilminore di Scalve",
     "Zoagli"
   ],
-  "auto_places": 562,
+  "auto_places": 553,
   "by_batch": {
     "pilot": 44,
     "phase4-1000-1400": 21,
@@ -231,27 +236,28 @@
     "text-extraction-4": 25,
     "text-extraction-5": 25,
     "text-extraction-6": 25,
-    "automatic": 2958
+    "text-extraction-7": 25,
+    "automatic": 2933
   },
   "by_tier": {
     "reviewed": 274,
-    "extracted": 147,
-    "automatic": 2958
+    "extracted": 172,
+    "automatic": 2933
   },
   "episodes_by_tier": {
     "reviewed": 1611,
-    "extracted": 996,
-    "automatic": 7644
+    "extracted": 1181,
+    "automatic": 7595
   },
   "auto_tier": {
-    "included": 2958,
-    "category A": 2476,
-    "birth/death only": 2345,
+    "included": 2933,
+    "category A": 2451,
+    "birth/death only": 2320,
     "excluded: born abroad, no work recorded in Italy": 535,
     "excluded: birthplace unknown, no Italian link": 57,
     "work episodes (undated)": 1416,
     "excluded: no visual-art occupation": 75,
-    "places refused: country/region": 210,
+    "places refused: country/region": 208,
     "excluded: no usable dates": 450,
     "work episodes (dated)": 1249,
     "with dated work location": 613,
@@ -259,13 +265,13 @@
     "category B": 187,
     "places refused: no coordinates": 7
   },
-  "associations": 82,
-  "excluded_candidates": 18,
+  "associations": 87,
+  "excluded_candidates": 19,
   "sources": {
-    "Encyclopedia (English Wikipedia)": 421,
-    "Structured data (Wikidata)": 418,
-    "Encyclopedia (Italian Wikipedia)": 199,
-    "Encyclopedia (Treccani, Dizionario Biografico degli Italiani)": 136,
+    "Encyclopedia (English Wikipedia)": 446,
+    "Structured data (Wikidata)": 443,
+    "Encyclopedia (Italian Wikipedia)": 220,
+    "Encyclopedia (Treccani, Dizionario Biografico degli Italiani)": 159,
     "Structured data (Wikidata, automatic tier)": 1
   }
 }

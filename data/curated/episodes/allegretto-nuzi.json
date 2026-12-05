@@ -1,0 +1,80 @@
+{
+  "artist_id": "allegretto-nuzi",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Altarpieces for Macerata (1369) and Urbino (1372) are works, not stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1346,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Called 'de senis' in the Florentine record of 1346, which suggests an earlier stay in Siena.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Allegretto_Nuzi",
+          "excerpt": "è definito de senis, il che indica un suo primo soggiorno toscano a Siena."
+        }
+      ],
+      "notes": "",
+      "episode_id": "allegretto-nuzi-001",
+      "artist_id": "allegretto-nuzi"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1346,
+      "end_year": 1346,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Enrolled in the Compagnia di San Luca in Florence, in contact with Bernardo Daddi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/allegretto-di-nuzio_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1346 A. risulta iscritto a Firenze alla Compagnia di San Luca"
+        }
+      ],
+      "notes": "",
+      "episode_id": "allegretto-nuzi-002",
+      "artist_id": "allegretto-nuzi"
+    },
+    {
+      "place_id": "fabriano",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1373,
+      "start_qualifier": null,
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Active in his native Fabriano (frescoes c. 1365, triptychs 1369-72); died there in autumn 1373.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/allegretto-di-nuzio_(Dizionario-Biografico)/",
+          "excerpt": "A. morì a Fabriano tra il 26 sett. e il 20 nov. 1373."
+        }
+      ],
+      "notes": "",
+      "episode_id": "allegretto-nuzi-003",
+      "artist_id": "allegretto-nuzi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

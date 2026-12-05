@@ -1,0 +1,157 @@
+{
+  "artist_id": "giuseppe-maria-soli",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1758,
+      "end_year": 1770,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Taken into Count Carlo Cesare Malvasia's house in Bologna at twelve and trained at the Accademia Clementina (prizes 1766-70).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giuseppe_Maria_Soli",
+          "excerpt": "Dopo essere stato presentato nel 1758 al conte Carlo Cesare Malvasia di Bologna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giuseppe-maria-soli-001",
+      "artist_id": "giuseppe-maria-soli"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1770,
+      "end_year": 1784,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Studied at the Accademia di San Luca in Rome on a Modenese stipend, also designing (church at Carbognano; festivities in Palazzo Gentili, 1781).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-maria-soli_(Dizionario-Biografico)/",
+          "excerpt": "nel 1770, di trasferirsi a Roma"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-maria-soli_(Dizionario-Biografico)/",
+          "excerpt": "Durante il soggiorno romano, protratto fino al 1784"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giuseppe-maria-soli-002",
+      "artist_id": "giuseppe-maria-soli"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1784,
+      "end_year": 1810,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Recalled to Modena by Ercole III to found and direct the new drawing school (Accademia Atestina); Porta Sant'Agostino (1789-91); served the French republic (1796-).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giuseppe_Maria_Soli",
+          "excerpt": "incarico che mantenne fino a quando non fu richiamato a Modena nel 1784."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giuseppe-maria-soli-003",
+      "artist_id": "giuseppe-maria-soli"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1801,
+      "end_year": 1801,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Called to Milan to examine Antolini's Foro Bonaparte project.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-maria-soli_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1801 venne chiamato a Milano per far parte della commissione"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giuseppe-maria-soli-004",
+      "artist_id": "giuseppe-maria-soli"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1810,
+      "end_year": 1814,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Venice, replacing Antolini on the Procuratie Nuovissime for Napoleon.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-maria-soli_(Dizionario-Biografico)/",
+          "excerpt": "In tal ruolo, nello stesso anno raggiunse Venezia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giuseppe-maria-soli-005",
+      "artist_id": "giuseppe-maria-soli"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1814,
+      "end_year": 1822,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Recalled from Venice as architect to the restored duke (September 1814); died in Modena on 20 October 1822.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-maria-soli_(Dizionario-Biografico)/",
+          "excerpt": "Richiamato da Venezia (col figlio Gusmano) dal nuovo arciduca di Modena, Soli riassunse già nel settembre del 1814"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giuseppe-maria-soli_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Modena il 20 ottobre 1822."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giuseppe-maria-soli-006",
+      "artist_id": "giuseppe-maria-soli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

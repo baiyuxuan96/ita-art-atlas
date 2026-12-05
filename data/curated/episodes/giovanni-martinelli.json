@@ -1,0 +1,109 @@
+{
+  "artist_id": "giovanni-martinelli",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Works for Pescia (1632) and Pistoia (1655) are commissions.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1621,
+      "end_year": 1625,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Pupil of Jacopo Ligozzi in Florence; first documented there in 1621, as a witness at the Accademia del Disegno.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Martinelli_(painter)",
+          "excerpt": "Martinelli started his apprenticeship in the studio of Jacopo Ligozzi in Florence and stayed there until 1625."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-martinelli_(Dizionario-Biografico)/",
+          "excerpt": "nel 1621 fu chiamato a testimoniare in una causa civile all’Accademia del disegno di Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-martinelli-001",
+      "artist_id": "giovanni-martinelli"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1625,
+      "end_year": 1636,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "uncertain_presence",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "After leaving Ligozzi his traces are lost; a stay in Rome has been supposed from Caravaggesque echoes in his work, without documents.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Martinelli_(pittore)",
+          "excerpt": "si è pensato che si fosse trasferito a Roma, ipotesi non basata su dati di fatto"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-martinelli_(Dizionario-Biografico)/",
+          "excerpt": "lascia supporre un suo viaggio e soggiorno a Roma, e forse altrove"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-martinelli_(Dizionario-Biografico)/",
+          "excerpt": "probabile soggiorno romano, da collocarsi nella seconda metà degli anni Venti"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-martinelli-002",
+      "artist_id": "giovanni-martinelli"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1636,
+      "end_year": 1659,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Florence (Accademia del Disegno 1636, academician 1637; Certosa del Galluzzo; Tribute Money in the Uffizi, 1650); died there in 1659.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-martinelli_(Dizionario-Biografico)/",
+          "excerpt": "Da questo momento il M. risulta ormai stabilito a Firenze"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-martinelli_(Dizionario-Biografico)/",
+          "excerpt": "Il M. morì a Firenze nel 1659"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-martinelli-003",
+      "artist_id": "giovanni-martinelli"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "grosseto",
+      "year": 1622,
+      "kind": "commission",
+      "description": "Lost works for San Leonardo, Grosseto, ordered by Fra Francesco Dell'Antella.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Martinelli_(painter)",
+          "excerpt": "commissioned him in 1622 a number of works (now lost) for the church of San Leonardo in Grosseto"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

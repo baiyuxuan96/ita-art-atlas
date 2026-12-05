@@ -1,0 +1,180 @@
+{
+  "artist_id": "antico",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bozzolo",
+      "place_name_in_source": null,
+      "start_year": 1479,
+      "end_year": 1493,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Medallist to Gianfrancesco Gonzaga, lord of Bozzolo, from 1479; had a room in the castle.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pier_Jacopo_Alari_Bonacolsi",
+          "excerpt": "Divenuto un protetto della famiglia Gonzaga di Mantova e del ramo cadetto di Bozzolo dove possedeva una stanza nel castello"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antico-001",
+      "artist_id": "antico"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1493,
+      "end_year": 1493,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "A brief stay in Mantua with a recommendation to Marquis Francesco Gonzaga.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/alari-bonacolsi-pier-iacopo-detto-l-antico_(Dizionario-Biografico)/",
+          "excerpt": "Nel novembre del 1493 l'A. si recò a Mantova per un breve periodo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antico-002",
+      "artist_id": "antico"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1495,
+      "end_year": 1495,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Probably in Rome, judging from a payment to 'magistris Antiquo et Philippo' for work in Castel Sant'Angelo.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/alari-bonacolsi-pier-iacopo-detto-l-antico_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1495 l'A. si sarebbe recato a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antico-003",
+      "artist_id": "antico"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1495,
+      "end_year": 1497,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Some time in Mantua, probably working for the marquis.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/alari-bonacolsi-pier-iacopo-detto-l-antico_(Dizionario-Biografico)/",
+          "excerpt": "L'A. si recò quindi per qualche tempo a Mantova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antico-004",
+      "artist_id": "antico"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1496,
+      "end_year": 1497,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Sent to Rome on special errands (1497 per Treccani; 1496 per Italian Wikipedia), seeking antiquities.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/alari-bonacolsi-pier-iacopo-detto-l-antico_(Dizionario-Biografico)/",
+          "excerpt": "nel 1497, fu inviato a Roma con incarichi speciali"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Pier_Jacopo_Alari_Bonacolsi",
+          "excerpt": "Per conto della marchesa di Mantova nel 1496 si recò a Roma per reperire pezzi di antichità per la sua collezione."
+        }
+      ],
+      "notes": "",
+      "episode_id": "antico-005",
+      "artist_id": "antico"
+    },
+    {
+      "place_id": "bozzolo",
+      "place_name_in_source": null,
+      "start_year": 1498,
+      "end_year": 1498,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back at Bozzolo serving Bishop Ludovico Gonzaga.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/alari-bonacolsi-pier-iacopo-detto-l-antico_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1498 l'A. era di nuovo a Bozzolo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antico-006",
+      "artist_id": "antico"
+    },
+    {
+      "place_id": "gazzuolo",
+      "place_name_in_source": null,
+      "start_year": 1501,
+      "end_year": 1528,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled at Gazzuolo from 1501, working for Bishop Ludovico and Isabella d'Este; died there in mid-July 1528.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/alari-bonacolsi-pier-iacopo-detto-l-antico_(Dizionario-Biografico)/",
+          "excerpt": "Dal 1501 l'A. si era stabilito a Gazzuolo"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/alari-bonacolsi-pier-iacopo-detto-l-antico_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Gazzuolo verso la metà del luglio 1528."
+        }
+      ],
+      "notes": "",
+      "episode_id": "antico-007",
+      "artist_id": "antico"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

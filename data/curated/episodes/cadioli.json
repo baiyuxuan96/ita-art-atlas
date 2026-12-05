@@ -1,0 +1,38 @@
+{
+  "artist_id": "cadioli",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Altarpieces for Nuvolato and Gazzuolo/Gazoldo parishes are works.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1748,
+      "end_year": 1767,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painter and civil architect of the ducal theatres of his native Mantua (1748); founded its Academy of Fine Arts (1752); published the first guide to Mantua (1763); died there on 10 September 1767.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Cadioli",
+          "excerpt": "Nel 1748 gli fu conferita la carica di Pittore ed Architetto civile dei Regi Ducali Teatri di Mantova."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-cadioli_(Dizionario-Biografico)/",
+          "excerpt": "L'artista morì a Mantova il 10 sett. 1767"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cadioli-001",
+      "artist_id": "cadioli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

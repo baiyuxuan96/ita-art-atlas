@@ -1,6 +1,6 @@
 {
-  "episodes": 1796,
-  "sources_checked": 2561,
+  "episodes": 1932,
+  "sources_checked": 2756,
   "errors": [],
   "warnings": [
     "artist starnina: English article is a stub (795 chars); use other sources",
@@ -18,6 +18,7 @@
     "artist antonio-manno: English article is a stub (885 chars); use other sources",
     "artist merano: English article is a stub (776 chars); use other sources",
     "artist giovanni-d-agostino: English article is a stub (625 chars); use other sources",
+    "artist pellegrino-da-san-daniele: English article is a stub (573 chars); use other sources",
     "gazetteer macau: modern_country China not in Wikidata [\"People's Republic of China\"]",
     "gazetteer beijing: modern_country China not in Wikidata [\"People's Republic of China\"]",
     "arcangela-paladini-001: starts 1596 before Wikidata birth 1599",
@@ -26,6 +27,7 @@
     "giovanni-da-milano-003: ends 1375 after Wikidata death 1370",
     "giovanni-di-balduccio-001: ends 1365 after Wikidata death 1349",
     "giovanni-pisano-007: ends 1317 after Wikidata death 1315",
-    "sofonisba-anguissola-010: ends 1629 after Wikidata death 1625"
+    "sofonisba-anguissola-010: ends 1629 after Wikidata death 1625",
+    "spanzotti-008: ends 1528 after Wikidata death 1526"
   ]
 }

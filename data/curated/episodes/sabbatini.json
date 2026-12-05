@@ -1,0 +1,38 @@
+{
+  "artist_id": "sabbatini",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "His stagecraft manual was reprinted at Ravenna in 1638; a publication, not a stay.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pesaro",
+      "place_name_in_source": null,
+      "start_year": 1613,
+      "end_year": 1654,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Ducal architect in his native Pesaro (harbour 1613; Paggeria 1615-16; festivals of 1621; Teatro del Sole 1637); died there on 25 December 1654.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/nicolo-nicola-sabbatini_(Dizionario-Biografico)/",
+          "excerpt": "Per il progetto delle opere di ripristino del porto di Pesaro, dopo la rovinosa alluvione nel 1612, Francesco Maria II incaricò nel 1613"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/nicolo-nicola-sabbatini_(Dizionario-Biografico)/",
+          "excerpt": "Sabbatini morì a Pesaro il 25 dicembre 1654"
+        }
+      ],
+      "notes": "",
+      "episode_id": "sabbatini-001",
+      "artist_id": "sabbatini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

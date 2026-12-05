@@ -1,0 +1,142 @@
+{
+  "artist_id": "paggi",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "aulla",
+      "place_name_in_source": null,
+      "start_year": 1581,
+      "end_year": 1581,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Banished from Genoa for killing a nobleman (1581 per Treccani; 1579 per Wikipedia), fled first to Aulla in Lunigiana.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-paggi_(Dizionario-Biografico)/",
+          "excerpt": "fuggì prima ad Aulla, in Lunigiana, e poi a Pisa"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Battista_Paggi",
+          "excerpt": "fu bandito da Genova nel 1579, all'età di venticinque anni, per rifugiarsi ad Aulla sul Magra"
+        }
+      ],
+      "notes": "",
+      "episode_id": "paggi-001",
+      "artist_id": "paggi"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1581,
+      "end_year": 1581,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Then in Pisa, where he met Isabella d'Appiano, who introduced him to the Florentine court.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-paggi_(Dizionario-Biografico)/",
+          "excerpt": "e poi a Pisa, dove conobbe Isabella d’Appiano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "paggi-002",
+      "artist_id": "paggi"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1581,
+      "end_year": 1599,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In exile in Florence, welcomed by Francesco I; Accademia del Disegno (1583, 1595-96); altarpieces for Florence, Pistoia, Lucca and Pisa.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-paggi_(Dizionario-Biografico)/",
+          "excerpt": "Trasferitosi a Firenze, «dove fu benignamente accolto dal granduca Francesco I»"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-paggi_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1583 fu iscritto all’Accademia del disegno di Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "paggi-003",
+      "artist_id": "paggi"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1590,
+      "end_year": 1591,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in Genoa briefly as the guest of Giovanni Andrea Doria (October 1590 - February 1591).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Battista_Paggi",
+          "excerpt": "I contatti con la sua città natale ripresero a partire dal 1590, quando l'artista rientrò in città per un breve periodo ospite della famiglia Doria."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-paggi_(Dizionario-Biografico)/",
+          "excerpt": "Tra l’ottobre 1590 e il febbraio dell’anno seguente"
+        }
+      ],
+      "notes": "",
+      "episode_id": "paggi-004",
+      "artist_id": "paggi"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1599,
+      "end_year": 1627,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Pardoned, returned to Genoa for good (1599), still working for Tuscan patrons; died there on 12 March 1627.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-paggi_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1599 Paggi rientrò definitivamente a Genova"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Battista_Paggi",
+          "excerpt": "Genova, 12 marzo 1627"
+        }
+      ],
+      "notes": "",
+      "episode_id": "paggi-005",
+      "artist_id": "paggi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

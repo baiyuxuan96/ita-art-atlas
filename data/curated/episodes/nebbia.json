@@ -1,0 +1,268 @@
+{
+  "artist_id": "nebbia",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "orvieto",
+      "place_name_in_source": null,
+      "start_year": 1555,
+      "end_year": 1568,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Met Girolamo Muziano in Orvieto (1555) and helped him on the cathedral decorations in the 1560s; first dated painting 1559.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-nebbia_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1555 incontrò a Orvieto il suo futuro maestro, Girolamo Muziano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "nebbia-001",
+      "artist_id": "nebbia"
+    },
+    {
+      "place_id": "fano",
+      "place_name_in_source": null,
+      "start_year": 1568,
+      "end_year": 1568,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "A passage through Fano.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-nebbia_(Dizionario-Biografico)/",
+          "excerpt": "Dopo un passaggio a Fano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "nebbia-002",
+      "artist_id": "nebbia"
+    },
+    {
+      "place_id": "orvieto",
+      "place_name_in_source": null,
+      "start_year": 1568,
+      "end_year": 1570,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "With Muziano, decorated Cardinal Simoncelli's residence at Torre Sansevero near Orvieto.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-nebbia_(Dizionario-Biografico)/",
+          "excerpt": "nel 1568-70 l’artista affiancò Muziano nella decorazione della residenza del cardinale Girolamo Simoncelli a Torre Sansevero (Orvieto)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "nebbia-003",
+      "artist_id": "nebbia"
+    },
+    {
+      "place_id": "tivoli",
+      "place_name_in_source": null,
+      "start_year": 1569,
+      "end_year": 1569,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Among the painters of the main apartment of the Villa d'Este at Tivoli.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-nebbia_(Dizionario-Biografico)/",
+          "excerpt": "è poi sicuramente registrato nel 1569 tra gli artisti che nella villa d’Este a Tivoli lavoravano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "nebbia-004",
+      "artist_id": "nebbia"
+    },
+    {
+      "place_id": "orvieto",
+      "place_name_in_source": null,
+      "start_year": 1573,
+      "end_year": 1575,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Probably based in Orvieto, working again for the cathedral (Crucifixion 1574, Ecce Homo 1575).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-nebbia_(Dizionario-Biografico)/",
+          "excerpt": "È pertanto probabile che in quegli anni fosse di stanza a Orvieto, tornando a lavorare per il duomo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "nebbia-005",
+      "artist_id": "nebbia"
+    },
+    {
+      "place_id": "loreto",
+      "place_name_in_source": null,
+      "start_year": 1574,
+      "end_year": 1575,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "At Muziano's request, painted the Altoviti chapel at Loreto.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-nebbia_(Dizionario-Biografico)/",
+          "excerpt": "nel 1574-75 si recò a Loreto, su istanza di Muziano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "nebbia-006",
+      "artist_id": "nebbia"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1576,
+      "end_year": 1602,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Rome under Gregory XIII and Sixtus V (Vatican Library, Scala Santa, Lateran palace; dome of Santa Maria dei Monti for 1600).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-nebbia_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1576 era rientrato stabilmente a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "nebbia-007",
+      "artist_id": "nebbia"
+    },
+    {
+      "place_id": "viterbo",
+      "place_name_in_source": null,
+      "start_year": 1594,
+      "end_year": 1601,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Paintings for Viterbo (Probatica Piscina 1594-95; Apostles in the cloister of the Madonna della Quercia, 1601).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-nebbia_(Dizionario-Biografico)/",
+          "excerpt": "Sullo scorcio del secolo, lasciò alcune testimonianze pittoriche a Viterbo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "nebbia-008",
+      "artist_id": "nebbia"
+    },
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1603,
+      "end_year": 1605,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Pavia at Cardinal Federico Borromeo's request (stories of Carlo Borromeo, Collegio Borromeo); his guest in Lombardy until 1605.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-nebbia_(Dizionario-Biografico)/",
+          "excerpt": "di lì a poco, però, si trasferì a Pavia su istanza del cardinale Federico Borromeo"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-nebbia_(Dizionario-Biografico)/",
+          "excerpt": "Si trattenne in Lombardia fino al 1605, ospite di Borromeo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "nebbia-009",
+      "artist_id": "nebbia"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1603,
+      "end_year": 1605,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "English and Italian Wikipedia say he moved to Milan to work for Federico Borromeo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cesare_Nebbia",
+          "excerpt": "In 1603-1604, he moved to Milan where he worked for Federico Borromeo"
+        }
+      ],
+      "notes": "Treccani names Pavia as his base.",
+      "episode_id": "nebbia-010",
+      "artist_id": "nebbia"
+    },
+    {
+      "place_id": "orvieto",
+      "place_name_in_source": null,
+      "start_year": 1605,
+      "end_year": 1614,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Orvieto, working for the cathedral (1610-14); still alive in December 1622 per a notarial act.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/cesare-nebbia_(Dizionario-Biografico)/",
+          "excerpt": "Dopo il soggiorno lombardo, rientrò a Orvieto, per attendere ad altri lavori per il duomo (1610-14)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "nebbia-011",
+      "artist_id": "nebbia"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

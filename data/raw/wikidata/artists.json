@@ -30125,6 +30125,1272 @@
       "itwiki": "Giottino",
       "source_url": "https://www.wikidata.org/wiki/Q947337",
       "retrieved": "2026-12-05"
+    },
+    "pietrafesa": {
+      "qid": "Q2424763",
+      "label": "Pietro Afesa",
+      "description": "painter (1579-1656)",
+      "aliases": [
+        "Il Pietrafesa",
+        "Pietrafesa"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1579-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1656-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q52673"
+      ],
+      "death_places": [
+        "Q52639"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Statua di Giovanni De Gregorio (Satriano di Lucania).jpg",
+      "ulan": null,
+      "dbi": "giovanni-de-gregorio",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Pietrafesa (painter)",
+      "itwiki": "Giovanni De Gregorio (pittore)",
+      "source_url": "https://www.wikidata.org/wiki/Q2424763",
+      "retrieved": "2026-12-05"
+    },
+    "giovanni-martinelli": {
+      "qid": "Q3767695",
+      "label": "Giovanni Martinelli",
+      "description": "Italian painter (1600-1659)",
+      "aliases": [
+        "Martinelli"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1600-11-00T00:00:00Z",
+          "precision": 10,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1659-01-01T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q52089"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500033087",
+      "dbi": "giovanni-martinelli",
+      "treccani": "giovanni-martinelli",
+      "rkd": "52970",
+      "enwiki": "Giovanni Martinelli (painter)",
+      "itwiki": "Giovanni Martinelli (pittore)",
+      "source_url": "https://www.wikidata.org/wiki/Q3767695",
+      "retrieved": "2026-12-05"
+    },
+    "finoglio": {
+      "qid": "Q1052269",
+      "label": "Paolo Domenico Finoglia",
+      "description": "Italian painter (c.1590-1645)",
+      "aliases": [
+        "Finoglia",
+        "Paolo Domenico Finoglia",
+        "Paolo Domenico Finoglio",
+        "Paolo Finocchio",
+        "Paolo Finoglia",
+        "Paolo Finoglio",
+        "Paolo finoglio",
+        "Paulo Finoglia"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1590-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1645-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q58722"
+      ],
+      "death_places": [
+        "Q51825"
+      ],
+      "citizenship": [
+        "Q173065"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Paolo Domenico Finoglia - Self-portrait with palet.jpg",
+      "ulan": "500029119",
+      "dbi": "paolo-finoglio",
+      "treccani": null,
+      "rkd": "28067",
+      "enwiki": "Paolo Domenico Finoglia",
+      "itwiki": "Paolo Finoglio",
+      "source_url": "https://www.wikidata.org/wiki/Q1052269",
+      "retrieved": "2026-12-05"
+    },
+    "paolo-falconieri": {
+      "qid": "Q16853477",
+      "label": "Paolo Falconieri",
+      "description": "Italian architect",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1634-03-24T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1704-03-13T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q220"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Anonymous portrait of Paolo Falconieri.jpg",
+      "ulan": null,
+      "dbi": "paolo-falconieri",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Paolo Falconieri",
+      "itwiki": null,
+      "source_url": "https://www.wikidata.org/wiki/Q16853477",
+      "retrieved": "2026-12-05"
+    },
+    "baccio-del-bianco": {
+      "qid": "Q2007063",
+      "label": "Luigi Baccio del Bianco",
+      "description": "Italian painter",
+      "aliases": [
+        "Baccio Del Bianco",
+        "Baccio del Bianco",
+        "Baccio dell Bianco",
+        "Bartolommeo Bianco",
+        "Biaccio del Bianco",
+        "Braccio Del Bianco"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1604-10-04T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1604-10-31T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1656-04-29T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1657-06-29T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2807"
+      ],
+      "citizenship": [
+        "Q154849"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500017353",
+      "dbi": "baccio-del-bianco",
+      "treccani": "baccio-del-bianco",
+      "rkd": "8047",
+      "enwiki": "Luigi Baccio del Bianco",
+      "itwiki": "Baccio del Bianco",
+      "source_url": "https://www.wikidata.org/wiki/Q2007063",
+      "retrieved": "2026-12-05"
+    },
+    "ercole-ferrata": {
+      "qid": "Q1348674",
+      "label": "Ercole Ferrata",
+      "description": "Italian artist (1610-1686)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1610-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1686-07-10T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q47424"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Ercole Ferrata.jpg",
+      "ulan": "500024379",
+      "dbi": "ercole-ferrata",
+      "treccani": "ercole-ferrata",
+      "rkd": "343595",
+      "enwiki": "Ercole Ferrata",
+      "itwiki": "Ercole Ferrata",
+      "source_url": "https://www.wikidata.org/wiki/Q1348674",
+      "retrieved": "2026-12-05"
+    },
+    "sabbatini": {
+      "qid": "Q3339903",
+      "label": "Nicola Sabbatini",
+      "description": "Italian architect",
+      "aliases": [
+        "Niccolo Sabbatini",
+        "Niccolò Sabbatini",
+        "Nicola Sabbattini",
+        "Nicolo Sabattini",
+        "Nicolò Sabattini"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1574-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1654-12-25T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13134"
+      ],
+      "death_places": [
+        "Q13134"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500056273",
+      "dbi": "nicolo-nicola-sabbatini",
+      "treccani": "niccolo-sabbatini",
+      "rkd": null,
+      "enwiki": "Nicola Sabbatini",
+      "itwiki": "Nicola Sabbatini",
+      "source_url": "https://www.wikidata.org/wiki/Q3339903",
+      "retrieved": "2026-12-05"
+    },
+    "bison": {
+      "qid": "Q485334",
+      "label": "Giuseppe Bernardino Bison",
+      "description": "Italian painter (1762-1844)",
+      "aliases": [
+        "Bison",
+        "G. B. Bison",
+        "Giuseppe Bernardino Bison Da Palmanova",
+        "Giuseppe Bernardino Bison da Palmanova",
+        "Giuseppe Bernardino Bisson",
+        "Giuseppe Bernardo Bison",
+        "Giuseppe Bison",
+        "Giuseppe-Bernardino Bison",
+        "Giuseppi Bernardino Bison",
+        "c. b. bison",
+        "giuseppe berbnardino bison",
+        "giuseppe bernardini bison"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1762-06-16T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1844-08-24T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q53302"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Tominz G B Bison.jpg",
+      "ulan": "500002607",
+      "dbi": "giuseppe-bernardino-bison",
+      "treccani": "giuseppe-bernardino-bison",
+      "rkd": "8631",
+      "enwiki": "Giuseppe Bernardino Bison",
+      "itwiki": "Giuseppe Bernardino Bison",
+      "source_url": "https://www.wikidata.org/wiki/Q485334",
+      "retrieved": "2026-12-05"
+    },
+    "cadioli": {
+      "qid": "Q3766917",
+      "label": "Giovanni Cadioli",
+      "description": "Italian painter (1710-1767)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1710-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1767-09-10T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q6247"
+      ],
+      "death_places": [
+        "Q6247"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Ritratto di Giovanni Antonio Cadioli.JPG",
+      "ulan": "500031048",
+      "dbi": "giovanni-cadioli",
+      "treccani": "giovanni-cadioli",
+      "rkd": "14670",
+      "enwiki": "Giovanni Cadioli",
+      "itwiki": "Giovanni Cadioli",
+      "source_url": "https://www.wikidata.org/wiki/Q3766917",
+      "retrieved": "2026-12-05"
+    },
+    "ceccarini": {
+      "qid": "Q3476894",
+      "label": "Sebastiano Ceccarini",
+      "description": "Italian painter (1703-1783)",
+      "aliases": [
+        "cavalier Ceccarini"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1703-05-17T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1783-08-26T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13142"
+      ],
+      "death_places": [
+        "Q13142"
+      ],
+      "citizenship": [
+        "Q170174"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Ajaccio Ceccarini autoportrait.JPG",
+      "ulan": "500014155",
+      "dbi": "sebastiano-ceccarini",
+      "treccani": "sebastiano-ceccarini",
+      "rkd": "16077",
+      "enwiki": "Sebastiano Ceccarini",
+      "itwiki": "Sebastiano Ceccarini",
+      "source_url": "https://www.wikidata.org/wiki/Q3476894",
+      "retrieved": "2026-12-05"
+    },
+    "giuseppe-maria-soli": {
+      "qid": "Q12957258",
+      "label": "Giuseppe Maria Soli",
+      "description": "Italian architect and painter (1747-1822)",
+      "aliases": [
+        "Giuseppe Maria del Sole"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1747-06-23T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1822-10-20T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q100111"
+      ],
+      "death_places": [
+        "Q279"
+      ],
+      "citizenship": [
+        "Q252580"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Giuseppe Soli.jpg",
+      "ulan": "500106825",
+      "dbi": "giuseppe-maria-soli",
+      "treccani": "giuseppe-maria-soli",
+      "rkd": null,
+      "enwiki": "Giuseppe Maria Soli",
+      "itwiki": "Giuseppe Maria Soli",
+      "source_url": "https://www.wikidata.org/wiki/Q12957258",
+      "retrieved": "2026-12-05"
+    },
+    "domenico-antonio-vaccaro": {
+      "qid": "Q1084847",
+      "label": "Domenico Antonio Vaccaro",
+      "description": "Italian painter (1678-1745)",
+      "aliases": [
+        "Antonio Vaccaro",
+        "Domenico Antonio"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1678-06-03T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1681-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1745-06-13T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2634"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500003605",
+      "dbi": null,
+      "treccani": "domenico-antonio-vaccaro",
+      "rkd": "78905",
+      "enwiki": "Domenico Antonio Vaccaro",
+      "itwiki": "Domenico Antonio Vaccaro",
+      "source_url": "https://www.wikidata.org/wiki/Q1084847",
+      "retrieved": "2026-12-05"
+    },
+    "cerato": {
+      "qid": "Q3712960",
+      "label": "Domenico Cerato",
+      "description": "Italian architect (1715-1792)",
+      "aliases": [
+        "Domenico Cerati"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1715-08-04T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1792-05-30T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q46179"
+      ],
+      "death_places": [
+        "Q617"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500015063",
+      "dbi": "domenico-cerato",
+      "treccani": "domenico-cerato",
+      "rkd": null,
+      "enwiki": "Domenico Cerato",
+      "itwiki": "Domenico Cerato",
+      "source_url": "https://www.wikidata.org/wiki/Q3712960",
+      "retrieved": "2026-12-05"
+    },
+    "antonio-campi": {
+      "qid": "Q601175",
+      "label": "Antonio Campi",
+      "description": "Italian painter, engraver and architect (c.1524-1587)",
+      "aliases": [
+        "Antonio Campi of Cremona",
+        "Antonio Campo",
+        "Antonio Campo Cremonese",
+        "Antonio da Cremona"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1524-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1525-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1523-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1587-01-28T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q6231"
+      ],
+      "death_places": [
+        "Q6231"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Grande Illustrazione del Lombardo Veneto Vol 3 Pag 461 Antonio Campi 300dpi enhanced.jpg",
+      "ulan": "500031485",
+      "dbi": "antonio-campi",
+      "treccani": null,
+      "rkd": "15032",
+      "enwiki": "Antonio Campi",
+      "itwiki": "Antonio Campi",
+      "source_url": "https://www.wikidata.org/wiki/Q601175",
+      "retrieved": "2026-12-05"
+    },
+    "battista-franco": {
+      "qid": "Q976786",
+      "label": "Battista Franco Veneziano",
+      "description": "Italian painter (c.1510-1561)",
+      "aliases": [
+        "B. France",
+        "B. Franco",
+        "Bap. Franco",
+        "Bapt. Franco",
+        "Baptista Franco",
+        "Baptista Veneziano",
+        "Baptista Veneziano Franco",
+        "Baptista, detto Il Semoleo Franco",
+        "Baptiste Franc",
+        "Baptisto Franco",
+        "Battista",
+        "Battista Di Franchi Franco",
+        "Battista Franco",
+        "Battista di Franchi",
+        "Battista, detto il Samolei Franco",
+        "Battisto Franco",
+        "Battta Franco",
+        "Franco",
+        "Giambattista Franco",
+        "Giovanni Battista Franco",
+        "Giovanni Franco",
+        "Il Semolei",
+        "Il Semolei Franco",
+        "Jean-Bapt. Franco dit Le Simoleo",
+        "Semolei",
+        "Tisto Franko",
+        "dit Le Semoleo Jean-Baptiste Franco",
+        "dit il Semoleo Battista Franco",
+        "g. b. franco",
+        "giov. batt. franco",
+        "giov. battista franco gen. il semolei",
+        "giovanni baptista franco",
+        "giovanni battista franco",
+        "il Samolei",
+        "il Semolei",
+        "il Semolei Franco"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1510-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1561-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q641"
+      ],
+      "death_places": [
+        "Q641"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "147 le vite, battista franco.jpg",
+      "ulan": "500029646",
+      "dbi": "franco-battista-detto-il-samolei",
+      "treccani": null,
+      "rkd": "29024",
+      "enwiki": "Battista Franco Veneziano",
+      "itwiki": "Battista Franco",
+      "source_url": "https://www.wikidata.org/wiki/Q976786",
+      "retrieved": "2026-12-05"
+    },
+    "moncalvo": {
+      "qid": "Q1136794",
+      "label": "Guglielmo Caccia",
+      "description": "Italian mannerist painter (1568-1625)",
+      "aliases": [
+        "Caccia",
+        "Guglielmo Caccia detto Moncalvo",
+        "Guglielmo Caccia detto il Moncalvo",
+        "Guglielmo Caccia, Il Moncalvo",
+        "Gulielmo Caccia",
+        "Il Moncalvo",
+        "Moncalvi",
+        "Moncalvo",
+        "il Moncalvo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1568-05-09T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1625-11-13T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q17830"
+      ],
+      "death_places": [
+        "Q17827"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500031151",
+      "dbi": "caccia-guglielmo-detto-il-moncalvo",
+      "treccani": "guglielmo-caccia-detto-il-moncalvo",
+      "rkd": "14650",
+      "enwiki": "Guglielmo Caccia",
+      "itwiki": "Guglielmo Caccia",
+      "source_url": "https://www.wikidata.org/wiki/Q1136794",
+      "retrieved": "2026-12-05"
+    },
+    "paggi": {
+      "qid": "Q966729",
+      "label": "Giovanni Battista Paggi",
+      "description": "Italian painter (1554-1627)",
+      "aliases": [
+        "Cavalier Paggi di Genova",
+        "Cavaliere Paggi",
+        "G.B. Paggi",
+        "Giambattista Paggi",
+        "Gian Battista Paggi",
+        "Gio. Batta Paggi",
+        "Gio. Batta Poggi",
+        "Gio: Batta Paggi",
+        "Giovan Battista Paggi",
+        "Giovanni Batta Paggi",
+        "Giovanni Batta Poggi",
+        "Giovanni Battista Page",
+        "Giovanni Battista Pagi",
+        "Giovanni Battista Pazzi",
+        "Giovanni Battista Poggi",
+        "Giovanni Battista Poggio",
+        "J.B.Pagi",
+        "Jean-Baptiste Paggi",
+        "Jean-Baptiste Pagi",
+        "Paggi",
+        "Pagi",
+        "Pazzi",
+        "giov. battista paggi",
+        "giov. maria paggi",
+        "giovanni paggi",
+        "peintre Génois B. Paggi",
+        "poggio"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1554-02-25T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1554-02-27T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1627-03-12T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1449"
+      ],
+      "death_places": [
+        "Q1449"
+      ],
+      "citizenship": [
+        "Q174306"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Giovanni Battista Paggi, by Giuseppe Macpherson.jpg",
+      "ulan": "500015659",
+      "dbi": "giovanni-battista-paggi",
+      "treccani": "giovanni-battista-paggi",
+      "rkd": "61490",
+      "enwiki": "Giovanni Battista Paggi",
+      "itwiki": "Giovanni Battista Paggi",
+      "source_url": "https://www.wikidata.org/wiki/Q966729",
+      "retrieved": "2026-12-05"
+    },
+    "nebbia": {
+      "qid": "Q503575",
+      "label": "Cesare Nebbia",
+      "description": "Italian painter (1536-1614)",
+      "aliases": [
+        "Caza di Nebia",
+        "Ces. Nebbia",
+        "Cesar Nebbia",
+        "Cesare Nebula",
+        "Nebbia",
+        "cesare nebbia"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1536-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1614-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q541"
+      ],
+      "death_places": [],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500029229",
+      "dbi": "cesare-nebbia",
+      "treccani": "cesare-nebbia",
+      "rkd": "59002",
+      "enwiki": "Cesare Nebbia",
+      "itwiki": "Cesare Nebbia",
+      "source_url": "https://www.wikidata.org/wiki/Q503575",
+      "retrieved": "2026-12-05"
+    },
+    "pellegrino-da-san-daniele": {
+      "qid": "Q732082",
+      "label": "Pellegrino da San Daniele",
+      "description": "Italian painter (1467-1547)",
+      "aliases": [
+        "Martino",
+        "Martino da Udine",
+        "Pellegrino San Daniele",
+        "da San Daniele Pellegrino"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1467-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1547-12-17T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2790"
+      ],
+      "death_places": [
+        "Q2790"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500007834",
+      "dbi": "martino-da-udine-detto-pellegrino-da-san-daniele",
+      "treccani": "pellegrino-da-san-daniele",
+      "rkd": "62462",
+      "enwiki": "Pellegrino da San Daniele",
+      "itwiki": "Pellegrino da San Daniele",
+      "source_url": "https://www.wikidata.org/wiki/Q732082",
+      "retrieved": "2026-12-05"
+    },
+    "antico": {
+      "qid": "Q1464234",
+      "label": "Pier Jacopo Alari Bonacolsi",
+      "description": "Italian artist (1460–1528)",
+      "aliases": [
+        "Alari Bonacolsi",
+        "Antico",
+        "Antico (Pier Giacomo Ilario or Alari)",
+        "Bonacolsi, Pier Iacopo Alari,",
+        "L'Antico",
+        "L'Antico Bonacolsi",
+        "L'Antique",
+        "Pier Giacomo Ilario Bonacolsi",
+        "Pier Giacomo Ilario Bonacolsi Antico",
+        "Pier Jacomo Ilario",
+        "Pier Jacomo Ilario Bonacolsi",
+        "Pier Jacopo Alari-Bonacosli",
+        "Pier Jacopo Ilario Bonacolsi",
+        "Pier Jacopo di Antonio Alari-Bonacolsi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1460-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1528-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q6247"
+      ],
+      "death_places": [
+        "Q43011"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Antico---Mercury.jpg",
+      "ulan": "500006970",
+      "dbi": "alari-bonacolsi-pier-iacopo-detto-l-antico",
+      "treccani": "l-antico",
+      "rkd": "129061",
+      "enwiki": "Pier Jacopo Alari Bonacolsi",
+      "itwiki": "Pier Jacopo Alari Bonacolsi",
+      "source_url": "https://www.wikidata.org/wiki/Q1464234",
+      "retrieved": "2026-12-05"
+    },
+    "cesare-magni": {
+      "qid": "Q5065499",
+      "label": "Cesare Magni",
+      "description": "Italian artist (1495-1534)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1495-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1534-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q490"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [
+        "Q153529"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500008971",
+      "dbi": "cesare-magni",
+      "treccani": null,
+      "rkd": "51976",
+      "enwiki": "Cesare Magni",
+      "itwiki": "Cesare Magni",
+      "source_url": "https://www.wikidata.org/wiki/Q5065499",
+      "retrieved": "2026-12-05"
+    },
+    "bugatto": {
+      "qid": "Q640617",
+      "label": "Zanetto Bugatti",
+      "description": "Italian painter (1440-1476)",
+      "aliases": [
+        "Zaneto Bugatto",
+        "Zanetto Bugatto",
+        "Zanetto Bugatto Da Milano",
+        "Zanetto Bugatto da Milano",
+        "Zanetto De Bugatis",
+        "Zanetto de Bugatis",
+        "Zanneto Bugatto"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1440-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1476-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q490"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500017279",
+      "dbi": "zanetto-bugatti",
+      "treccani": null,
+      "rkd": "13880",
+      "enwiki": "Zanetto Bugatto",
+      "itwiki": "Zanetto Bugatto",
+      "source_url": "https://www.wikidata.org/wiki/Q640617",
+      "retrieved": "2026-12-05"
+    },
+    "spanzotti": {
+      "qid": "Q2714665",
+      "label": "Giovanni Martino Spanzotti",
+      "description": "Italian painter (1455-1526)",
+      "aliases": [
+        "Gian Martino Spanzotti",
+        "Giovanni Martino Spanzotti da Casale",
+        "Martino Spanzotti",
+        "Spanzotti"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1455-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1526-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q16333"
+      ],
+      "death_places": [
+        "Q9275"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Spanzotti Polittico Sabauda.jpg",
+      "ulan": "500031541",
+      "dbi": "spanzotti-giovanni-martino-detto-giovanni-martino-de-campanigo",
+      "treccani": "giovanni-martino-spanzotti",
+      "rkd": "74129",
+      "enwiki": "Giovanni Martino Spanzotti",
+      "itwiki": "Giovanni Martino Spanzotti",
+      "source_url": "https://www.wikidata.org/wiki/Q2714665",
+      "retrieved": "2026-12-05"
+    },
+    "allegretto-nuzi": {
+      "qid": "Q2210937",
+      "label": "Allegretto Nuzi",
+      "description": "Italian painter (1315–1373)",
+      "aliases": [
+        "Alegretto Nuzi",
+        "Allegretto Di Nuzio",
+        "Allegretto Nucci",
+        "Allegretto de Nuzi",
+        "Allegretto de Nuzio",
+        "Allegretto di Nuzio",
+        "Allegretto di Nuzio, also called Allegretto Nuzi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1315-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1373-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q13145"
+      ],
+      "death_places": [
+        "Q13145"
+      ],
+      "citizenship": [
+        "Q170174"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500031701",
+      "dbi": "allegretto-di-nuzio",
+      "treccani": "allegretto-nuzi",
+      "rkd": "60148",
+      "enwiki": "Allegretto Nuzi",
+      "itwiki": "Allegretto Nuzi",
+      "source_url": "https://www.wikidata.org/wiki/Q2210937",
+      "retrieved": "2026-12-05"
+    },
+    "oderisi": {
+      "qid": "Q3349149",
+      "label": "Oderisi da Gubbio",
+      "description": "Italian painter and manuscript illuminator (1240-1299)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1240-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1299-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q20458"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Houghton Library Inc 4877 (B), y i verso.png",
+      "ulan": "500104581",
+      "dbi": "oderisi-di-guidone-da-gubbio",
+      "treccani": null,
+      "rkd": "60246",
+      "enwiki": "Oderisi da Gubbio",
+      "itwiki": "Oderisi da Gubbio",
+      "source_url": "https://www.wikidata.org/wiki/Q3349149",
+      "retrieved": "2026-12-05"
     }
   }
 }

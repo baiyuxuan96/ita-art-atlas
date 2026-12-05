@@ -8984,6 +8984,427 @@
           "name": "Cisalpine Republic / French-occupied Lombardy"
         }
       ]
+    },
+    {
+      "place_id": "pignola",
+      "name": "Pignola",
+      "enwiki": "Pignola",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1070,
+          "name": "Byzantine Catepanate of Italy"
+        },
+        {
+          "start": 1071,
+          "end": 1129,
+          "name": "Norman Duchy of Apulia"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "satriano-di-lucania",
+      "name": "Satriano di Lucania",
+      "enwiki": "Satriano di Lucania",
+      "aliases": [
+        "Pietrafesa"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1070,
+          "name": "Byzantine Catepanate of Italy"
+        },
+        {
+          "start": 1071,
+          "end": 1129,
+          "name": "Norman Duchy of Apulia"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "lecce",
+      "name": "Lecce",
+      "enwiki": "Lecce",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1070,
+          "name": "Byzantine Catepanate of Italy"
+        },
+        {
+          "start": 1071,
+          "end": 1129,
+          "name": "Norman Duchy of Apulia"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "conversano",
+      "name": "Conversano",
+      "enwiki": "Conversano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1070,
+          "name": "Byzantine Catepanate of Italy"
+        },
+        {
+          "start": 1071,
+          "end": 1129,
+          "name": "Norman Duchy of Apulia"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "trieste",
+      "name": "Trieste",
+      "enwiki": "Trieste",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1381,
+          "name": "Commune of Trieste"
+        },
+        {
+          "start": 1382,
+          "end": 1799,
+          "name": "Habsburg Monarchy (Trieste)"
+        }
+      ]
+    },
+    {
+      "place_id": "gorizia",
+      "name": "Gorizia",
+      "enwiki": "Gorizia",
+      "aliases": [
+        "Görz"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1500,
+          "name": "County of Gorizia"
+        },
+        {
+          "start": 1501,
+          "end": 1799,
+          "name": "Habsburg Monarchy (County of Gorizia)"
+        }
+      ]
+    },
+    {
+      "place_id": "montegalda",
+      "name": "Montegalda",
+      "enwiki": "Montegalda",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1403,
+          "name": "Commune / Lordship of Vicenza (Scaligeri, Visconti)"
+        },
+        {
+          "start": 1404,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "chieri",
+      "name": "Chieri",
+      "enwiki": "Chieri",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1415,
+          "name": "County of Savoy"
+        },
+        {
+          "start": 1416,
+          "end": 1712,
+          "name": "Duchy of Savoy"
+        },
+        {
+          "start": 1713,
+          "end": 1797,
+          "name": "Kingdom of Sardinia (Savoyard)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Piedmont"
+        }
+      ]
+    },
+    {
+      "place_id": "aulla",
+      "name": "Aulla",
+      "enwiki": "Aulla",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1799,
+          "name": "Lordships of Lunigiana (imperial fiefs)"
+        }
+      ]
+    },
+    {
+      "place_id": "tivoli",
+      "name": "Tivoli",
+      "enwiki": "Tivoli, Lazio",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "bozzolo",
+      "name": "Bozzolo",
+      "enwiki": "Bozzolo",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1327,
+          "name": "Commune of Mantua"
+        },
+        {
+          "start": 1328,
+          "end": 1432,
+          "name": "Lordship of Mantua (Gonzaga)"
+        },
+        {
+          "start": 1433,
+          "end": 1529,
+          "name": "Marquisate of Mantua"
+        },
+        {
+          "start": 1530,
+          "end": 1707,
+          "name": "Duchy of Mantua"
+        },
+        {
+          "start": 1708,
+          "end": 1796,
+          "name": "Duchy of Mantua (Austrian Habsburg)"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "gazzuolo",
+      "name": "Gazzuolo",
+      "enwiki": "Gazzuolo",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1327,
+          "name": "Commune of Mantua"
+        },
+        {
+          "start": 1328,
+          "end": 1432,
+          "name": "Lordship of Mantua (Gonzaga)"
+        },
+        {
+          "start": 1433,
+          "end": 1529,
+          "name": "Marquisate of Mantua"
+        },
+        {
+          "start": 1530,
+          "end": 1707,
+          "name": "Duchy of Mantua"
+        },
+        {
+          "start": 1708,
+          "end": 1796,
+          "name": "Duchy of Mantua (Austrian Habsburg)"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "vigevano",
+      "name": "Vigevano",
+      "enwiki": "Vigevano",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ]
     }
   ]
 }

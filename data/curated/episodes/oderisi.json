@@ -1,0 +1,65 @@
+{
+  "artist_id": "oderisi",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Dante's Purgatorio XI is the main early source; the Rome dates are traditional rather than documentary.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1268,
+      "end_year": 1271,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Living and working as an illuminator in Bologna, documented 1268-71 (English Wikipedia: 1262-71).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Oderisi_da_Gubbio",
+          "excerpt": "è attestata la sua residenza anche a Bologna tra il 1268 e il 1271."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/oderisi-di-guidone-da-gubbio_(Dizionario-Biografico)/",
+          "excerpt": "I documenti pervenuti, redatti a Bologna fra il 1268 e il 1271, ne attestano l’origine eugubina e l’attività come miniatore"
+        }
+      ],
+      "notes": "",
+      "episode_id": "oderisi-001",
+      "artist_id": "oderisi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1295,
+      "end_year": 1299,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "In Rome by 1295 (called by the pope to illuminate manuscripts, 1292 per English Wikipedia); died there in 1299.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Oderisi_da_Gubbio",
+          "excerpt": "Nel 1295 egli era a Roma, dove morì nel 1299."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Oderisi_da_Gubbio",
+          "excerpt": "In 1292, he was called to Rome by Pope Boniface VIII to illuminate manuscripts in the papal library."
+        }
+      ],
+      "notes": "",
+      "episode_id": "oderisi-002",
+      "artist_id": "oderisi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

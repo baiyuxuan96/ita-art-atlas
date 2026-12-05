@@ -1,0 +1,88 @@
+{
+  "artist_id": "domenico-antonio-vaccaro",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "No Treccani entry. Paintings for Marigliano and Montevergine and the abbey palace at Loreto (Mercogliano) are commissions.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1696,
+      "end_year": 1745,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painter, sculptor and architect in Naples: with his father Lorenzo (1696; equestrian Philip V, 1702-5); San Gennaro reliefs (1709-19); Montecalvario (1718-24); Palazzo Tarsia (1732-39); Santa Chiara cloister (1739-42); lived in Palazzo Magnocavallo from 1724 until his death in 1745.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Domenico_Antonio_Vaccaro",
+          "excerpt": "Dal 1724 fino alla sua morte abitò nel palazzo di Magnocavallo, che l'architetto stesso rifece."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Domenico_Antonio_Vaccaro",
+          "excerpt": "Il 16 marzo 1696 insieme al padre lavorò al baldacchino d'argento presso la chiesa di Santa Maria Donnalbina."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Domenico_Antonio_Vaccaro",
+          "excerpt": "Vaccaro morì il 5 luglio 1745"
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenico-antonio-vaccaro-001",
+      "artist_id": "domenico-antonio-vaccaro"
+    },
+    {
+      "place_id": "portici",
+      "place_name_in_source": null,
+      "start_year": 1734,
+      "end_year": 1734,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Worked on Nicola Morcaldi's villa at Portici.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Domenico_Antonio_Vaccaro",
+          "excerpt": "alla villa di Nicola Morcaldi a Portici"
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenico-antonio-vaccaro-002",
+      "artist_id": "domenico-antonio-vaccaro"
+    },
+    {
+      "place_id": "portici",
+      "place_name_in_source": null,
+      "start_year": 1740,
+      "end_year": 1740,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Again at Portici, rebuilding the parish church of the Natività di Maria Vergine.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Domenico_Antonio_Vaccaro",
+          "excerpt": "Nel 1740 è nuovamente a Portici impegnato nel rifacimento della parrocchia della Natività di Maria Vergine."
+        }
+      ],
+      "notes": "",
+      "episode_id": "domenico-antonio-vaccaro-003",
+      "artist_id": "domenico-antonio-vaccaro"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,72 @@
+{
+  "artist_id": "paolo-falconieri",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Gentleman of the chamber to Prince Cosimo; his Florentine projects (Palazzo Pitti model 1681, Palazzo Pucci c. 1690) are designs and need not imply residence.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1634,
+      "end_year": 1704,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Born in Rome to a Florentine family; based there as the Medici's Roman correspondent and art adviser (lens experiments 1664-65; Tuscan students from 1672); died there on 13 March 1704.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Falconieri",
+          "excerpt": "Paolo Falconieri was born in Rome on 24 March 1634"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Falconieri",
+          "excerpt": "Falconieri died in Rome on 13 March 1704 and was buried in the vault built by his family in the choir of the church of San Giovanni dei Fiorentini."
+        }
+      ],
+      "notes": "",
+      "episode_id": "paolo-falconieri-001",
+      "artist_id": "paolo-falconieri"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1668,
+      "end_year": 1669,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "With Lorenzo Magalotti, presented the Accademia del Cimento's report to the Royal Society, on Prince Cosimo's journey through Spain, Portugal, Holland, England and France.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Falconieri",
+          "excerpt": "selected in 1668 to accompany the secretary Lorenzo Magalotti in presenting to the Royal Society in London"
+        }
+      ],
+      "notes": "",
+      "episode_id": "paolo-falconieri-002",
+      "artist_id": "paolo-falconieri"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": [
+    {
+      "place_id": null,
+      "reason": "Spain, Portugal, Holland and France on Prince Cosimo's 1668-69 journey are named only as countries.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paolo_Falconieri",
+          "excerpt": "Between 1668 and 1669, he accompanied Prince Cosimo on a journey through Spain, Portugal, Holland, England and France"
+        }
+      ]
+    }
+  ]
+}

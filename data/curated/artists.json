@@ -4514,6 +4514,292 @@
       "period": "medieval",
       "batch": "text-extraction-6",
       "tier": "extracted"
+    },
+    {
+      "artist_id": "pietrafesa",
+      "enwiki": "Pietrafesa (painter)",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "giovanni-martinelli",
+      "enwiki": "Giovanni Martinelli (painter)",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "finoglio",
+      "enwiki": "Paolo Domenico Finoglia",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "paolo-falconieri",
+      "enwiki": "Paolo Falconieri",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "baccio-del-bianco",
+      "enwiki": "Luigi Baccio del Bianco",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "ercole-ferrata",
+      "enwiki": "Ercole Ferrata",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "sabbatini",
+      "enwiki": "Nicola Sabbatini",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bison",
+      "enwiki": "Giuseppe Bernardino Bison",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cadioli",
+      "enwiki": "Giovanni Cadioli",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "ceccarini",
+      "enwiki": "Sebastiano Ceccarini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "giuseppe-maria-soli",
+      "enwiki": "Giuseppe Maria Soli",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "domenico-antonio-vaccaro",
+      "enwiki": "Domenico Antonio Vaccaro",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter",
+        "sculptor"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cerato",
+      "enwiki": "Domenico Cerato",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "antonio-campi",
+      "enwiki": "Antonio Campi",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "engraver",
+        "painter",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "battista-franco",
+      "enwiki": "Battista Franco Veneziano",
+      "category": "A",
+      "disciplines": [
+        "engraver",
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "moncalvo",
+      "enwiki": "Guglielmo Caccia",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "paggi",
+      "enwiki": "Giovanni Battista Paggi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "nebbia",
+      "enwiki": "Cesare Nebbia",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "pellegrino-da-san-daniele",
+      "enwiki": "Pellegrino da San Daniele",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "antico",
+      "enwiki": "Pier Jacopo Alari Bonacolsi",
+      "category": "A",
+      "disciplines": [
+        "goldsmith",
+        "sculptor"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cesare-magni",
+      "enwiki": "Cesare Magni",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bugatto",
+      "enwiki": "Zanetto Bugatto",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "spanzotti",
+      "enwiki": "Giovanni Martino Spanzotti",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "allegretto-nuzi",
+      "enwiki": "Allegretto Nuzi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "oderisi",
+      "enwiki": "Oderisi da Gubbio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "text-extraction-7",
+      "tier": "extracted"
     }
   ]
 }
