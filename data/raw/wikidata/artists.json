@@ -27548,6 +27548,1398 @@
       "itwiki": "Jacopo di Mino del Pellicciaio",
       "source_url": "https://www.wikidata.org/wiki/Q920286",
       "retrieved": "2026-12-05"
+    },
+    "schedoni": {
+      "qid": "Q629419",
+      "label": "Bartolomeo Schedoni",
+      "description": "Baroque painter (c.1570–1615)",
+      "aliases": [
+        "B. Chidone",
+        "B. Schidon",
+        "B. Schidone",
+        "B. Schidoni",
+        "Bart. Schidone",
+        "Bartel Schidone",
+        "Barthelemi Schidon",
+        "Barthelemi Schidone",
+        "Barthelemi Schieden",
+        "Barthelemi Schiedon",
+        "Barthelemy Schidone",
+        "Barthelemy Scidone",
+        "Bartholomee Schidon",
+        "Bartholomei Schidone",
+        "Bartholomeo Schidone",
+        "Bartholomäus Schidone",
+        "Bartholomäus Schidoni",
+        "Bartholomé Schidon",
+        "Bartholomée Schidon",
+        "Barthélemi Schedone",
+        "Barthélemi Schidon",
+        "Barthélemi Schidone",
+        "Barto. Schidoni",
+        "Bartolameo Schedoni",
+        "Bartolameo Schidone",
+        "Bartolomeo Schedon",
+        "Bartolomeo Schedone",
+        "Bartolomeo Schidone",
+        "Bartolomeo Schidoni",
+        "Bartolomeo Schindon",
+        "Bartolomeo Scidone",
+        "Bartolomeo Shedoni",
+        "Bartolomeo Skidona",
+        "Bartolomeo Squidone",
+        "Bartolommeo Schedoni",
+        "Bartolommeo Schidone",
+        "Bathélemi Schidone",
+        "Chedon Discipel van Corregio",
+        "Chidone",
+        "Chijdone",
+        "Chydone",
+        "Le Schidon",
+        "Le Schidonne",
+        "Schedon",
+        "Schedone",
+        "Schedoni",
+        "Schiadone",
+        "Schideno",
+        "Schidon",
+        "Schidona",
+        "Schidone",
+        "Schidone Bartolomeo",
+        "Schidone Bartolommeo",
+        "Schidone da Parma",
+        "Schidoney",
+        "Schidoni",
+        "Schidonne",
+        "Schieden",
+        "Schiedon",
+        "Schindon",
+        "Schodoni",
+        "Schydone",
+        "Scidone",
+        "Scidoney",
+        "Scidoni",
+        "Sguidone",
+        "Shedona",
+        "Shedoni",
+        "Shiadoni",
+        "Shidone",
+        "Skidona",
+        "Skidone",
+        "Sohidone",
+        "Squedon",
+        "Squedoni",
+        "Squidone",
+        "Squidoni",
+        "Squidonne",
+        "bartelomeo schidone",
+        "bartholommeo schidone",
+        "bartolommeo schedoni"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1578-01-23T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1570-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1578-01-13T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1615-12-23T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q279"
+      ],
+      "death_places": [
+        "Q2683"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500003293",
+      "dbi": "bartolomeo-schedoni",
+      "treccani": "bartolomeo-schedoni",
+      "rkd": "70435",
+      "enwiki": "Bartolomeo Schedoni",
+      "itwiki": "Bartolomeo Schedoni",
+      "source_url": "https://www.wikidata.org/wiki/Q629419",
+      "retrieved": "2026-12-05"
+    },
+    "marcantonio-franceschini": {
+      "qid": "Q2543592",
+      "label": "Marcantonio Franceschini",
+      "description": "Italian painter (1648–1729)",
+      "aliases": [
+        "Anton Franzesquini",
+        "Franc. da Bologna",
+        "Franc. da Bologne",
+        "Franceschini",
+        "Franceschini bolognese",
+        "Franceschini di Bologna",
+        "Franceschino da Bologna",
+        "Franceschino di Bologna",
+        "Franceschino di Bologna scolare di Carlo Cignani",
+        "Francesco di Bologna",
+        "M. A. Franceschini",
+        "Marc Antonio Franceschini",
+        "Marc'Ant.o Franceschini",
+        "Marc'Antonio Franceschini",
+        "Marc-Antoine Franceschini",
+        "Marc. Anto. Franceschini",
+        "March-antonio Franceschini",
+        "Marco Ant.o Franceschini",
+        "Marco Antonio Franceschini",
+        "franceschini marcantonio",
+        "franchesini marc anton",
+        "marc ant. franceschini",
+        "marc'an.io Franceschini"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1648-04-05T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1729-12-24T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1891"
+      ],
+      "death_places": [
+        "Q1891"
+      ],
+      "citizenship": [
+        "Q170174"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Franceschini Marcantonio.jpg",
+      "ulan": "500014609",
+      "dbi": "marcantonio-franceschini",
+      "treccani": "marcantonio-franceschini",
+      "rkd": "28888",
+      "enwiki": "Marcantonio Franceschini",
+      "itwiki": "Marcantonio Franceschini",
+      "source_url": "https://www.wikidata.org/wiki/Q2543592",
+      "retrieved": "2026-12-05"
+    },
+    "dal-sole": {
+      "qid": "Q961329",
+      "label": "Giovanni Gioseffo dal Sole",
+      "description": "Italian painter and engraver (1654-1719)",
+      "aliases": [
+        "Del Solo",
+        "Del-Sole",
+        "Delsole",
+        "G. del Sole",
+        "Gian Gioseffo del Sole",
+        "Gian Giuseppe Dal Sole",
+        "Gian Giuseppe dal Sole",
+        "Gian Giuseppe dl Sole",
+        "Gio Giuseppe del Sole",
+        "Gio Giuseppe del Sole Bologniese",
+        "Gio del Soli",
+        "Gio. Gioseffo del Sole",
+        "Gio. Gioseppe dal Sole",
+        "Gio. Gioseppe del Sole",
+        "Gio. Gioseppo Dal Sole",
+        "Gio. Girol. Dal Sole",
+        "Gio. Gius. del Sole",
+        "Gio. Giuseppe",
+        "Gio. Giuseppe Dal Sole",
+        "Gio. Giuseppe d. Sole",
+        "Gio. Giuseppe del Sole",
+        "Gio. Giuseppe dl Sole",
+        "Gio: Gioseffo Dal Sole",
+        "Gio: Giusepe del sole",
+        "Gio: Giuseppe dal Sole",
+        "Gio: Giuseppe del Sole",
+        "Gioseffo dal Sole",
+        "Gioseffo del Sole",
+        "Gioseppe dal Sole",
+        "Gioseppo dal Solé",
+        "Gioseppo del Sole",
+        "Giov. Gius. Dal Sole",
+        "Giovan Gioseffo Dal Sole",
+        "Giovan Gioseffo dal Sole",
+        "Giovan Giuseppe del Sole",
+        "Giovan Giusippe del Solle",
+        "Giovanni Gioseffo Dal Sole",
+        "Giovanni Gioseffo del Sole",
+        "Giovanni Giuseppe Dal Sole",
+        "Giovanni Giuseppe dal Sole",
+        "Giovanni Giuseppe del Sole",
+        "Giovanno Gioseffo dal Sole",
+        "Gius.e del Sole Bolognese",
+        "Giuseppe dal Sol",
+        "Giuseppe dal Sole",
+        "Giuseppe del Sole",
+        "Guiseppe del Sole",
+        "J. Del Sole",
+        "Jean-Joseph del Sole",
+        "Joseph du Soleil",
+        "N. del Solo",
+        "S. Del Sole",
+        "Sole",
+        "del Sole",
+        "sole giovanni giuseppe del"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1654-12-10T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1654-10-10T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1719-07-22T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1891"
+      ],
+      "death_places": [
+        "Q1891"
+      ],
+      "citizenship": [
+        "Q170174"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500006826",
+      "dbi": "dal-sole-giovan-gioseffo",
+      "treccani": null,
+      "rkd": "73811",
+      "enwiki": "Giovanni Gioseffo dal Sole",
+      "itwiki": "Giovan Gioseffo Dal Sole",
+      "source_url": "https://www.wikidata.org/wiki/Q961329",
+      "retrieved": "2026-12-05"
+    },
+    "pietro-paolini": {
+      "qid": "Q774078",
+      "label": "Pietro Paolini",
+      "description": "Italian painter (1603-1681)",
+      "aliases": [
+        "Paolini",
+        "Paulini da Luca",
+        "Paullini",
+        "Pietro Luca Paolini"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1603-06-03T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1681-04-12T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13373"
+      ],
+      "death_places": [
+        "Q13373"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Pietro paolini, ritratto d'uomo che scrive al lume di una lucerna (forse autoritratto), 1635-40 ca. (coll. priv.) 01.jpg",
+      "ulan": "500005439",
+      "dbi": "pietro-paolini",
+      "treccani": "pietro-paolini",
+      "rkd": "61730",
+      "enwiki": "Pietro Paolini",
+      "itwiki": "Pietro Paolini",
+      "source_url": "https://www.wikidata.org/wiki/Q774078",
+      "retrieved": "2026-12-05"
+    },
+    "brustolon": {
+      "qid": "Q3615560",
+      "label": "Andrea Brustolon",
+      "description": "Italian artist (1662-1732)",
+      "aliases": [
+        "Brustolon"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1662-07-20T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1732-10-25T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q6558"
+      ],
+      "death_places": [
+        "Q6558"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "San Trovaso (Venice) - Candelabro in legno dorato (XVIII secolo) di Andrea Brustolon.jpg",
+      "ulan": "500002627",
+      "dbi": "andrea-brustolon",
+      "treccani": "andrea-brustolon",
+      "rkd": "121999",
+      "enwiki": "Andrea Brustolon",
+      "itwiki": "Andrea Brustolon",
+      "source_url": "https://www.wikidata.org/wiki/Q3615560",
+      "retrieved": "2026-12-05"
+    },
+    "carlo-francesco-nuvolone": {
+      "qid": "Q951849",
+      "label": "Carlo Francesco Nuvolone",
+      "description": "Italian painter (1609-1662)",
+      "aliases": [
+        "Carlo Francesco",
+        "Carlo Francesco Nuovoloni",
+        "Carlo Francesco Nuvolone connu sous le nom de Pamphile",
+        "Carlo Francesco Nuvoloni",
+        "Carlo Francesco Palfi",
+        "Carlo Francesco Panfi",
+        "Carlo Francesco Panfil",
+        "Carlo Francesco Panfillo",
+        "Carlo Francesco Panfilo",
+        "Carlo fran.co Nuvolone d.to Panfilo",
+        "Cavalier Panfilei da Millan",
+        "Guido Lombardo",
+        "Il Guido de Lombardie",
+        "Il Panfilo",
+        "Il Panfilo Nuvolone",
+        "Navalone",
+        "Novellone",
+        "Nuvolone",
+        "Panfi",
+        "Panfil",
+        "called il Guido della Lombardia Nuvolone",
+        "dit le Guide de la Lombardie Pamphile",
+        "francesco nuvolone gen. panfilo",
+        "ou le Guide Carlo-Francesco Nuvolone dit Pamphile",
+        "ou le Guide de la Lombardie Pamphile"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1609-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1661-08-01T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q490"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Giuseppe und Carlo Francesco Nuvolone (CF Nuvolone La familia del artista Brera).jpg",
+      "ulan": "500006349",
+      "dbi": "carlo-francesco-nuvolone",
+      "treccani": "carlo-francesco-nuvolone",
+      "rkd": "60140",
+      "enwiki": "Carlo Francesco Nuvolone",
+      "itwiki": "Carlo Francesco Nuvolone",
+      "source_url": "https://www.wikidata.org/wiki/Q951849",
+      "retrieved": "2026-12-05"
+    },
+    "quagliata": {
+      "qid": "Q1525920",
+      "label": "Giovanni Quagliata",
+      "description": "Italian painter (1603-1673)",
+      "aliases": [
+        "Giovanni Battista Quagliata"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1603-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1673-02-02T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13666"
+      ],
+      "death_places": [
+        "Q13666"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500020850",
+      "dbi": "giovanni-battista-quagliata",
+      "treccani": null,
+      "rkd": "65191",
+      "enwiki": "Giovanni Quagliata",
+      "itwiki": "Giovanni Quagliata",
+      "source_url": "https://www.wikidata.org/wiki/Q1525920",
+      "retrieved": "2026-12-05"
+    },
+    "cosimo-morelli": {
+      "qid": "Q2648286",
+      "label": "Cosimo Morelli",
+      "description": "Italian architect (1732-1812)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1732-10-06T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1812-02-26T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q50195"
+      ],
+      "death_places": [
+        "Q50195"
+      ],
+      "citizenship": [
+        "Q39"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Cosimo Morelli.jpg",
+      "ulan": "500008943",
+      "dbi": "cosimo-morelli",
+      "treccani": "cosimo-morelli",
+      "rkd": null,
+      "enwiki": "Cosimo Morelli",
+      "itwiki": "Cosimo Morelli",
+      "source_url": "https://www.wikidata.org/wiki/Q2648286",
+      "retrieved": "2026-12-05"
+    },
+    "giacinto-diano": {
+      "qid": "Q3761897",
+      "label": "Giacinto Diano",
+      "description": "Italian painter (1731-1803)",
+      "aliases": [
+        "Diana",
+        "Diano",
+        "Giacinto Diana",
+        "Giacinto, detto il Pozzolano Diano",
+        "Il Pozzolano",
+        "Il Pozzuolani",
+        "Il Pozzuolani Diana",
+        "Il Pozzuolani Diano"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1731-03-28T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1803-08-13T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q72425"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500006966",
+      "dbi": "diano-giacinto-detto-il-pozzolano",
+      "treccani": "giacinto-diano",
+      "rkd": "22502",
+      "enwiki": "Giacinto Diano",
+      "itwiki": "Giacinto Diano",
+      "source_url": "https://www.wikidata.org/wiki/Q3761897",
+      "retrieved": "2026-12-05"
+    },
+    "gaidon": {
+      "qid": "Q18758542",
+      "label": "Antonio Gaidon",
+      "description": "Italian architect, urban planner and naturalist (1738-1829)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1738-09-00T00:00:00Z",
+          "precision": 10,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1738-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1829-11-22T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1829-11-02T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q18478847"
+      ],
+      "death_places": [
+        "Q47094"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500097915",
+      "dbi": "antonio-gaidon",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Antonio Gaidon",
+      "itwiki": "Antonio Gaidon",
+      "source_url": "https://www.wikidata.org/wiki/Q18758542",
+      "retrieved": "2026-12-05"
+    },
+    "mariano-rossi": {
+      "qid": "Q1445979",
+      "label": "Mariano Rossi",
+      "description": "Italian painter (1731-1807)",
+      "aliases": [
+        "Mario Antonio Rossi",
+        "Rossi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1731-12-08T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1807-10-24T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q432681"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Rossi, Mariano - Romolo accolto da Giove nell'Olimpo - 18th c.jpg",
+      "ulan": "500001162",
+      "dbi": "mariano-rossi",
+      "treccani": "mariano-rossi",
+      "rkd": "68384",
+      "enwiki": "Mariano Rossi",
+      "itwiki": "Mariano Rossi",
+      "source_url": "https://www.wikidata.org/wiki/Q1445979",
+      "retrieved": "2026-12-05"
+    },
+    "antonio-manno": {
+      "qid": "Q2653699",
+      "label": "Antonio Manno",
+      "description": "Italian painter (1739-1810)",
+      "aliases": [
+        "Antonino Manno"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1739-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1810-01-13T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2656"
+      ],
+      "death_places": [
+        "Q2656"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Antonio Manno self portrait.jpg",
+      "ulan": "500085463",
+      "dbi": "antonio-manno",
+      "treccani": "antonio-manno",
+      "rkd": "118322",
+      "enwiki": "Antonio Manno",
+      "itwiki": "Antonio Manno (pittore)",
+      "source_url": "https://www.wikidata.org/wiki/Q2653699",
+      "retrieved": "2026-12-05"
+    },
+    "pistocchi": {
+      "qid": "Q3771238",
+      "label": "Giuseppe Pistocchi",
+      "description": "Italian architect",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1744-01-12T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1814-08-20T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q52981"
+      ],
+      "death_places": [
+        "Q52981"
+      ],
+      "citizenship": [
+        "Q170174"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500017238",
+      "dbi": "giuseppe-pistocchi",
+      "treccani": "giuseppe-pistocchi",
+      "rkd": null,
+      "enwiki": "Giuseppe Pistocchi",
+      "itwiki": "Giuseppe Pistocchi",
+      "source_url": "https://www.wikidata.org/wiki/Q3771238",
+      "retrieved": "2026-12-05"
+    },
+    "masuccio": {
+      "qid": "Q1536559",
+      "label": "Natale Masuccio",
+      "description": "Italian architect",
+      "aliases": [],
+      "birth_dates": [],
+      "death_dates": [
+        {
+          "value": "+1619-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13666"
+      ],
+      "death_places": [
+        "Q13666"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500060588",
+      "dbi": "natale-masuccio",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Natale Masuccio",
+      "itwiki": "Natale Masuccio",
+      "source_url": "https://www.wikidata.org/wiki/Q1536559",
+      "retrieved": "2026-12-05"
+    },
+    "bedoli": {
+      "qid": "Q1527051",
+      "label": "Girolamo Mazzola Bedoli",
+      "description": "Italian painter (1500-1569)",
+      "aliases": [
+        "Bedoli",
+        "Bedoli-Mazzola",
+        "G. Mazzola",
+        "G. Mazzonoli",
+        "G. Mazzuoli",
+        "Gerol. Mazzuoli",
+        "Gerolamo Mazzola Bedoli",
+        "Geronimo Mazzuoli",
+        "Giro. Mazuoli",
+        "Girol. Mazuoli",
+        "Girolamo Bedoli",
+        "Girolamo Bedoli Mazzola",
+        "Girolamo Bedoli gen. Mazzola",
+        "Girolamo Bedoli-Massola",
+        "Girolamo Bedoli-Mazzola",
+        "Girolamo Mazzola",
+        "Girolamo Mazzola-Bedoli",
+        "Girolamo Mazzoli",
+        "Girolamo Mazzuola",
+        "Girolamo Mazzuoli",
+        "Girolamo Mazzuolo",
+        "Girolamo, detto il Mazzola Bedoli",
+        "Irolamo Mazzuoli",
+        "Jeronimo Parmigiano",
+        "Jérôme Mazzioli",
+        "Jérôme Mazzuoli",
+        "Maszoli",
+        "Mazzola",
+        "Mazzoli",
+        "Mazzoli di Parma",
+        "Mazzoli fratello del Parmigianino",
+        "Mazzuola",
+        "Mazzuoli nipote del Parmigianino",
+        "girolamo bedoli",
+        "girolamo bedolo mazzuola",
+        "mazzola girolamo",
+        "mazzuola girolamo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1500-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1569-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2683",
+        "Q42336"
+      ],
+      "death_places": [
+        "Q2683"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500029049",
+      "dbi": "bedoli-girolamo-detto-il-mazzola",
+      "treccani": null,
+      "rkd": "54283",
+      "enwiki": "Girolamo Mazzola Bedoli",
+      "itwiki": "Girolamo Mazzola Bedoli",
+      "source_url": "https://www.wikidata.org/wiki/Q1527051",
+      "retrieved": "2026-12-05"
+    },
+    "callisto-piazza": {
+      "qid": "Q2934270",
+      "label": "Callisto Piazza",
+      "description": "Italian painter (1500-1561)",
+      "aliases": [
+        "Calista Piazza",
+        "Calisto Piazza",
+        "Calisto Piazza da Lodi",
+        "Calisto da Lodi",
+        "Calisto della Piazza da Lodi",
+        "Callisto Lodi",
+        "Callisto Piazza Da Lodi",
+        "Callisto Piazza da Lodi",
+        "Callisto da Lodi",
+        "Callisto de Toccagni",
+        "Piazza",
+        "calisto piazza da lodi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1500-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1561-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q6244"
+      ],
+      "death_places": [
+        "Q6244"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500014283",
+      "dbi": "callisto-piazza",
+      "treccani": null,
+      "rkd": "63247",
+      "enwiki": "Callisto Piazza",
+      "itwiki": "Callisto Piazza",
+      "source_url": "https://www.wikidata.org/wiki/Q2934270",
+      "retrieved": "2026-12-05"
+    },
+    "calamech": {
+      "qid": "Q493561",
+      "label": "Andrea Calamech",
+      "description": "Italian architect and sculptor (1524-1589)",
+      "aliases": [
+        "Andrea C. Calamech",
+        "Andrea Calamec",
+        "Andrea Calamecca"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1524-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1589-12-09T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13372"
+      ],
+      "death_places": [
+        "Q13666"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500052274",
+      "dbi": "calamech",
+      "treccani": null,
+      "rkd": "129233",
+      "enwiki": "Andrea Calamech",
+      "itwiki": "Andrea Calamech",
+      "source_url": "https://www.wikidata.org/wiki/Q493561",
+      "retrieved": "2026-12-05"
+    },
+    "amalteo": {
+      "qid": "Q598960",
+      "label": "Pomponio Amalteo",
+      "description": "Italian painter (1505-1588)",
+      "aliases": [
+        "Pomponio della Motta"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1505-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1588-03-09T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q48065"
+      ],
+      "death_places": [
+        "Q53194"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500009735",
+      "dbi": "pomponio-amalteo",
+      "treccani": null,
+      "rkd": "1443",
+      "enwiki": "Pomponio Amalteo",
+      "itwiki": "Pomponio Amalteo",
+      "source_url": "https://www.wikidata.org/wiki/Q598960",
+      "retrieved": "2026-12-05"
+    },
+    "andrea-sabatini": {
+      "qid": "Q2263712",
+      "label": "Andrea Sabbatini",
+      "description": "Italian painter (1480-1545)",
+      "aliases": [
+        "A. Salerno",
+        "And.a da Salerno",
+        "Andrea Da Salerno Sabatini",
+        "Andrea Da Salerno Sabbatini",
+        "Andrea Sabatini",
+        "Andrea Salerno",
+        "Andrea da Salerno",
+        "Andrea da Salerno Sabatini",
+        "Andrea da Salerno Sabbatini",
+        "Andrea di Salerno",
+        "Andria De Salerno",
+        "Andrés Salerno",
+        "Salerno",
+        "andrea de ssalerno"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1487-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1530-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q1083"
+      ],
+      "death_places": [
+        "Q128089"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500005151",
+      "dbi": "sabatini-andrea-detto-anche-andrea-da-salerno",
+      "treccani": null,
+      "rkd": "69169",
+      "enwiki": "Andrea Sabbatini",
+      "itwiki": "Andrea Sabatini",
+      "source_url": "https://www.wikidata.org/wiki/Q2263712",
+      "retrieved": "2026-12-05"
+    },
+    "bernardino-delle-croci": {
+      "qid": "Q3638747",
+      "label": "Bernardino delle Croci",
+      "description": "Italian goldsmith and sculptor",
+      "aliases": [
+        "Bernardino dalle Croci"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1450-00-00T00:00:00Z",
+          "precision": 7,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1528-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2683"
+      ],
+      "death_places": [
+        "Q6221"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": null,
+      "dbi": "bernardino-dalle-croci",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Bernardino delle Croci",
+      "itwiki": "Bernardino delle Croci",
+      "source_url": "https://www.wikidata.org/wiki/Q3638747",
+      "retrieved": "2026-12-05"
+    },
+    "cola-dell-amatrice": {
+      "qid": "Q3339886",
+      "label": "Nicola Filotesio",
+      "description": "Italian painter, sculptor and architect (1480-1547)",
+      "aliases": [
+        "Cola Dell'Amatrice",
+        "Cola dall' Amatrice",
+        "Cola dall'Amatrice",
+        "Cola dalla Matrice",
+        "Cola dell' Amatrice",
+        "Cola dell'Amatrice",
+        "Cola della Matrice",
+        "Niccolo Filalichi",
+        "Niccolo Filoteschi",
+        "Niccolo di Filotesio",
+        "Nicola dalla Matrice",
+        "Nicola di Filotesio"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1480-09-09T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1547-08-31T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q223427"
+      ],
+      "death_places": [
+        "Q6624"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500030888",
+      "dbi": "nicola-filotesio",
+      "treccani": "cola-dell-amatrice-nicola-di-filotesio-detto",
+      "rkd": "1463",
+      "enwiki": "Nicola Filotesio",
+      "itwiki": "Nicola Filotesio",
+      "source_url": "https://www.wikidata.org/wiki/Q3339886",
+      "retrieved": "2026-12-05"
+    },
+    "amadeo": {
+      "qid": "Q284282",
+      "label": "Giovanni Antonio Amadeo",
+      "description": "Italian artist (1447-1522)",
+      "aliases": [
+        "Giovanni Antonio Degli Amadei",
+        "Giovanni Antonio Omodeo",
+        "Giovanni Antonio degli Amadei"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1447-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1522-08-27T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        },
+        {
+          "value": "+1522-08-28T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q6259"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Milano domo Antonio Amadeo.JPG",
+      "ulan": "500018162",
+      "dbi": "giovanni-antonio-amadeo",
+      "treccani": "giovanni-antonio-amadeo",
+      "rkd": "128966",
+      "enwiki": "Giovanni Antonio Amadeo",
+      "itwiki": "Giovanni Antonio Amadeo",
+      "source_url": "https://www.wikidata.org/wiki/Q284282",
+      "retrieved": "2026-12-05"
+    },
+    "guido-mazzoni": {
+      "qid": "Q2262257",
+      "label": "Guido Mazzoni",
+      "description": "Italian sculptor (1450-1518)",
+      "aliases": [
+        "Guido Modanino",
+        "Guido Paganino",
+        "Guido Pageny",
+        "Guido Paguenin",
+        "Guido de' Paganini",
+        "Paganino Modanino"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1450-03-02T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1518-02-01T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q279"
+      ],
+      "death_places": [
+        "Q279"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500013902",
+      "dbi": "guido-mazzoni",
+      "treccani": null,
+      "rkd": "129856",
+      "enwiki": "Guido Mazzoni (sculptor)",
+      "itwiki": "Guido Mazzoni",
+      "source_url": "https://www.wikidata.org/wiki/Q2262257",
+      "retrieved": "2026-12-05"
+    },
+    "bonino-da-campione": {
+      "qid": "Q892601",
+      "label": "Bonino da Campione",
+      "description": "Italian sculptor (1325-1397)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1325-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1397-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q244207"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500128021",
+      "dbi": "bonino-da-campione",
+      "treccani": null,
+      "rkd": "129177",
+      "enwiki": "Bonino da Campione",
+      "itwiki": "Bonino da Campione",
+      "source_url": "https://www.wikidata.org/wiki/Q892601",
+      "retrieved": "2026-12-05"
+    },
+    "alberto-sotio": {
+      "qid": "Q3608594",
+      "label": "Alberto Sotio",
+      "description": "Italian painter and illuminator (1100-1187)",
+      "aliases": [
+        "Alberto Sotio"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1100-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1187-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q20571"
+      ],
+      "death_places": [],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500023730",
+      "dbi": "alberto-sozio",
+      "treccani": "alberto-sozio",
+      "rkd": "74004",
+      "enwiki": "Alberto Sotio",
+      "itwiki": "Alberto Sozio",
+      "source_url": "https://www.wikidata.org/wiki/Q3608594",
+      "retrieved": "2026-12-05"
     }
   }
 }

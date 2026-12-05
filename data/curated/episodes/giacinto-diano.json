@@ -1,0 +1,57 @@
+{
+  "artist_id": "giacinto-diano",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "English Wikipedia mentions a brief spell in Rome with Mengs before 1752, undated.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1752,
+      "end_year": 1788,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Left Pozzuoli for good in May 1752 to settle in Naples (in De Mura's workshop in 1752); frescoes for Neapolitan churches and palaces.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giacinto_Diano",
+          "excerpt": "Nel maggio dei 1752, il ventunenne Diano lasciò definitivamente Pozzuoli per stabilirsi a Napoli"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giacinto-diano-001",
+      "artist_id": "giacinto-diano"
+    },
+    {
+      "place_id": "lanciano",
+      "place_name_in_source": null,
+      "start_year": 1792,
+      "end_year": 1794,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Signed canvases and vault frescoes in Lanciano Cathedral (moved to the Abruzzo around 1788).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giacinto_Diano",
+          "excerpt": "Tra il 1792 e il 1794 lavorò nella Cattedrale della Madonna del Ponte a Lanciano (Abruzzo)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giacinto-diano-002",
+      "artist_id": "giacinto-diano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

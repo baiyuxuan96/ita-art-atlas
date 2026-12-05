@@ -1,0 +1,157 @@
+{
+  "artist_id": "guido-mazzoni",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1472,
+      "end_year": 1489,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Employed by the Modena cathedral works (6 April 1472); terracotta Lamentations in Modena and Emilia (1475-1490).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/guido-mazzoni_(Dizionario-Biografico)/",
+          "excerpt": "Di sicuro il 6 apr. 1472, ormai maggiorenne, egli fu impiegato dalla Fabbrica del duomo di Modena nei lavori di costruzione della sagrestia nuova."
+        }
+      ],
+      "notes": "",
+      "episode_id": "guido-mazzoni-001",
+      "artist_id": "guido-mazzoni"
+    },
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1473,
+      "end_year": 1473,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Theatrical masks and props for the Duke of Ferrara's wedding.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guido_Mazzoni_(sculptor)",
+          "excerpt": "His earliest recorded work appears in 1473, when he made theatrical masks and props for the Duke of Ferrara's wedding."
+        }
+      ],
+      "notes": "",
+      "episode_id": "guido-mazzoni-002",
+      "artist_id": "guido-mazzoni"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1489,
+      "end_year": 1495,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Paid in February 1489 to leave Modena for Naples, where he worked for the Aragonese court (Lamentation in Sant'Anna dei Lombardi, 1492).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/guido-mazzoni_(Dizionario-Biografico)/",
+          "excerpt": "Un documento datato 26 febbr. 1489 (ibid., p. 255) testimonia che il M. aveva da poco ricevuto 25 ducati d’oro dal banchiere Giuliano Gondi (il quale agiva da intermediario) per lasciare Modena e recars"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Guido_Mazzoni",
+          "excerpt": "Nel 1491 fu chiamato a Napoli presso la corte aragonese di Ferdinando I"
+        }
+      ],
+      "notes": "Italian Wikipedia: 1491.",
+      "episode_id": "guido-mazzoni-003",
+      "artist_id": "guido-mazzoni"
+    },
+    {
+      "place_id": "amboise",
+      "place_name_in_source": null,
+      "start_year": 1495,
+      "end_year": 1498,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Taken to France by Charles VIII after the Naples campaign (1495), one of the first Italian artists at the French court.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guido_Mazzoni_(sculptor)",
+          "excerpt": "in 1495 Guido became one of the first Italian artists to move to the court of Charles"
+        }
+      ],
+      "notes": "Charles VIII's court was centred on Amboise, where he died in 1498.",
+      "episode_id": "guido-mazzoni-004",
+      "artist_id": "guido-mazzoni"
+    },
+    {
+      "place_id": "blois",
+      "place_name_in_source": null,
+      "start_year": 1507,
+      "end_year": 1507,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Back in France in the service of Louis XII: statues of the king at the Château de Blois.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Guido_Mazzoni",
+          "excerpt": "nel 1507 fu nuovamente in Francia al servizio di Luigi XII; lavorò al Castello di Blois"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guido-mazzoni-005",
+      "artist_id": "guido-mazzoni"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1515,
+      "end_year": 1518,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Modena after Louis XII's death (1515); made his will there in July 1518 and died there.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/guido-mazzoni_(Dizionario-Biografico)/",
+          "excerpt": "Il M. tornò a Modena nel 1515, in seguito alla morte di Luigi XII e all’insediamento a Parigi di Francesco I."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Guido_Mazzoni",
+          "excerpt": "Tornò nuovamente a Modena nel 1516"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guido-mazzoni-006",
+      "artist_id": "guido-mazzoni"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

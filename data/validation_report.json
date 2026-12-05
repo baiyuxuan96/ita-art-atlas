@@ -1,6 +1,6 @@
 {
-  "episodes": 1573,
-  "sources_checked": 2275,
+  "episodes": 1682,
+  "sources_checked": 2418,
   "errors": [],
   "warnings": [
     "artist starnina: English article is a stub (795 chars); use other sources",
@@ -15,6 +15,7 @@
     "artist carpinoni: English article is a stub (672 chars); use other sources",
     "artist teramo-piaggio: English article is a stub (303 chars); use other sources",
     "artist pacino: English article is a stub (530 chars); use other sources",
+    "artist antonio-manno: English article is a stub (885 chars); use other sources",
     "gazetteer macau: modern_country China not in Wikidata [\"People's Republic of China\"]",
     "gazetteer beijing: modern_country China not in Wikidata [\"People's Republic of China\"]",
     "gerini-001: starts 1366 before Wikidata birth 1368",

@@ -1,0 +1,47 @@
+{
+  "artist_id": "bonino-da-campione",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "His other works (Brescia, Pavia, the Bernabò Visconti monument in Milan) are attributions without documented stays. Died March 1397.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1370,
+      "end_year": 1376,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Verona with assistants for about six years, carving the tomb of Cansignorio della Scala at Santa Maria Antica.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bonino-da-campione_(Dizionario-Biografico)/",
+          "excerpt": "Dal 1370 al 1376 circa, B. era a Verona a eseguire in S."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bonino-da-campione-001",
+      "artist_id": "bonino-da-campione"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "cremona",
+      "year": 1357,
+      "kind": "artwork",
+      "description": "Signed sarcophagus of Folchino degli Schizzi, Cremona Cathedral (his first secure record).",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bonino_da_Campione",
+          "excerpt": "La prima testimonianza certa è l'iscrizione con il suo nome sul sarcofago di Folchino Schizzi (morto nel 1357), all'esterno del duomo di Cremona."
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

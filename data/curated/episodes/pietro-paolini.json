@@ -1,0 +1,111 @@
+{
+  "artist_id": "pietro-paolini",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1619,
+      "end_year": 1626,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Seven years in Rome with Angelo Caroselli (Baldinucci), returning to Lucca after his father's death (1626).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pietro-paolini_(Dizionario-Biografico)/",
+          "excerpt": "Secondo Baldinucci Paolini rimase a Roma sette anni, tornò a Lucca a seguito della morte del padre"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-paolini-001",
+      "artist_id": "pietro-paolini"
+    },
+    {
+      "place_id": "lucca",
+      "place_name_in_source": null,
+      "start_year": 1626,
+      "end_year": 1628,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Documented in Lucca from June to October 1626.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Paolini",
+          "excerpt": "Paolini’s documented presence in Lucca in 1626, at least for the period June–October"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-paolini-002",
+      "artist_id": "pietro-paolini"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1628,
+      "end_year": 1631,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Two years in Venice studying Veronese and Tintoretto (c. 1629-31; 1628 per Italian Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pietro_Paolini",
+          "excerpt": "From c. 1629-1631 he lived for two years in Venice where he had the opportunity to admire the works of Paolo Veronese and Tintoretto."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Paolini",
+          "excerpt": "Nel 1628 Paolini si reca a Venezia per approfondire la conoscenza della pittura veneta"
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-paolini-003",
+      "artist_id": "pietro-paolini"
+    },
+    {
+      "place_id": "lucca",
+      "place_name_in_source": null,
+      "start_year": 1631,
+      "end_year": 1681,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked mainly in Lucca, where he founded the Accademia del Naturale (1652) and died on 12 April 1681.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Pietro_Paolini",
+          "excerpt": "Da quel momento in poi, Paolini lavorò principalmente a Lucca dove nel 1652 fondò l'«Accademia del naturale»"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/pietro-paolini_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Lucca il 12 aprile 1681."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pietro-paolini-004",
+      "artist_id": "pietro-paolini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

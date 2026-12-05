@@ -313,7 +313,7 @@ def main() -> None:
         if (w["label"] or "").lower() in name_to_pid:
             return name_to_pid[w["label"].lower()]
         pid = "wd-" + q.lower()
-        places[pid] = {"id": pid, "name": w["label"], "aliases": [], "qid": q, "lat": w["lat"], "lon": w["lon"],
+        places[pid] = {"id": pid, "name": w["label"] or q, "aliases": [], "qid": q, "lat": w["lat"], "lon": w["lon"],
                        "modern_country": (w["country"] or ["?"])[0], "territories": [],
                        "geocoding": "Wikidata P625 (automatic; not in curated gazetteer - needs review)"}
         qid_to_pid[q] = pid

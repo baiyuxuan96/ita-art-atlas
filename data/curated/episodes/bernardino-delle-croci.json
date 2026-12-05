@@ -1,0 +1,38 @@
+{
+  "artist_id": "bernardino-delle-croci",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": 1486,
+      "end_year": 1528,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Goldsmith in Brescia: living near the Porta Bruciata in the 1486 tax roll; reliquary of the Holy Cross (paid 1487); Martinengo mausoleum (1503-17); prior of San Giuseppe (1519-28); died there by 1531.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardino_delle_Croci",
+          "excerpt": "His presence in Brescia is documented by a 1486 estimus stating he lives near the Porta Bruciata."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/bernardino-dalle-croci_(Dizionario-Biografico)/",
+          "excerpt": "La morte del D. deve essere avvenuta a Brescia tra il 1528 e il 1530"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardino-delle-croci-001",
+      "artist_id": "bernardino-delle-croci"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

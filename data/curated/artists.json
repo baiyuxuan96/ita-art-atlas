@@ -3943,6 +3943,293 @@
       "period": "medieval",
       "batch": "text-extraction-4",
       "tier": "extracted"
+    },
+    {
+      "artist_id": "schedoni",
+      "enwiki": "Bartolomeo Schedoni",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "marcantonio-franceschini",
+      "enwiki": "Marcantonio Franceschini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "dal-sole",
+      "enwiki": "Giovanni Gioseffo dal Sole",
+      "category": "A",
+      "disciplines": [
+        "engraver",
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "pietro-paolini",
+      "enwiki": "Pietro Paolini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "brustolon",
+      "enwiki": "Andrea Brustolon",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "carlo-francesco-nuvolone",
+      "enwiki": "Carlo Francesco Nuvolone",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "quagliata",
+      "enwiki": "Giovanni Quagliata",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cosimo-morelli",
+      "enwiki": "Cosimo Morelli",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "giacinto-diano",
+      "enwiki": "Giacinto Diano",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "gaidon",
+      "enwiki": "Antonio Gaidon",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "mariano-rossi",
+      "enwiki": "Mariano Rossi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "antonio-manno",
+      "enwiki": "Antonio Manno",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "pistocchi",
+      "enwiki": "Giuseppe Pistocchi",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "masuccio",
+      "enwiki": "Natale Masuccio",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bedoli",
+      "enwiki": "Girolamo Mazzola Bedoli",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "engraver",
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "callisto-piazza",
+      "enwiki": "Callisto Piazza",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "calamech",
+      "enwiki": "Andrea Calamech",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "amalteo",
+      "enwiki": "Pomponio Amalteo",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "andrea-sabatini",
+      "enwiki": "Andrea Sabbatini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bernardino-delle-croci",
+      "enwiki": "Bernardino delle Croci",
+      "category": "A",
+      "disciplines": [
+        "goldsmith",
+        "sculptor"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cola-dell-amatrice",
+      "enwiki": "Nicola Filotesio",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter",
+        "sculptor"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "amadeo",
+      "enwiki": "Giovanni Antonio Amadeo",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "guido-mazzoni",
+      "enwiki": "Guido Mazzoni (sculptor)",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "early_renaissance",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bonino-da-campione",
+      "enwiki": "Bonino da Campione",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "medieval",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "alberto-sotio",
+      "enwiki": "Alberto Sotio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "text-extraction-5",
+      "tier": "extracted"
     }
   ]
 }

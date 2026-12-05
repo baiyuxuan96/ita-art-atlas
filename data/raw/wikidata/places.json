@@ -3739,6 +3739,116 @@
         "Italy"
       ],
       "retrieved": "2026-12-05"
+    },
+    "Q13135": {
+      "qid": "Q13135",
+      "label": "Macerata",
+      "lat": 43.30028,
+      "lon": 13.45333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q13680": {
+      "qid": "Q13680",
+      "label": "Caltanissetta",
+      "lat": 37.49147,
+      "lon": 14.06244,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q160927": {
+      "qid": "Q160927",
+      "label": "Blois",
+      "lat": 47.59306,
+      "lon": 1.32722,
+      "country": [
+        "France"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q18478847": {
+      "qid": "Q18478847",
+      "label": "Castione",
+      "lat": 45.83718,
+      "lon": 10.95327,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q19272": {
+      "qid": "Q19272",
+      "label": "Cava de' Tirreni",
+      "lat": 40.70083,
+      "lon": 14.70556,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q223427": {
+      "qid": "Q223427",
+      "label": "Amatrice",
+      "lat": 42.62938,
+      "lon": 13.28837,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q244207": {
+      "qid": "Q244207",
+      "label": null,
+      "lat": 45.97083,
+      "lon": 8.97083,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q432681": {
+      "qid": "Q432681",
+      "label": "Sciacca",
+      "lat": 37.50917,
+      "lon": 13.08889,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q48065": {
+      "qid": "Q48065",
+      "label": "Motta di Livenza",
+      "lat": 45.77972,
+      "lon": 12.60861,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q53194": {
+      "qid": "Q53194",
+      "label": "San Vito al Tagliamento",
+      "lat": 45.91528,
+      "lon": 12.85556,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q72425": {
+      "qid": "Q72425",
+      "label": "Pozzuoli",
+      "lat": 40.82306,
+      "lon": 14.12222,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
     }
   },
   "enwiki_to_qid": {
@@ -4049,6 +4159,13 @@
     "Clusone": "Q100388",
     "Civitavecchia": "Q242533",
     "Philadelphia": "Q1345",
-    "Savona": "Q13320"
+    "Savona": "Q13320",
+    "Blois": "Q160927",
+    "Cava de' Tirreni": "Q19272",
+    "Motta di Livenza": "Q48065",
+    "San Vito al Tagliamento": "Q53194",
+    "Caltanissetta": "Q13680",
+    "Macerata": "Q13135",
+    "Sciacca": "Q432681"
   }
 }

@@ -1,0 +1,107 @@
+{
+  "artist_id": "brustolon",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1677,
+      "end_year": 1678,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Sent to Venice by his father, a pupil of the Genoese sculptor Filippo Parodi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/andrea-brustolon_(Dizionario-Biografico)/",
+          "excerpt": "lo mandò nel 1677 a Venezia, ove fu allievo di Fi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "brustolon-001",
+      "artist_id": "brustolon"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1678,
+      "end_year": 1680,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "In Rome studying Bernini's sculpture.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Brustolon",
+          "excerpt": "He spent the years 1678–80 in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "brustolon-002",
+      "artist_id": "brustolon"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1680,
+      "end_year": 1685,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "First working phase in Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Brustolon",
+          "excerpt": "Apart from that, the first phase of Brustolon's working career was spent in Venice, 1680–1685."
+        }
+      ],
+      "notes": "",
+      "episode_id": "brustolon-003",
+      "artist_id": "brustolon"
+    },
+    {
+      "place_id": "belluno",
+      "place_name_in_source": null,
+      "start_year": 1685,
+      "end_year": 1732,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to his birth house in Belluno (contract signed there 25 April 1685), carving tabernacles and devotional sculpture; died there on 25 October 1732.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Brustolon",
+          "excerpt": "In 1685 Brustolon returned to the house where he was born in Belluno"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/andrea-brustolon_(Dizionario-Biografico)/",
+          "excerpt": "Il 25 ott. 1732 moriva nella sua casa di via Mezzaterra a Belluno."
+        }
+      ],
+      "notes": "Italian Wikipedia dates the return to about 1720.",
+      "episode_id": "brustolon-004",
+      "artist_id": "brustolon"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

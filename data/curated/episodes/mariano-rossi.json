@@ -1,0 +1,180 @@
+{
+  "artist_id": "mariano-rossi",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1744,
+      "end_year": 1751,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Naples and studied in the school of the aged Solimena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Mariano_Rossi",
+          "excerpt": "nel 1744, si trasferì a Napoli, ove attinse alla scuola dell'attempato maestro Francesco Solimena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mariano-rossi-001",
+      "artist_id": "mariano-rossi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1751,
+      "end_year": 1767,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Arrived in Rome at the end of 1751; lived in the parish of Santi Vincenzo e Anastasio 1757-1767.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mariano-rossi_(Dizionario-Biografico)/",
+          "excerpt": "Giunse a Roma alla fine del 1751."
+        }
+      ],
+      "notes": "",
+      "episode_id": "mariano-rossi-002",
+      "artist_id": "mariano-rossi"
+    },
+    {
+      "place_id": "sciacca",
+      "place_name_in_source": null,
+      "start_year": 1767,
+      "end_year": 1768,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in his native Sciacca, frescoing the Assumption in the church of the Giummare.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mariano-rossi_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1767 partì per Sciacca, dove realizzò nella chiesa delle Giummare l’affresco raffigurante l’Assunzione di Maria"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mariano-rossi-003",
+      "artist_id": "mariano-rossi"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1768,
+      "end_year": 1768,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Naples from July to October 1768.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mariano-rossi_(Dizionario-Biografico)/",
+          "excerpt": "Nel luglio del 1768 si recò a Napoli, dove si trattenne sino a ottobre, quando rientrò a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mariano-rossi-004",
+      "artist_id": "mariano-rossi"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1770,
+      "end_year": 1771,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Painted in the royal palace in Turin for Charles Emmanuel III, through Cardinal Albani (1766 per English Wikipedia).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mariano-rossi_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1770 Rossi giunse, tramite il cardinale Alessandro Albani, a Torino"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mariano_Rossi",
+          "excerpt": "In 1766, he was called to paint frescoes for the royal court in Turin."
+        }
+      ],
+      "notes": "",
+      "episode_id": "mariano-rossi-005",
+      "artist_id": "mariano-rossi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1771,
+      "end_year": 1799,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Rome (1771): Borghese commissions, above all the ceiling of the Galleria Borghese entrance hall (1774-79); died in Rome in 1807.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mariano-rossi_(Dizionario-Biografico)/",
+          "excerpt": "Tornò a Roma nel 1771"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Mariano_Rossi",
+          "excerpt": "I lavori per questo grandioso affresco lo impegnarono fino al 1779"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mariano-rossi-006",
+      "artist_id": "mariano-rossi"
+    },
+    {
+      "place_id": "caserta",
+      "place_name_in_source": null,
+      "start_year": 1787,
+      "end_year": 1787,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Went to the royal palace of Caserta to fresco the vault of the antechamber of the royal apartments.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mariano-rossi_(Dizionario-Biografico)/",
+          "excerpt": "verso il 1787 si recò alla reggia di Caserta"
+        }
+      ],
+      "notes": "",
+      "episode_id": "mariano-rossi-007",
+      "artist_id": "mariano-rossi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

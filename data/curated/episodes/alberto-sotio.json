@@ -1,0 +1,38 @@
+{
+  "artist_id": "alberto-sotio",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "spoleto",
+      "place_name_in_source": null,
+      "start_year": 1187,
+      "end_year": 1187,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Painter active in Spoleto in the second half of the 12th century; signed and dated the crucifix of Spoleto Cathedral (1187).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Alberto_Sozio",
+          "excerpt": "è stato un pittore italiano attivo nel corso della seconda metà del dodicesimo secolo a Spoleto."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Alberto_Sozio",
+          "excerpt": "Il suo nome (con la grafia Sotio) si trova sul crocifisso nel Duomo di Spoleto (datato 1187)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "alberto-sotio-001",
+      "artist_id": "alberto-sotio"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

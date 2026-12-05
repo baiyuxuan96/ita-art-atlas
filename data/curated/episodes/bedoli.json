@@ -1,0 +1,84 @@
+{
+  "artist_id": "bedoli",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "viadana",
+      "place_name_in_source": null,
+      "start_year": 1520,
+      "end_year": 1522,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Early works (two Annunciations) painted at Viadana during his stay there, according to Vasari.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bedoli-girolamo-detto-il-mazzola_(Dizionario-Biografico)/",
+          "excerpt": "eseguite a Viadana durante il periodo colà trascorso fra il 1520e il 1522"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bedoli-001",
+      "artist_id": "bedoli"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1529,
+      "end_year": 1569,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Married into the Mazzola family (1529) and worked in Parma (Steccata, cathedral, portraits); Vasari met him there in 1566; died there in 1569.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bedoli-girolamo-detto-il-mazzola_(Dizionario-Biografico)/",
+          "excerpt": "Suo unico, biografo fu Giorgio Vasari, che lo conobbe personalmente a Parma nel 1566"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/bedoli-girolamo-detto-il-mazzola_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Parma nel 1569."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bedoli-002",
+      "artist_id": "bedoli"
+    },
+    {
+      "place_id": "reggio-emilia",
+      "place_name_in_source": null,
+      "start_year": 1544,
+      "end_year": 1544,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Stay in Reggio, where he could know Lelio Orsi's work.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bedoli-girolamo-detto-il-mazzola_(Dizionario-Biografico)/",
+          "excerpt": "durante il soggiorno a Reggio, nel 1544"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bedoli-003",
+      "artist_id": "bedoli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

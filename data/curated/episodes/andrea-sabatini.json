@@ -1,0 +1,107 @@
+{
+  "artist_id": "andrea-sabatini",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Treccani has him dead before May 1531; Italian Wikipedia gives Gaeta, 1545. De Dominici's study trip to Rome is undated and unconfirmed.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1510,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "uncertain_presence",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "De Dominici's account has him go to Rome and become a close disciple of Raphael; Treccani treats his training as uncertain.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Sabbatini",
+          "excerpt": "but moved to Rome and became a close disciple of Raphael."
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-sabatini-001",
+      "artist_id": "andrea-sabatini"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1510,
+      "end_year": 1527,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Master painter in Naples by 1510 (contract of September 1510); preparing an altarpiece there in 1518; probably the Andrea Sabatino in a Neapolitan confraternity in 1523.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sabatini-andrea-detto-anche-andrea-da-salerno_(Dizionario-Biografico)/",
+          "excerpt": "un contratto del 1510, che vede Andrea già attivo a Napoli a quella data"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/sabatini-andrea-detto-anche-andrea-da-salerno_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1518 Andrea era impegnato a Napoli nella preparazione di una cona per Montecassino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-sabatini-002",
+      "artist_id": "andrea-sabatini"
+    },
+    {
+      "place_id": "cava-de-tirreni",
+      "place_name_in_source": null,
+      "start_year": 1528,
+      "end_year": 1528,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Paid for paintings in the cemetery of the abbey of Cava.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sabatini-andrea-detto-anche-andrea-da-salerno_(Dizionario-Biografico)/",
+          "excerpt": "Negli ultimi anni Venti Andrea fu ancora a Cava, dove fu pagato per alcune pitture nel cimitero della badia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-sabatini-003",
+      "artist_id": "andrea-sabatini"
+    },
+    {
+      "place_id": "montecassino",
+      "place_name_in_source": null,
+      "start_year": 1529,
+      "end_year": 1530,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Commissioned the high altarpiece of the abbey church of Montecassino (21 January 1529); last recorded alive in November 1530 working on it.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/sabatini-andrea-detto-anche-andrea-da-salerno_(Dizionario-Biografico)/",
+          "excerpt": "poi a Montecassino, dove il 21 gennaio 1529 ricevette la commissione per l’altare maggiore"
+        }
+      ],
+      "notes": "",
+      "episode_id": "andrea-sabatini-004",
+      "artist_id": "andrea-sabatini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

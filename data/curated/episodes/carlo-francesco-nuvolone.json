@@ -1,0 +1,88 @@
+{
+  "artist_id": "carlo-francesco-nuvolone",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1630,
+      "end_year": 1661,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painter in Milan, the city where he lived all his life; died there on 1 August 1661.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-francesco-nuvolone_(Dizionario-Biografico)/",
+          "excerpt": "nacque tra il 1608 e il 1609 a Milano, città nella quale risiedette per t"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-francesco-nuvolone_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Milano il 1° agosto 1661."
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlo-francesco-nuvolone-001",
+      "artist_id": "carlo-francesco-nuvolone"
+    },
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1648,
+      "end_year": 1648,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoes of the chapel of San Michele in the Certosa di Pavia.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Francesco_Nuvolone",
+          "excerpt": "During the 1650s, Nuvolone painted frescoes in the Capella di San Michele, Certosa di Pavia"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Carlo_Francesco_Nuvolone",
+          "excerpt": "Affreschi della cappella di San Michele, Certosa di Pavia, 1648"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlo-francesco-nuvolone-002",
+      "artist_id": "carlo-francesco-nuvolone"
+    },
+    {
+      "place_id": "varese",
+      "place_name_in_source": null,
+      "start_year": 1650,
+      "end_year": 1655,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoed chapels III and V of the Sacro Monte di Varese.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-francesco-nuvolone_(Dizionario-Biografico)/",
+          "excerpt": "Poco di seguito venne infatti convocato al Sacro Monte di Varese per dipingere la cappella III e la cappella V"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlo-francesco-nuvolone-003",
+      "artist_id": "carlo-francesco-nuvolone"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

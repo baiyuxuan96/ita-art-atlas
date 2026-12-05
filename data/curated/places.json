@@ -8556,6 +8556,223 @@
           "name": "Ligurian Republic"
         }
       ]
+    },
+    {
+      "place_id": "blois",
+      "name": "Blois",
+      "enwiki": "Blois",
+      "aliases": [],
+      "modern_country": "France",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1497,
+          "name": "County of Blois"
+        },
+        {
+          "start": 1498,
+          "end": 1799,
+          "name": "Kingdom of France"
+        }
+      ]
+    },
+    {
+      "place_id": "cava-de-tirreni",
+      "name": "Cava de' Tirreni",
+      "enwiki": "Cava de' Tirreni",
+      "aliases": [
+        "Cava"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Duchy of Naples"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1503,
+          "name": "Kingdom of Naples"
+        },
+        {
+          "start": 1504,
+          "end": 1706,
+          "name": "Kingdom of Naples (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1733,
+          "name": "Kingdom of Naples (Austrian Habsburg)"
+        },
+        {
+          "start": 1734,
+          "end": 1799,
+          "name": "Kingdom of Naples (Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "motta-di-livenza",
+      "name": "Motta di Livenza",
+      "enwiki": "Motta di Livenza",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1387,
+          "name": "Treviso (Carrara)"
+        },
+        {
+          "start": 1388,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "san-vito-al-tagliamento",
+      "name": "San Vito al Tagliamento",
+      "enwiki": "San Vito al Tagliamento",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1419,
+          "name": "Patriarchate of Aquileia"
+        },
+        {
+          "start": 1420,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "caltanissetta",
+      "name": "Caltanissetta",
+      "enwiki": "Caltanissetta",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "macerata",
+      "name": "Macerata",
+      "enwiki": "Macerata",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "sciacca",
+      "name": "Sciacca",
+      "enwiki": "Sciacca",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1129,
+          "name": "Emirate / County of Sicily"
+        },
+        {
+          "start": 1130,
+          "end": 1281,
+          "name": "Kingdom of Sicily"
+        },
+        {
+          "start": 1282,
+          "end": 1799,
+          "name": "Kingdom of Sicily (Aragonese / Spanish crown, later Savoy, Austria, Bourbon)"
+        }
+      ]
+    },
+    {
+      "place_id": "campione-d-italia",
+      "name": "Campione d'Italia",
+      "enwiki": "Campione d'Italia",
+      "aliases": [
+        "Campione"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1276,
+          "name": "Commune of Milan (Kingdom of Italy, Holy Roman Empire)"
+        },
+        {
+          "start": 1277,
+          "end": 1394,
+          "name": "Lordship of Milan (Visconti)"
+        },
+        {
+          "start": 1395,
+          "end": 1534,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1535,
+          "end": 1706,
+          "name": "Duchy of Milan (Spanish Habsburg)"
+        },
+        {
+          "start": 1707,
+          "end": 1795,
+          "name": "Duchy of Milan (Austrian Habsburg)"
+        },
+        {
+          "start": 1796,
+          "end": 1799,
+          "name": "Cisalpine Republic / French-occupied Lombardy"
+        }
+      ],
+      "qid": "Q244207"
     }
   ]
 }

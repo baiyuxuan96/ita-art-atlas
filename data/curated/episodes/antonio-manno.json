@@ -1,0 +1,38 @@
+{
+  "artist_id": "antonio-manno",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "English Wikipedia's move to Rome in 1786 refers, per Treccani, to his brother Francesco. The Mdina Cathedral frescoes (1790-94) were painted by his brothers from his designs.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1755,
+      "end_year": 1799,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Trained with Vito D'Anna from 1755 and ran one of the busiest family workshops in Sicily after D'Anna's death (1769); died in Palermo in 1810.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-manno_(Dizionario-Biografico)/",
+          "excerpt": "Dopo la morte di D'Anna (1769), il M. gestì una bottega a conduzione familiare tra le più attive nella seconda metà del secolo in Sicilia"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Antonio_Manno_(pittore)",
+          "excerpt": "Antonio Manno (Palermo, 1739 – Palermo, 13 gennaio 1810)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-manno-001",
+      "artist_id": "antonio-manno"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,134 @@
+{
+  "artist_id": "callisto-piazza",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": 1523,
+      "end_year": 1529,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Working in Brescia from 1523 (witness in San Domenico, 8 December 1523); lodged in the canonry of San Lorenzo (1527).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Callisto_Piazza",
+          "excerpt": "Lavora a Brescia dal 1523; l'8 dicembre di quell'anno è infatti segnato come testimone in un atto rogato nel convento di San Domenico."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/callisto-piazza_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1527, anno in cui firmò e datò la Pietà della parrocchiale di Esine, Callisto è documentato a Brescia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "callisto-piazza-001",
+      "artist_id": "callisto-piazza"
+    },
+    {
+      "place_id": "lodi",
+      "place_name_in_source": null,
+      "start_year": 1529,
+      "end_year": 1538,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Lodi to run the family workshop with his brothers; frescoes in the Incoronata (from 1530).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Callisto_Piazza",
+          "excerpt": "In 1529 he returned to his native Lodi, where he formed a workshop with his brothers Cesare and Scipione"
+        }
+      ],
+      "notes": "",
+      "episode_id": "callisto-piazza-002",
+      "artist_id": "callisto-piazza"
+    },
+    {
+      "place_id": "crema",
+      "place_name_in_source": null,
+      "start_year": 1538,
+      "end_year": 1538,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Married Francesca Confalonieri in Crema.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Callisto_Piazza",
+          "excerpt": "In 1538, while in Crema, he married the noblewoman Francesca Confalonieri."
+        }
+      ],
+      "notes": "",
+      "episode_id": "callisto-piazza-003",
+      "artist_id": "callisto-piazza"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1542,
+      "end_year": 1550,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Milan: San Girolamo chapel in Santa Maria presso San Celso (1542); frescoes at Chiaravalle (paid 1549).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Callisto_Piazza",
+          "excerpt": "Later Callisto moved to Milan, where he received numerous commissions, such as the decoration of the San Girolamo chapel in Santa Maria presso San Celso (1542)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "callisto-piazza-004",
+      "artist_id": "callisto-piazza"
+    },
+    {
+      "place_id": "lodi",
+      "place_name_in_source": null,
+      "start_year": 1551,
+      "end_year": 1561,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Lodi (1551), working at the Incoronata until his death there in early 1562.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Callisto_Piazza",
+          "excerpt": "Callisto returned to Lodi in 1551 and died there ten years later."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/callisto-piazza_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Lodi, ai primi del 1562"
+        }
+      ],
+      "notes": "",
+      "episode_id": "callisto-piazza-005",
+      "artist_id": "callisto-piazza"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

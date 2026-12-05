@@ -1,0 +1,153 @@
+{
+  "artist_id": "calamech",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1549,
+      "end_year": 1552,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "First contacts with Messina: journeys delivering Carrara marble (documents of 1549-52).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/calamech_(Dizionario-Biografico)/",
+          "excerpt": "I primi contatti di Andrea e del fratello Domenico con l'ambiente artistico messinese risalgono agli anni 1549-52"
+        }
+      ],
+      "notes": "",
+      "episode_id": "calamech-001",
+      "artist_id": "calamech"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1563,
+      "end_year": 1563,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Called to Messina to supervise the cathedral works.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andrea_Calamech",
+          "excerpt": "He was summoned to Messina in 1563 to oversee works on Messina Cathedral."
+        }
+      ],
+      "notes": "",
+      "episode_id": "calamech-002",
+      "artist_id": "calamech"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1564,
+      "end_year": 1564,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in Florence, among the designers of the apparatus for Michelangelo's funeral.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/calamech_(Dizionario-Biografico)/",
+          "excerpt": "Tale permanenza di Andrea a Firenze è attestata anche da una lettera del 26 ag. 1564"
+        }
+      ],
+      "notes": "",
+      "episode_id": "calamech-003",
+      "artist_id": "calamech"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1565,
+      "end_year": 1589,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Sculptor-architect of Messina (paid as city sculptor 1565; protomastro 1567; architect and engineer 1588); lived there over twenty years and died there at the end of 1589.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/calamech_(Dizionario-Biografico)/",
+          "excerpt": "A Messina, dove, salvo brevi viaggi (nel 1567 altri due documenti carraresi portano il suo nome), dimorò per oltre vent'anni"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/calamech_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1567 l'artista riceveva la nomina definitiva a protomastro di scultura della città di Messina."
+        }
+      ],
+      "notes": "",
+      "episode_id": "calamech-004",
+      "artist_id": "calamech"
+    },
+    {
+      "place_id": "carrara",
+      "place_name_in_source": null,
+      "start_year": 1567,
+      "end_year": 1567,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Brief trip to Carrara (two Carrara documents of 1567).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/calamech_(Dizionario-Biografico)/",
+          "excerpt": "nel 1567 altri due documenti carraresi portano il suo nome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "calamech-005",
+      "artist_id": "calamech"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1572,
+      "end_year": 1572,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Repeatedly called to Palermo by the president of the Kingdom.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/calamech_(Dizionario-Biografico)/",
+          "excerpt": "Lavori questi ultimi per i quali l'architetto venne anche ripetutamente chiamato a Palermo nel corso del 1572"
+        }
+      ],
+      "notes": "",
+      "episode_id": "calamech-006",
+      "artist_id": "calamech"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

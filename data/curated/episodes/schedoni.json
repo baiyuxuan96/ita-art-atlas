@@ -1,0 +1,138 @@
+{
+  "artist_id": "schedoni",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1594,
+      "end_year": 1595,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Parma with his father, a mask-maker at the Farnese court.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bartolomeo-schedoni_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1594 si trovava a Parma, insieme al padre, alla corte dei Farnese."
+        }
+      ],
+      "notes": "",
+      "episode_id": "schedoni-001",
+      "artist_id": "schedoni"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1595,
+      "end_year": 1595,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Apprenticed briefly to Federico Zuccari in Rome under Ranuccio I's sponsorship; back in Emilia by September through illness.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bartolomeo_Schedoni",
+          "excerpt": "In 1595 Schedoni traveled to Rome, where he apprenticed briefly under Federico Zuccari"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/bartolomeo-schedoni_(Dizionario-Biografico)/",
+          "excerpt": "Già nel settembre del 1595 ritornò in Emilia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "schedoni-002",
+      "artist_id": "schedoni"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1597,
+      "end_year": 1601,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painter to the Duke of Parma (March 1597); arrested in Parma (1600); in the team decorating the Palazzo del Giardino (1601).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bartolomeo-schedoni_(Dizionario-Biografico)/",
+          "excerpt": "Nel marzo del 1597 era di nuovo al servizio del duca di Parma come pittore"
+        }
+      ],
+      "notes": "",
+      "episode_id": "schedoni-003",
+      "artist_id": "schedoni"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1602,
+      "end_year": 1607,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Decorated the residence of Duke Cesare d'Este in Modena (1602-04) and the ceiling of the town council hall.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bartolomeo-schedoni_(Dizionario-Biografico)/",
+          "excerpt": "Dipinse infatti nel 1602-03 all’interno del «camerino di Sua Altezza»"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/bartolomeo-schedoni_(Dizionario-Biografico)/",
+          "excerpt": "L’anno successivo si impegnò, invece, nel rinnovamento decorativo della vecchia residenza del duca Cesare d’Este a Modena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "schedoni-004",
+      "artist_id": "schedoni"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1607,
+      "end_year": 1615,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Court painter to Ranuccio I Farnese from 1 December 1607; citizen of Parma (1614); died there on 23 December 1615.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bartolomeo_Schedoni",
+          "excerpt": "After December 1607, he worked in Parma for the court of Ranuccio I."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Bartolomeo_Schedoni",
+          "excerpt": "Bartolomeo Schedoni (Modena, gennaio 1578 – Parma, 23 dicembre 1615)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "schedoni-005",
+      "artist_id": "schedoni"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

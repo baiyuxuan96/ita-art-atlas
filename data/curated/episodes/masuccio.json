@@ -1,0 +1,230 @@
+{
+  "artist_id": "masuccio",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1586,
+      "end_year": 1586,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Sent by the Jesuits to Rome to study architecture.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Natale_Masuccio",
+          "excerpt": "He entered the Jesuit Order in 1580 and was sent to Rome to study architecture in 1586 and again in 1597–99."
+        }
+      ],
+      "notes": "",
+      "episode_id": "masuccio-001",
+      "artist_id": "masuccio"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1595,
+      "end_year": 1595,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Probably at work on the Jesuit house in Messina.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/natale-masuccio_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1595 a Messina il M. fu probabilmente impegnato nei lavori di ristrutturazione della sede gesuitica di S."
+        }
+      ],
+      "notes": "",
+      "episode_id": "masuccio-002",
+      "artist_id": "masuccio"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1597,
+      "end_year": 1599,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Rome to perfect his architectural studies; captured by pirates on the voyage home (1599).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Natale_Masuccio",
+          "excerpt": "Entrato nell'ordine dei gesuiti venne inviato dall'ordine a Roma nel 1597"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/natale-masuccio_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1599 il M. intraprese il viaggio di ritorno in Sicilia; ma l’imbarcazione su cui navigava fu preda dei pirati."
+        }
+      ],
+      "notes": "",
+      "episode_id": "masuccio-003",
+      "artist_id": "masuccio"
+    },
+    {
+      "place_id": "valletta",
+      "place_name_in_source": null,
+      "start_year": 1599,
+      "end_year": 1599,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "On the voyage home from Rome he was captured by corsairs, freed by a ship of the Knights of Malta and brought to Valletta, where hydraulic projects are attributed to him.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Natale_Masuccio",
+          "excerpt": "Nel travagliato viaggio di ritorno fu catturato dai corsari e poi liberato da una nave dei Cavalieri di Malta con i quali giunse a La Valletta"
+        }
+      ],
+      "notes": "",
+      "episode_id": "masuccio-004",
+      "artist_id": "masuccio"
+    },
+    {
+      "place_id": "caltanissetta",
+      "place_name_in_source": null,
+      "start_year": 1602,
+      "end_year": 1602,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Worked on the Jesuit college at Caltanissetta.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/natale-masuccio_(Dizionario-Biografico)/",
+          "excerpt": "Rientrato in Sicilia, nel 1602 risulta essere a Caltanissetta, dove lavorò al locale collegio."
+        }
+      ],
+      "notes": "",
+      "episode_id": "masuccio-005",
+      "artist_id": "masuccio"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1603,
+      "end_year": 1607,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Remodelled the Jesuit Casa Professa and built the novitiate in Palermo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Natale_Masuccio",
+          "excerpt": "Nel 1603 è a Palermo dove interviene significativamente sul cantiere della chiesa della sede palermitana dei gesuiti"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/natale-masuccio_(Dizionario-Biografico)/",
+          "excerpt": "Tra il 1603 e il 1606 a Palermo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "masuccio-006",
+      "artist_id": "masuccio"
+    },
+    {
+      "place_id": "valletta",
+      "place_name_in_source": null,
+      "start_year": 1610,
+      "end_year": 1610,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in Malta to begin the Valletta aqueduct for Grand Master Wignacourt; left after leakage problems.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/natale-masuccio_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1610 il M. fu nuovamente a Malta per iniziare la realizzazione dell’acquedotto a La Valletta"
+        }
+      ],
+      "notes": "",
+      "episode_id": "masuccio-007",
+      "artist_id": "masuccio"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1611,
+      "end_year": 1619,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Architect of the Senate of Messina (aqueduct 1611, Monte di Pietà from 1616); died there in August 1619.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/natale-masuccio_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1611, tornato in Sicilia, fu a Messina"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/natale-masuccio_(Dizionario-Biografico)/",
+          "excerpt": "Il M. morì a Messina nelle ultime settimane dell’agosto 1619"
+        }
+      ],
+      "notes": "",
+      "episode_id": "masuccio-008",
+      "artist_id": "masuccio"
+    },
+    {
+      "place_id": "trapani",
+      "place_name_in_source": null,
+      "start_year": 1613,
+      "end_year": 1613,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "His dated view of Trapani (1613) confirms his presence there as the Jesuit college began.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/natale-masuccio_(Dizionario-Biografico)/",
+          "excerpt": "A confermare la presenza del M. a Trapani negli anni in cui si avviava l’opera è una sua veduta della città datata 1613"
+        }
+      ],
+      "notes": "",
+      "episode_id": "masuccio-009",
+      "artist_id": "masuccio"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,226 @@
+{
+  "artist_id": "marcantonio-franceschini",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Canvases for Prince Liechtenstein (from 1692) were sent to Vienna; no journey there is documented.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1665,
+      "end_year": 1729,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Bolognese painter: pupil of Bibiena and Cignani, own workshop from 1683; documented production 1684-1729; died in Bologna on 24 December 1729.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Marcantonio_Franceschini",
+          "excerpt": "Alla definitiva partenza del maestro per Forlì nel 1683, Marcantonio decide di non seguirlo per aprire una propria bottega in città."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/marcantonio-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Bologna il 24 dic. 1729."
+        }
+      ],
+      "notes": "",
+      "episode_id": "marcantonio-franceschini-001",
+      "artist_id": "marcantonio-franceschini"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1678,
+      "end_year": 1681,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Frescoes of the Palazzo del Giardino in Parma with Carlo Cignani.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marcantonio_Franceschini",
+          "excerpt": "he joined the workshop of Carlo Cignani, with whom he worked on the frescoes in the Palazzo del Giardino in Parma (1678–1681)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "marcantonio-franceschini-002",
+      "artist_id": "marcantonio-franceschini"
+    },
+    {
+      "place_id": "piacenza",
+      "place_name_in_source": null,
+      "start_year": 1688,
+      "end_year": 1689,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes in Piacenza Cathedral with Quaini.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/marcantonio-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1688-89 fu impegnato, con accanto il Quaini, negli affreschi del duomo di Piacenza."
+        }
+      ],
+      "notes": "",
+      "episode_id": "marcantonio-franceschini-003",
+      "artist_id": "marcantonio-franceschini"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1696,
+      "end_year": 1696,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Painted the ceiling of the great hall of the ducal palace in Modena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/marcantonio-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1696 dipinse a Modena il soffitto del salone nel palazzo ducale"
+        }
+      ],
+      "notes": "",
+      "episode_id": "marcantonio-franceschini-004",
+      "artist_id": "marcantonio-franceschini"
+    },
+    {
+      "place_id": "reggio-emilia",
+      "place_name_in_source": null,
+      "start_year": 1701,
+      "end_year": 1701,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoes of the Treasury chapel in San Prospero, Reggio Emilia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/marcantonio-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1701 fu impegnato a Reggio Emilia con la decorazione ad affresco della cappella del Tesoro"
+        }
+      ],
+      "notes": "",
+      "episode_id": "marcantonio-franceschini-005",
+      "artist_id": "marcantonio-franceschini"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1702,
+      "end_year": 1704,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Genoa with assistants to fresco the Sala del Maggior Consiglio of the Doge's Palace (finished 1704; destroyed 1777).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/marcantonio-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "si trasferì a Genova per eseguire gli affreschi, andati distrutti da un incendio del 1777"
+        }
+      ],
+      "notes": "",
+      "episode_id": "marcantonio-franceschini-006",
+      "artist_id": "marcantonio-franceschini"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1711,
+      "end_year": 1712,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Called to Rome by Clement XI for mosaic cartoons in St Peter's; returned to Bologna in spring 1712.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/marcantonio-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1711 il F. venne chiamato a Roma da Clemente XI"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/marcantonio-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "nella primavera del 1712 il F. tornò a Bologna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "marcantonio-franceschini-007",
+      "artist_id": "marcantonio-franceschini"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1714,
+      "end_year": 1714,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in Genoa with his son and assistants to fresco palace vaults.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/marcantonio-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1714 il F. andò di nuovo a Genova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "marcantonio-franceschini-008",
+      "artist_id": "marcantonio-franceschini"
+    },
+    {
+      "place_id": "piacenza",
+      "place_name_in_source": null,
+      "start_year": 1718,
+      "end_year": 1718,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Frescoed the chapel of the Madonna del Popolo in Piacenza Cathedral.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/marcantonio-franceschini_(Dizionario-Biografico)/",
+          "excerpt": "nel 1718 si cimentò ancora con l'affresco, decorando la cappella della Madonna del Popolo nella cattedrale di Piacenza"
+        }
+      ],
+      "notes": "",
+      "episode_id": "marcantonio-franceschini-009",
+      "artist_id": "marcantonio-franceschini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

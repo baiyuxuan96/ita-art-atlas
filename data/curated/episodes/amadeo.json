@@ -1,0 +1,211 @@
+{
+  "artist_id": "amadeo",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1466,
+      "end_year": 1469,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Sculptor at the Certosa di Pavia (payments 1466-67; marble lent to him in 1469).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-antonio-amadeo_(Dizionario-Biografico)/",
+          "excerpt": "I primi documenti, che riguardano l'attività artistica dell'A. sono i pagamenti del 1466-67 per la Certosa di Pavia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "amadeo-001",
+      "artist_id": "amadeo"
+    },
+    {
+      "place_id": "bergamo",
+      "place_name_in_source": null,
+      "start_year": 1470,
+      "end_year": 1475,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Built the Colleoni Chapel in Bergamo for Bartolomeo Colleoni.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Antonio_Amadeo",
+          "excerpt": "Amadeo si occupò, dal 1470 al 1475, della costruzione della facciata"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Antonio_Amadeo",
+          "excerpt": "In 1470 he was commissioned by Bartolomeo Colleoni to complete his funerary chapel, the Cappella Colleoni in Bergamo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "amadeo-002",
+      "artist_id": "amadeo"
+    },
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1475,
+      "end_year": 1478,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Bought a workshop in Pavia (1475); half of the façade sculpture of the Certosa (1474); living in the monastery precinct in 1478.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Antonio_Amadeo",
+          "excerpt": "Nel 1475 Giovanni Antonio Amadeo aprì la sua bottega a Pavia."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-antonio-amadeo_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1478 figura come testimonio a contratti relativi alla Certosa, abita nel recinto del monastero"
+        }
+      ],
+      "notes": "",
+      "episode_id": "amadeo-003",
+      "artist_id": "amadeo"
+    },
+    {
+      "place_id": "cremona",
+      "place_name_in_source": null,
+      "start_year": 1480,
+      "end_year": 1484,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Finished and signed the Ark of the Persian Martyrs for the Olivetan monastery in Cremona; relief of St Lawrence's almsgiving (1481-84).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Antonio_Amadeo",
+          "excerpt": "Nel 1480 termina e firma l'arca dei Martiri persiani nel monastero degli olivetani di Cremona"
+        }
+      ],
+      "notes": "",
+      "episode_id": "amadeo-004",
+      "artist_id": "amadeo"
+    },
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1488,
+      "end_year": 1499,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Chief engineer of the new cathedral of Pavia (1488; there with Leonardo in 1490); Arca di San Lanfranco (1489); Certosa façade until 1499.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-antonio-amadeo_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1488 è considerato \"inzegnerio principale\" della fabbrica del duomo di Pavia, dove si reca, nel 1490, insieme con Leonardo da Vinci."
+        }
+      ],
+      "notes": "",
+      "episode_id": "amadeo-005",
+      "artist_id": "amadeo"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1495,
+      "end_year": 1522,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Director of Santa Maria presso San Celso (1495) and of Milan Cathedral (from 1497); given a house behind the cathedral (1514); died in Milan on 28 August 1522.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Antonio_Amadeo",
+          "excerpt": "From 1497, he directed works at the Milan Cathedral, finishing the tambour in 1500."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-antonio-amadeo_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1514 è concessa a lui e alla moglie un'abitazione sul Camposanto, dietro al duomo di Milano."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Antonio_Amadeo",
+          "excerpt": "He died in Milan on 28 August 1522."
+        }
+      ],
+      "notes": "",
+      "episode_id": "amadeo-006",
+      "artist_id": "amadeo"
+    },
+    {
+      "place_id": "bergamo",
+      "place_name_in_source": null,
+      "start_year": 1501,
+      "end_year": 1501,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Went to Bergamo and the Val Camonica to buy iron for the tie-rods of the cathedral tambour.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-antonio-amadeo_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1501 va a Bergamo e in Valcamonica per acquisto di ferro per le catene del tiburio."
+        }
+      ],
+      "notes": "",
+      "episode_id": "amadeo-007",
+      "artist_id": "amadeo"
+    },
+    {
+      "place_id": "lodi",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1513,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Called to Lodi to crown the upper part of the Incoronata.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-antonio-amadeo_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1513 è chiamato a Lodi per il coronamento della parte superiore dell'Incoronata."
+        }
+      ],
+      "notes": "",
+      "episode_id": "amadeo-008",
+      "artist_id": "amadeo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,31 +1,31 @@
 {
   "artists": 3379,
-  "episodes": 10028,
-  "curated_episodes": 1573,
-  "wikidata_episodes": 712,
-  "episodes_with_text_evidence": 1537,
-  "undated_episodes": 1626,
+  "episodes": 10137,
+  "curated_episodes": 1682,
+  "wikidata_episodes": 762,
+  "episodes_with_text_evidence": 1641,
+  "undated_episodes": 1630,
   "by_confidence": {
-    "approximate": 5851,
-    "well_documented": 3408,
-    "disputed": 533,
+    "approximate": 5885,
+    "well_documented": 3482,
+    "disputed": 534,
     "confirmed": 207,
     "inferred": 29
   },
   "by_event_type": {
     "birth": 3081,
-    "documented_presence": 38,
-    "final_residence": 162,
+    "documented_presence": 42,
+    "final_residence": 167,
     "death": 2745,
-    "long_term_residence": 212,
-    "professional_activity": 3043,
-    "appointment": 173,
-    "temporary_visit": 115,
-    "uncertain_presence": 41,
-    "workshop": 148,
-    "education": 137,
-    "childhood": 20,
-    "journey": 95,
+    "long_term_residence": 215,
+    "professional_activity": 3078,
+    "appointment": 188,
+    "temporary_visit": 117,
+    "uncertain_presence": 43,
+    "workshop": 171,
+    "education": 146,
+    "childhood": 21,
+    "journey": 105,
     "exile": 18
   },
   "by_period": {
@@ -52,12 +52,12 @@
     "other": 6
   },
   "by_birth_country": {
-    "Italy": 2760,
+    "Italy": 2762,
     "Germany": 6,
     "Belgium": 118,
     "France": 37,
     "Switzerland": 10,
-    "Unknown": 409,
+    "Unknown": 407,
     "Croatia": 5,
     "Greece": 4,
     "Netherlands": 13,
@@ -177,6 +177,7 @@
   ],
   "auto_places_needing_review": [
     "Alagna Valsesia",
+    "Amatrice",
     "Angarano",
     "Arretium",
     "Busto Arsizio",
@@ -184,6 +185,7 @@
     "Caldarola",
     "Camerino",
     "Canda",
+    "Castione",
     "Caversaccio",
     "Cilento",
     "Colbordolo",
@@ -194,6 +196,7 @@
     "Morazzone",
     "Offanengo",
     "Parodi Ligure",
+    "Pozzuoli",
     "Province of Vercelli",
     "Raccuja",
     "Romagnano Sesia",
@@ -206,7 +209,7 @@
     "Vilminore di Scalve",
     "Zoagli"
   ],
-  "auto_places": 575,
+  "auto_places": 568,
   "by_batch": {
     "pilot": 44,
     "phase4-1000-1400": 21,
@@ -222,27 +225,28 @@
     "text-extraction-2": 25,
     "text-extraction-3": 25,
     "text-extraction-4": 25,
-    "automatic": 3008
+    "text-extraction-5": 25,
+    "automatic": 2983
   },
   "by_tier": {
     "reviewed": 274,
-    "extracted": 97,
-    "automatic": 3008
+    "extracted": 122,
+    "automatic": 2983
   },
   "episodes_by_tier": {
     "reviewed": 1611,
-    "extracted": 674,
-    "automatic": 7743
+    "extracted": 833,
+    "automatic": 7693
   },
   "auto_tier": {
-    "included": 3008,
-    "category A": 2526,
-    "birth/death only": 2395,
+    "included": 2983,
+    "category A": 2501,
+    "birth/death only": 2370,
     "excluded: born abroad, no work recorded in Italy": 535,
     "excluded: birthplace unknown, no Italian link": 57,
     "work episodes (undated)": 1416,
     "excluded: no visual-art occupation": 75,
-    "places refused: country/region": 212,
+    "places refused: country/region": 211,
     "excluded: no usable dates": 450,
     "work episodes (dated)": 1249,
     "with dated work location": 613,
@@ -250,13 +254,13 @@
     "category B": 187,
     "places refused: no coordinates": 7
   },
-  "associations": 80,
+  "associations": 81,
   "excluded_candidates": 17,
   "sources": {
-    "Encyclopedia (English Wikipedia)": 371,
-    "Structured data (Wikidata)": 368,
-    "Encyclopedia (Italian Wikipedia)": 168,
-    "Encyclopedia (Treccani, Dizionario Biografico degli Italiani)": 91,
+    "Encyclopedia (English Wikipedia)": 396,
+    "Structured data (Wikidata)": 393,
+    "Encyclopedia (Italian Wikipedia)": 185,
+    "Encyclopedia (Treccani, Dizionario Biografico degli Italiani)": 114,
     "Structured data (Wikidata, automatic tier)": 1
   }
 }

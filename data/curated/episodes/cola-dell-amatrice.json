@@ -1,0 +1,176 @@
+{
+  "artist_id": "cola-dell-amatrice",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "ascoli-piceno",
+      "place_name_in_source": null,
+      "start_year": 1509,
+      "end_year": 1527,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Close ties with Ascoli Piceno from 1509 (took an apprentice there in September 1509); bought a house and became a citizen on 20 December 1518.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/nicola-filotesio_(Dizionario-Biografico)/",
+          "excerpt": "Dal 1509-10 sono documentati gli stretti rapporti del F. con la città di Ascoli Piceno, tanto che l'artista il 20 dic. 1518 ne prese la cittadinanza"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cola-dell-amatrice-001",
+      "artist_id": "cola-dell-amatrice"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1513,
+      "end_year": 1513,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Probably travelled to Rome: paid in July 1513 for panels for Cardinal Raffaele Riario.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/nicola-filotesio_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1513 compì probabilmente un viaggio a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cola-dell-amatrice-002",
+      "artist_id": "cola-dell-amatrice"
+    },
+    {
+      "place_id": "l-aquila",
+      "place_name_in_source": null,
+      "start_year": 1524,
+      "end_year": 1529,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Documented at L'Aquila in September 1524 for the façade of San Bernardino; opened a workshop there (1527-1529).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/nicola-filotesio_(Dizionario-Biografico)/",
+          "excerpt": "Il 24 sett. 1524 il F. è documentato a L'Aquila"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Nicola_Filotesio",
+          "excerpt": "Cola decise poi di trasferirsi all'Aquila dal 1527 al 1529, aprendo una bottega."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cola-dell-amatrice-003",
+      "artist_id": "cola-dell-amatrice"
+    },
+    {
+      "place_id": "l-aquila",
+      "place_name_in_source": null,
+      "start_year": 1537,
+      "end_year": 1537,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "At L'Aquila (28 May 1537) valuing a work by Giovanni Antonio da Lucoli.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/nicola-filotesio_(Dizionario-Biografico)/",
+          "excerpt": "Il 28 maggio del 1537 era presente all'Aquila"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cola-dell-amatrice-004",
+      "artist_id": "cola-dell-amatrice"
+    },
+    {
+      "place_id": "norcia",
+      "place_name_in_source": null,
+      "start_year": 1537,
+      "end_year": 1537,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Contracted (25 June 1537) to build a dam on the river Corno near Biselli, Norcia.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/nicola-filotesio_(Dizionario-Biografico)/",
+          "excerpt": "Il 25 giugno 1537 stipulò il contratto per la costruzione di una diga sul fiume Como nei pressi di Biselli"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cola-dell-amatrice-005",
+      "artist_id": "cola-dell-amatrice"
+    },
+    {
+      "place_id": "perugia",
+      "place_name_in_source": null,
+      "start_year": 1542,
+      "end_year": 1542,
+      "start_qualifier": "after",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "unknown",
+      "confidence": "approximate",
+      "description": "Third architect, under Antonio and Aristotele da Sangallo, of the Rocca Paolina in Perugia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Nicola_Filotesio",
+          "excerpt": "Partecipò alla costruzione della Rocca Paolina, a Perugia a partire dal 1542."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cola-dell-amatrice-006",
+      "artist_id": "cola-dell-amatrice"
+    },
+    {
+      "place_id": "ascoli-piceno",
+      "place_name_in_source": null,
+      "start_year": 1546,
+      "end_year": 1547,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Ascoli after a decade (contract of 22 April 1546); died there (1547 or 1559).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/nicola-filotesio_(Dizionario-Biografico)/",
+          "excerpt": "Il 22apr. 1546 il F. era di nuovo, dopo un decennio, ad Ascoli Piceno"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cola-dell-amatrice-007",
+      "artist_id": "cola-dell-amatrice"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

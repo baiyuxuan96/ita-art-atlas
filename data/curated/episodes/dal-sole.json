@@ -1,0 +1,176 @@
+{
+  "artist_id": "dal-sole",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1672,
+      "end_year": 1719,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Bolognese painter, pupil of Canuti and Pasinelli; after 1700 considered the most prestigious painter in Bologna; died there on 22 July 1719.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/dal-sole-giovan-gioseffo_(Dizionario-Biografico)/",
+          "excerpt": "Alla morte del Pasinelli (1700), vari suoi allievi passarono alla scuola del D."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovan_Gioseffo_Dal_Sole",
+          "excerpt": "Giovan Gioseffo Dal Sole (Bologna, 10 dicembre 1654 – Bologna, 22 luglio 1719)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "dal-sole-001",
+      "artist_id": "dal-sole"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1686,
+      "end_year": 1686,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Called to Parma to decorate with a quadratura painter, leaving work in Bologna unfinished.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/dal-sole-giovan-gioseffo_(Dizionario-Biografico)/",
+          "excerpt": "L'opera rimase incompiuta nel 1686 quando il D. venne chiamato a Parma per decorare"
+        }
+      ],
+      "notes": "",
+      "episode_id": "dal-sole-002",
+      "artist_id": "dal-sole"
+    },
+    {
+      "place_id": "lucca",
+      "place_name_in_source": null,
+      "start_year": 1687,
+      "end_year": 1690,
+      "start_qualifier": "after",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoes of Palazzo Mansi at Lucca with Marcantonio Chiarini (after 1686).",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/dal-sole-giovan-gioseffo_(Dizionario-Biografico)/",
+          "excerpt": "fino agli affreschi di palazzo Mansi a Lucca (post 1686)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "dal-sole-003",
+      "artist_id": "dal-sole"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1697,
+      "end_year": 1698,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Stayed long in Verona: working in the Giusti house in 1697 and still there in March 1698.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/dal-sole-giovan-gioseffo_(Dizionario-Biografico)/",
+          "excerpt": "certo è che era a Verona nel 1697, quando lo Zanotti lo incontrò mentre lavorava in casa Giusti"
+        }
+      ],
+      "notes": "",
+      "episode_id": "dal-sole-004",
+      "artist_id": "dal-sole"
+    },
+    {
+      "place_id": "macerata",
+      "place_name_in_source": null,
+      "start_year": 1714,
+      "end_year": null,
+      "start_qualifier": "after",
+      "end_qualifier": null,
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Went to Macerata expressly to see Solimena's Dido and Aeneas (1714).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Gioseffo_dal_Sole",
+          "excerpt": "It is recorded that dal Sole went to Macerata expressly to see Francesco Solimena’s Dido and Aeneas"
+        }
+      ],
+      "notes": "",
+      "episode_id": "dal-sole-005",
+      "artist_id": "dal-sole"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1719,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "A late study visit to Venice, which brought on his last illness.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Gioseffo_dal_Sole",
+          "excerpt": "A subsequent study visit to Venice resulted in the last illness of a career that had been dogged by constant ill-health."
+        }
+      ],
+      "notes": "",
+      "episode_id": "dal-sole-006",
+      "artist_id": "dal-sole"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1716,
+      "end_year": 1716,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Several months in Rome as the guest of Liborio Michilli.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/dal-sole-giovan-gioseffo_(Dizionario-Biografico)/",
+          "excerpt": "Nell'anno 1716, l'affista, spinto dal romano Liborio Michilli, suo amico, si decise ad intraprendere il desiderato viaggio a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "dal-sole-007",
+      "artist_id": "dal-sole"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

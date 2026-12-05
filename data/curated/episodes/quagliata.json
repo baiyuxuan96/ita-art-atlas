@@ -1,0 +1,84 @@
+{
+  "artist_id": "quagliata",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1626,
+      "end_year": 1640,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Went to Rome in the later 1620s and stayed about a decade: pupil of Pietro da Cortona, works recorded in the parish of San Nicola in Arcione, member of the Accademia di San Luca.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-quagliata_(Dizionario-Biografico)/",
+          "excerpt": "Nella seconda metà degli anni Venti del Seicento, «giovanetto che non arrivava alli ventiquattro anni», si recò a Roma e vi si stabilì per circa un decennio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "quagliata-001",
+      "artist_id": "quagliata"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1640,
+      "end_year": 1673,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Messina (1640) as 'the Cortona of Messina'; died there on 2 February 1673.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Quagliata",
+          "excerpt": "At age 37, perhaps enticed by lucrative commissions, Giovanni returned to Messina in 1640."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-quagliata_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Messina il 2 febbraio 1673"
+        }
+      ],
+      "notes": "",
+      "episode_id": "quagliata-002",
+      "artist_id": "quagliata"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1669,
+      "end_year": 1669,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Sent to Rome by the Messina Senate.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-quagliata_(Dizionario-Biografico)/",
+          "excerpt": "nel 1669, su richiesta del Senato cittadino, Quagliata «fu spedito» a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "quagliata-003",
+      "artist_id": "quagliata"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}
