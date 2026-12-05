@@ -1,0 +1,80 @@
+{
+  "artist_id": "rinaldo-bonanno",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1559,
+      "end_year": 1590,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Sculptor and architect in Messina from his first record (1559), in the workshops of Montanini and Calamecca; died there on 25 February 1590.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/rinaldo-bonanno_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Messina il 25 febbr. 1590."
+        }
+      ],
+      "notes": "Italian Wikipedia gives death in 1600.",
+      "episode_id": "rinaldo-bonanno-001",
+      "artist_id": "rinaldo-bonanno"
+    },
+    {
+      "place_id": "massa",
+      "place_name_in_source": null,
+      "start_year": 1580,
+      "end_year": 1580,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Worked at Massa for Prince Alberico Cybo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Rinaldo_Bonanno",
+          "excerpt": "Nel 1580 lavorò anche a Massa per il principe Alberico Cibo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "rinaldo-bonanno-002",
+      "artist_id": "rinaldo-bonanno"
+    },
+    {
+      "place_id": "carrara",
+      "place_name_in_source": null,
+      "start_year": 1580,
+      "end_year": 1580,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Worked at Carrara on the Canale delle Grondine.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Rinaldo_Bonanno",
+          "excerpt": "Nel 1580 lavorò anche a Massa per il principe Alberico Cibo e Carrara"
+        }
+      ],
+      "notes": "",
+      "episode_id": "rinaldo-bonanno-003",
+      "artist_id": "rinaldo-bonanno"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,88 @@
+{
+  "artist_id": "enrico-albrici",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "casale-monferrato",
+      "place_name_in_source": null,
+      "start_year": 1730,
+      "end_year": 1733,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "About three years in the workshop of Ferdinando Cairo, painter of Casale Monferrato.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Enrico_Albrici",
+          "excerpt": "venne mandato in giovane età a bottega da Ferdinando Cairo, pittore di Casal Monferrato per circa tre anni (presumibilmente dal 1730 al 1733)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "enrico-albrici-001",
+      "artist_id": "enrico-albrici"
+    },
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": 1744,
+      "end_year": 1747,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Fresco figures in the church of the Carità, Brescia (1744 and 1747) and in Santa Maria dei Miracoli.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Enrico_Albrici",
+          "excerpt": "Torna poi Brescia nel 1747 per affrescare"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Enrico_Albrici",
+          "excerpt": "nel 1744 dipinge a Brescia nella chiesa Della Carità due finte statue"
+        }
+      ],
+      "notes": "",
+      "episode_id": "enrico-albrici-002",
+      "artist_id": "enrico-albrici"
+    },
+    {
+      "place_id": "bergamo",
+      "place_name_in_source": null,
+      "start_year": 1763,
+      "end_year": 1773,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Kept a workshop in Bergamo from 1763, painting religious canvases and bambocciate; died there (1773 or 1775).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/enrico-albrizzi_(Dizionario-Biografico)/",
+          "excerpt": "Dal 1763 tenne bottega a Bergamo"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Enrico_Albrici",
+          "excerpt": "nel 1763 tutta la famiglia si trasferì a Bergamo per seguire il figlio Giovanni che doveva farsi prete"
+        }
+      ],
+      "notes": "Death: 1773 (Italian Wikipedia) or 1775 (Treccani).",
+      "episode_id": "enrico-albrici-003",
+      "artist_id": "enrico-albrici"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

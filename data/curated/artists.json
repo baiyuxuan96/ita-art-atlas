@@ -3663,6 +3663,286 @@
       "period": "medieval",
       "batch": "text-extraction-3",
       "tier": "extracted"
+    },
+    {
+      "artist_id": "richini",
+      "enwiki": "Francesco Maria Richini",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "giovanni-battista-carlone",
+      "enwiki": "Giovanni Battista Carlone",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "francesco-cairo",
+      "enwiki": "Francesco Cairo",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "orazio-marinali",
+      "enwiki": "Orazio Marinali",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "barbelli",
+      "enwiki": "Giovanni Giacomo Barbelli",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "carlo-ceresa",
+      "enwiki": "Carlo Ceresa",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bernardino-cesari",
+      "enwiki": "Bernardino Cesari",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "pirovani",
+      "enwiki": "Giuseppe Pirovani",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "enrico-albrici",
+      "enwiki": "Enrico Albrici",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cipriani",
+      "enwiki": "Giovanni Battista Cipriani",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "francesco-maria-preti",
+      "enwiki": "Francesco Maria Preti",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bonsignore",
+      "enwiki": "Ferdinando Bonsignore",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "de-dominici",
+      "enwiki": "Bernardo de' Dominici",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "vincenzo-campi",
+      "enwiki": "Vincenzo Campi",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "carpinoni",
+      "enwiki": "Domenico Carpinoni",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "simone-de-magistris",
+      "enwiki": "Simone de Magistris",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "laparelli",
+      "enwiki": "Francesco Laparelli",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "rinaldo-bonanno",
+      "enwiki": "Rinaldo Bonanno",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "falconetto",
+      "enwiki": "Giovanni Maria Falconetto",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "defendente-ferrari",
+      "enwiki": "Defendente Ferrari",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "teramo-piaggio",
+      "enwiki": "Teramo Piaggio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "belbello",
+      "enwiki": "Belbello da Pavia",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "antonio-manetti",
+      "enwiki": "Antonio Manetti",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "early_renaissance",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "pacino",
+      "enwiki": "Pacino di Buonaguida",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "jacopo-di-mino",
+      "enwiki": "Jacopo di Mino del Pellicciaio",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "medieval",
+      "batch": "text-extraction-4",
+      "tier": "extracted"
     }
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "artist_id": "carlo-ceresa",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Active mainly around Bergamo and in the Val Brembana from his native San Giovanni Bianco; his dated portraits and altarpieces (1629-1670) are not documented stays. Died in Bergamo in 1679.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1625,
+      "end_year": 1630,
+      "start_qualifier": "circa",
+      "end_qualifier": "before",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Pupil and then assistant of Daniele Crespi in Milan, before Crespi's death in 1630.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carlo_Ceresa",
+          "excerpt": "He was a pupil and then assistant of the Milanese painter Daniele Crespi, whose style and vocabulary lived on in his work after the master’s death in 1630."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/carlo-ceresa_(Dizionario-Biografico)/",
+          "excerpt": "L'apprendistato presso Daniele, da fissarsi prima del 1630"
+        }
+      ],
+      "notes": "",
+      "episode_id": "carlo-ceresa-001",
+      "artist_id": "carlo-ceresa"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

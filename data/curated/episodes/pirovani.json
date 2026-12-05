@@ -1,0 +1,80 @@
+{
+  "artist_id": "pirovani",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Later career in New York, Havana (1801-15) and Mexico City (died 1835) is outside the atlas's range.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Born by chance in Pavia; raised and educated in Brescia, where his family came from.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Pirovani",
+          "excerpt": "His family was from Brescia, 116 km (72 miles) east of Pavia, where he was raised and educated."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pirovani-001",
+      "artist_id": "pirovani"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1787,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Sent to Rome to study under Pompeo Batoni (who died in 1787); painted the altarpiece of the Tolomei chapel in Santa Francesca Romana.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Pirovani",
+          "excerpt": "He sent young Giuseppe to study in Rome under Pompeo Battoni."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pirovani-002",
+      "artist_id": "pirovani"
+    },
+    {
+      "place_id": "philadelphia",
+      "place_name_in_source": null,
+      "start_year": 1795,
+      "end_year": 1799,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Arrived in Philadelphia in early July 1795 with Giacinto Cocchi, invited after winning a design competition; worked there until about 1800 (portrait of George Washington, 1796).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giuseppe_Pirovani",
+          "excerpt": "Perovani and a fellow Italian painter arrived in the United States in early July 1795."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pirovani-003",
+      "artist_id": "pirovani"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -1,0 +1,134 @@
+{
+  "artist_id": "orazio-marinali",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "bassano-del-grappa",
+      "place_name_in_source": null,
+      "start_year": 1665,
+      "end_year": 1665,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "unknown",
+      "confidence": "well_documented",
+      "description": "Married Lucia Bricito at Bassano.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/orazio-marinali_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1665 sposò a Bassano Lucia Bricito"
+        }
+      ],
+      "notes": "",
+      "episode_id": "orazio-marinali-001",
+      "artist_id": "orazio-marinali"
+    },
+    {
+      "place_id": "vicenza",
+      "place_name_in_source": null,
+      "start_year": 1666,
+      "end_year": 1720,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved with the family workshop to Vicenza (1666-67), where he worked for half a century (Monte Berico, Santi Faustino e Giovita) and died on 6 April 1720.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/orazio-marinali_(Dizionario-Biografico)/",
+          "excerpt": "tra il 1666 e il 1667 si trasferì a Vicenza, dove era traslocata anche la bottega familiare"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/orazio-marinali_(Dizionario-Biografico)/",
+          "excerpt": "Il M. morì a Vicenza il 6 apr. 1720"
+        }
+      ],
+      "notes": "",
+      "episode_id": "orazio-marinali-002",
+      "artist_id": "orazio-marinali"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1679,
+      "end_year": 1681,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "With his brothers on the decoration of Santa Giustina, Padua.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Orazio_Marinali",
+          "excerpt": "Tra il 1679 e il 1681 partecipò con i fratelli alla decorazione della basilica di Santa Giustina a Padova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "orazio-marinali-003",
+      "artist_id": "orazio-marinali"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1682,
+      "end_year": 1685,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Documented in Verona in 1682 and still there in August 1685, carving a statue for the Duke of Modena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/orazio-marinali_(Dizionario-Biografico)/",
+          "excerpt": "nell’agosto del 1685 il M. si trovava ancora a Verona"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/orazio-marinali_(Dizionario-Biografico)/",
+          "excerpt": "dalla documentata presenza del M. a Verona nel 1682"
+        }
+      ],
+      "notes": "",
+      "episode_id": "orazio-marinali-004",
+      "artist_id": "orazio-marinali"
+    },
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": 1689,
+      "end_year": 1689,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Brescia in March 1689 (letter of his brother Angelo).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/orazio-marinali_(Dizionario-Biografico)/",
+          "excerpt": "Da una lettera del fratello Angelo, datata 23 marzo 1689 (Verci), risulta che il M., allora a Brescia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "orazio-marinali-005",
+      "artist_id": "orazio-marinali"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

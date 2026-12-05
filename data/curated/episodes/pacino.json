@@ -1,0 +1,38 @@
+{
+  "artist_id": "pacino",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Only two archival documents survive; his illuminated manuscripts (to the 1340s) are attributions, not dated stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1303,
+      "end_year": 1330,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painter and illuminator in Florence: a notarial act of 20 February 1303 ends his partnership with Tambo di Serraglio; enrolled in the Arte dei Medici e Speziali in 1330.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pacino-di-buonaguida_(Dizionario-Biografico)/",
+          "excerpt": "l’atto notarile del 20 febbraio 1303, che concludeva il rapporto professionale"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Pacino_di_Buonaguida",
+          "excerpt": "Pacino è documentato per l'ultima volta nel 1330, quando si iscrive alla Arte dei Medici e Speziali di Firenze."
+        }
+      ],
+      "notes": "",
+      "episode_id": "pacino-001",
+      "artist_id": "pacino"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

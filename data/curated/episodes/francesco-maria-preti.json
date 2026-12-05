@@ -1,0 +1,84 @@
+{
+  "artist_id": "francesco-maria-preti",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Designs for villas and churches across the Veneto (Stra, Padua, Belluno) are not documented stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "brescia",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Studied at the Jesuit college in Brescia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-maria-preti_(Dizionario-Biografico)/",
+          "excerpt": "Studiò presso il collegio gesuitico di Brescia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-maria-preti-001",
+      "artist_id": "francesco-maria-preti"
+    },
+    {
+      "place_id": "castelfranco-veneto",
+      "place_name_in_source": null,
+      "start_year": 1723,
+      "end_year": 1774,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Lived most of his life in his birth house in Borgo Pieve, Castelfranco; first commission the cathedral (1723-24); died there on 23 December 1774.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Maria_Preti",
+          "excerpt": "Francesco Maria Preti nacque il 19 maggio 1701 nella casa all'inizio di Borgo Pieve, attualmente Patronato Pio X, dove visse la maggior parte della sua vita."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-maria-preti_(Dizionario-Biografico)/",
+          "excerpt": "Morì il 23 dicembre 1774 ed è sepolto nella crociera del Duomo di Castelfranco."
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-maria-preti-002",
+      "artist_id": "francesco-maria-preti"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Stayed with the Corner family on his visits to Venice.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-maria-preti_(Dizionario-Biografico)/",
+          "excerpt": "famiglia presso la quale Francesco Maria dimorava nei suoi soggiorni a Venezia"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-maria-preti-003",
+      "artist_id": "francesco-maria-preti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

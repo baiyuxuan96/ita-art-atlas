@@ -1,0 +1,84 @@
+{
+  "artist_id": "cipriani",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1750,
+      "end_year": 1753,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Rome, where he met William Chambers and Joseph Wilton.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Cipriani",
+          "excerpt": "He spent the years 1750–53 in Rome"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cipriani-001",
+      "artist_id": "cipriani"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1754,
+      "end_year": 1754,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in Florence, painted the organ curtain of Santa Maria Maddalena dei Pazzi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-cipriani_res-d9856fbd-87ea-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/",
+          "excerpt": "Tornato a Firenze, dipinse nel 1754 il tendone dell'organo della chiesa di S."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cipriani-002",
+      "artist_id": "cipriani"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1755,
+      "end_year": 1785,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to England with Wilton (August 1755): founding member of the Royal Academy, decorative painter and draughtsman; died in London on 14 December 1785.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-cipriani_res-d9856fbd-87ea-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1755 il C. si trasferì in Inghilterra, insieme con lo scultore J."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-cipriani_res-d9856fbd-87ea-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Londra, di febbre reumatica, il 14 dic. 1785."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cipriani-003",
+      "artist_id": "cipriani"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

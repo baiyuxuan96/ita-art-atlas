@@ -1,0 +1,61 @@
+{
+  "artist_id": "simone-de-magistris",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Born at Caldarola (1538); worked mostly for small confraternities across the Marche (Macereto 1580-82, Offida 1590), with Caldarola as his base. Works are not documented stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "loreto",
+      "place_name_in_source": null,
+      "start_year": 1553,
+      "end_year": 1553,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "At fifteen, presented to Lorenzo Lotto (then at Loreto), with whom he stayed only eight days; Pellegrino Tibaldi was at Loreto the same year.",
+      "date_basis": "inferred",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/simone-de-magistris_res-488094b4-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/",
+          "excerpt": "A quindici anni fu presentato dallo zio, Durante Nobili, a Lorenzo Lotto"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/simone-de-magistris_res-488094b4-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/",
+          "excerpt": "ma rimase presso di lui solo otto giorni"
+        }
+      ],
+      "notes": "",
+      "episode_id": "simone-de-magistris-001",
+      "artist_id": "simone-de-magistris"
+    },
+    {
+      "place_id": "ascoli-piceno",
+      "place_name_in_source": null,
+      "start_year": 1580,
+      "end_year": 1580,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Commissioned to paint the triumphal arches for the reception of the cardinal legate Sforza at Ascoli Piceno.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/simone-de-magistris_res-488094b4-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/",
+          "excerpt": "Incaricato nel 1580 di dipingere gli archi trionfali ad Ascoli Piceno"
+        }
+      ],
+      "notes": "",
+      "episode_id": "simone-de-magistris-002",
+      "artist_id": "simone-de-magistris"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

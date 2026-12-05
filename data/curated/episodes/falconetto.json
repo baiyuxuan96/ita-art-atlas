@@ -1,0 +1,203 @@
+{
+  "artist_id": "falconetto",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Vasari's long stay in Rome is doubted by Treccani (it can only have been short, probably before 1500); not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1497,
+      "end_year": 1521,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painter in Verona: frescoes dated 1500 and 1503 in the cathedral; asked in 1502 to open a studio in his house at the Beverara; in the tax rolls 1515-18; still documented there in 1521.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-maria-falconetto_(Dizionario-Biografico)/",
+          "excerpt": "nel 1502 presentò una supplica al Comune per poter restaurare la propria casa alla Beverara ed aprirvi uno studio per la sua attività"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-maria-falconetto_(Dizionario-Biografico)/",
+          "excerpt": "nel 1517 e 1518 l'artista era certamente a Verona, dove si trovava anche nel 1521"
+        }
+      ],
+      "notes": "",
+      "episode_id": "falconetto-001",
+      "artist_id": "falconetto"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "uncertain_presence",
+      "duration_type": "long_term",
+      "confidence": "disputed",
+      "description": "Vasari reports a first Roman stay of twelve years, working in Rome and its countryside; Treccani judges that the documents allow only a short stay, probably before 1500.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-maria-falconetto_(Dizionario-Biografico)/",
+          "excerpt": "sempre secondo il Vasari, ad un primo soggiorno a Roma, il primo di una lunga serie, durato ben 12 a"
+        }
+      ],
+      "notes": "",
+      "episode_id": "falconetto-002",
+      "artist_id": "falconetto"
+    },
+    {
+      "place_id": "trento",
+      "place_name_in_source": null,
+      "start_year": 1507,
+      "end_year": 1508,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Painted the organ shutters of Trento Cathedral with his brother Tommaso, his first documented work outside Verona.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-maria-falconetto_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1507-1508 è invece, per la prima volta, documentato fuori Verona: a Trento"
+        }
+      ],
+      "notes": "",
+      "episode_id": "falconetto-003",
+      "artist_id": "falconetto"
+    },
+    {
+      "place_id": "trento",
+      "place_name_in_source": null,
+      "start_year": 1514,
+      "end_year": 1514,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in Trento to restore an altarpiece.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-maria-falconetto_(Dizionario-Biografico)/",
+          "excerpt": "A Trento compare nuovamente nel 1514"
+        }
+      ],
+      "notes": "",
+      "episode_id": "falconetto-004",
+      "artist_id": "falconetto"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1520,
+      "end_year": 1520,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoes of the Sala dello Zodiaco in Palazzo di Bagno (now Palazzo d'Arco), Mantua, for a Gonzaga.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Maria_Falconetto",
+          "excerpt": "Frescoes securely attributed to Falconetto decorate the Sala dello Zodiaco in the Palazzo di Bagno, now within Palazzo d'Arco, Mantua, probably executed c. 1520"
+        }
+      ],
+      "notes": "",
+      "episode_id": "falconetto-005",
+      "artist_id": "falconetto"
+    },
+    {
+      "place_id": "padua",
+      "place_name_in_source": null,
+      "start_year": 1524,
+      "end_year": 1535,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Padua (between 1521 and 1524) in Alvise Cornaro's house: loggia and Odeon (1524), city gates (1528, 1530); died there at the turn of 1534-35.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-maria-falconetto_(Dizionario-Biografico)/",
+          "excerpt": "Dopo quest'ultima data (e certo prima del 1524) inizia il soggiorno padovano del F. che durerà, quasi ininterrotto, fino alla morte."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Maria_Falconetto",
+          "excerpt": "He died in Padua in 1535."
+        }
+      ],
+      "notes": "",
+      "episode_id": "falconetto-006",
+      "artist_id": "falconetto"
+    },
+    {
+      "place_id": "verona",
+      "place_name_in_source": null,
+      "start_year": 1529,
+      "end_year": 1529,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Briefly back in Verona, registered in that year's census.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-maria-falconetto_(Dizionario-Biografico)/",
+          "excerpt": "nel 1529 il F. era di nuovo, momentaneamente, a Verona"
+        }
+      ],
+      "notes": "",
+      "episode_id": "falconetto-007",
+      "artist_id": "falconetto"
+    },
+    {
+      "place_id": "vienna",
+      "place_name_in_source": null,
+      "start_year": 1532,
+      "end_year": 1532,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Journey to Vienna to survey its fortifications.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-maria-falconetto_(Dizionario-Biografico)/",
+          "excerpt": "in quell'anno il F. fece un viaggio a Vienna per visitare e rilevare le fortificazioni di quella città"
+        }
+      ],
+      "notes": "",
+      "episode_id": "falconetto-008",
+      "artist_id": "falconetto"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

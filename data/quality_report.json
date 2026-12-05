@@ -1,32 +1,32 @@
 {
   "artists": 3379,
-  "episodes": 9947,
-  "curated_episodes": 1490,
-  "wikidata_episodes": 670,
-  "episodes_with_text_evidence": 1455,
-  "undated_episodes": 1616,
+  "episodes": 10028,
+  "curated_episodes": 1573,
+  "wikidata_episodes": 712,
+  "episodes_with_text_evidence": 1537,
+  "undated_episodes": 1626,
   "by_confidence": {
-    "approximate": 5820,
-    "well_documented": 3360,
-    "disputed": 531,
+    "approximate": 5851,
+    "well_documented": 3408,
+    "disputed": 533,
     "confirmed": 207,
     "inferred": 29
   },
   "by_event_type": {
     "birth": 3081,
-    "documented_presence": 35,
-    "final_residence": 156,
+    "documented_presence": 38,
+    "final_residence": 162,
     "death": 2745,
-    "long_term_residence": 208,
-    "professional_activity": 3020,
-    "appointment": 164,
-    "temporary_visit": 112,
-    "uncertain_presence": 38,
-    "workshop": 137,
-    "education": 123,
-    "childhood": 18,
-    "journey": 93,
-    "exile": 17
+    "long_term_residence": 212,
+    "professional_activity": 3043,
+    "appointment": 173,
+    "temporary_visit": 115,
+    "uncertain_presence": 41,
+    "workshop": 148,
+    "education": 137,
+    "childhood": 20,
+    "journey": 95,
+    "exile": 18
   },
   "by_period": {
     "medieval": 150,
@@ -177,27 +177,36 @@
   ],
   "auto_places_needing_review": [
     "Alagna Valsesia",
+    "Angarano",
     "Arretium",
     "Busto Arsizio",
     "Cagli",
+    "Caldarola",
     "Camerino",
     "Canda",
     "Caversaccio",
     "Cilento",
     "Colbordolo",
     "Fossano",
+    "Hammersmith",
     "Lecce nei Marsi",
     "Mahdia",
     "Morazzone",
+    "Offanengo",
+    "Parodi Ligure",
     "Province of Vercelli",
+    "Raccuja",
     "Romagnano Sesia",
     "Romeno",
     "Rufina",
+    "San Giovanni Bianco",
     "San Sebastiano Curone",
     "Scaria",
-    "Sesto Calende"
+    "Sesto Calende",
+    "Vilminore di Scalve",
+    "Zoagli"
   ],
-  "auto_places": 582,
+  "auto_places": 575,
   "by_batch": {
     "pilot": 44,
     "phase4-1000-1400": 21,
@@ -212,22 +221,23 @@
     "pilot-text-extraction": 22,
     "text-extraction-2": 25,
     "text-extraction-3": 25,
-    "automatic": 3033
+    "text-extraction-4": 25,
+    "automatic": 3008
   },
   "by_tier": {
     "reviewed": 274,
-    "extracted": 72,
-    "automatic": 3033
+    "extracted": 97,
+    "automatic": 3008
   },
   "episodes_by_tier": {
     "reviewed": 1611,
-    "extracted": 549,
-    "automatic": 7787
+    "extracted": 674,
+    "automatic": 7743
   },
   "auto_tier": {
-    "included": 3033,
-    "category A": 2551,
-    "birth/death only": 2420,
+    "included": 3008,
+    "category A": 2526,
+    "birth/death only": 2395,
     "excluded: born abroad, no work recorded in Italy": 535,
     "excluded: birthplace unknown, no Italian link": 57,
     "work episodes (undated)": 1416,
@@ -240,13 +250,13 @@
     "category B": 187,
     "places refused: no coordinates": 7
   },
-  "associations": 77,
-  "excluded_candidates": 16,
+  "associations": 80,
+  "excluded_candidates": 17,
   "sources": {
-    "Encyclopedia (English Wikipedia)": 346,
-    "Structured data (Wikidata)": 343,
-    "Encyclopedia (Italian Wikipedia)": 158,
-    "Encyclopedia (Treccani, Dizionario Biografico degli Italiani)": 69,
+    "Encyclopedia (English Wikipedia)": 371,
+    "Structured data (Wikidata)": 368,
+    "Encyclopedia (Italian Wikipedia)": 168,
+    "Encyclopedia (Treccani, Dizionario Biografico degli Italiani)": 91,
     "Structured data (Wikidata, automatic tier)": 1
   }
 }

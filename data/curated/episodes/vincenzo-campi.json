@@ -1,0 +1,97 @@
+{
+  "artist_id": "vincenzo-campi",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "cremona",
+      "place_name_in_source": null,
+      "start_year": 1563,
+      "end_year": 1591,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painter in Cremona: portraits of the Archdukes Rudolf and Ernest during their stop there (21 October 1563); frescoes in the cathedral choir (1573); decorated his house for Cardinal Sfondrati's election (1583); died there on 3 October 1591.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/vincenzo-campi_(Dizionario-Biografico)/",
+          "excerpt": "La prima notizia del C. si riferisce ai ritratti dei principi (allora fanciulli) Rodolfo ed Ernesto d'Austria che sostarono a Cremona il 21 ott. 1563."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/vincenzo-campi_(Dizionario-Biografico)/",
+          "excerpt": "Il C. morì a Cremona il 3 ott. 1591"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vincenzo-campi-001",
+      "artist_id": "vincenzo-campi"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1564,
+      "end_year": 1564,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Milan among the artists judged fit to paint the cathedral organ shutters.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/vincenzo-campi_(Dizionario-Biografico)/",
+          "excerpt": "Nell'ottobre del 1564 il C. è documentato a Milano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "vincenzo-campi-002",
+      "artist_id": "vincenzo-campi"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1588,
+      "end_year": 1588,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "His last enterprise: frescoes of the two vaults of San Paolo Converso, Milan, signed and dated 1588.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/vincenzo-campi_(Dizionario-Biografico)/",
+          "excerpt": "L'ultima impresa del C. è la decorazione ad affresco della chiesa di S. Paolo in Milano (1588)."
+        }
+      ],
+      "notes": "",
+      "episode_id": "vincenzo-campi-003",
+      "artist_id": "vincenzo-campi"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "pavia",
+      "year": 1575,
+      "kind": "artwork",
+      "description": "Christ Nailed to the Cross for the Certosa di Pavia.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vincenzo_Campi",
+          "excerpt": "Vincenzo's 1575 altarpiece, Christ Nailed to the Cross (Museo della Certosa di Pavia)"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

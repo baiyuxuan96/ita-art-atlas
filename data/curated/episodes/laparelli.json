@@ -1,0 +1,188 @@
+{
+  "artist_id": "laparelli",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Fought in the war of Siena with the Imperial army (1550-55); his inspection journeys through the Papal States (1562-65) are not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "cortona",
+      "place_name_in_source": null,
+      "start_year": 1553,
+      "end_year": 1559,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Worked in Cortona with Gabrio Serbelloni on the Medici fortress (from 1553) and designed the new cathedral bell tower (from 1556).",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-laparelli_(Dizionario-Biografico)/",
+          "excerpt": "Prima di trasferirsi a Roma, progettò e diresse i lavori per il nuovo campanile della cattedrale di Cortona"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-laparelli_(Dizionario-Biografico)/",
+          "excerpt": "Serbelloni giunse a Cortona nel 1553"
+        }
+      ],
+      "notes": "",
+      "episode_id": "laparelli-001",
+      "artist_id": "laparelli"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1560,
+      "end_year": 1565,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Called to Rome by Pius IV at Serbelloni's request; papal architect (Castel Sant'Angelo, Borgo walls, St Peter's dome with Michelangelo).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Laparelli",
+          "excerpt": "In 1560 Francis Laparelli was called to Rome by Pope Pius IV, at the request of his cousin Serbelloni"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-laparelli_(Dizionario-Biografico)/",
+          "excerpt": "Tra il 1561 e il 1570, anno della sua morte, svolse gli incarichi più complessi e prestigiosi della sua carriera di architetto pontificio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "laparelli-002",
+      "artist_id": "laparelli"
+    },
+    {
+      "place_id": "civitavecchia",
+      "place_name_in_source": null,
+      "start_year": 1560,
+      "end_year": 1560,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Charged with restoring the fortifications of Civitavecchia.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Laparelli",
+          "excerpt": "with the task of restoring the fortifications of Civitavecchia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "laparelli-003",
+      "artist_id": "laparelli"
+    },
+    {
+      "place_id": "valletta",
+      "place_name_in_source": null,
+      "start_year": 1566,
+      "end_year": 1568,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Sent to Malta after the Great Siege; arrived in December 1565, first report 3 January 1566; planned the new city of Valletta (first stone March 1566); allowed home in April 1568.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Laparelli",
+          "excerpt": "Laparelli arrived on the island in December 1565 and gave his first report to the knights on 3 January 1566."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Laparelli",
+          "excerpt": "Il Gran Maestro gli concesse il ritorno in patria e gli consegnò una lettera per il Papa datata 17 aprile 1568"
+        }
+      ],
+      "notes": "Arrival in December 1565, before the city existed; mapped at Valletta from 1566.",
+      "episode_id": "laparelli-004",
+      "artist_id": "laparelli"
+    },
+    {
+      "place_id": "cortona",
+      "place_name_in_source": null,
+      "start_year": 1568,
+      "end_year": 1568,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Returned home with leave from the Grand Master.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Laparelli",
+          "excerpt": "Il Gran Maestro gli concesse il ritorno in patria"
+        }
+      ],
+      "notes": "",
+      "episode_id": "laparelli-005",
+      "artist_id": "laparelli"
+    },
+    {
+      "place_id": "valletta",
+      "place_name_in_source": null,
+      "start_year": 1568,
+      "end_year": 1569,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Malta after La Valette's death (August 1568) to lay out the streets and plots; left in 1569 for the papal naval war.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Francesco_Laparelli",
+          "excerpt": "Francesco Laparelli tornò a Malta e riprese la direzione dei lavori."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Laparelli",
+          "excerpt": "Laparelli left Malta in 1569 to help in the naval war of the papacy against the Turks."
+        }
+      ],
+      "notes": "",
+      "episode_id": "laparelli-006",
+      "artist_id": "laparelli"
+    },
+    {
+      "place_id": "heraklion",
+      "place_name_in_source": null,
+      "start_year": 1570,
+      "end_year": 1570,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "death",
+      "duration_type": "point",
+      "confidence": "well_documented",
+      "description": "Joined Marcantonio Colonna's fleet to the port of Suda and died of plague at Candia on 26 October 1570.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/francesco-laparelli_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Candia, non ancora cinquantenne, il 26 ott. 1570."
+        }
+      ],
+      "notes": "Italian Wikipedia gives 20 October.",
+      "episode_id": "laparelli-007",
+      "artist_id": "laparelli"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

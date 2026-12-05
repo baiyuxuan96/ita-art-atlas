@@ -1,0 +1,61 @@
+{
+  "artist_id": "jacopo-di-mino",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Place and date of death unknown (dead by 1396). Works for Perugia and Montepulciano are not documented stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1342,
+      "end_year": 1342,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Frescoes in San Francesco, Pisa, cited by Vasari (1342).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/jacopo-di-mino-del-pellicciaio_(Dizionario-Biografico)/",
+          "excerpt": "Vicini agli affreschi pisani del 1342"
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-di-mino-001",
+      "artist_id": "jacopo-di-mino"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1344,
+      "end_year": 1389,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Sienese painter: married in Siena (1344, 1366); in the painters' guild (1355, 1389); three times president of the Council (1361, 1377, 1379); frescoes in the cathedral with Bartolo di Fredi (1367-68); paid for a design for the Baptistery façade (1382).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/jacopo-di-mino-del-pellicciaio_(Dizionario-Biografico)/",
+          "excerpt": "fu chiamato a presiedere alle riunioni del Consiglio per tre volte, nel 1361, 1377 e 1379"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Jacopo_di_Mino_del_Pellicciaio",
+          "excerpt": "In 1382 he received payments for work on the facade of the Baptistery of Siena Cathedral."
+        }
+      ],
+      "notes": "",
+      "episode_id": "jacopo-di-mino-002",
+      "artist_id": "jacopo-di-mino"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

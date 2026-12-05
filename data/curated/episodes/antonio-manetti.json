@@ -1,0 +1,84 @@
+{
+  "artist_id": "antonio-manetti",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1441,
+      "end_year": 1497,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Florentine humanist, copyist and architect (copies from 1441; on the cathedral façade commission 1491; Council of the Hundred 1491, 1494); buried in the Carmine on 26 May 1497.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-manetti_(Dizionario-Biografico)/",
+          "excerpt": "Il M. morì a Firenze e fu sepolto nella chiesa del Carmine il 26 maggio 1497."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-manetti_(Dizionario-Biografico)/",
+          "excerpt": "Un documento del gennaio 1491 dell'Archivio dell'Opera del duomo di Firenze lo qualifica fra i membri di una commissione per la facciata come \"civis et architectus\""
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-manetti-001",
+      "artist_id": "antonio-manetti"
+    },
+    {
+      "place_id": "rimini",
+      "place_name_in_source": null,
+      "start_year": 1454,
+      "end_year": 1454,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "A letter to Matteo de' Pasti (probably 1454) implies that a 'Manetto' giving an opinion on the dome of the Tempio Malatestiano was in Rimini; the identification is uncertain.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-manetti_(Dizionario-Biografico)/",
+          "excerpt": "vuole che l'opinione del \"Manetto\" per la cupola del tempio malatestiano fosse espressa da chi si trovasse là"
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-manetti-002",
+      "artist_id": "antonio-manetti"
+    },
+    {
+      "place_id": "colle-di-val-d-elsa",
+      "place_name_in_source": null,
+      "start_year": 1485,
+      "end_year": null,
+      "start_qualifier": "after",
+      "end_qualifier": null,
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "After serving as Gonfaloniere di Giustizia in Florence (1485), was podestà of Colle di Val d'Elsa.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Manetti",
+          "excerpt": "In 1485 he was Gonfaloniere di Giustizia, and after that he served as Podestà of Colle di Val d'Elsa."
+        }
+      ],
+      "notes": "",
+      "episode_id": "antonio-manetti-003",
+      "artist_id": "antonio-manetti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

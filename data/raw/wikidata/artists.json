@@ -26344,6 +26344,1210 @@
       "itwiki": "Niccolò di Pietro Gerini",
       "source_url": "https://www.wikidata.org/wiki/Q1077403",
       "retrieved": "2026-12-04"
+    },
+    "richini": {
+      "qid": "Q664225",
+      "label": "Francesco Maria Richini",
+      "description": "Italian architect (1584-1658)",
+      "aliases": [
+        "Francesco Maria Richino",
+        "Francesco Ricchini",
+        "Francesco Ricchino",
+        "Francesco Richini",
+        "Francesco Righini"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1584-02-13T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1658-04-24T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q490"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [
+        "Q153529"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "RichiniVillaFrisianiCorbetta.jpg",
+      "ulan": "500031045",
+      "dbi": "francesco-maria-richino",
+      "treccani": "francesco-maria-richini",
+      "rkd": "119579",
+      "enwiki": "Francesco Maria Richini",
+      "itwiki": "Francesco Maria Richini",
+      "source_url": "https://www.wikidata.org/wiki/Q664225",
+      "retrieved": "2026-12-05"
+    },
+    "giovanni-battista-carlone": {
+      "qid": "Q441694",
+      "label": "Giovanni Battista Carlone",
+      "description": "Italian painter (1603-1684)",
+      "aliases": [
+        "Gio. Batta Carlone",
+        "Giovan Battista Carlone"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1603-02-16T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1684-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1449"
+      ],
+      "death_places": [
+        "Q17634"
+      ],
+      "citizenship": [
+        "Q39"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500010876",
+      "dbi": "giovanni-battista-carlone",
+      "treccani": null,
+      "rkd": "15419",
+      "enwiki": "Giovanni Battista Carlone",
+      "itwiki": "Giovanni Battista Carlone",
+      "source_url": "https://www.wikidata.org/wiki/Q441694",
+      "retrieved": "2026-12-05"
+    },
+    "francesco-cairo": {
+      "qid": "Q2253244",
+      "label": "Francesco Cairo",
+      "description": "Italian painter (1607-1665)",
+      "aliases": [
+        "Caballero Cairo",
+        "Caballero Francesco del Cairo",
+        "Cairo",
+        "Cav. Cairo Milanese",
+        "Cav. Cairo da Milano",
+        "Cav. Del Cairo",
+        "Cav.r del Cairo",
+        "Cavag. Cayro",
+        "Cavagl.re del Cairo",
+        "Cavaglier Cairo",
+        "Cavaglier Francesco del Cairo",
+        "Cavaglier del Cairo",
+        "Cavalier Cairo",
+        "Cavalier Cairo da Torino",
+        "Cavalier Cairo da Turin",
+        "Cavalier Cairo milanese",
+        "Cavalier Cayro",
+        "Cavalier Fran.co del Caijro",
+        "Cavalier del Cairo",
+        "Cavaliere Cairo",
+        "Cavaliere del Cairo",
+        "Cavallero Cairo",
+        "Cavallero Cayro",
+        "Cavallero Francesco del Cairo",
+        "Cavallero Francesco del Cayro",
+        "Cavallier del Cairo",
+        "Cavalliere del Cairo",
+        "Cayro",
+        "Chevalier Cairo",
+        "Delcayno",
+        "F. Cairo",
+        "Francesco Cairo Milanese",
+        "Francesco Del Cairo",
+        "Francesco del Cairo",
+        "Frank Cairo",
+        "Franz Cairo",
+        "Il Cavaliere Del Cairo Cairo",
+        "Il Cavaliere del Cairo",
+        "Le Chevalier Milanois",
+        "Monsu Turino",
+        "cairo francesco gennant il cavalier del alte",
+        "cavalier Cairo sta a Milano",
+        "de Cavallier del Cayro",
+        "del Cairo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1607-09-26T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1607-08-26T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1665-07-27T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q490"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Cairo Self.jpeg",
+      "ulan": "500000397",
+      "dbi": "pier-francesco-cairo",
+      "treccani": null,
+      "rkd": "14735",
+      "enwiki": "Francesco Cairo",
+      "itwiki": "Francesco Cairo",
+      "source_url": "https://www.wikidata.org/wiki/Q2253244",
+      "retrieved": "2026-12-05"
+    },
+    "orazio-marinali": {
+      "qid": "Q3355155",
+      "label": "Orazio Marinali",
+      "description": "Italian sculptor (1643-1720)",
+      "aliases": [
+        "Bassanensis",
+        "Oragio Marinali",
+        "Vicentinus"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1643-02-24T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1720-04-06T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q3616698"
+      ],
+      "death_places": [
+        "Q6537"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Orazio marinali, assunta, 03 immacolata concezione.jpg",
+      "ulan": "500028392",
+      "dbi": "orazio-marinali",
+      "treccani": "orazio-marinali",
+      "rkd": "52639",
+      "enwiki": "Orazio Marinali",
+      "itwiki": "Orazio Marinali",
+      "source_url": "https://www.wikidata.org/wiki/Q3355155",
+      "retrieved": "2026-12-05"
+    },
+    "barbelli": {
+      "qid": "Q3762654",
+      "label": "Giovanni Giacomo Barbelli",
+      "description": "Italian painter (1604-1656)",
+      "aliases": [
+        "Giacomo Barbelli",
+        "Gian Giacomo Barbelli",
+        "Gian Giacomo Barbello",
+        "Giovanni Giacomo Barbella",
+        "Giovanni Giacomo Barbelli",
+        "Giovanni Giacomo Barbello",
+        "Giovanni Giacomo Barbello Inchiocchio"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1604-04-17T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1656-07-12T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q42571"
+      ],
+      "death_places": [
+        "Q103709"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Giovanni Giacomo Barbelli - Self-portrait.JPG",
+      "ulan": "500025905",
+      "dbi": "giovanni-giacomo-barbello",
+      "treccani": null,
+      "rkd": "4301",
+      "enwiki": "Giovanni Giacomo Barbelli",
+      "itwiki": "Gian Giacomo Barbelli",
+      "source_url": "https://www.wikidata.org/wiki/Q3762654",
+      "retrieved": "2026-12-05"
+    },
+    "carlo-ceresa": {
+      "qid": "Q1144354",
+      "label": "Carlo Ceresa",
+      "description": "Lombard painter (1609-1679)",
+      "aliases": [
+        "Ceresa"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1609-01-20T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1679-01-29T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q101545"
+      ],
+      "death_places": [
+        "Q628"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Carlo Ceresa - A Man with a Child - Google Art Project.jpg",
+      "ulan": "500030717",
+      "dbi": "carlo-ceresa",
+      "treccani": null,
+      "rkd": "16142",
+      "enwiki": "Carlo Ceresa",
+      "itwiki": "Carlo Ceresa",
+      "source_url": "https://www.wikidata.org/wiki/Q1144354",
+      "retrieved": "2026-12-05"
+    },
+    "bernardino-cesari": {
+      "qid": "Q2898890",
+      "label": "Bernardino Cesari",
+      "description": "Italian painter (1571-1622)",
+      "aliases": [
+        "Бер.д.но Чезарі",
+        "Бер.но Цезарі",
+        "Бернардіно Чезаре",
+        "Бернардіно д'Арпіно",
+        "Бернарно Чезарі д'Арпіно"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1571-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1622-06-30T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q116440"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500007244",
+      "dbi": "bernardino-cesari",
+      "treccani": null,
+      "rkd": "16183",
+      "enwiki": "Bernardino Cesari",
+      "itwiki": "Bernardino Cesari",
+      "source_url": "https://www.wikidata.org/wiki/Q2898890",
+      "retrieved": "2026-12-05"
+    },
+    "pirovani": {
+      "qid": "Q5565505",
+      "label": "Giuseppe Pirovani",
+      "description": "Italian painter",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1755-00-00T00:00:00Z",
+          "precision": 8,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [],
+      "birth_places": [
+        "Q6259"
+      ],
+      "death_places": [],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": null,
+      "dbi": null,
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Giuseppe Pirovani",
+      "itwiki": null,
+      "source_url": "https://www.wikidata.org/wiki/Q5565505",
+      "retrieved": "2026-12-05"
+    },
+    "enrico-albrici": {
+      "qid": "Q3054614",
+      "label": "Enrico Albrici",
+      "description": "Italian painter (1714-1773)",
+      "aliases": [
+        "Enrico Alberici",
+        "Enrico Albricci",
+        "Enrico Albrizzi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1714-11-19T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1775-07-20T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q101780"
+      ],
+      "death_places": [
+        "Q628"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Grisaglia allegoria con fascio littorio Santa Maria della Carità Brescia.jpg",
+      "ulan": "500026858",
+      "dbi": "enrico-albrizzi",
+      "treccani": null,
+      "rkd": "984",
+      "enwiki": "Enrico Albrici",
+      "itwiki": "Enrico Albrici",
+      "source_url": "https://www.wikidata.org/wiki/Q3054614",
+      "retrieved": "2026-12-05"
+    },
+    "cipriani": {
+      "qid": "Q2687759",
+      "label": "Giovanni Battista Cipriani",
+      "description": "Italian painter and engraver in England (1727-1785)",
+      "aliases": [
+        "Chapreane",
+        "Ciprani",
+        "Cipriana",
+        "Cipriani",
+        "Cipriany",
+        "Cypriani",
+        "Esq] [John Baptiste Cipriani",
+        "G. B. Cipriani",
+        "Giovan Battista Cipriani",
+        "Giovanni Batista Cipriani",
+        "Giovanni Battista Ciprani",
+        "Giovanni Battista Cypriani",
+        "Giuseppe Cipriani",
+        "J. B. Cipriani",
+        "J. Baptiste Cipriani",
+        "John Baptiste Cipriani",
+        "Mr. Cipriani"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1727-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1727-03-08T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1785-12-14T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q277162"
+      ],
+      "citizenship": [
+        "Q154849",
+        "Q161885"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Agostino Carlini; Francesco Bartolozzi; Giovanni Battista Cipriani by John Francis Rigaud.jpg",
+      "ulan": "500031736",
+      "dbi": "giovanni-battista-cipriani_res-d9856fbd-87ea-11dc-8e9d-0016357eee51",
+      "treccani": "giovanni-battista-cipriani",
+      "rkd": "16902",
+      "enwiki": "Giovanni Battista Cipriani",
+      "itwiki": "Giovanni Battista Cipriani",
+      "source_url": "https://www.wikidata.org/wiki/Q2687759",
+      "retrieved": "2026-12-05"
+    },
+    "francesco-maria-preti": {
+      "qid": "Q1441122",
+      "label": "Francesco Maria Preti",
+      "description": "architect (1701-1774)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1701-07-27T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1774-12-23T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q29352"
+      ],
+      "death_places": [
+        "Q29352"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Preti Architetto.jpg",
+      "ulan": "500068168",
+      "dbi": "francesco-maria-preti",
+      "treccani": "francesco-maria-preti",
+      "rkd": null,
+      "enwiki": "Francesco Maria Preti",
+      "itwiki": "Francesco Maria Preti",
+      "source_url": "https://www.wikidata.org/wiki/Q1441122",
+      "retrieved": "2026-12-05"
+    },
+    "bonsignore": {
+      "qid": "Q982624",
+      "label": "Ferdinando Bonsignore",
+      "description": "architect",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1760-06-10T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1843-06-27T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q495"
+      ],
+      "death_places": [
+        "Q495"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500093962",
+      "dbi": "ferdinando-bonsignore",
+      "treccani": "ferdinando-bonsignore",
+      "rkd": "362488",
+      "enwiki": "Ferdinando Bonsignore",
+      "itwiki": "Ferdinando Bonsignore",
+      "source_url": "https://www.wikidata.org/wiki/Q982624",
+      "retrieved": "2026-12-05"
+    },
+    "de-dominici": {
+      "qid": "Q1152363",
+      "label": "Bernardo De Dominici",
+      "description": "Italian painter, art historian and biographer",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1683-12-13T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1759-04-30T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2634"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Bernardo De Dominici.jpg",
+      "ulan": "500017960",
+      "dbi": "bernardo-de-dominici",
+      "treccani": "bernardo-de-dominici",
+      "rkd": "7471",
+      "enwiki": "Bernardo de' Dominici",
+      "itwiki": "Bernardo De Dominici",
+      "source_url": "https://www.wikidata.org/wiki/Q1152363",
+      "retrieved": "2026-12-05"
+    },
+    "vincenzo-campi": {
+      "qid": "Q921130",
+      "label": "Vincenzo Campi",
+      "description": "Italian painter (1536-1591)",
+      "aliases": [
+        "Campi",
+        "V. Campi",
+        "Vicente Campi",
+        "Vicentius Campus"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1536-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1591-10-03T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q6231"
+      ],
+      "death_places": [
+        "Q6231"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500002729",
+      "dbi": "vincenzo-campi",
+      "treccani": null,
+      "rkd": "15037",
+      "enwiki": "Vincenzo Campi",
+      "itwiki": "Vincenzo Campi",
+      "source_url": "https://www.wikidata.org/wiki/Q921130",
+      "retrieved": "2026-12-05"
+    },
+    "carpinoni": {
+      "qid": "Q3712944",
+      "label": "Domenico Carpinoni",
+      "description": "Italian painter (1566-1658)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1566-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1658-06-11T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q100388"
+      ],
+      "death_places": [
+        "Q100388"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500022294",
+      "dbi": "domenico-carpinoni",
+      "treccani": null,
+      "rkd": "15538",
+      "enwiki": "Domenico Carpinoni",
+      "itwiki": "Domenico Carpinoni",
+      "source_url": "https://www.wikidata.org/wiki/Q3712944",
+      "retrieved": "2026-12-05"
+    },
+    "simone-de-magistris": {
+      "qid": "Q3961210",
+      "label": "Simone de Magistris",
+      "description": "Italian painter (vers 1538-1611)",
+      "aliases": [
+        "Simone De Magistris",
+        "Simone De Magistris Da Caldarola",
+        "Simone de Magistris",
+        "Simone de Magistris da Caldarola",
+        "Simone de Toscani",
+        "Toscani"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1538-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1611-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1612-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q73450"
+      ],
+      "death_places": [],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "S Martino interno pala.JPG",
+      "ulan": "500006828",
+      "dbi": "simone-de-magistris_res-488094b4-87ec-11dc-8e9d-0016357eee51",
+      "treccani": null,
+      "rkd": "51961",
+      "enwiki": "Simone de Magistris",
+      "itwiki": "Simone De Magistris",
+      "source_url": "https://www.wikidata.org/wiki/Q3961210",
+      "retrieved": "2026-12-05"
+    },
+    "laparelli": {
+      "qid": "Q983151",
+      "label": "Francesco Laparelli",
+      "description": "Italian military engineer (1521-1570)",
+      "aliases": [
+        "Francesco Laparelli da Cortona"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1521-04-05T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1570-10-20T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q52080"
+      ],
+      "death_places": [
+        "Q160544"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Francesco Laparelli.jpg",
+      "ulan": "500279147",
+      "dbi": "francesco-laparelli",
+      "treccani": "francesco-laparelli",
+      "rkd": null,
+      "enwiki": "Francesco Laparelli",
+      "itwiki": "Francesco Laparelli",
+      "source_url": "https://www.wikidata.org/wiki/Q983151",
+      "retrieved": "2026-12-05"
+    },
+    "rinaldo-bonanno": {
+      "qid": "Q2153310",
+      "label": "Rinaldo Bonanno",
+      "description": "Italian sculptor and architect (1545-1600)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1545-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1590-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q491430"
+      ],
+      "death_places": [
+        "Q13666"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500119881",
+      "dbi": "rinaldo-bonanno",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Rinaldo Bonanno",
+      "itwiki": "Rinaldo Bonanno",
+      "source_url": "https://www.wikidata.org/wiki/Q2153310",
+      "retrieved": "2026-12-05"
+    },
+    "falconetto": {
+      "qid": "Q1071025",
+      "label": "Giovanni Maria Falconetto",
+      "description": "Italian architect and painter (1468-1535)",
+      "aliases": [
+        "Falconetti",
+        "G. M. Falconetto",
+        "Gian Maria Falconetti",
+        "Gian Maria Falconetto",
+        "Gian-Maria Falconetto",
+        "Giovanni Mari Falconetto",
+        "Giovanni Maria Falconetti",
+        "Iohannes Maria Falconetus",
+        "g. m. falconetto"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1468-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1535-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2028"
+      ],
+      "death_places": [
+        "Q617"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Giovanni Maria Falconetto.jpg",
+      "ulan": "500027343",
+      "dbi": "giovanni-maria-falconetto",
+      "treccani": "giovanni-maria-falconetto",
+      "rkd": "27250",
+      "enwiki": "Giovanni Maria Falconetto",
+      "itwiki": "Giovanni Maria Falconetto",
+      "source_url": "https://www.wikidata.org/wiki/Q1071025",
+      "retrieved": "2026-12-05"
+    },
+    "defendente-ferrari": {
+      "qid": "Q43174",
+      "label": "Defendente Ferrari",
+      "description": "Italian painter (1490–1540)",
+      "aliases": [
+        "Defendente De Ferrari",
+        "Defendente Deferrari",
+        "Defendente de Ferrari"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1490-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1540-11-12T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q9275"
+      ],
+      "death_places": [
+        "Q495"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500009969",
+      "dbi": "defendente-ferrari",
+      "treccani": "defendente-ferrari",
+      "rkd": "324669",
+      "enwiki": "Defendente Ferrari",
+      "itwiki": "Defendente Ferrari",
+      "source_url": "https://www.wikidata.org/wiki/Q43174",
+      "retrieved": "2026-12-05"
+    },
+    "teramo-piaggio": {
+      "qid": "Q3518280",
+      "label": "Teramo Piaggio",
+      "description": "Italian painter (1485-1554)",
+      "aliases": [
+        "Erasmo da Zoagli",
+        "Teramo Piaggia"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1485-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1554-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q218027"
+      ],
+      "death_places": [],
+      "citizenship": [
+        "Q174306"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500003438",
+      "dbi": "teramo-piaggio",
+      "treccani": null,
+      "rkd": "63229",
+      "enwiki": "Teramo Piaggio",
+      "itwiki": "Teramo Piaggio",
+      "source_url": "https://www.wikidata.org/wiki/Q3518280",
+      "retrieved": "2026-12-05"
+    },
+    "belbello": {
+      "qid": "Q1627141",
+      "label": "Belbello da Pavia",
+      "description": "Italian painter and illuminator",
+      "aliases": [
+        "Giovanni Belbello da Pavia",
+        "Luchino Belbello",
+        "Luchino di Giovanni Belbello",
+        "Luchino di Giovanni Belbello da Pavia"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1450-00-00T00:00:00Z",
+          "precision": 7,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1470-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q6259"
+      ],
+      "death_places": [],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Belbello da pavia, annunciazione, rosenwald collection, washington national gallery (1450-60).jpg",
+      "ulan": "500026052",
+      "dbi": "luchino-belbello",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Belbello da Pavia",
+      "itwiki": "Belbello da Pavia",
+      "source_url": "https://www.wikidata.org/wiki/Q1627141",
+      "retrieved": "2026-12-05"
+    },
+    "antonio-manetti": {
+      "qid": "Q3619807",
+      "label": "Antonio Manetti",
+      "description": "Italian humanist, architect and mathematician (1423-1497)",
+      "aliases": [
+        "Antonio di Tuccio Manetti",
+        "Marabottino di Tuccio Manetti"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1423-07-06T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1497-05-26T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [
+        "Q148540"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500019241",
+      "dbi": "antonio-manetti",
+      "treccani": "antonio-di-tuccio-manetti",
+      "rkd": null,
+      "enwiki": "Antonio Manetti",
+      "itwiki": "Antonio Manetti",
+      "source_url": "https://www.wikidata.org/wiki/Q3619807",
+      "retrieved": "2026-12-05"
+    },
+    "pacino": {
+      "qid": "Q3459812",
+      "label": "Pacino di Buonaguida",
+      "description": "Italian painter and illuminator (1280-1340)",
+      "aliases": [
+        "Pacino Di Bonaguida",
+        "Pacino di Bonaguida",
+        "pacino da buonaguida"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1280-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1340-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500023419",
+      "dbi": "pacino-di-buonaguida",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Pacino di Buonaguida",
+      "itwiki": "Pacino di Buonaguida",
+      "source_url": "https://www.wikidata.org/wiki/Q3459812",
+      "retrieved": "2026-12-05"
+    },
+    "jacopo-di-mino": {
+      "qid": "Q920286",
+      "label": "Jacopo di Mino del Pellicciaio",
+      "description": "Italian painter (1330-1410)",
+      "aliases": [
+        "Giacomo Di Mino Del Pellicciaio",
+        "Giacomo di Mino del Pellicciaio",
+        "Giacomo di Mino di Meri del Pellicciaio",
+        "Giacomo di Mino di Neri del Pellicciaio",
+        "Giacomo di Minto del Pellicciaio",
+        "Iacopo di Mino del Pellicciaio",
+        "Jacopo",
+        "Jacopo di Mino Del Pellicciaio",
+        "Jacopo di Mino del, active 14th century Pellicciaio",
+        "Jacopo di Mino, active 14th century Del Pellicciaio",
+        "Jacopo di Minto del Pellicciaio",
+        "Jacopo di frate Mino",
+        "Maestro degli Ordini",
+        "active 14th century Giacomo di Mino di Neri del Pellicciaio",
+        "active 14th century Iacopo di Mino del Pellicciaio",
+        "active 14th century Jacopo di Mino del Pellicciaio",
+        "active 14th century Jacopo di frate Mino",
+        "active 14th century Maestro degli Ordini",
+        "fl. 14th cent. Jacopo di Mino del Pellicciaio"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1330-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1410-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2751"
+      ],
+      "death_places": [],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Jacopo di mino del pellicciaio, madonna col bambino e santi.JPG",
+      "ulan": "500020422",
+      "dbi": "jacopo-di-mino-del-pellicciaio",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Jacopo di Mino del Pellicciaio",
+      "itwiki": "Jacopo di Mino del Pellicciaio",
+      "source_url": "https://www.wikidata.org/wiki/Q920286",
+      "retrieved": "2026-12-05"
     }
   }
 }

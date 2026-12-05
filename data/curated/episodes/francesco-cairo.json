@@ -1,0 +1,158 @@
+{
+  "artist_id": "francesco-cairo",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1633,
+      "end_year": 1637,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Court painter to Victor Amadeus I in Turin (knighted 1634, stipend 1635); Treccani has him fleeing Milan for Turin at the plague of 1629-30.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Cairo",
+          "excerpt": "In 1633 Cairo was called to Turin as court painter to Victor Amadeus I, Duke of Savoy."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/pier-francesco-cairo_(Dizionario-Biografico)/",
+          "excerpt": "Fu forse proprio allo scoppio della pestilenza che il C. fuggì da Milano, tra il 1629 e il '30, per rifugiarsi a Torino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-cairo-001",
+      "artist_id": "francesco-cairo"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1637,
+      "end_year": 1638,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "A year in Rome at the ducal family's expense.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Cairo",
+          "excerpt": "In 1637 he went to Rome at the expense of the ducal family."
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-cairo-002",
+      "artist_id": "francesco-cairo"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1639,
+      "end_year": 1641,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Turin by early 1639; married a Piedmontese noblewoman around 1640.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Cairo",
+          "excerpt": "By early 1639 Cairo was back in Turin."
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-cairo-003",
+      "artist_id": "francesco-cairo"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1644,
+      "end_year": 1648,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Recalled to paid service in Turin by the regent Christine of France (1644); in Piedmont until 1646-49.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Cairo",
+          "excerpt": "In 1644 Christine of France, the widow of Victor Amadeus I, ordered his return to regular paid service in Turin."
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-cairo-004",
+      "artist_id": "francesco-cairo"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1648,
+      "end_year": 1665,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Milan after 1648; died there on 27 July 1665.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/pier-francesco-cairo_(Dizionario-Biografico)/",
+          "excerpt": "dopo il 1648, quando il C. si stabilisce a Milano"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Cairo",
+          "excerpt": "Cairo died in Milan on 27 July 1665."
+        }
+      ],
+      "notes": "",
+      "episode_id": "francesco-cairo-005",
+      "artist_id": "francesco-cairo"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "venice",
+      "year": 1654,
+      "kind": "commission",
+      "description": "Ecstasy of St Teresa for the Scalzi, Venice (paid 1654).",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Cairo",
+          "excerpt": "In 1654 he received payment for an altarpiece painted for the Venetian Carmelite church"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "place_id": null,
+      "reason": "Activity 'in Lombardy' in 1641-43 (altarpieces for the Certosa di Pavia and Casalpusterlengo) names only a region.",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francesco_Cairo",
+          "excerpt": "From 1641 to 1643 several documents attest to his presence in Lombardy"
+        }
+      ]
+    }
+  ]
+}

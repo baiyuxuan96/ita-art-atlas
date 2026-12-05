@@ -1,0 +1,107 @@
+{
+  "artist_id": "belbello",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Manuscripts for the Visconti, the Este Bible (1434) and the Certosa di Pavia (1431) are works, not documented stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1448,
+      "end_year": 1450,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Mantua to illuminate a missal for Gianlucido Gonzaga (from 1448); forced to leave in 1450 for moral misconduct.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Belbello_da_Pavia",
+          "excerpt": "Later in life, Belbello moved to Mantua, where he painted a Missal for Gianlucido Gonzaga (of the noble Gonzaga family) beginning in 1448."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Belbello_da_Pavia",
+          "excerpt": "He was forced to leave Mantua because of moral misdemeanor in 1450 and returned to Pavia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "belbello-001",
+      "artist_id": "belbello"
+    },
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1450,
+      "end_year": 1450,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Returned to Pavia.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Belbello_da_Pavia",
+          "excerpt": "He was forced to leave Mantua because of moral misdemeanor in 1450 and returned to Pavia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "belbello-002",
+      "artist_id": "belbello"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1462,
+      "end_year": 1462,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "A letter of 1462 suggests a short spell working for the Duchess of Milan; in March 1462 he offered to go to Mantua without pay to finish the missal.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Belbello_da_Pavia",
+          "excerpt": "In 1462 Belbello seems to have been working for the Duchess of Milan for a short stint, as evident by a letter dated 1462."
+        }
+      ],
+      "notes": "",
+      "episode_id": "belbello-003",
+      "artist_id": "belbello"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1462,
+      "end_year": 1470,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "After failing to win back the Mantuan missal, moved to Venice, where he lived until his death (c. 1470).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Belbello_da_Pavia",
+          "excerpt": "The following year, after an unsuccessful attempt at appealing the Marchioness's decision, Belbello moved to Venice where he lived until his death."
+        }
+      ],
+      "notes": "",
+      "episode_id": "belbello-004",
+      "artist_id": "belbello"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

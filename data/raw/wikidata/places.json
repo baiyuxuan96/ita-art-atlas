@@ -3569,6 +3569,176 @@
         "Italy"
       ],
       "retrieved": "2026-12-04"
+    },
+    "Q100388": {
+      "qid": "Q100388",
+      "label": "Clusone",
+      "lat": 45.88333,
+      "lon": 9.95,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q101545": {
+      "qid": "Q101545",
+      "label": "San Giovanni Bianco",
+      "lat": 45.86667,
+      "lon": 9.65,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q101780": {
+      "qid": "Q101780",
+      "label": "Vilminore di Scalve",
+      "lat": 46,
+      "lon": 10.1,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q103709": {
+      "qid": "Q103709",
+      "label": "Calcinato",
+      "lat": 45.4581,
+      "lon": 10.4146,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q1345": {
+      "qid": "Q1345",
+      "label": "Philadelphia",
+      "lat": 39.95278,
+      "lon": -75.16361,
+      "country": [
+        "United States"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q16333": {
+      "qid": "Q16333",
+      "label": "Casale Monferrato",
+      "lat": 45.13417,
+      "lon": 8.45833,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q17634": {
+      "qid": "Q17634",
+      "label": "Parodi Ligure",
+      "lat": 44.67083,
+      "lon": 8.75972,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q218027": {
+      "qid": "Q218027",
+      "label": "Zoagli",
+      "lat": 44.33697,
+      "lon": 9.26709,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q242533": {
+      "qid": "Q242533",
+      "label": "Civitavecchia",
+      "lat": 42.1,
+      "lon": 11.8,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q277162": {
+      "qid": "Q277162",
+      "label": "Hammersmith",
+      "lat": 51.4928,
+      "lon": -0.2229,
+      "country": [
+        "United Kingdom"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q3616698": {
+      "qid": "Q3616698",
+      "label": "Angarano",
+      "lat": 45.7656,
+      "lon": 11.7272,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q42571": {
+      "qid": "Q42571",
+      "label": "Offanengo",
+      "lat": 45.38333,
+      "lon": 9.73333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q42793": {
+      "qid": "Q42793",
+      "label": "Crema",
+      "lat": 45.36667,
+      "lon": 9.68333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q491430": {
+      "qid": "Q491430",
+      "label": "Raccuja",
+      "lat": 38.05559,
+      "lon": 14.91061,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q73450": {
+      "qid": "Q73450",
+      "label": "Caldarola",
+      "lat": 43.13817,
+      "lon": 13.22514,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q9275": {
+      "qid": "Q9275",
+      "label": "Chivasso",
+      "lat": 45.19096,
+      "lon": 7.88719,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q13320": {
+      "qid": "Q13320",
+      "label": "Savona",
+      "lat": 44.30806,
+      "lon": 8.48111,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
     }
   },
   "enwiki_to_qid": {
@@ -3870,6 +4040,15 @@
     "Bratislava": "Q1780",
     "Ludwigsburg": "Q622",
     "Ansbach": "Q14859",
-    "Kotor": "Q171080"
+    "Kotor": "Q171080",
+    "Varena, Trentino": "Q327680",
+    "Chivasso": "Q9275",
+    "Crema, Lombardy": "Q42793",
+    "Calcinato": "Q103709",
+    "Casale Monferrato": "Q16333",
+    "Clusone": "Q100388",
+    "Civitavecchia": "Q242533",
+    "Philadelphia": "Q1345",
+    "Savona": "Q13320"
   }
 }

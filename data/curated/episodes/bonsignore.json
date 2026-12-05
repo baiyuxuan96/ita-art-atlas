@@ -1,0 +1,84 @@
+{
+  "artist_id": "bonsignore",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1782,
+      "end_year": 1782,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Student at the Turin Academy of Painting and Sculpture.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/ferdinando-bonsignore_(Dizionario-Biografico)/",
+          "excerpt": "Allievo nel 1782 dell'Accademia torinese di pittura e scultura"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bonsignore-001",
+      "artist_id": "bonsignore"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1783,
+      "end_year": 1797,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Rome on a royal scholarship (1783-98): French Academy, architecture under Nicola Giansimoni.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/ferdinando-bonsignore_(Dizionario-Biografico)/",
+          "excerpt": "nel 1783 si recò a Roma dove frequentò l'Accademia di Francia e studiò architettura sotto la guida di N."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ferdinando_Bonsignore",
+          "excerpt": "from 1783 to 1798 he was given a scholarship to Rome by the King of Sardinia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bonsignore-002",
+      "artist_id": "bonsignore"
+    },
+    {
+      "place_id": "turin",
+      "place_name_in_source": null,
+      "start_year": 1798,
+      "end_year": 1799,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Returned to Turin for good (1798) as architect and draughtsman to the king; inspector of state buildings (1799).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/ferdinando-bonsignore_(Dizionario-Biografico)/",
+          "excerpt": "ritornò definitivamente a Torino l'anno successivo e qui ebbe il titolo di architetto disegnatore di sua maestà"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bonsignore-003",
+      "artist_id": "bonsignore"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

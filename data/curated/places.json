@@ -8357,6 +8357,205 @@
           "name": "Archduchy of Austria (Habsburg)"
         }
       ]
+    },
+    {
+      "place_id": "chivasso",
+      "name": "Chivasso",
+      "enwiki": "Chivasso",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1415,
+          "name": "County of Savoy"
+        },
+        {
+          "start": 1416,
+          "end": 1712,
+          "name": "Duchy of Savoy"
+        },
+        {
+          "start": 1713,
+          "end": 1797,
+          "name": "Kingdom of Sardinia (Savoyard)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Piedmont"
+        }
+      ]
+    },
+    {
+      "place_id": "crema",
+      "name": "Crema",
+      "enwiki": "Crema, Lombardy",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1448,
+          "name": "Commune / Lordship of Crema (Visconti)"
+        },
+        {
+          "start": 1449,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Cisalpine Republic"
+        }
+      ]
+    },
+    {
+      "place_id": "calcinato",
+      "name": "Calcinato",
+      "enwiki": "Calcinato",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1425,
+          "name": "Lordship of Brescia / Duchy of Milan"
+        },
+        {
+          "start": 1426,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "casale-monferrato",
+      "name": "Casale Monferrato",
+      "enwiki": "Casale Monferrato",
+      "aliases": [
+        "Casal Monferrato"
+      ],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1305,
+          "name": "Marquisate of Montferrat (Aleramici)"
+        },
+        {
+          "start": 1306,
+          "end": 1532,
+          "name": "Marquisate of Montferrat (Palaiologoi)"
+        },
+        {
+          "start": 1533,
+          "end": 1707,
+          "name": "Montferrat under the Gonzaga (Duchy from 1574)"
+        },
+        {
+          "start": 1708,
+          "end": 1797,
+          "name": "Savoyard states (Kingdom of Sardinia from 1720)"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "French-occupied Piedmont"
+        }
+      ]
+    },
+    {
+      "place_id": "clusone",
+      "name": "Clusone",
+      "enwiki": "Clusone",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1427,
+          "name": "Duchy of Milan"
+        },
+        {
+          "start": 1428,
+          "end": 1796,
+          "name": "Republic of Venice"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Archduchy of Austria (Habsburg Venetia)"
+        }
+      ]
+    },
+    {
+      "place_id": "civitavecchia",
+      "name": "Civitavecchia",
+      "enwiki": "Civitavecchia",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1797,
+          "name": "Papal States"
+        },
+        {
+          "start": 1798,
+          "end": 1799,
+          "name": "Roman Republic (French client)"
+        }
+      ]
+    },
+    {
+      "place_id": "philadelphia",
+      "name": "Philadelphia",
+      "enwiki": "Philadelphia",
+      "aliases": [],
+      "modern_country": "United States",
+      "territories": [
+        {
+          "start": 1682,
+          "end": 1775,
+          "name": "Province of Pennsylvania (British America)"
+        },
+        {
+          "start": 1776,
+          "end": 1799,
+          "name": "United States"
+        }
+      ]
+    },
+    {
+      "place_id": "savona",
+      "name": "Savona",
+      "enwiki": "Savona",
+      "aliases": [],
+      "modern_country": "Italy",
+      "territories": [
+        {
+          "start": 1000,
+          "end": 1527,
+          "name": "Commune of Savona (contested with Genoa)"
+        },
+        {
+          "start": 1528,
+          "end": 1796,
+          "name": "Republic of Genoa"
+        },
+        {
+          "start": 1797,
+          "end": 1799,
+          "name": "Ligurian Republic"
+        }
+      ]
     }
   ]
 }

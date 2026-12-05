@@ -1,0 +1,107 @@
+{
+  "artist_id": "giovanni-battista-carlone",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Italian Wikipedia gives his death at Parodi Ligure, c. 1684.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1625,
+      "start_qualifier": null,
+      "end_qualifier": "before",
+      "event_type": "education",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "A study journey to Rome before working with his brother at the Gesù in Genoa.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Battista_Carlone",
+          "excerpt": "Compì un viaggio di perfezionamento a Roma; di ritorno a Genova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-battista-carlone-001",
+      "artist_id": "giovanni-battista-carlone"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1625,
+      "end_year": 1684,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Painter in Genoa: the Gesù with his brother Giovanni (c. 1625-28), San Giacomo della Marina (1632, 1646), Doge's Palace chapel (1655), San Siro (from 1650).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-carlone_(Dizionario-Biografico)/",
+          "excerpt": "La sua attività si svolse per lo più nella città di Genova e nelle immediate vicinanze"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Carlone",
+          "excerpt": "Between about 1625 and 1628 he worked with his brother on the decoration of the church of the Gesù in Genoa."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-battista-carlone-002",
+      "artist_id": "giovanni-battista-carlone"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1630,
+      "end_year": 1631,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Called to Milan after his brother's death there (1630) to complete the frescoes of Sant'Antonio Abate.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Carlone",
+          "excerpt": "After his brother's death in Milan in 1630, he was called there to complete the decoration"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-battista-carlone-003",
+      "artist_id": "giovanni-battista-carlone"
+    },
+    {
+      "place_id": "pavia",
+      "place_name_in_source": null,
+      "start_year": 1660,
+      "end_year": 1660,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Panels and frescoes for two chapels of the Certosa di Pavia.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Carlone",
+          "excerpt": "Around 1660 he supplied panels and frescoes for the chapels of Saint John the Baptist and Saint Catherine in the Certosa di Pavia."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-battista-carlone-004",
+      "artist_id": "giovanni-battista-carlone"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

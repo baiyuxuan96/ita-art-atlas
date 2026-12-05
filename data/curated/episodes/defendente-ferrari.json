@@ -1,0 +1,34 @@
+{
+  "artist_id": "defendente-ferrari",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "A prolific painter of altarpieces for Piedmontese churches (Turin, Ivrea, Avigliana, Ranverso); no stays are documented beyond his training.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "chivasso",
+      "place_name_in_source": null,
+      "start_year": 1502,
+      "end_year": null,
+      "start_qualifier": "after",
+      "end_qualifier": null,
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Trained in the workshop of Giovanni Martino Spanzotti after Spanzotti settled in Chivasso (1502).",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Defendente_Ferrari",
+          "excerpt": "Si formò nella bottega di Giovanni Martino Spanzotti dopo il suo insediamento in Chivasso nel 1502"
+        }
+      ],
+      "notes": "",
+      "episode_id": "defendente-ferrari-001",
+      "artist_id": "defendente-ferrari"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

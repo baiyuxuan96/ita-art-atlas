@@ -1,0 +1,138 @@
+{
+  "artist_id": "bernardino-cesari",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1577,
+      "end_year": 1592,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved with his family to Rome around 1577; from 1589 lived in his brother Giuseppe's house-workshop in via dei Giubbonari.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Bernardino_Cesari",
+          "excerpt": "si trasferì con la famiglia a Roma intorno al 1577"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Bernardino_Cesari",
+          "excerpt": "Nel 1589, anno della morte di Muzio, si trasferì insieme al fratello e alla madre nella casa-bottega di Giuseppe in Via dei Giubbonari."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardino-cesari-001",
+      "artist_id": "bernardino-cesari"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1592,
+      "end_year": 1593,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "exile",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Sentenced for attempted extortion and dealings with bandits (November 1592), he fled to Arpino and then Naples; pardoned in June 1593.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bernardino-cesari_(Dizionario-Biografico)/",
+          "excerpt": "Per questo nell'agosto dello stesso anno era fuggito ad Arpino e poi a Napoli"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardino_Cesari",
+          "excerpt": "On 9 November 1592, he was sentenced to death, for consorting with bandits, and fled to Naples."
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardino-cesari-002",
+      "artist_id": "bernardino-cesari"
+    },
+    {
+      "place_id": "montecassino",
+      "place_name_in_source": null,
+      "start_year": 1616,
+      "end_year": null,
+      "start_qualifier": "after",
+      "end_qualifier": null,
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "After Naples (1616), worked with Giuseppe on the frescoes of the refectory and the room of St Benedict at Monte Cassino.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardino_Cesari",
+          "excerpt": "He travelled to Monte Cassino where he laboured with Giuseppe in the frescoes for the refectory and the stanza of San Benedict"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardino-cesari-003",
+      "artist_id": "bernardino-cesari"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1593,
+      "end_year": 1622,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Rome, working all his life in his brother's workshop; councillor for the rione Campitelli (1610); died there on 30 June 1622.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardino_Cesari",
+          "excerpt": "On 13 May 1593, he was pardoned and returned to Rome."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Bernardino_Cesari",
+          "excerpt": "Morì nel 1622 a Roma \"in monte tarpeius\" (Campidoglio)"
+        }
+      ],
+      "notes": "Italian Wikipedia: pardoned 3 June 1593.",
+      "episode_id": "bernardino-cesari-004",
+      "artist_id": "bernardino-cesari"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1616,
+      "end_year": 1616,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Travelled with Giuseppe to Naples to help paint in the Certosa di San Martino.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bernardino_Cesari",
+          "excerpt": "In 1616, he travelled with Giuseppe to Naples to assist in painting in the Certosa di San Martino"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardino-cesari-005",
+      "artist_id": "bernardino-cesari"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}
