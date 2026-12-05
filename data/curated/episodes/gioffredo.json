@@ -1,0 +1,61 @@
+{
+  "artist_id": "gioffredo",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Visits to Rome are mentioned without dates; repeated trips to Calabria (1771-78) name only the region.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1741,
+      "end_year": 1785,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Architect in his native Naples (Palazzo Partanna 1746, Santo Spirito 1757-74, Palazzo Cavalcanti 1762); court architect (1783); died there blind on 8 March 1785.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/mario-gioffredo_(Dizionario-Biografico)/",
+          "excerpt": "morì a Napoli l'8 marzo 1785"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Gioffredo",
+          "excerpt": "Gioffredo’s first major work (1746) was for the Duca di Paduli at the Palazzo Partanna in Naples"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gioffredo-001",
+      "artist_id": "gioffredo"
+    },
+    {
+      "place_id": "paestum",
+      "place_name_in_source": null,
+      "start_year": 1746,
+      "end_year": 1746,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "One of the first to visit and draw the temples of Paestum.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Gioffredo",
+          "excerpt": "In 1746 he visited Paestum, the first architect to do so"
+        }
+      ],
+      "notes": "",
+      "episode_id": "gioffredo-002",
+      "artist_id": "gioffredo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

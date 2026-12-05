@@ -3849,6 +3849,124 @@
         "Italy"
       ],
       "retrieved": "2026-12-05"
+    },
+    "Q112101": {
+      "qid": "Q112101",
+      "label": "Toscolano-Maderno",
+      "lat": 45.63977,
+      "lon": 10.6076,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q128202": {
+      "qid": "Q128202",
+      "label": "Sermoneta",
+      "lat": 41.55,
+      "lon": 12.98333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q18341": {
+      "qid": "Q18341",
+      "label": "Alba",
+      "lat": 44.69154,
+      "lon": 8.02564,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q189236": {
+      "qid": "Q189236",
+      "label": "Velletri",
+      "lat": 41.66667,
+      "lon": 12.78333,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q190646": {
+      "qid": "Q190646",
+      "label": "Fossombrone",
+      "lat": 43.68896,
+      "lon": 12.80612,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q20413": {
+      "qid": "Q20413",
+      "label": "Città di Castello",
+      "lat": 43.45705,
+      "lon": 12.23821,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q329967": {
+      "qid": "Q329967",
+      "label": "Paestum",
+      "lat": 40.42,
+      "lon": 15.00556,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q34607": {
+      "qid": "Q34607",
+      "label": "Este",
+      "lat": 45.23333,
+      "lon": 11.66667,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q409742": {
+      "qid": "Q409742",
+      "label": "Argenta",
+      "lat": null,
+      "lon": null,
+      "country": [],
+      "retrieved": "2026-12-05"
+    },
+    "Q52084": {
+      "qid": "Q52084",
+      "label": "Lucignano",
+      "lat": 43.27453,
+      "lon": 11.74601,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q6716": {
+      "qid": "Q6716",
+      "label": "Grosseto",
+      "lat": 42.77222,
+      "lon": 11.10889,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
+    },
+    "Q95090": {
+      "qid": "Q95090",
+      "label": "Argenta",
+      "lat": 44.61485,
+      "lon": 11.83681,
+      "country": [
+        "Italy"
+      ],
+      "retrieved": "2026-12-05"
     }
   },
   "enwiki_to_qid": {
@@ -4166,6 +4284,14 @@
     "San Vito al Tagliamento": "Q53194",
     "Caltanissetta": "Q13680",
     "Macerata": "Q13135",
-    "Sciacca": "Q432681"
+    "Sciacca": "Q432681",
+    "Campione d'Italia": "Q244207",
+    "Grosseto": "Q6716",
+    "Argenta": "Q409742",
+    "Città di Castello": "Q20413",
+    "Fossombrone": "Q190646",
+    "Velletri": "Q189236",
+    "Paestum": "Q329967",
+    "Busto Arsizio": "Q1155"
   }
 }

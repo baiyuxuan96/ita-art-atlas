@@ -1,0 +1,61 @@
+{
+  "artist_id": "ghidetti",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1751,
+      "end_year": 1793,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Scene designer, quadratura painter and architect in Parma (festival machines from 1751; Ducal Theatre sets 1774-81; professor at the Academy from 1774); died there on 23 September 1793.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/gaetano-ghidetti_(Dizionario-Biografico)/",
+          "excerpt": "Il G. morì a Parma il 23 sett. 1793."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Gaetano_Ghidetti",
+          "excerpt": "Tra i suoi primi incarichi, nell'autunno del 1751"
+        }
+      ],
+      "notes": "",
+      "episode_id": "ghidetti-001",
+      "artist_id": "ghidetti"
+    },
+    {
+      "place_id": "fontanellato",
+      "place_name_in_source": null,
+      "start_year": 1789,
+      "end_year": 1791,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "With Antonio Bresciani, decorated the oratory of Santa Maria Assunta at Fontanellato.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Gaetano_Ghidetti",
+          "excerpt": "Fra il 1789 e il 1791, ancora col Bresciani, decorò gli interni dell'oratorio di Santa Maria Assunta di Fontanellato."
+        }
+      ],
+      "notes": "",
+      "episode_id": "ghidetti-002",
+      "artist_id": "ghidetti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

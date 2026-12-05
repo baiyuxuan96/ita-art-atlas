@@ -1,0 +1,157 @@
+{
+  "artist_id": "guerrieri",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Between Rome and Pesaro he worked mostly from Fossombrone for churches in the Marche (Sassoferrato, Fano, Fabriano); these are works, not dated stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pesaro",
+      "place_name_in_source": null,
+      "start_year": 1605,
+      "end_year": 1605,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "By his own notes, painted two pictures in Pesaro.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-francesco-guerrieri_(Dizionario-Biografico)/",
+          "excerpt": "Stando alle note del G., nel 1605 egli si trovava a Pesaro"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guerrieri-001",
+      "artist_id": "guerrieri"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1606,
+      "end_year": 1614,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Studied in Rome, in contact with Orazio Gentileschi and the Caravaggisti (1611-18 per Italian Wikipedia), with returns home.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Francesco_Guerrieri",
+          "excerpt": "In 1606 he travelled to Rome where he studied under some notable artists including Orazio Gentileschi."
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Francesco_Guerrieri",
+          "excerpt": "Tra il 1611 e il 1618 soggiornò a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guerrieri-002",
+      "artist_id": "guerrieri"
+    },
+    {
+      "place_id": "fossombrone",
+      "place_name_in_source": null,
+      "start_year": 1611,
+      "end_year": 1611,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Fossombrone (25 September 1611), paid for canvas for a Crucifixion for the local confraternity.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-francesco-guerrieri_(Dizionario-Biografico)/",
+          "excerpt": "Il 25 sett. 1611 il G. era a Fossombrone"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guerrieri-003",
+      "artist_id": "guerrieri"
+    },
+    {
+      "place_id": "sassoferrato",
+      "place_name_in_source": null,
+      "start_year": 1614,
+      "end_year": 1614,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Briefly back in his native Sassoferrato to paint canvases for the chapel of San Nicola da Tolentino in Santa Maria del Ponte in Piano.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Francesco_Guerrieri",
+          "excerpt": "Rientrò brevemente nella terra natia (1614 circa)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guerrieri-004",
+      "artist_id": "guerrieri"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1615,
+      "end_year": 1618,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Called to Rome by Prince Marcantonio Borghese to decorate rooms of the family palace (payments November 1615 - September 1618).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-francesco-guerrieri_(Dizionario-Biografico)/",
+          "excerpt": "Sul finire del 1615 il G. fu chiamato a Roma dal principe Marcantonio Borghese"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guerrieri-005",
+      "artist_id": "guerrieri"
+    },
+    {
+      "place_id": "pesaro",
+      "place_name_in_source": null,
+      "start_year": 1655,
+      "end_year": 1657,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Moved to Pesaro with his daughter and son-in-law (1655); died there on 3 September 1657.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-francesco-guerrieri_(Dizionario-Biografico)/",
+          "excerpt": "In questo stesso anno il G. si trasferì con la figlia e il genero a Pesaro"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-francesco-guerrieri_(Dizionario-Biografico)/",
+          "excerpt": "Il 3 sett. 1657 il G. morì a Pesaro"
+        }
+      ],
+      "notes": "",
+      "episode_id": "guerrieri-006",
+      "artist_id": "guerrieri"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

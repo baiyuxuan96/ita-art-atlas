@@ -1,6 +1,6 @@
 {
-  "episodes": 1682,
-  "sources_checked": 2418,
+  "episodes": 1796,
+  "sources_checked": 2561,
   "errors": [],
   "warnings": [
     "artist starnina: English article is a stub (795 chars); use other sources",
@@ -16,8 +16,11 @@
     "artist teramo-piaggio: English article is a stub (303 chars); use other sources",
     "artist pacino: English article is a stub (530 chars); use other sources",
     "artist antonio-manno: English article is a stub (885 chars); use other sources",
+    "artist merano: English article is a stub (776 chars); use other sources",
+    "artist giovanni-d-agostino: English article is a stub (625 chars); use other sources",
     "gazetteer macau: modern_country China not in Wikidata [\"People's Republic of China\"]",
     "gazetteer beijing: modern_country China not in Wikidata [\"People's Republic of China\"]",
+    "arcangela-paladini-001: starts 1596 before Wikidata birth 1599",
     "gerini-001: starts 1366 before Wikidata birth 1368",
     "giambono-002: starts 1389 before Wikidata birth 1400",
     "giovanni-da-milano-003: ends 1375 after Wikidata death 1370",

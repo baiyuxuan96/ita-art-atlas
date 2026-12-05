@@ -1,0 +1,176 @@
+{
+  "artist_id": "biagio-rossetti",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "ferrara",
+      "place_name_in_source": null,
+      "start_year": 1467,
+      "end_year": 1516,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Builder and architect in Ferrara (Calcagnini house 1467-74); ducal engineer to Ercole I from 1483; directed the 'Addizione Erculea' (1492-1510); died there on 16 September 1516.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Biagio_Rossetti",
+          "excerpt": "Nel 1483, alla morte del maestro, viene nominato inzegnero ducale da Ercole I d'Este"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/biagio-rossetti_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Ferrara il 16 settembre 1516"
+        }
+      ],
+      "notes": "",
+      "episode_id": "biagio-rossetti-001",
+      "artist_id": "biagio-rossetti"
+    },
+    {
+      "place_id": "argenta",
+      "place_name_in_source": null,
+      "start_year": 1482,
+      "end_year": 1484,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Masonry works at Argenta.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/biagio-rossetti_(Dizionario-Biografico)/",
+          "excerpt": "Tra il 1482 e il 1484 alcuni pagamenti ne attestano l’impegno in opere da muratore svolte ad Argenta"
+        }
+      ],
+      "notes": "",
+      "episode_id": "biagio-rossetti-002",
+      "artist_id": "biagio-rossetti"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1485,
+      "end_year": 1489,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Several journeys to Venice to consolidate the Este residence at the Fondaco dei Turchi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/biagio-rossetti_(Dizionario-Biografico)/",
+          "excerpt": "da quel momento compì diversi viaggi in laguna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "biagio-rossetti-003",
+      "artist_id": "biagio-rossetti"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1503,
+      "end_year": 1503,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Milan (15-22 November 1503) to value a building owned by the Duke of Ferrara.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/biagio-rossetti_(Dizionario-Biografico)/",
+          "excerpt": "Dal 15 al 22 novembre 1503 si fermò a Milano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "biagio-rossetti-004",
+      "artist_id": "biagio-rossetti"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1504,
+      "end_year": 1504,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Sent to Florence and then to the camp at Pisa to advise on diverting the Arno.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/biagio-rossetti_(Dizionario-Biografico)/",
+          "excerpt": "Il 21 ottobre 1504 fu inviato insieme all’architetto ferrarese Alessandro Doria a Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "biagio-rossetti-005",
+      "artist_id": "biagio-rossetti"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1504,
+      "end_year": 1504,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Advised at the Florentine camp before Pisa on diverting the Arno.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/biagio-rossetti_(Dizionario-Biografico)/",
+          "excerpt": "e in seguito al campo di Pisa per offrire una consulenza in merito alla deviazione del corso dell’A"
+        }
+      ],
+      "notes": "",
+      "episode_id": "biagio-rossetti-006",
+      "artist_id": "biagio-rossetti"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1511,
+      "end_year": 1511,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Sent by the duke to Mantua to serve Isabella d'Este.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/biagio-rossetti_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1511 fu inviato dal duca a Mantova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "biagio-rossetti-007",
+      "artist_id": "biagio-rossetti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

@@ -4230,6 +4230,290 @@
       "period": "medieval",
       "batch": "text-extraction-5",
       "tier": "extracted"
+    },
+    {
+      "artist_id": "giacomo-colombo",
+      "enwiki": "Giacomo Colombo",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "domenico-guidobono",
+      "enwiki": "Domenico Guidobono",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "merano",
+      "enwiki": "Giovanni Battista Merano",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "arcangela-paladini",
+      "enwiki": "Arcangela Paladini",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "provenzale",
+      "enwiki": "Marcello Provenzale",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "celesti",
+      "enwiki": "Andrea Celesti",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "guerrieri",
+      "enwiki": "Giovanni Francesco Guerrieri",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "baroque",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "ghidetti",
+      "enwiki": "Gaetano Ghidetti",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cavallucci",
+      "enwiki": "Antonio Cavallucci",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "gioffredo",
+      "enwiki": "Mario Gioffredo",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "bernardino-ludovisi",
+      "enwiki": "Bernardino Ludovisi",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "temanza",
+      "enwiki": "Tommaso Temanza",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "biagio-bellotti",
+      "enwiki": "Biagio Bellotti",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter",
+        "sculptor"
+      ],
+      "period": "eighteenth_century",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "peterzano",
+      "enwiki": "Simone Peterzano",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "cavagna",
+      "enwiki": "Giovan Battista Cavagna",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "de-servi",
+      "enwiki": "Costantino de' Servi",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "prospero-fontana",
+      "enwiki": "Prospero Fontana",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "camilliani",
+      "enwiki": "Camillo Camilliani",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "late_renaissance",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "macrino-d-alba",
+      "enwiki": "Macrino d'Alba",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "giovanni-agostino-da-lodi",
+      "enwiki": "Giovanni Agostino da Lodi",
+      "category": "A",
+      "disciplines": [
+        "painter"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "santi-buglioni",
+      "enwiki": "Santi Buglioni",
+      "category": "A",
+      "disciplines": [
+        "sculptor"
+      ],
+      "period": "high_renaissance",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "fra-carnevale",
+      "enwiki": "Fra Carnevale",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "painter"
+      ],
+      "period": "early_renaissance",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "biagio-rossetti",
+      "enwiki": "Biagio Rossetti",
+      "category": "A",
+      "disciplines": [
+        "architect"
+      ],
+      "period": "early_renaissance",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "giovanni-d-agostino",
+      "enwiki": "Giovanni di Agostino",
+      "category": "A",
+      "disciplines": [
+        "architect",
+        "sculptor"
+      ],
+      "period": "medieval",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
+    },
+    {
+      "artist_id": "giottino",
+      "enwiki": "Giottino",
+      "category": "A",
+      "disciplines": [
+        "painter",
+        "sculptor"
+      ],
+      "period": "medieval",
+      "batch": "text-extraction-6",
+      "tier": "extracted"
     }
   ]
 }

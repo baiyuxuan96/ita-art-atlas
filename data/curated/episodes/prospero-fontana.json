@@ -1,0 +1,268 @@
+{
+  "artist_id": "prospero-fontana",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": 1534,
+      "start_qualifier": null,
+      "end_qualifier": "circa",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "An occasional stay in Genoa (Palazzo Doria and the Signoria), per Borghini.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/prospero-fontana_(Dizionario-Biografico)/",
+          "excerpt": "Borghini (1584, I) informa di un suo soggiorno a Genova, dove fu attivo nel palazzo Doria e nel palazzo della Signoria."
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-fontana-001",
+      "artist_id": "prospero-fontana"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1539,
+      "end_year": 1550,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Married in Bologna (1539); Palazzo Torfanini façade frescoes with Girolamo da Treviso (c. 1542).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/prospero-fontana_(Dizionario-Biografico)/",
+          "excerpt": "A Bologna nel 1539 il F. sposò Antonia de Bonardis"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-fontana-002",
+      "artist_id": "prospero-fontana"
+    },
+    {
+      "place_id": "rimini",
+      "place_name_in_source": null,
+      "start_year": 1547,
+      "end_year": 1548,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Worked with Vasari and Doceno at Rimini and Ravenna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/prospero-fontana_(Dizionario-Biografico)/",
+          "excerpt": "Tra il 1547 e il 1548 il F. riannodò a Rimini e a Ravenna i rapporti con il Vasari e il Doceno"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-fontana-003",
+      "artist_id": "prospero-fontana"
+    },
+    {
+      "place_id": "ravenna",
+      "place_name_in_source": null,
+      "start_year": 1547,
+      "end_year": 1548,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Same period: Ravenna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/prospero-fontana_(Dizionario-Biografico)/",
+          "excerpt": "Tra il 1547 e il 1548 il F. riannodò a Rimini e a Ravenna i rapporti con il Vasari e il Doceno"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-fontana-004",
+      "artist_id": "prospero-fontana"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1550,
+      "end_year": 1551,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "In Rome in the service of Julius III (Belvedere works), with a papal pension.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/prospero-fontana_(Dizionario-Biografico)/",
+          "excerpt": "Tra il dicembre 1550 e l'agosto 1551 il F. è documentato di nuovo a Roma al servizio di Giulio III"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-fontana-005",
+      "artist_id": "prospero-fontana"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1553,
+      "end_year": 1555,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Rome directing the works of Villa Giulia and Palazzo Firenze until Julius III's death.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/prospero-fontana_(Dizionario-Biografico)/",
+          "excerpt": "Di nuovo a Roma tra l'aprile 1553 e il febbraio 1555"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-fontana-006",
+      "artist_id": "prospero-fontana"
+    },
+    {
+      "place_id": "fontainebleau",
+      "place_name_in_source": null,
+      "start_year": 1560,
+      "end_year": 1560,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Went to Fontainebleau at Primaticcio's call; illness prevented him finishing.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/prospero-fontana_(Dizionario-Biografico)/",
+          "excerpt": "Verso lo scadere del sesto decennio il F. si recò a Fontainebleau"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-fontana-007",
+      "artist_id": "prospero-fontana"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1563,
+      "end_year": 1565,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Assisted Vasari on the ceiling of the Salone in Palazzo Vecchio (from September 1563); elected to the Accademia del Disegno (1565).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/prospero-fontana_(Dizionario-Biografico)/",
+          "excerpt": "Nel settembre dello stesso anno il F. giunse a Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-fontana-008",
+      "artist_id": "prospero-fontana"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1571,
+      "end_year": 1571,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Signed in Parma (1 April 1571) a three-year contract with Paolo Vitelli.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/prospero-fontana_(Dizionario-Biografico)/",
+          "excerpt": "un contratto stipulato a Parma il 1° apr. 1571"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-fontana-009",
+      "artist_id": "prospero-fontana"
+    },
+    {
+      "place_id": "citta-di-castello",
+      "place_name_in_source": null,
+      "start_year": 1571,
+      "end_year": 1573,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Decorated Palazzo Vitelli a Sant'Egidio at Città di Castello.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Prospero_Fontana",
+          "excerpt": "Rientrato nel 1570 a Bologna, ripartì l'anno successivo per Città di Castello"
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-fontana-010",
+      "artist_id": "prospero-fontana"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1573,
+      "end_year": 1597,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Settled in Bologna for good (1573), a leader of its Counter-Reformation painting and teacher of the Carracci; died there in 1597.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/prospero-fontana_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1573 il F. rientrò a Bologna, dove si stabilì definitivamente."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Prospero_Fontana",
+          "excerpt": "Fontana died in Bologna in 1597."
+        }
+      ],
+      "notes": "",
+      "episode_id": "prospero-fontana-011",
+      "artist_id": "prospero-fontana"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

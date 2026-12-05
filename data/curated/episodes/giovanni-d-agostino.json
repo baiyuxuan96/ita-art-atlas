@@ -1,0 +1,134 @@
+{
+  "artist_id": "giovanni-d-agostino",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "arezzo",
+      "place_name_in_source": null,
+      "start_year": 1325,
+      "end_year": 1334,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Assistant to his father Agostino in Arezzo (Tarlati tomb, c. 1325-28); chapels in the Pieve (1331, 1332); the Tarlati chapel in the cathedral (January 1334).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-d-agostino_(Dizionario-Biografico)/",
+          "excerpt": "Il 31 marzo 1331 G. e suo padre Agostino ricevettero un pagamento dal presbitero Goro per alcuni lavori nella sua cappella"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_di_Agostino",
+          "excerpt": "Negli anni dal 1325 al 1328 circa fu verosimilmente aiuto del padre, seguendolo ad Arezzo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-d-agostino-001",
+      "artist_id": "giovanni-d-agostino"
+    },
+    {
+      "place_id": "grosseto",
+      "place_name_in_source": null,
+      "start_year": 1335,
+      "end_year": 1336,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "In Grosseto with his father, after Siena's conquest of the town (1334).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_di_Agostino",
+          "excerpt": "Nel 1335-1336 fu a Grosseto col padre, città conquistata da Siena nel 1334."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-d-agostino-002",
+      "artist_id": "giovanni-d-agostino"
+    },
+    {
+      "place_id": "siena",
+      "place_name_in_source": null,
+      "start_year": 1336,
+      "end_year": 1348,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Capomastro of Siena Cathedral (November 1336; five-year contract 1340; payments 1344-45); Fonte Gaia aqueduct (1339); died, probably of the plague, in Siena in 1348.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-d-agostino_(Dizionario-Biografico)/",
+          "excerpt": "Nel novembre 1336 G. era impegnato come capomastro dell'Opera del duomo di Siena"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-d-agostino_(Dizionario-Biografico)/",
+          "excerpt": "G. morì verosimilmente nel 1348 durante la peste di Siena."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-d-agostino-003",
+      "artist_id": "giovanni-d-agostino"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1337,
+      "end_year": 1337,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Accompanied an Orvieto colleague to Pisa to order Carrara marble.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-d-agostino_(Dizionario-Biografico)/",
+          "excerpt": "Nell'agosto 1337 G., in qualità di capomastro dell'Opera del duomo di Siena, accompagnò un suo collega orvietano a Pisa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-d-agostino-004",
+      "artist_id": "giovanni-d-agostino"
+    },
+    {
+      "place_id": "pistoia",
+      "place_name_in_source": null,
+      "start_year": 1337,
+      "end_year": 1339,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Worked in Pistoia Cathedral on the tomb of Bishop Atto while his father carved the Sighibuldi tomb.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-d-agostino_(Dizionario-Biografico)/",
+          "excerpt": "Mentre nel 1337-39 il padre eseguiva nel duomo di Pistoia la tomba Sighibuldi, G. doveva lavorare nello stesso luogo all'arca del vescovo Atto."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-d-agostino-005",
+      "artist_id": "giovanni-d-agostino"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

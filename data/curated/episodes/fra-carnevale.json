@@ -1,0 +1,57 @@
+{
+  "artist_id": "fra-carnevale",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1445,
+      "end_year": 1446,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Documented in Florence as Filippo Lippi's pupil (28 November 1445, 20 January 1446).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fra_Carnevale",
+          "excerpt": "Between 1445 and 1446, he worked in the studio of Filippo Lippi in Florence."
+        }
+      ],
+      "notes": "",
+      "episode_id": "fra-carnevale-001",
+      "artist_id": "fra-carnevale"
+    },
+    {
+      "place_id": "urbino",
+      "place_name_in_source": null,
+      "start_year": 1449,
+      "end_year": 1484,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Urbino, a Dominican friar by 1449; painter and architect for Federico da Montefeltro's circle (contracts 1456, 1467); died in 1484.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Fra_Carnevale",
+          "excerpt": "Tornato ad Urbino, il suo percorso artistico dovette sovrapporsi a quello religioso, stante il fatto che nel 1449 egli risulta aver già preso i voti"
+        }
+      ],
+      "notes": "",
+      "episode_id": "fra-carnevale-002",
+      "artist_id": "fra-carnevale"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

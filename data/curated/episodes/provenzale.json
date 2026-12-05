@@ -1,0 +1,61 @@
+{
+  "artist_id": "provenzale",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1600,
+      "end_year": 1639,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Lived almost continuously in Rome from 1600 as a mosaicist (St Peter's dome and Clementine chapel, 1600-02, 1611-12); died in Palazzo Borghese on 4 June 1639.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/marcello-provenzale_(Dizionario-Biografico)/",
+          "excerpt": "Dal 1600 Provenzale visse in maniera quasi ininterrotta a Roma specializzandosi nell’arte musiva"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Marcello_Provenzale",
+          "excerpt": "He died on 4 June 1639 at the Palazzo Borghese in Rome."
+        }
+      ],
+      "notes": "",
+      "episode_id": "provenzale-001",
+      "artist_id": "provenzale"
+    },
+    {
+      "place_id": "cento",
+      "place_name_in_source": null,
+      "start_year": 1604,
+      "end_year": 1606,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "His only documented return home, painting two altarpieces for Cento (Transfiguration, 1606).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/marcello-provenzale_(Dizionario-Biografico)/",
+          "excerpt": "Nel primo decennio del secolo si colloca l’unico rientro documentato in patria (1604-06)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "provenzale-002",
+      "artist_id": "provenzale"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

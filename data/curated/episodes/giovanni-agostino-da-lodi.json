@@ -1,0 +1,74 @@
+{
+  "artist_id": "giovanni-agostino-da-lodi",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1500,
+      "end_year": 1506,
+      "start_qualifier": "circa",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Moved to Venice after the fall of Ludovico Sforza (1499), painting devotional works for the Venetian market.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Agostino_da_Lodi",
+          "excerpt": "After moving to Venice in the wake of Ludovico Sforza's fall, he returned to Milan in 1506."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-agostino-da-lodi-001",
+      "artist_id": "giovanni-agostino-da-lodi"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1506,
+      "end_year": 1519,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Milan (1506); living in the parish of Santo Stefano in Brolo (1510) and Sant'Eufemia (1511).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Agostino_da_Lodi",
+          "excerpt": "Nel 1510 abita nella parrocchia di Santo Stefano in Brolo a Milano, l'anno successivo nella parrocchia di Sant'Eufemia vicino a Porta Romana."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-agostino-da-lodi_(Dizionario-Biografico)/",
+          "excerpt": "G. è documentato a Milano il 14 maggio 1511"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giovanni-agostino-da-lodi-002",
+      "artist_id": "giovanni-agostino-da-lodi"
+    }
+  ],
+  "associations": [
+    {
+      "place_id": "murano",
+      "year": 1492,
+      "kind": "artwork",
+      "description": "Painting for the boatmen of the Murano ferry, placed in San Pietro Martire (agreement of 1492).",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-agostino-da-lodi_(Dizionario-Biografico)/",
+          "excerpt": "Pietro Martire a Murano - è datato 25 marzo 1492"
+        }
+      ]
+    }
+  ],
+  "excluded_candidates": []
+}

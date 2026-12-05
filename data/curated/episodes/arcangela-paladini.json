@@ -1,0 +1,88 @@
+{
+  "artist_id": "arcangela-paladini",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "pistoia",
+      "place_name_in_source": null,
+      "start_year": 1596,
+      "end_year": 1600,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Spent her early childhood in her native Pistoia (her father documented there until 1600).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/arcangela-paladini_(Dizionario-Biografico)/",
+          "excerpt": "Poiché la presenza del padre a Pistoia è documentata sino al 1600, sappiamo che Paladini trascorse la prima infanzia nella città natale"
+        }
+      ],
+      "notes": "",
+      "episode_id": "arcangela-paladini-001",
+      "artist_id": "arcangela-paladini"
+    },
+    {
+      "place_id": "pisa",
+      "place_name_in_source": null,
+      "start_year": 1603,
+      "end_year": 1609,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "With her family in Pisa, where her father worked (from August 1603) until his death in 1608; the family stayed until at least May 1609.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/arcangela-paladini_(Dizionario-Biografico)/",
+          "excerpt": "Abbiamo invece la certezza che la moglie e i figli lo raggiunsero a Pisa"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/arcangela-paladini_(Dizionario-Biografico)/",
+          "excerpt": "Persia pagò sino al maggio 1609 la pigione per la casa"
+        }
+      ],
+      "notes": "",
+      "episode_id": "arcangela-paladini-002",
+      "artist_id": "arcangela-paladini"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1610,
+      "end_year": 1622,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "long_term_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Educated in a Florentine convent under the grand duchess's protection (December 1610 - June 1616), pupil of Ligozzi; married Jan Broomans (1616); painter, singer and poet at the Medici court; died in Florence on 18 October 1622.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/arcangela-paladini_(Dizionario-Biografico)/",
+          "excerpt": "La permanenza di Arcangela nel citato monastero è documentata dal 5 dicembre 1610 sino al 21 giugno 1616"
+        },
+        {
+          "url": "https://it.wikipedia.org/wiki/Arcangela_Paladini",
+          "excerpt": "Arcangela Paladini morì a Firenze il 18 ottobre 1622"
+        }
+      ],
+      "notes": "",
+      "episode_id": "arcangela-paladini-003",
+      "artist_id": "arcangela-paladini"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

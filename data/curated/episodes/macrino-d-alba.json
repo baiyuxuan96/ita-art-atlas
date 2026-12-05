@@ -1,0 +1,34 @@
+{
+  "artist_id": "macrino-d-alba",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Active in Piedmont and for the Certosa di Pavia (1495-1513); his altarpieces (Lucedio, Valmanera, Crea) are works, not documented stays.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1490,
+      "end_year": 1490,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Believed to have been in Rome around 1490 (his early style follows Pinturicchio).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Macrino_d'Alba",
+          "excerpt": "It is believed he was in Rome around 1490."
+        }
+      ],
+      "notes": "",
+      "episode_id": "macrino-d-alba-001",
+      "artist_id": "macrino-d-alba"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

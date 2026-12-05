@@ -1,0 +1,38 @@
+{
+  "artist_id": "bernardino-ludovisi",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Works for Lisbon (São Roque, 1743-47) and St Petersburg were made in Rome and sent.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1709,
+      "end_year": 1749,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Roman sculptor (academy competitions 1709-16; salaried by the Colonna and living in their palace; Trevi Fountain, 1735-36); died in Rome on 11 December 1749.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/bernardino-ludovisi_(Dizionario-Biografico)/",
+          "excerpt": "Residente nel palazzo di famiglia, poté quindi occuparsi della decorazione e della conservazione degli edifici di loro proprietà"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/bernardino-ludovisi_(Dizionario-Biografico)/",
+          "excerpt": "il L. morì a Roma l'11 dic. 1749"
+        }
+      ],
+      "notes": "",
+      "episode_id": "bernardino-ludovisi-001",
+      "artist_id": "bernardino-ludovisi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

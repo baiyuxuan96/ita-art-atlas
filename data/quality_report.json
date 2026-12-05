@@ -1,31 +1,31 @@
 {
   "artists": 3379,
-  "episodes": 10137,
-  "curated_episodes": 1682,
-  "wikidata_episodes": 762,
-  "episodes_with_text_evidence": 1641,
-  "undated_episodes": 1630,
+  "episodes": 10251,
+  "curated_episodes": 1796,
+  "wikidata_episodes": 811,
+  "episodes_with_text_evidence": 1753,
+  "undated_episodes": 1633,
   "by_confidence": {
-    "approximate": 5885,
-    "well_documented": 3482,
-    "disputed": 534,
+    "approximate": 5926,
+    "well_documented": 3554,
+    "disputed": 535,
     "confirmed": 207,
     "inferred": 29
   },
   "by_event_type": {
     "birth": 3081,
-    "documented_presence": 42,
-    "final_residence": 167,
+    "documented_presence": 49,
+    "final_residence": 174,
     "death": 2745,
-    "long_term_residence": 215,
-    "professional_activity": 3078,
-    "appointment": 188,
-    "temporary_visit": 117,
-    "uncertain_presence": 43,
-    "workshop": 171,
-    "education": 146,
-    "childhood": 21,
-    "journey": 105,
+    "long_term_residence": 216,
+    "professional_activity": 3098,
+    "appointment": 204,
+    "temporary_visit": 120,
+    "uncertain_presence": 46,
+    "workshop": 192,
+    "education": 149,
+    "childhood": 24,
+    "journey": 135,
     "exile": 18
   },
   "by_period": {
@@ -52,12 +52,12 @@
     "other": 6
   },
   "by_birth_country": {
-    "Italy": 2762,
+    "Italy": 2763,
     "Germany": 6,
     "Belgium": 118,
     "France": 37,
     "Switzerland": 10,
-    "Unknown": 407,
+    "Unknown": 406,
     "Croatia": 5,
     "Greece": 4,
     "Netherlands": 13,
@@ -177,10 +177,10 @@
   ],
   "auto_places_needing_review": [
     "Alagna Valsesia",
+    "Alba",
     "Amatrice",
     "Angarano",
     "Arretium",
-    "Busto Arsizio",
     "Cagli",
     "Caldarola",
     "Camerino",
@@ -189,9 +189,11 @@
     "Caversaccio",
     "Cilento",
     "Colbordolo",
+    "Este",
     "Fossano",
     "Hammersmith",
     "Lecce nei Marsi",
+    "Lucignano",
     "Mahdia",
     "Morazzone",
     "Offanengo",
@@ -205,11 +207,13 @@
     "San Giovanni Bianco",
     "San Sebastiano Curone",
     "Scaria",
+    "Sermoneta",
     "Sesto Calende",
+    "Toscolano-Maderno",
     "Vilminore di Scalve",
     "Zoagli"
   ],
-  "auto_places": 568,
+  "auto_places": 562,
   "by_batch": {
     "pilot": 44,
     "phase4-1000-1400": 21,
@@ -226,27 +230,28 @@
     "text-extraction-3": 25,
     "text-extraction-4": 25,
     "text-extraction-5": 25,
-    "automatic": 2983
+    "text-extraction-6": 25,
+    "automatic": 2958
   },
   "by_tier": {
     "reviewed": 274,
-    "extracted": 122,
-    "automatic": 2983
+    "extracted": 147,
+    "automatic": 2958
   },
   "episodes_by_tier": {
     "reviewed": 1611,
-    "extracted": 833,
-    "automatic": 7693
+    "extracted": 996,
+    "automatic": 7644
   },
   "auto_tier": {
-    "included": 2983,
-    "category A": 2501,
-    "birth/death only": 2370,
+    "included": 2958,
+    "category A": 2476,
+    "birth/death only": 2345,
     "excluded: born abroad, no work recorded in Italy": 535,
     "excluded: birthplace unknown, no Italian link": 57,
     "work episodes (undated)": 1416,
     "excluded: no visual-art occupation": 75,
-    "places refused: country/region": 211,
+    "places refused: country/region": 210,
     "excluded: no usable dates": 450,
     "work episodes (dated)": 1249,
     "with dated work location": 613,
@@ -254,13 +259,13 @@
     "category B": 187,
     "places refused: no coordinates": 7
   },
-  "associations": 81,
-  "excluded_candidates": 17,
+  "associations": 82,
+  "excluded_candidates": 18,
   "sources": {
-    "Encyclopedia (English Wikipedia)": 396,
-    "Structured data (Wikidata)": 393,
-    "Encyclopedia (Italian Wikipedia)": 185,
-    "Encyclopedia (Treccani, Dizionario Biografico degli Italiani)": 114,
+    "Encyclopedia (English Wikipedia)": 421,
+    "Structured data (Wikidata)": 418,
+    "Encyclopedia (Italian Wikipedia)": 199,
+    "Encyclopedia (Treccani, Dizionario Biografico degli Italiani)": 136,
     "Structured data (Wikidata, automatic tier)": 1
   }
 }

@@ -1,0 +1,222 @@
+{
+  "artist_id": "camilliani",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1574,
+      "end_year": 1581,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Arrived from Florence in January 1574 to reassemble his father's Fontana Pretoria in Palermo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/camillo-camilliani_(Dizionario-Biografico)/",
+          "excerpt": "Notizie certe sulla vita e attività dell'artista si hanno solo a partire dal genn. 1574, quando il C. giungeva a Palermo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "camilliani-001",
+      "artist_id": "camilliani"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1582,
+      "end_year": 1582,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Messina.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/camillo-camilliani_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1582 il C. risulta infatti a Messina"
+        }
+      ],
+      "notes": "",
+      "episode_id": "camilliani-002",
+      "artist_id": "camilliani"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1583,
+      "end_year": 1583,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in Palermo, commissioned by the viceroy to survey all the coastal defence towers of Sicily.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/camillo-camilliani_(Dizionario-Biografico)/",
+          "excerpt": "nel 1583 di nuovo a Palermo, ove riceve dal governo viceregio spagnolo l'incarico di una ricognizione completa delle torri costiere"
+        }
+      ],
+      "notes": "",
+      "episode_id": "camilliani-003",
+      "artist_id": "camilliani"
+    },
+    {
+      "place_id": "syracuse",
+      "place_name_in_source": null,
+      "start_year": 1584,
+      "end_year": 1584,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "On the coastal survey: Syracuse (February 1584).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/camillo-camilliani_(Dizionario-Biografico)/",
+          "excerpt": "giungeva a Siracusa nel febbraio del 1584, a Catania nel marzo e a Messina nel maggio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "camilliani-004",
+      "artist_id": "camilliani"
+    },
+    {
+      "place_id": "catania",
+      "place_name_in_source": null,
+      "start_year": 1584,
+      "end_year": 1584,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "On the coastal survey: Catania (March 1584).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/camillo-camilliani_(Dizionario-Biografico)/",
+          "excerpt": "giungeva a Siracusa nel febbraio del 1584, a Catania nel marzo e a Messina nel maggio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "camilliani-005",
+      "artist_id": "camilliani"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1584,
+      "end_year": 1584,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "On the coastal survey: Messina (May 1584).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/camillo-camilliani_(Dizionario-Biografico)/",
+          "excerpt": "giungeva a Siracusa nel febbraio del 1584, a Catania nel marzo e a Messina nel maggio"
+        }
+      ],
+      "notes": "",
+      "episode_id": "camilliani-006",
+      "artist_id": "camilliani"
+    },
+    {
+      "place_id": "milazzo",
+      "place_name_in_source": null,
+      "start_year": 1585,
+      "end_year": 1585,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Consolidation and restructuring of the castle of Milazzo.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Camillo_Camilliani",
+          "excerpt": "Il consolidamento e la ristrutturazione del Castello di Milazzo (1585)"
+        }
+      ],
+      "notes": "",
+      "episode_id": "camilliani-007",
+      "artist_id": "camilliani"
+    },
+    {
+      "place_id": "messina",
+      "place_name_in_source": null,
+      "start_year": 1586,
+      "end_year": 1586,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Appointed architect of the Kingdom at Messina.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/camillo-camilliani_(Dizionario-Biografico)/",
+          "excerpt": "che nel 1586 riceveva a Messina la nomina ad architetto del Regno"
+        }
+      ],
+      "notes": "",
+      "episode_id": "camilliani-008",
+      "artist_id": "camilliani"
+    },
+    {
+      "place_id": "palermo",
+      "place_name_in_source": null,
+      "start_year": 1584,
+      "end_year": 1603,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Palermo by the end of 1584 (patent from Marcantonio Colonna); triumphal arches (1593, 1602); died there in 1603.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/camillo-camilliani_(Dizionario-Biografico)/",
+          "excerpt": "Alla fine del 1584 era di nuovo a Palermo"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/camillo-camilliani_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1603 l'artista moriva a Palermo."
+        }
+      ],
+      "notes": "",
+      "episode_id": "camilliani-009",
+      "artist_id": "camilliani"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

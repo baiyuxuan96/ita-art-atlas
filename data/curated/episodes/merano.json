@@ -1,0 +1,207 @@
+{
+  "artist_id": "merano",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Active on the western Riviera (Finale, Sanremo) from 1693; not mapped.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1651,
+      "end_year": 1658,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "education",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Stayed some years in Parma from 1651 to study Correggio and Parmigianino.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Battista_Merano",
+          "excerpt": "Snodo cruciale della sua carriera fu il soggiorno a Parma, dove rimase alcuni anni, a partire dal 1651"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-merano_(Dizionario-Biografico)/",
+          "excerpt": "Non si sa dove abbia vissuto fra il 1651 e il 1658: forse rimase a Parma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "merano-001",
+      "artist_id": "merano"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1658,
+      "end_year": 1668,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Genoa (1658): Massacre of the Innocents in the Gesù (1661); will made in Genoa (1663).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Battista_Merano",
+          "excerpt": "Nel 1658 è attestato il suo ritorno a Genova"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-merano_(Dizionario-Biografico)/",
+          "excerpt": "L’8 ott. 1663 il M. fece testamento a Genova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "merano-002",
+      "artist_id": "merano"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1668,
+      "end_year": 1680,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "From 1668 alternated work in Genoa with Parma, pensioned by Ranuccio II (frescoes in the ducal chapel at Colorno).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Merano",
+          "excerpt": "He returned to Parma in 1668, where he soon obtained a pension from the Duke Ranuccio II."
+        }
+      ],
+      "notes": "",
+      "episode_id": "merano-003",
+      "artist_id": "merano"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1683,
+      "end_year": 1683,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Wrote from Genoa to the abbot of San Giovanni Evangelista (5 February 1683).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-merano_(Dizionario-Biografico)/",
+          "excerpt": "Una lettera scritta a Genova dal M. il 5 febbr. 1683"
+        }
+      ],
+      "notes": "",
+      "episode_id": "merano-004",
+      "artist_id": "merano"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1683,
+      "end_year": 1689,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Worked for San Giovanni Evangelista (1683-87) and the Farnese palaces in Parma; asked leave to return to Genoa in January 1689.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovanni_Battista_Merano",
+          "excerpt": "A trent'anni dalle sue prime esperienze in quelle terre, ottenne diversi incarichi dai benedettini dell'abbazia di San Giovanni Evangelista dove lavorò tra il 1683 e il 1687"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-merano_(Dizionario-Biografico)/",
+          "excerpt": "In una lettera datata 6 genn. 1689 chiese al duca di poter tornare a Genova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "merano-005",
+      "artist_id": "merano"
+    },
+    {
+      "place_id": "piacenza",
+      "place_name_in_source": null,
+      "start_year": 1690,
+      "end_year": 1690,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Piacenza (3 July 1690).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-merano_(Dizionario-Biografico)/",
+          "excerpt": "Il 3 luglio 1690 il M. si trovava a Piacenza"
+        }
+      ],
+      "notes": "",
+      "episode_id": "merano-006",
+      "artist_id": "merano"
+    },
+    {
+      "place_id": "genoa",
+      "place_name_in_source": null,
+      "start_year": 1692,
+      "end_year": 1692,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Back in Genoa, where he made a new will.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-merano_(Dizionario-Biografico)/",
+          "excerpt": "nel 1692 era di nuovo a Genova"
+        }
+      ],
+      "notes": "",
+      "episode_id": "merano-007",
+      "artist_id": "merano"
+    },
+    {
+      "place_id": "piacenza",
+      "place_name_in_source": null,
+      "start_year": 1698,
+      "end_year": 1698,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Spent his last three months in the Molina house in Piacenza; died there on 30 July 1698.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-merano_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Piacenza il 30 luglio 1698, dopo aver trascorso tre mesi in casa Molina"
+        }
+      ],
+      "notes": "",
+      "episode_id": "merano-008",
+      "artist_id": "merano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

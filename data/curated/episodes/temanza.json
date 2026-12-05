@@ -1,0 +1,153 @@
+{
+  "artist_id": "temanza",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1729,
+      "end_year": 1789,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Architect and engineer in Venice (lavabo in San Simeone Piccolo 1729; inspector of the Magistrato delle Acque 1742; Santa Maria Maddalena); died there on 14 June 1789.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tommaso_Temanza",
+          "excerpt": "Temanza’s earliest architectural work in Venice was a lavabo in San Simeone Piccolo (1729)."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tommaso_Temanza",
+          "excerpt": "Temanza died in Venice on 14 June 1789."
+        }
+      ],
+      "notes": "",
+      "episode_id": "temanza-001",
+      "artist_id": "temanza"
+    },
+    {
+      "place_id": "rimini",
+      "place_name_in_source": null,
+      "start_year": 1735,
+      "end_year": 1735,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Accompanied his uncle Scalfarotto to Rimini and studied its antiquities.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tommaso_Temanza",
+          "excerpt": "In 1735 he accompanied Scalfarotto to Rimini"
+        }
+      ],
+      "notes": "",
+      "episode_id": "temanza-002",
+      "artist_id": "temanza"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1762,
+      "end_year": 1762,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Journey to Rome via Florence (studying an Alberti codex), as far as Naples.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tommaso-temanza_(Dizionario-Biografico)/",
+          "excerpt": "Sempre nel 1762 compì un viaggio a Roma, passando per Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "temanza-003",
+      "artist_id": "temanza"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1762,
+      "end_year": 1762,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Same journey: Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tommaso-temanza_(Dizionario-Biografico)/",
+          "excerpt": "Sempre nel 1762 compì un viaggio a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "temanza-004",
+      "artist_id": "temanza"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1762,
+      "end_year": 1762,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Same journey: as far as Naples.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tommaso-temanza_(Dizionario-Biografico)/",
+          "excerpt": "e arrivando sino a Napoli"
+        }
+      ],
+      "notes": "",
+      "episode_id": "temanza-005",
+      "artist_id": "temanza"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1767,
+      "end_year": 1767,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Called to Rome by Clement XIII to advise on the flooding of the Reno.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/tommaso-temanza_(Dizionario-Biografico)/",
+          "excerpt": "A Roma tornò nel 1767, chiamato da papa Clemente XIII Rezzonico"
+        }
+      ],
+      "notes": "",
+      "episode_id": "temanza-006",
+      "artist_id": "temanza"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

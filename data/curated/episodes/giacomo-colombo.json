@@ -1,0 +1,38 @@
+{
+  "artist_id": "giacomo-colombo",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "Statues for Lecce, Sulmona, Salerno, Eboli, Foggia, Madrid and elsewhere were made in his Naples workshop and sent.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1678,
+      "end_year": 1730,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Came to Naples in 1678, probably with the sculptor Pietro Barberis; a large workshop producing wooden and marble sculpture for all southern Italy; died there in 1730.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giacomo_Colombo",
+          "excerpt": "He moved to Naples in 1678."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giacomo-colombo_res-021bc18c-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/",
+          "excerpt": "Il C. morì a Napoli nel 1730."
+        }
+      ],
+      "notes": "",
+      "episode_id": "giacomo-colombo-001",
+      "artist_id": "giacomo-colombo"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

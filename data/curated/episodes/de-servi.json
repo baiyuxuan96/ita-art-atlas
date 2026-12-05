@@ -1,0 +1,390 @@
+{
+  "artist_id": "de-servi",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "His Treccani id in Wikidata is malformed, so only Wikipedia was read. Died at Lucignano in 1622.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "vienna",
+      "place_name_in_source": null,
+      "start_year": 1573,
+      "end_year": 1573,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Very young, in Saxony (1572) and then in Vienna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "Nel 1572, ancora giovanissimo, fu in Sassonia e nel 1573 a Vienna."
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-001",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "prague",
+      "place_name_in_source": null,
+      "start_year": 1573,
+      "end_year": 1577,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Served the imperial councillor Wratislaw von Pernstein in Prague.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "Tra il 1573 e il 1577, servì a Praga il nobile Wratislaw von Pernstein"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-002",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1578,
+      "end_year": 1579,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Travelled with Don Pietro de' Medici to Spain and then Rome.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "viaggiò con don Piero di Cosimo I de' Medici, nel 1578 per la Spagna, poi a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-003",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "innsbruck",
+      "place_name_in_source": null,
+      "start_year": 1580,
+      "end_year": 1580,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "With Don Pietro at Innsbruck.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "poi a Roma e nel 1580 a Innsbruck"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-004",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1582,
+      "end_year": 1589,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Mainly in Florence, painting Medici portraits now in the Uffizi.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "Tra il 1582 e il 1589 sembra esser stato prevalentemente a Firenze"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-005",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1589,
+      "end_year": 1590,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "In Parma, Mantua and Bologna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "Fra il 1589 e il 1590 i fu a Parma, Mantova e Bologna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-006",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1589,
+      "end_year": 1590,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Same journey: Mantua.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "Fra il 1589 e il 1590 i fu a Parma, Mantova e Bologna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-007",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1589,
+      "end_year": 1590,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Same journey: Bologna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "Fra il 1589 e il 1590 i fu a Parma, Mantova e Bologna"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-008",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "lyon",
+      "place_name_in_source": null,
+      "start_year": 1600,
+      "end_year": 1600,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "In France: Lyon, then Paris.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "nel 1600 in Francia a Lione e poi a Parigi dove lavorò per la corte"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-009",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "paris",
+      "place_name_in_source": null,
+      "start_year": 1600,
+      "end_year": 1602,
+      "start_qualifier": "exact",
+      "end_qualifier": "circa",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Worked for the French court in Paris.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "nel 1600 in Francia a Lione e poi a Parigi dove lavorò per la corte"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-010",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "prague",
+      "place_name_in_source": null,
+      "start_year": 1603,
+      "end_year": 1605,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Back in Prague as Medici envoy at Rudolf II's court, appreciated for his costume and object designs; left in 1605.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "Nel 1603 fu nuovamente a Praga con l'incarico di accreditarsi presso l'imperatore"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-011",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "trento",
+      "place_name_in_source": null,
+      "start_year": 1606,
+      "end_year": 1606,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Returning from Germany and Austria: through Trento.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "tornò in Italia attraverso Trento, Mantova e Modena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-012",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "mantua",
+      "place_name_in_source": null,
+      "start_year": 1606,
+      "end_year": 1606,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Same return journey: Mantua.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "tornò in Italia attraverso Trento, Mantova e Modena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-013",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "modena",
+      "place_name_in_source": null,
+      "start_year": 1606,
+      "end_year": 1606,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Same return journey: Modena.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "tornò in Italia attraverso Trento, Mantova e Modena"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-014",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "london",
+      "place_name_in_source": null,
+      "start_year": 1611,
+      "end_year": 1614,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Arrived in England in May 1611 as engineer to Henry, Prince of Wales; worked at James I's court.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "The Prince had requested the services of a Florentine engineer, trained by Tommaso and Alessandro Francini in hydraulics, and de Servi arrived in London in May 1611."
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-015",
+      "artist_id": "de-servi"
+    },
+    {
+      "place_id": "the-hague",
+      "place_name_in_source": null,
+      "start_year": 1615,
+      "end_year": 1615,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "appointment",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "In Holland in the service of Maurice of Nassau.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "nel 1615 era Olanda al servizio di Maurizio di N"
+        }
+      ],
+      "notes": "",
+      "episode_id": "de-servi-016",
+      "artist_id": "de-servi"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": [
+    {
+      "place_id": null,
+      "reason": "Journey to Persia (1609) for hard stones: Italian Wikipedia says it is unclear whether it took place; Saxony and Spain name only regions/countries.",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Costantino_de'_Servi",
+          "excerpt": "Nel 1609 il granduca lo spedì addirittura alla corte di Persia"
+        }
+      ]
+    }
+  ]
+}

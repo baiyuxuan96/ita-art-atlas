@@ -1,0 +1,180 @@
+{
+  "artist_id": "cavallucci",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1765,
+      "end_year": 1795,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Brought to Rome at thirteen (1765) by the Caetani; pupil of Pozzi and Lapis; Palazzo Caetani rooms (1776-80); Accademia di San Luca (1786); died in his rooms in Palazzo Caetani on 18 November 1795.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Cavallucci",
+          "excerpt": "In 1765, he brought the 13-year-old Cavallucci to Rome"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-cavallucci_(Dizionario-Biografico)/",
+          "excerpt": "Il 18 nov. 1795 il C. morì nella sua abitazione nel palazzo Caetani, a Roma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cavallucci-001",
+      "artist_id": "cavallucci"
+    },
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1787,
+      "end_year": 1787,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Left Rome on 12 September 1787 on a tour of Venice, Florence, Bologna and Parma.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-cavallucci_(Dizionario-Biografico)/",
+          "excerpt": "Partito da Roma il 12 sett. 1787 (De Rossi, p. 26), visitò Venezia, Firenze, Bologna e Parma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cavallucci-002",
+      "artist_id": "cavallucci"
+    },
+    {
+      "place_id": "florence",
+      "place_name_in_source": null,
+      "start_year": 1787,
+      "end_year": 1787,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Same tour: Florence.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-cavallucci_(Dizionario-Biografico)/",
+          "excerpt": "visitò Venezia, Firenze, Bologna e Parma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cavallucci-003",
+      "artist_id": "cavallucci"
+    },
+    {
+      "place_id": "bologna",
+      "place_name_in_source": null,
+      "start_year": 1787,
+      "end_year": 1787,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Same tour: Bologna.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-cavallucci_(Dizionario-Biografico)/",
+          "excerpt": "visitò Venezia, Firenze, Bologna e Parma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cavallucci-004",
+      "artist_id": "cavallucci"
+    },
+    {
+      "place_id": "parma",
+      "place_name_in_source": null,
+      "start_year": 1787,
+      "end_year": 1787,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Same tour: Parma.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-cavallucci_(Dizionario-Biografico)/",
+          "excerpt": "visitò Venezia, Firenze, Bologna e Parma"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cavallucci-005",
+      "artist_id": "cavallucci"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1793,
+      "end_year": 1793,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "journey",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "In Naples, portraying the Principe del Belvedere (one of two trips there after 1790 for his health).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antonio_Cavallucci",
+          "excerpt": "in 1793 was in Naples, where he portrayed the Principe del Belvedere"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-cavallucci_(Dizionario-Biografico)/",
+          "excerpt": "Dopo il 1790 l'artista compì due viaggi a Napoli"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cavallucci-006",
+      "artist_id": "cavallucci"
+    },
+    {
+      "place_id": "velletri",
+      "place_name_in_source": null,
+      "start_year": 1794,
+      "end_year": 1794,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "temporary_visit",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Stayed at Velletri.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/antonio-cavallucci_(Dizionario-Biografico)/",
+          "excerpt": "Nel 1794 il C. soggiornò a Velletri."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cavallucci-007",
+      "artist_id": "cavallucci"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

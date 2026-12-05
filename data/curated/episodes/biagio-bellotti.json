@@ -1,0 +1,84 @@
+{
+  "artist_id": "biagio-bellotti",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1756,
+      "end_year": 1756,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "documented_presence",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "Among the judges of the Milan Cathedral works (6 September 1756).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Biagio_Bellotti",
+          "excerpt": "On September 6, 1756, he was among the judges of the Veneranda Fabbrica del Duomo di Milano"
+        }
+      ],
+      "notes": "",
+      "episode_id": "biagio-bellotti-001",
+      "artist_id": "biagio-bellotti"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1770,
+      "end_year": 1770,
+      "start_qualifier": "circa",
+      "end_qualifier": "circa",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Fifteen Mysteries of the Rosary in the Certosa di Garegnano, Milan.",
+      "date_basis": "explicit",
+      "location_basis": "inferred",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Biagio_Bellotti",
+          "excerpt": "Around 1770, he created the fifteen mysteries of the Rosary in the Chapel of the Assumption inside the Certosa di Garegnano in Milan."
+        }
+      ],
+      "notes": "",
+      "episode_id": "biagio-bellotti-002",
+      "artist_id": "biagio-bellotti"
+    },
+    {
+      "place_id": "busto-arsizio",
+      "place_name_in_source": null,
+      "start_year": 1773,
+      "end_year": 1789,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Remodelled and frescoed the church of Madonna in Prato in his native Busto Arsizio (1773-74); died there on 5 August 1789.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Biagio_Bellotti",
+          "excerpt": "In 1773-1774, he made significant changes to the architectural layout of the church of Madonna in Prato in Busto Arsizio, where he frescoed the vault"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/biagio-giuseppe-maria-bellotti_(Dizionario-Biografico)/",
+          "excerpt": "Morì a Busto Arsizio il 5 ag. 1789."
+        }
+      ],
+      "notes": "",
+      "episode_id": "biagio-bellotti-003",
+      "artist_id": "biagio-bellotti"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

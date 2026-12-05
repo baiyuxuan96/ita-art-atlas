@@ -1,0 +1,84 @@
+{
+  "artist_id": "peterzano",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "venice",
+      "place_name_in_source": null,
+      "start_year": 1541,
+      "end_year": 1572,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "childhood",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Grew up in Venice, where his goldsmith father lived from at least 1541; called himself a pupil of Titian.",
+      "date_basis": "inferred",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/simone-peterzano_(Dizionario-Biografico)/",
+          "excerpt": "Simone crebbe dunque nella città lagunare insieme ai fratelli Giacomo e Giovanni"
+        }
+      ],
+      "notes": "",
+      "episode_id": "peterzano-001",
+      "artist_id": "peterzano"
+    },
+    {
+      "place_id": "milan",
+      "place_name_in_source": null,
+      "start_year": 1572,
+      "end_year": 1599,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "At work in Milan by 8 November 1572 (San Maurizio); Certosa di Garegnano (1578-82); took the young Caravaggio as apprentice (6 April 1584); died there on 6 November 1599.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/simone-peterzano_(Dizionario-Biografico)/",
+          "excerpt": "l’8 novembre 1572, dunque, Peterzano era già al lavoro nel capoluogo lombardo"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/simone-peterzano_(Dizionario-Biografico)/",
+          "excerpt": "Risale infatti al 6 aprile 1584 il contratto in base al quale Michelangelo Merisi"
+        }
+      ],
+      "notes": "",
+      "episode_id": "peterzano-002",
+      "artist_id": "peterzano"
+    },
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": null,
+      "end_year": null,
+      "start_qualifier": null,
+      "end_qualifier": null,
+      "event_type": "uncertain_presence",
+      "duration_type": "temporary",
+      "confidence": "disputed",
+      "description": "A journey to Rome (once placed in 1585-90) is unsupported by documents; if it happened it was brief and after Garegnano.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/simone-peterzano_(Dizionario-Biografico)/",
+          "excerpt": "Un viaggio alla volta della città eterna era stato in passato ipotizzato dalla critica"
+        }
+      ],
+      "notes": "",
+      "episode_id": "peterzano-003",
+      "artist_id": "peterzano"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

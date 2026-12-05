@@ -28940,6 +28940,1191 @@
       "itwiki": "Alberto Sozio",
       "source_url": "https://www.wikidata.org/wiki/Q3608594",
       "retrieved": "2026-12-05"
+    },
+    "giacomo-colombo": {
+      "qid": "Q3762046",
+      "label": "Giacomo Colombo",
+      "description": "Italian sculptor (1663-1731)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1663-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1730-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q34607"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500030433",
+      "dbi": "giacomo-colombo_res-021bc18c-87eb-11dc-8e9d-0016357eee51",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Giacomo Colombo",
+      "itwiki": "Giacomo Colombo (scultore)",
+      "source_url": "https://www.wikidata.org/wiki/Q3762046",
+      "retrieved": "2026-12-05"
+    },
+    "domenico-guidobono": {
+      "qid": "Q3713080",
+      "label": "Domenico Guidobono",
+      "description": "Italian painter (1668-1746)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1668-11-06T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1746-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13320"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [
+        "Q174306"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500079592",
+      "dbi": "domenico-guidobono",
+      "treccani": null,
+      "rkd": "34547",
+      "enwiki": "Domenico Guidobono",
+      "itwiki": "Domenico Guidobono",
+      "source_url": "https://www.wikidata.org/wiki/Q3713080",
+      "retrieved": "2026-12-05"
+    },
+    "merano": {
+      "qid": "Q3107077",
+      "label": "Giovanni Battista Merano",
+      "description": "Italian painter (1632-1698)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1632-09-19T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1698-07-30T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1449"
+      ],
+      "death_places": [
+        "Q13329"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500000005",
+      "dbi": "giovanni-battista-merano",
+      "treccani": "giovanni-battista-merano",
+      "rkd": "55312",
+      "enwiki": "Giovanni Battista Merano",
+      "itwiki": "Giovanni Battista Merano",
+      "source_url": "https://www.wikidata.org/wiki/Q3107077",
+      "retrieved": "2026-12-05"
+    },
+    "arcangela-paladini": {
+      "qid": "Q16859805",
+      "label": "Arcangela Paladini",
+      "description": "Italian artist, singer and poet (1599–1622)",
+      "aliases": [
+        "Arcangiola Palladini"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1599-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1622-10-18T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13375"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581072"
+      ],
+      "image": "Arcangela Paladini - Self-portrait in Uffizi Gallery.jpg",
+      "ulan": "500061115",
+      "dbi": "arcangela-paladini",
+      "treccani": null,
+      "rkd": "61535",
+      "enwiki": "Arcangela Paladini",
+      "itwiki": "Arcangela Paladini",
+      "source_url": "https://www.wikidata.org/wiki/Q16859805",
+      "retrieved": "2026-12-05"
+    },
+    "provenzale": {
+      "qid": "Q6756429",
+      "label": "Marcello Provenzale",
+      "description": "Italian mosaicist and painter (1575-1639)",
+      "aliases": [
+        "Marcellino Provenzale",
+        "Marcello",
+        "Marcello Provenzali",
+        "Marcello da Cento",
+        "Michele da Cento",
+        "Provenzale",
+        "marollo provencale"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1575-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1639-06-04T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q95094"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Marcello Provenzale, Self-portrait.jpg",
+      "ulan": "500010053",
+      "dbi": "marcello-provenzale",
+      "treccani": null,
+      "rkd": "64988",
+      "enwiki": "Marcello Provenzale",
+      "itwiki": "Marcello Provenzale",
+      "source_url": "https://www.wikidata.org/wiki/Q6756429",
+      "retrieved": "2026-12-05"
+    },
+    "celesti": {
+      "qid": "Q1065524",
+      "label": "Andrea Celesti",
+      "description": "Italian painter (1637–1712)",
+      "aliases": [
+        "And. Caelesti",
+        "Andrea Celeste",
+        "Andrea Cellesti",
+        "Andreas Celesti",
+        "Caval. Celeste",
+        "Celeste",
+        "Celesti",
+        "Celesti Cavaliere",
+        "Cellesti",
+        "Chev. Celesti",
+        "Chev. Coelesti",
+        "Chevallier A. Celesti",
+        "Kavalier Celesti"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1637-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1712-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q641"
+      ],
+      "death_places": [
+        "Q112101",
+        "Q641"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500018335",
+      "dbi": "andrea-celesti",
+      "treccani": "andrea-celesti",
+      "rkd": "16108",
+      "enwiki": "Andrea Celesti",
+      "itwiki": "Andrea Celesti",
+      "source_url": "https://www.wikidata.org/wiki/Q1065524",
+      "retrieved": "2026-12-05"
+    },
+    "guerrieri": {
+      "qid": "Q3767273",
+      "label": "Giovanni Francesco Guerrieri",
+      "description": "Italian painter (1589-1657)",
+      "aliases": [
+        "Giovan Francesco Guerini",
+        "Giovan Francesco Guerreri",
+        "Giovan Francesco Guerrieri",
+        "Giovanni Francesco Guerini",
+        "Giovanni Francesco Guerreri",
+        "Giovanni Guerini",
+        "Giovanni Guerreri",
+        "Giovanni Guerrieri",
+        "Guerrini"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1589-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1657-09-03T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q190646"
+      ],
+      "death_places": [
+        "Q13134"
+      ],
+      "citizenship": [
+        "Q649202"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500000163",
+      "dbi": "giovanni-francesco-guerrieri",
+      "treccani": "giovanni-francesco-guerrieri",
+      "rkd": "34500",
+      "enwiki": "Giovanni Francesco Guerrieri",
+      "itwiki": "Giovanni Francesco Guerrieri",
+      "source_url": "https://www.wikidata.org/wiki/Q3767273",
+      "retrieved": "2026-12-05"
+    },
+    "ghidetti": {
+      "qid": "Q16981965",
+      "label": "Gaetano Ghidetti",
+      "description": "Italian painter, scenic designer, architect",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1723-04-06T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1792-09-22T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2683"
+      ],
+      "death_places": [
+        "Q2683"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": null,
+      "dbi": "gaetano-ghidetti",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Gaetano Ghidetti",
+      "itwiki": "Gaetano Ghidetti",
+      "source_url": "https://www.wikidata.org/wiki/Q16981965",
+      "retrieved": "2026-12-05"
+    },
+    "cavallucci": {
+      "qid": "Q2274754",
+      "label": "Antonio Cavallucci",
+      "description": "Italian painter (1752-1795)",
+      "aliases": [
+        "Antonio Cavalucci",
+        "Cavalier Cavallucci",
+        "Cavallucci"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1752-08-21T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1795-11-18T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q128202"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500031570",
+      "dbi": "antonio-cavallucci",
+      "treccani": "antonio-cavallucci",
+      "rkd": "16027",
+      "enwiki": "Antonio Cavallucci",
+      "itwiki": "Antonio Cavallucci",
+      "source_url": "https://www.wikidata.org/wiki/Q2274754",
+      "retrieved": "2026-12-05"
+    },
+    "gioffredo": {
+      "qid": "Q3293446",
+      "label": "Mario Gioffredo",
+      "description": "Italian architect",
+      "aliases": [
+        "Mario Gaetano Gioffredo"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1718-05-14T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1785-03-08T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2634"
+      ],
+      "death_places": [
+        "Q2634"
+      ],
+      "citizenship": [
+        "Q173065"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Gioffredofirma.jpg",
+      "ulan": "500028825",
+      "dbi": "mario-gioffredo",
+      "treccani": "mario-gioffredo",
+      "rkd": null,
+      "enwiki": "Mario Gioffredo",
+      "itwiki": "Mario Gioffredo",
+      "source_url": "https://www.wikidata.org/wiki/Q3293446",
+      "retrieved": "2026-12-05"
+    },
+    "bernardino-ludovisi": {
+      "qid": "Q4893857",
+      "label": "Bernardino Ludovisi",
+      "description": "Italian artist (1693-1749)",
+      "aliases": [],
+      "birth_dates": [
+        {
+          "value": "+1694-01-02T00:00:00Z",
+          "precision": 11,
+          "circa": true,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1749-12-11T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q220"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500004946",
+      "dbi": "bernardino-ludovisi",
+      "treccani": null,
+      "rkd": "343627",
+      "enwiki": "Bernardino Ludovisi",
+      "itwiki": "Bernardino Ludovisi",
+      "source_url": "https://www.wikidata.org/wiki/Q4893857",
+      "retrieved": "2026-12-05"
+    },
+    "temanza": {
+      "qid": "Q1411187",
+      "label": "Tommaso Temanza",
+      "description": "architect",
+      "aliases": [
+        "Tomaso Temanza"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1705-03-09T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1789-06-14T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q641"
+      ],
+      "death_places": [
+        "Q641"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Portret van architect Tommaso Temanza, RP-P-1907-253 (cropped).jpg",
+      "ulan": "500008204",
+      "dbi": "tommaso-temanza",
+      "treccani": "tommaso-temanza",
+      "rkd": null,
+      "enwiki": "Tommaso Temanza",
+      "itwiki": "Tommaso Temanza",
+      "source_url": "https://www.wikidata.org/wiki/Q1411187",
+      "retrieved": "2026-12-05"
+    },
+    "biagio-bellotti": {
+      "qid": "Q3639322",
+      "label": "Biagio Bellotti",
+      "description": "Italian painter, architect and musician (1714-1789)",
+      "aliases": [
+        "Biagio Giuseppe Maria Bellotti",
+        "Biagio Maria Bellotti",
+        "Canonico Biagio Bellotti"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1714-02-26T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1789-08-05T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1155"
+      ],
+      "death_places": [
+        "Q1155"
+      ],
+      "citizenship": [
+        "Q153529"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Autoritratto di Biagio Bellotti.jpg",
+      "ulan": "500024992",
+      "dbi": "biagio-giuseppe-maria-bellotti",
+      "treccani": null,
+      "rkd": "6291",
+      "enwiki": "Biagio Bellotti",
+      "itwiki": "Biagio Bellotti",
+      "source_url": "https://www.wikidata.org/wiki/Q3639322",
+      "retrieved": "2026-12-05"
+    },
+    "peterzano": {
+      "qid": "Q983632",
+      "label": "Simone Peterzano",
+      "description": "Venetian painter of the Cinquecento (c.1540-c.1596)",
+      "aliases": [
+        "Simone Petarzano",
+        "Simone Petrazzano",
+        "Simone Pretezzano",
+        "Simone Veneziano",
+        "Simone Veneziano Petarzano",
+        "Simone Veneziano Peterzano",
+        "Simone Veneziano Petrazzano",
+        "Simone Veneziano Pretezzano"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1540-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1599-11-06T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q641"
+      ],
+      "death_places": [
+        "Q490"
+      ],
+      "citizenship": [
+        "Q4948"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Peterzano 1589.jpg",
+      "ulan": "500031140",
+      "dbi": "simone-peterzano",
+      "treccani": null,
+      "rkd": "62960",
+      "enwiki": "Simone Peterzano",
+      "itwiki": "Simone Peterzano",
+      "source_url": "https://www.wikidata.org/wiki/Q983632",
+      "retrieved": "2026-12-05"
+    },
+    "cavagna": {
+      "qid": "Q3766062",
+      "label": "Giovan Battista Cavagna",
+      "description": "Italian painter (1545-1613)",
+      "aliases": [
+        "Gian Battista Cavagna",
+        "Gian Battista Cavagni",
+        "Giovanni Battista Cavagani",
+        "Giovanni Battista Cavagna"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1545-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1613-07-01T00:00:00Z",
+          "precision": 10,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q220"
+      ],
+      "death_places": [
+        "Q124110"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500012261",
+      "dbi": "giovanni-battista-cavagna",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Giovan Battista Cavagna",
+      "itwiki": "Giovan Battista Cavagna",
+      "source_url": "https://www.wikidata.org/wiki/Q3766062",
+      "retrieved": "2026-12-05"
+    },
+    "de-servi": {
+      "qid": "Q5175014",
+      "label": "Costantini de' Servi",
+      "description": "Italian painter (1554-1622)",
+      "aliases": [
+        "Constantini de Servi",
+        "Costantino De' Servi",
+        "Costantino de' Servi",
+        "Servi"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1554-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1622-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q52084"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500014060",
+      "dbi": "De' Servi, Costantino",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Costantino de' Servi",
+      "itwiki": "Costantino de' Servi",
+      "source_url": "https://www.wikidata.org/wiki/Q5175014",
+      "retrieved": "2026-12-05"
+    },
+    "prospero-fontana": {
+      "qid": "Q460751",
+      "label": "Prospero Fontana",
+      "description": "Italian painter (1512-1597)",
+      "aliases": [
+        "Fontana",
+        "P. Fontana",
+        "Prosper Fontana",
+        "Prospero Fontana Bolognese"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1512-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1597-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q1891"
+      ],
+      "death_places": [
+        "Q220"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Prospero Fontana - felsinapittricev01malv 0239.jpg",
+      "ulan": "500115593",
+      "dbi": "prospero-fontana",
+      "treccani": "prospero-fontana",
+      "rkd": "28539",
+      "enwiki": "Prospero Fontana",
+      "itwiki": "Prospero Fontana",
+      "source_url": "https://www.wikidata.org/wiki/Q460751",
+      "retrieved": "2026-12-05"
+    },
+    "camilliani": {
+      "qid": "Q3651471",
+      "label": "Camillo Camilliani",
+      "description": "Italian sculptor, architect and engineer",
+      "aliases": [
+        "Camillio Camilliani",
+        "Camillo Camiliani",
+        "Camillo Della Camilla",
+        "Camillo della Camilla"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1501-00-00T00:00:00Z",
+          "precision": 7,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1603-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2656"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500015160",
+      "dbi": "camillo-camilliani",
+      "treccani": null,
+      "rkd": "14955",
+      "enwiki": "Camillo Camilliani",
+      "itwiki": "Camillo Camilliani",
+      "source_url": "https://www.wikidata.org/wiki/Q3651471",
+      "retrieved": "2026-12-05"
+    },
+    "macrino-d-alba": {
+      "qid": "Q1053152",
+      "label": "Macrino d'Alba",
+      "description": "artist from Italy (1460-1520)",
+      "aliases": [
+        "Fava Macrino D'Alba",
+        "Gian Giacomo De Alladio Macrino D'Alba",
+        "Gian Giacomo Fava d' Alba d' Allodio Macrino",
+        "Gian Giacomo Fava d' Allodio d' Alba Macrino",
+        "Gian Giacomo Fava de Alladio",
+        "Gian Giacomo d' Alladio",
+        "Gian Giacomo de Alladio",
+        "Gian Giacomo de Fava",
+        "Giangiacomo Fava",
+        "Giangiacomo Fava de Alladio",
+        "Giangiacomo de Alladio",
+        "Macrino",
+        "Macrino Alba",
+        "Macrino Alladio",
+        "Macrino D'Alba",
+        "Macrino d' Alba"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1460-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1520-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q18341"
+      ],
+      "death_places": [],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Macrino d’Alba, Autoritratto; Tempera su tavola; Torino, Museo Civico d’Arte Antica.jpg",
+      "ulan": "500004756",
+      "dbi": "macrino-d-alba",
+      "treccani": null,
+      "rkd": "51840",
+      "enwiki": "Macrino d'Alba",
+      "itwiki": "Macrino d'Alba",
+      "source_url": "https://www.wikidata.org/wiki/Q1053152",
+      "retrieved": "2026-12-05"
+    },
+    "giovanni-agostino-da-lodi": {
+      "qid": "Q1452239",
+      "label": "Giovanni Agostino da Lodi",
+      "description": "Renaissance painter from Lombardy (1470-1519)",
+      "aliases": [
+        "Agostino da Lodi",
+        "Boccaccino",
+        "Giovanni Agostino Da Lodi Boccaccino",
+        "Master Known As The Pseudo-Boccaccino",
+        "Pseudo Boccaccino",
+        "Pseudo-Boccaccino"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1470-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1495-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1519-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q6244"
+      ],
+      "death_places": [],
+      "citizenship": [
+        "Q30"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Accademia - Lavanda dei piedi di Giovanni Agostino da Lodi.jpg",
+      "ulan": "500024062",
+      "dbi": "giovanni-agostino-da-lodi",
+      "treccani": null,
+      "rkd": "9437",
+      "enwiki": "Giovanni Agostino da Lodi",
+      "itwiki": "Giovanni Agostino da Lodi",
+      "source_url": "https://www.wikidata.org/wiki/Q1452239",
+      "retrieved": "2026-12-05"
+    },
+    "santi-buglioni": {
+      "qid": "Q1115656",
+      "label": "Santi Buglioni",
+      "description": "Italian sculptor (1494–1576)",
+      "aliases": [
+        "Santi di Michele Viviano Buglioni"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1494-12-20T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1576-11-27T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500009075",
+      "dbi": "santi-buglioni",
+      "treccani": "santi-buglioni",
+      "rkd": "129186",
+      "enwiki": "Santi Buglioni",
+      "itwiki": "Santi Buglioni",
+      "source_url": "https://www.wikidata.org/wiki/Q1115656",
+      "retrieved": "2026-12-05"
+    },
+    "fra-carnevale": {
+      "qid": "Q2245140",
+      "label": "Fra Carnevale",
+      "description": "Italian painter (1420-1484)",
+      "aliases": [
+        "Bartolomeo Corradini",
+        "Bartolomeo di Giovanni Corradini",
+        "Bartolomeo di Giovanni Corradini Carnevale",
+        "Bartolomeo di Giovanni Corradini Carnovale",
+        "Bartolomeo di giovanni corradini",
+        "Bartolommeo di Giovanni Corradini",
+        "Fra Bartolommeo Di Giovanni Corradini Carnevale",
+        "Fra Carnovale",
+        "Fra' Carnevale",
+        "Giovanni Angelo di Antonio da Camerino",
+        "Maestro delle Tavole Barberini",
+        "Master Of The Barberini Panels",
+        "Master of Barberini Panels",
+        "Master of the Barbarini Panel",
+        "Master of the Barberini Panels",
+        "fra Carnevale",
+        "fra carnavale"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1420-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1484-07-01T00:00:00Z",
+          "precision": 11,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2759"
+      ],
+      "death_places": [
+        "Q2759"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Fra Carnevale 001.jpg",
+      "ulan": "500030373",
+      "dbi": "corradini-bartolomeo-detto-fra-carnevale",
+      "treccani": null,
+      "rkd": "15460",
+      "enwiki": "Fra Carnevale",
+      "itwiki": "Fra Carnevale",
+      "source_url": "https://www.wikidata.org/wiki/Q2245140",
+      "retrieved": "2026-12-05"
+    },
+    "biagio-rossetti": {
+      "qid": "Q855263",
+      "label": "Biagio Rossetti",
+      "description": "Italian architect",
+      "aliases": [
+        "Biagio Rossetti da Ferrara"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1447-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": true,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1516-09-01T00:00:00Z",
+          "precision": 10,
+          "circa": false,
+          "calendar": "gregorian"
+        },
+        {
+          "value": "+1516-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q13362"
+      ],
+      "death_places": [
+        "Q13362"
+      ],
+      "citizenship": [
+        "Q38"
+      ],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": null,
+      "ulan": "500027915",
+      "dbi": "biagio-rossetti",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Biagio Rossetti",
+      "itwiki": "Biagio Rossetti",
+      "source_url": "https://www.wikidata.org/wiki/Q855263",
+      "retrieved": "2026-12-05"
+    },
+    "giovanni-d-agostino": {
+      "qid": "Q3107517",
+      "label": "Giovanni d'Agostino",
+      "description": "sculptor",
+      "aliases": [
+        "Giovanni d'Agostino",
+        "Giovanni di Agostino"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1310-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1370-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "birth_places": [
+        "Q2751"
+      ],
+      "death_places": [
+        "Q2751"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "Giovanni di agostino, rilievo del fonte battesimale della pieve di arezzo 05 il battista indica gesù.jpg",
+      "ulan": "500045996",
+      "dbi": "giovanni-d-agostino",
+      "treccani": null,
+      "rkd": "129499",
+      "enwiki": "Giovanni di Agostino",
+      "itwiki": "Giovanni di Agostino",
+      "source_url": "https://www.wikidata.org/wiki/Q3107517",
+      "retrieved": "2026-12-05"
+    },
+    "giottino": {
+      "qid": "Q947337",
+      "label": "Giottino",
+      "description": "Italian painter (1324-1372)",
+      "aliases": [
+        "Maso di Stefano",
+        "Tommaso di Stefano"
+      ],
+      "birth_dates": [
+        {
+          "value": "+1324-01-01T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "gregorian"
+        }
+      ],
+      "death_dates": [
+        {
+          "value": "+1372-00-00T00:00:00Z",
+          "precision": 9,
+          "circa": false,
+          "calendar": "julian"
+        }
+      ],
+      "birth_places": [
+        "Q2044"
+      ],
+      "death_places": [
+        "Q2044"
+      ],
+      "citizenship": [],
+      "sex_or_gender": [
+        "Q6581097"
+      ],
+      "image": "018 le vite, tommaso detto giottino.jpg",
+      "ulan": null,
+      "dbi": "giotto-di-maestro-stefano-detto-giottino",
+      "treccani": null,
+      "rkd": null,
+      "enwiki": "Giottino",
+      "itwiki": "Giottino",
+      "source_url": "https://www.wikidata.org/wiki/Q947337",
+      "retrieved": "2026-12-05"
     }
   }
 }

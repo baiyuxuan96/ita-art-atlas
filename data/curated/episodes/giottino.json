@@ -1,0 +1,34 @@
+{
+  "artist_id": "giottino",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "A Florentine painter (active 1324-1369) whose Florentine works are attributions; Vasari's Assisi frescoes are now given to Puccio Capanna.",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1369,
+      "end_year": 1369,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "well_documented",
+      "description": "From July to October 1369 decorated two chapels of the Vatican palace for Urban V, with other painters.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giotto-di-maestro-stefano-detto-giottino_(Dizionario-Biografico)/",
+          "excerpt": "Dal luglio all'ottobre 1369 fu impegnato a Roma nella decorazione di due cappelle"
+        }
+      ],
+      "notes": "",
+      "episode_id": "giottino-001",
+      "artist_id": "giottino"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}

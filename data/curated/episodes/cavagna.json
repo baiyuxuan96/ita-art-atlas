@@ -1,0 +1,134 @@
+{
+  "artist_id": "cavagna",
+  "curated": "2026-12-05",
+  "last_modified": "2026-12-05",
+  "curator_notes": "",
+  "suppress_auto": [],
+  "episodes": [
+    {
+      "place_id": "rome",
+      "place_name_in_source": null,
+      "start_year": 1569,
+      "end_year": 1590,
+      "start_qualifier": "by",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Living in Rome as an adult by 1569; in the Accademia di San Luca (1578, consul 1581-82); papal commissions with a partner (1585-87).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovan_Battista_Cavagna",
+          "excerpt": "it is recorded that he was of adult years by 1569 and living in Rome at that time."
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-cavagna_(Dizionario-Biografico)/",
+          "excerpt": "Luca risulta presente il 28 maggio 1578"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cavagna-001",
+      "artist_id": "cavagna"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1572,
+      "end_year": 1577,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "long_term",
+      "confidence": "approximate",
+      "description": "Worked in Naples on San Gregorio Armeno with Giovanni Vincenzo della Monica.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giovan_Battista_Cavagna",
+          "excerpt": "In 1572–1577, he worked in Naples at the church of San Gregorio Armeno together with Giovanni Vincenzo della Monica."
+        }
+      ],
+      "notes": "",
+      "episode_id": "cavagna-002",
+      "artist_id": "cavagna"
+    },
+    {
+      "place_id": "naples",
+      "place_name_in_source": null,
+      "start_year": 1590,
+      "end_year": 1607,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "workshop",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Back in Naples (1590): Muscettola chapel, Sant'Anna dei Lombardi (1591), the Treasury chapel of the Annunziata (1598-99), the new royal palace (1600).",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovan_Battista_Cavagna",
+          "excerpt": "Ritornò nuovamente a Napoli nel 1590"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cavagna-003",
+      "artist_id": "cavagna"
+    },
+    {
+      "place_id": "ascoli-piceno",
+      "place_name_in_source": null,
+      "start_year": 1610,
+      "end_year": 1610,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "professional_activity",
+      "duration_type": "temporary",
+      "confidence": "approximate",
+      "description": "Active in Ascoli Piceno, remodelling the town hall and the Loggia dell'Arengo.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://it.wikipedia.org/wiki/Giovan_Battista_Cavagna",
+          "excerpt": "Nel 1610 fu attivo ad Ascoli Piceno nella risistemazione e riunificazione del palazzo comunale e della Loggia dell'Arengo"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cavagna-004",
+      "artist_id": "cavagna"
+    },
+    {
+      "place_id": "loreto",
+      "place_name_in_source": null,
+      "start_year": 1608,
+      "end_year": 1613,
+      "start_qualifier": "exact",
+      "end_qualifier": "exact",
+      "event_type": "final_residence",
+      "duration_type": "long_term",
+      "confidence": "well_documented",
+      "description": "Living at Loreto (son buried there 1608; will written at Loreto 1609); buried in the cathedral on 19 July 1613.",
+      "date_basis": "explicit",
+      "location_basis": "explicit",
+      "sources": [
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-cavagna_(Dizionario-Biografico)/",
+          "excerpt": "il testamento del 28 maggio 1609, scritto a Loreto"
+        },
+        {
+          "url": "https://www.treccani.it/enciclopedia/giovanni-battista-cavagna_(Dizionario-Biografico)/",
+          "excerpt": "Il C. morì a Loreto e vi fu sepolto il 19 luglio 1613"
+        }
+      ],
+      "notes": "",
+      "episode_id": "cavagna-005",
+      "artist_id": "cavagna"
+    }
+  ],
+  "associations": [],
+  "excluded_candidates": []
+}
